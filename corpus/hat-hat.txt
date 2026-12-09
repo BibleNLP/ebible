@@ -926,6 +926,7 @@ Laban di Jakòb ankò: -Men pil wòch mwen mete pou separe nou an. Men bòn ou p
 Ni pil wòch yo ni bòn lan ap sèvi yon mak. Mwen pa gen dwa depase l' pou m' vin atake ou, ni ou pa gen dwa depase l' pou ou vin atake m'.
 Se pou Bondye Abraram lan, Bondye Nakò a, Bondye papa yo a, mete rezon nan mitan nou. Lè sa a, Jakòb sèmante nan non Bondye Izarak, papa l' respekte a.
 Apre sa, li touye yon bèt, li ofri l' bay Bondye sou mòn lan, epi li envite moun pa l' yo vin manje. Lè yo fin manje, yo pase nwit la sou mòn lan.
+Nan denmen maten byen bonè, Laban leve, li bo pitit pitit li yo ak pitit fi li yo. Li beni yo. Apre sa, li pati, li tounen lakay li.
 Jakòb menm ale chemen chemen l'. Li kontre kèk zanj Bondye sou wout li.
 Lè li wè yo, li di: -Sa se lame Bondye a. Se konsa li rele kote a Manayim.
 Jakòb voye kèk komisyonè devan al jwenn Ezaou, frè li a, nan peyi Seyi, kote Edon te rete a.
@@ -958,7 +959,6 @@ Jakòb mande l': -Tanpri, di m' ki jan ou rele? Li reponn: -Poukisa w'ap mande m
 Jakòb di konsa: -Mwen wè Bondye, mwen pa mouri. Se konsa, li rele kote l' te ye a Penyèl.
 Solèy te gen tan ap leve lè Jakòb kite Penyèl, li t'ap bwete poutèt ren li.
 Se poutèt sa, jouk jòdi a, pitit pitit Izrayèl yo pa manje venn ki kenbe zo ren an, paske se sou venn sa a Bondye te frape Jakòb.
-
 Jakòb leve je l' gade, li wè Ezaou ki t'ap mache vin jwenn li avèk katsan moun dèyè li. Li pran timoun yo, li separe yo, li bay Leya pa l' yo, li bay Rachèl pa l' yo, li bay de sèvant yo pa yo.
 Li mete de sèvant yo devan nèt ak pitit yo, Leya ak pitit li yo nan mitan, Rachèl ak Jozèf dèyè nèt.
 Li menm, li pran mache devan yo tout. Li bese tèt li jouk atè pandan sèt fwa, jouk li rive toupre Ezaou, frè li a.
@@ -1709,10 +1709,6 @@ Men, majisyen peyi Lejip yo te rive fè menm bagay la tou avèk maji yo. Farawon
 Farawon an vire do ba yo, l' al lakay li tankou si anyen pa t' rive.
 Moun peyi Lejip yo pran fouye twou sou bò gwo larivyè a pou yo te ka jwenn dlo pròp pou yo bwè, paske yo pa t' kapab bwè dlo gwo larivyè a.
 Apre Seyè a te fin frape gwo larivyè a, li kite sèt jou pase.
-
-
-
-
 Apre sa, Seyè a di Moyiz konsa: -Ale kote farawon an. W'a di l': Men sa Seyè a di: Kite pèp mwen an ale pou l' kapab fè sèvis pou mwen.
 Koute byen. Si ou derefize kite yo ale, mwen pral lage krapo sou tout peyi a pou pini ou.
 Gwo larivyè a pral plen krapo. Yo pral soti nan larivyè a, y'ap anvayi toupatou, y'ap antre lakay ou, anndan chanm ou, y'ap moute jouk nan kabann ou. Y'ap antre lakay moun pa ou yo, lakay tout pèp ou a, nan fou kote yo fè pen, nan ganmèl kote yo pare pat.
@@ -1741,6 +1737,10 @@ Lè sa a, farawon an fè rele Moyiz ak Arawon, li di yo: -Nou mèt al ofri bèt 
 Moyiz reponn li: -Li p'ap bon pou nou fè l' konsa, paske moun peyi Lejip yo ka ofiske lè y'a wè ki kalite bèt nou touye pou ofri bay Seyè a, Bondye nou an. Si nou ofri bagay sa yo devan moun peyi Lejip yo, y'a ka touye nou ak kout ròch.
 Se pou nou mache twa jou nan dezè a. Se la n'a touye bèt n'ap ofri bay Seyè a, Bondye nou an, jan li te di nou an.
 Farawon an di li: -Bon! M'ap kite nou al touye bèt n'ap ofri bay Seyè a, Bondye nou an, nan dezè a, men se pa pou nou al twò lwen. Lèfini, lapriyè pou mwen tou.
+Moyiz di l' konsa: -Kou m' soti isit la, mwen pral lapriyè Seyè a. Denmen mouchavè yo ap soti sou ou ansanm ak sou moun pa ou yo ak sou tout pèp la. Yo pral byen lwen. Men, piga ou twonpe nou ankò. Pa refize kite pèp la al ofri bèt pou yo touye bay Seyè a.
+Moyiz soti lakay farawon an, l' al lapriyè Seyè a.
+Seyè a fè sa Moyiz te mande l' la. Li fè mouchavè yo soti sou farawon an, sou tout moun pa l' yo ansanm ak sou tout pèp la. Li fè yo ale byen lwen. Pa yon mouchavè pa t' rete.
+Men, menm jou sa a, farawon an fè tèt di ankò, li pa t' vle kite pèp la ale.
 Seyè a di Moyiz konsa: -Ale bò kot farawon an, w'a di l': Men sa Seyè a, Bondye pèp ebre a, voye di ou: Kite pèp mwen an ale pou yo ka fè sèvis pou mwen.
 Si ou derefize kite yo ale, si ou kenbe yo toujou, men sak pral rive:
 M'ap leve men m' sou bèt ou gen nan jaden ou yo: chwal, bourik, chamo, bèf, mouton, kabrit. Yon gwo maladi pral tonbe sou yo.
@@ -2112,7 +2112,6 @@ Si yon moun kite yon pi dekouvri, ou ankò si l'ap fouye yon pi epi li kite l' s
 se pou mèt pi a peye mèt bèt la sa bèt la vo. Bèt mouri a menm va rete pou mèt pi a.
 Si yon moun gen yon bèf ki touye bèf yon lòt moun ak yon koutkòn, de mesye yo va vann bèf vivan an, y'a separe lajan an mwatye pou mwatye. y'a separe vyann bèf ki mouri a tou.
 Men, si se pa premye fwa bèf la ap bay koutkòn, si yo te pale mèt li men mèt li pa t' fè anyen pou sa, nan ka sa a, mèt bèf la gen pou peye. L'a bay yon bèf vivan pou bèf ki mouri a. Bèf mouri a menm va rete pou li.
-
 Si yon moun vòlò yon bèf osinon yon mouton, si li touye l' epi li vann li, li gen pou l' bay senk bèf pou bèf li pran an osinon kat mouton pou mouton li pran an.
 Si yo bare yon vòlè ap kase yon kay epi yo touye l', moun ki touye l' la pa koupab.
 Men, si sa rive apre solèy fin leve, moun ki touye l' la koupab. Li gen pou l' peye pou li, wè pa wè. Si li pa gen anyen, y'a vann li pou yo ka peye pou sa l' te vòlò a.
@@ -2143,6 +2142,7 @@ Paske, se sèl rad li gen pou l' mete sou li pou fredi pa bat li. Kisa pou l' me
 Piga nou pale Bondye mal. Piga nou bay chèf pèp la madichon.
 Pa pran reta pou n' ofri m' sa pou n' ofri m' nan rekòt danre nou yo ak nan diven nou. n'a ban mwen premye pitit gason nou yo.
 N'a ban mwen tou premye pitit bèf nou yo ak premye pitit mouton nou yo. Ti bèt la va pase sèt jou avèk manman l'. Sou wityèm jou a n'a ofri l' ban mwen.
+Se pou nou mache tankou moun k'ap viv apa pou mwen. Pa manje vyann bèt nou jwenn lòt bèt nan bwa devore. Vyann konsa se chen pou nou jete l' bay.
 Piga nou fè manti sou frè parèy nou. Lè n'ap sèvi temwen, piga nou bay manti pou ede yon mechan.
 Pa konprann pou nou fè sa ki mal paske nou wè se sa tout moun ap fè. Lè n'ap sèvi temwen nan yon pwose, piga nou pran pati pou bò ki gen plis moun lan lè nou konnen se yo ki antò.
 Konsa tou, lè gen pwose, se pa paske yon moun pòv pou nou pran pati pou li.
@@ -2848,13 +2848,6 @@ Se pou l' peye tou sa li te bliye bay Seyè a, plis vin pou san anwo li. L'a pot
 Si yon moun fè peche san l' pa konnen, si li fè yon bagay Seyè a te bay lòd pa fè, atout li pa t' fè espre, li antò. Se pou l' peye pou sa l' fè a.
 L'a pran yon belye nan bèt li yo, yonn ki pa gen ankenn enfimite, l'a pote l' bay prèt la. Prèt la menm va ofri l' pou peye pou sa moun lan te fè ki mal. Y'a kalkile pri bèt la dapre sistèm lajan yo sèvi nan kay Bondye a. Prèt la va fè ofrann lan pou peye pou sa moun lan te fè san l' pa t' konnen an, epi Bondye va padonnen l' sa.
 Se sa yo rele yon ofrann moun fè pou peye pou sa yo fè ki mal kont Seyè a.
-
-
-
-
-
-
-
 Seyè a pale ak Moyiz, li di l' konsa:
 -Si yon moun fè peche, si li fè bagay Seyè a pa vle moun fè, si li bay yon moun pèp Izrayèl parèy li manti sou bagay li te mete an depo lakay li, sou bagay li te ba li kenbe pou li an zanmi, ou ankò si li vòlò l', ou ankò si li twonpe l',
 ou ankò si li jwenn bagay lòt la te pèdi epi li manti, li sèmante li pa t' jwenn li, pou tout bagay mal sa yo yon moun ka fè, se pou yo fè yon ofrann.
@@ -2878,6 +2871,13 @@ Apre sa, Seyè a pale ak Moyiz, li di l' ankò:
 Y'a melanje lwil ladan l', y'a kwit li sou griy. Apre sa, y'a kraze l' an ti moso tankou lè y'ap fè ofrann grenn ki soti nan jaden yo, y'a ofri l' bay Seyè a. Sant ofrann yo boule a va moute, l'a fè Seyè a plezi.
 Se yon lòd ki la pou tout tan. Se pou pitit Arawon y'a mete apa pou ranplase Arawon an toujou fè ofrann sa a bay Seyè a. Y'a boule ofrann lan nèt, y'a ofri l' bay Seyè a.
 Lè yon prèt ap fè yon ofrann grenn pou tèt pa l', se pou yo boule tout nèt nan dife. Yo pa fèt pou yo manje anyen ladan l'.
+Seyè a pale ak Moyiz, li di l':
+-Men sa w'a di Arawon ak pitit gason l' yo. Men regleman pou yo swiv lè y'ap fè ofrann pou peche moun fè san yo pa konnen. Y'a touye bèt y'a ofri pou kalite peche sa yo sou bò nò lotèl la, kote yo touye bèt yo ofri pou boule a. Sa se yon ofrann yo mete apa nèt pou Seyè a.
+Prèt ki va touye bèt la va manje l' kote yo mete apa pou Bondye nan lakou Tant Randevou a.
+Nenpòt moun osinon nenpòt bagay ki va manyen osinon ki va touche vyann bèt yo mete apa pou Seyè a va tounen yon moun osinon yon bagay yo mete apa pou Bondye tou. Si san bèt la tonbe sou yon rad, w'a lave rad la yon kote ki apa pou Seyè a.
+Se pou yo kraze tout veso an tè ki te sèvi pou bouyi vyann lan. Men, si se nan yon veso an kwiv yo te bouyi l', se pou yo grate l' byen grate epi lave l' nan gwo dlo.
+Tout gason nan fanmi prèt yo gen dwa manje nan vyann lan, paske se yon vyann yo mete apa nèt pou Seyè a.
+Men, si yo pran ti gout nan san bèt la pou yo pote l' anndan Tant Randevou a pou yo sèvi avè l' tankou san bèt yo ofri pou repare sa yon moun fè ki mal, yo pa fèt pou yo manje anyen nan bèt la. Se pou yo boule l' nèt nan dife.
 Men regleman pou yo swiv lè moun ap fè ofrann pou peye pou sa yo te fè ki mal. Ofrann sa yo se ofrann y'a mete apa nèt pou Seyè a.
 Y'a touye bèt pou ofrann sa a sou bò nò lotèl la, kote yo touye bèt yo ofri pou boule yo. Y'a voye san an sou kat bò lotèl la.
 Y'a wete tout pati sa yo: ke a, grès ki vlope tripay yo,
@@ -4229,6 +4229,21 @@ Yo desann tou vivan avèk tou sa ki te pou yo nan peyi kote mò yo ye a. Apre sa
 Tout moun nan pèp la ki te la pran kouri lè yo tande jan moun yo t'ap rele. Yo t'ap di: -Ann kouri pou tè a pa vale nou tou.
 Menm lè a tou, Seyè a voye yon sèl dife ki devore tout desansenkant (0250) mesye ki t'ap ofri lansan yo.
 Seyè a pale ak Moyiz, li di l' konsa:
+-Mande Eleaza, pitit gason Arawon, prèt la, pou l' ale wete recho dife an kwiv yo nan mitan rès moun boule yo. L'a jete chabon dife ki ladan yo yon kote byen lwen, paske recho dife sa yo se bagay ki apa pou mwen.
+Wi, yo apa pou mwen paske mesye sa yo ki mouri pou peche yo te ofri yo devan lotèl Seyè a. W'a pran recho sa yo, w'a bat yo ak mato fè yo tounen plak fin pou kouvri lotèl la. Sa va sèvi yon avètisman pou moun pèp Izrayèl yo.
+Se konsa, Eleaza, prèt la, te pran recho an kwiv moun boule yo te ofri yo, li bat yo ak mato, li fè yon kouvèti pou lotèl la
+pou sa sèvi yon avètisman pou moun pèp Izrayèl yo, pou yo konnen moun ki pa fè pati fanmi Arawon an pa gen dwa pwoche devan lotèl Seyè a pou boule lansan. Si yo fè sa, sa ki rive Kore ak moun li yo, se sa k'ap rive moun sa yo tou. Tou sa pase konsa vre dapre lòd Seyè a te bay Moyiz pou Eleaza.
+Nan denmen, tout moun pèp Izrayèl yo pran bougonnen sou do Moyiz ak Arawon, yo t'ap di: -Se nou menm ki lakòz moun pèp Seyè a ap mouri konsa.
+Lè pèp la fin sanble pou yo pran pozisyon kont Moyiz ak Arawon, yo vire je yo gade Tant Randevou a, yo wè nwaj la te kouvri tant lan. Menm lè a, pouvwa Bondye-a parèt tankou yon gwo limyè.
+Moyiz ak Arawon ale, yo kanpe devan Tant Randevou a.
+Seyè a pale ak Moyiz ansanm ak Arawon, li di yo konsa:
+-Wete kò nou nan mitan pèp sa a. Mwen pral disparèt yo koulye a menm! De mesye yo tonbe fas atè.
+Epi Moyiz di Arawon konsa: -Pran ti recho dife ou la, pran chabon dife sou lotèl la, mete ladan l'. Vide ti lansan sou dife a. Epi kouri vit avè l' al jwenn pèp la. W'a fè sèvis pou mande Bondye padon pou yo. Fè vit non! Seyè a fache anpil, li gen tan pran desizyon l'. Malè a konmanse deja.
+Arawon pran ti recho a, li fè sa Moyiz te di l' fè a. Epi li pran kouri nan mitan pèp la. Men, malè a te deja konmanse ap fè dega nan pèp la. Lè Arawon wè sa, li mete lansan sou dife a, li fè sèvis pou mande Bondye padon pou yo.
+Se konsa malè a te sispann. Arawon te kanpe nan mitan ak mò yo yon bò, moun vivan yo yon lòt bò.
+Te gen katòzmil sètsan moun (014.700) antou ki te mouri nan malè sa a, san konte sa ki te mouri akòz Kore yo.
+Lè malè a sispann nèt, Arawon tounen al jwenn Moyiz, devan papòt Kay Randevou a.
+Seyè a pale ak Moyiz, li di l' konsa:
 -Pale ak moun pèp Izrayèl yo. Di yo pou yo pote douz branch bwa, yon branch bwa pou chak branch fanmi pèp Izrayèl la. Wi, y'a pran yon branch bwa nan men chèf chak branch fanmi. Epi w'a ekri non chak chèf sou branch bwa pa yo.
 W'a ekri non Arawon sou branch bwa Levi a. Va gen yon sèl branch bwa pou chak moun ki chèf nan branch fanmi pa l'.
 W'a mete yo nan Tant Randevou a, devan Bwat Kontra a, kote mwen ban nou randevou a.
@@ -4241,21 +4256,6 @@ Seyè a di Moyiz: -Remete branch bwa Arawon an devan Bwat Kontra a. Se pou yo ko
 Moyiz fè jan Seyè a te ba li lòd fè a.
 Apre sa, moun pèp Izrayèl yo pale ak Moyiz, yo di l' konsa: -Gade jan n'ap mouri, n'ap deperi, nou tout ap fini.
 Depi yon moun pwoche bò Tant Randevou a, li mouri. Si se konsa, nou tout ap mouri!
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Seyè a di Arawon konsa: -Se ou menm, pitit gason ou yo ansanm ak tout lòt moun nan branch fanmi Levi a, ki va reskonsab tout bagay mal ki pase nan tant yo mete apa pou Bondye a. Men, se ou menm ak pitit gason ou yo ase ki va reskonsab tout bagay mal ki pase nan travay prèt yo gen pou fè a.
 W'a pran fanmi ou yo, moun branch fanmi Levi, granpapa ou la, w'a mete yo ansanm avè ou pou yo ka ede ou, pandan ou menm ak pitit gason ou yo, n'ap fè travay nou devan Tant Randevou a.
 Y'a fè tou sa yo gen pou yo fè pou ou, ak tou sa pou yo fè nan kay Bondye a. Men, se pa pou yo janm pwoche bò bagay yo mete apa pou Bondye yo, ni bò lotèl yo. Si yo fè sa, ni ou menm ni yo menm, n'ap mouri.
@@ -4647,6 +4647,7 @@ N'a fè ofrann bèt pou yo boule nèt nan dife, ofrann ki va fè Seyè a plezi a
 Ansanm ak chak bèt n'a ofri ofrann grenn jaden ak ofrann bwason ki pou mache ak yo, dapre regleman an,
 Epi, anplis ofrann bèt nou fè chak jou pou boule nèt pou Seyè a ansanm ak ofrann grenn jaden ak ofrann bwason ki mache ak yo, n'a ofri yon bouk kabrit pou yo touye pou mande Bondye padon pou peche yo.
 Men tou sa nou va ofri bay Seyè a lè n'ap fè gwo fèt nou dwe fè pou li yo, apa ofrann n'ap fè paske nou te pran angajman pou nou te fè yo, ou ankò ofrann n'ap fè paske nou rete konsa nou vle fè l', mete sou bèt n'ap ofri pou boule nèt nan dife pou Bondye, sou ofrann grenn jaden ak ofrann bwason yo, ak sou ofrann nou fè pou di Bondye mèsi.
+Se konsa Moyiz te di pèp Izrayèl la tou sa Seyè a te ba li lòd di yo.
 Moyiz pale ak chèf branch fanmi pèp Izrayèl yo. Li di yo konsa: -Men lòd Seyè a bay.
 Lè yon moun fè yon ve l'ap bay Seyè a kichòy ou ankò lè yon moun pwomèt li p'ap fè yon bagay, li pa fèt pou l' pa kenbe pawòl. Se pou l' fè tou sa li te pwomèt l'ap fè a.
 Si yon jenn fi ki lakay papa l' toujou fè yon ve l'ap bay Seyè a kichòy ou ankò li pwomèt pou l' pa fè yon bagay,
@@ -4663,7 +4664,6 @@ Yon mari gen dwa dakò, konsa tou li gen dwa refize dakò kite madanm li kenbe p
 Men, si apre mari a vin konn sa li kite yon jou pase, li pa di l' anyen ankò, sa vle di li dakò ak ve madanm li te pran an osinon ak pwomès madanm lan te fè a. Depi mari a pa di l' anyen lè li vin konn sa, sa vle di se dakò li dakò.
 Men si, apre mari a vin konn angajman madanm lan te pran an, mari a kite kèk jou pase anvan li di li pa dakò, se li menm k'ap sibi chatiman ki pou ta tonbe sou madanm lan pou pawòl li pa kenbe a.
 Men tout regleman Seyè a te bay Moyiz pou yon fanm ki fè ve osinon ki pran yon angajman. Si li marye, men tout jan mari a ka boule avè l' nan ka sa a. Si li poko marye, li lakay papa l' toujou, men tout jan papa a ka pran sa.
-
 Seyè a pale ak Mwiz, li di l' konsa:
 -Ou pral pini moun Madyan yo pou sa yo fè moun pèp Izrayèl yo pase. Apre sa, ou pral mouri pou ou al jwenn moun pa ou yo ki mouri deja.
 Se konsa, Moyiz pale ak pèp la, li di yo konsa: -Pare kèk gason nan mitan nou pou y' al goumen, pou yo mache pran moun Madyan yo, fè yo peye sa yo fè Seyè a.
@@ -5271,6 +5271,7 @@ Se pou nou swiv pwen pa pwen tou sa m'ap mande nou fè a, se pou nou kenbe tout 
 Lè Seyè a, Bondye nou an, va fin disparèt nasyon yo sou chemen nou pou nou ka anvayi peyi yo a, lè n'a fin pran peyi a nan men yo pou nou ka rete nou menm ladan l',
 atansyon pou nou pa kite yo pran tèt nou pou nou fè menm jan ak yo. Apre Seyè a va fin kraze nasyon sa yo devan nou, pa konprann pou n' al swiv move egzanp yo. Pa chache konnen ki bondye yo t'ap sèvi, ni ki jan yo t'ap sèvi yo, lèfini pou nou fè tankou yo.
 Se pa konsa pou n' aji ak Seyè a, Bondye nou an. Paske, Seyè a pa ka sipòte tout vye sèvis y'ap fè pou bondye sa yo. Yo menm rive pran pwòp pitit gason ak pitit fi yo pou yo boule nan dife pou bondye yo!
+Se pou nou toujou fè tou sa mwen mande nou fè la a, san nou pa ni mete ni wete anyen ladan yo.
 Si ta gen nan mitan nou yon pwofèt osinon yon moun ki konn fè vizyon, epi ki ta fè konnen kèk siy osinon kèk gwo bagay pral rive nan mitan nou,
 si sa li te anonse a rive vre epi li ta vin di nou: Ann al swiv lòt bondye nou poko konnen menm yo! Ann al fè sèvis pou yo!
 nou pa fèt pou nou koute pawòl pwofèt sa a ap di, ni sa moun ki konn fè vizyon an ap vin rakonte nan zòrèy nou. Paske se Seyè a, Bondye nou an, k'ap sonde nou, l'ap chache konnen si vreman vre nou renmen Seyè a ak tout kè nou, ak tout nanm nou.
@@ -5289,7 +5290,6 @@ se pou nou pran nepe nou, se pou nou touye dènye moun ki nan lavil sa a ansanm 
 N'a ranmase tou sa moun yo te genyen nan lavil la, n'a anpile yo sou plas piblik la. N'a mete dife nan lavil la ak tou sa ki ladan l' pou yo sèvi yon ofrann pou Seyè a, Bondye nou an. Se pou lavil la toujou rete yon pil mazi pou li pa janm rebati ankò.
 Piga nou kenbe pou nou anyen nan bagay nou fèt pou boule pou Seyè a. Se konsa Seyè a va sispann fache sou nou, l'a gen pitye pou nou. Wi, l'a fè pa nou. L'a fè nou peple jan li te pwomèt sa bay zansèt nou yo.
 Men, se pou nou toujou koute sa Seyè a, Bondye nou an, ap di nou. Se pou nou toujou kenbe tout lòd m'ap ban nou jòdi a. Se pou nou toujou fè sa ki dwat devan Seyè a, Bondye nou an.
-
 Seyè a, Bondye nou an, konsidere nou tankou pwòp pitit li. Lè nou gen moun mouri, piga nou kòche kò nou ak kouto, ni piga nou kale devan tèt nou.
 Paske se yon pèp k'ap viv apa pou Seyè a, Bondye nou an nou ye. Se nou menm Seyè a te chwazi nan mitan tout pèp sou latè pou nou te tounen yon pèp ki rele l' pa li.
 Piga nou manje anyen Seyè a deklare nou pa gen dwa manje.
@@ -5499,6 +5499,7 @@ Yo pa gen dwa fè jenn fi a anyen, paske li pa fè anyen la a pou li ta merite l
 Nèg la te kontre avè l' andeyò lwen kay. Jenn fi a te ka rele, men pa t' gen pesonn pou pote l' sekou.
 Si yon nonm kontre ak yon jenn fi ki tifi lakay papa l', ki poko fiyanse, epi li kenbe l', li fòse l' kouche avè l', si yo bare yo,
 nèg ki te kouche avèk fi a va gen pou l' bay papa fi a senkant pyès ajan. Li va pran fi a pou madanm li, paske li te fòse l' kouche avè l'. Li p'ap janm ka divòse avè l' jouk li mouri.
+Yon nonm pa gen dwa kouche ak madanm papa l'. Li pa gen dwa avili papa l' konsa.
 Lè yon nonm gen grenn li yo kraze, osinon pati li koupe, li pa gen dwa parèt tèt li ankò nan reyinyon pèp la ap fè pou fè sèvis pou Seyè a.
 Konsa tou, yon nonm ki gen san mele pa gen dwa parèt tèt li nan reyinyon pèp la ap fè pou fè sèvis pou Seyè a, ni pitit li yo, ni pitit pitit li yo, te mèt sou dis jenerasyon.
 Moun Amon yo ak moun Moab yo p'ap janm gen dwa parèt tèt yo nan reyinyon n'ap fè pou fè sèvis pou Bondye, ni pitit yo, ni pitit pitit yo, te mèt sou dis jenerasyon.
@@ -5524,7 +5525,6 @@ Si nou pa fè Seyè a ankenn pwomès, nanpwen peche nan sa.
 Men, depi yon pawòl sot nan bouch nou, fòk nou kenbe l'. Lè nou fè Seyè a yon pwomès ak pwòp bouch nou san anyen pa t' fòse nou fè l', se pou nou kenbe l'.
 Lè nou pase nan jaden rezen yon moun pèp Izrayèl parèy nou, nou gen dwa manje kont rezen nou, jan nou vle. Men, piga nou pran anyen pote ale.
 Si nou antre nan jaden ble yon moun pèp Izrayèl parèy nou, si ble a mi, nou gen dwa kase kèk zepi ak men nou. Men, piga nou mete manchèt pou koupe ble ki mi nan jaden moun pèp Izrayèl parèy nou.
-
 Si yon nonm marye ak yon fanm epi rive yon lè fanm lan pa fè l' plezi ankò, paske li dekouvri nan fanm lan yon bagay ki pa byen, l'a ekri yon papye divòs bay fanm lan, epi l'a voye l' tounen lakay papa l'.
 Apre sa, si fanm lan kite kay papa l', l' al marye ak yon lòt gason,
 sipoze dezyèm mari a tou ta rive pa vle wè l', epi li ekri yon lèt divòs ba li, epi li voye l' tounen lakay papa l' ankò, osinon sipoze dezyèm mari a ta rive mouri,
@@ -5679,7 +5679,6 @@ Antan n'ap viv nan mitan lòt nasyon sa yo, nou p'ap janm gen kè poze, nou p'ap
 Lavi nou ap toujou an danje. Lajounen kou lannwit, n'ap nan laperèz, n'ap pè pou lanmò pa pran nou.
 Devan bagay n'a wè k'ap pase devan je nou, n'a gen yon sèl laperèz nan kè nou, kè nou va bat bip-bip! Chak maten n'a mande kilè aswè va rive. Chak aswè n'a mande kilè la jou.
 Seyè a va fè nou tounen nan peyi Lejip nan bato, atout se li menm ki te pwomèt nou pa t'ap janm tounen la ankò. N' aval vann tèt nou bay lènmi nou yo pou nou sèvi yo esklav, men pesonn p'ap vle achte nou.
-
 Men pawòl ki te nan kontra Seyè a te bay Moyiz lòd pase ak moun pèp Izrayèl yo, lè yo te nan peyi Moab la. Kontra sa a te vin mete sou kontra li te deja fè ak yo sou Mòn Orèb la.
 Moyiz fè rele tout pèp Izrayèl la, li di yo konsa: -Nou wè ak je nou tou sa Seyè a te fè wa peyi Lejip la, moun ki t'ap travay ak li yo ak tout peyi a.
 Nou wè ak je nou tout gwo malè li te voye sou yo, tout mirak ak tout mèvèy li te fè.
@@ -5708,6 +5707,7 @@ Y'a reponn yo: Se paske yo pa t' kenbe kontra Seyè a, Bondye zansèt yo a, kont
 Yo leve al sèvi lòt bondye yo pa t' janm konnen anvan. Y' al mete ajenou devan bondye Seyè a pa t' ba yo pou yo sèvi.
 Se konsa Seyè a vin fache anpil sou moun peyi sa a. Li sitèlman fache, li fè tout madichon ki ekri nan liv lalwa a tonbe sou yo.
 Seyè a fè kòlè, li move, li fache, li rache yo met deyò nan peyi yo a, l' al jete yo nan yon lòt peyi etranje kote yo ye koulye a.
+Gen bagay nou pa konnen, se bagay Bondye kenbe nan kè l' pou li menm. Men, bagay li fè nou konnen yo, se bagay nou menm ak pitit nou yo pa dwe janm bliye pou nou ka fè tou sa li mande nou fè nan lalwa a.
 Mwen mete benediksyon ak madichon dèvan nou pou n' chwazi. Lè tout bagay mwen te di nou yo va rive nou, si, antan n'ap viv nan mitan lòt nasyon nan peyi kote Seyè a te gaye nou yo, nou vin chonje sa m' te di nou,
 si nou tounen vin jwenn Seyè a, Bondye nou an, si nou koute l' ak tout kè nou, ak tout nanm nou, nou menm ak tout pitit nou yo, jan m'ap ban nou lòd jòdi a,
 enben, lè sa a Seyè a, Bondye nou an, va gen pitye pou nou. L'a mennen tout moun yo te depòte yo tounen lakay yo. L'a chanje sò nou. Li pral mache chache nou nan tout peyi kote li te gaye nou yo, l'a sanble nou ankò.
@@ -7772,6 +7772,7 @@ Li pa t' konnen sa sa te vle di. Sèl Jonatan ak David te konnen.
 Jonatan bay ti gason an tout zam li yo, epi li di l' pote yo tounen lavil pou li.
 Lè ti gason an fin ale, David soti dèyè pil wòch la, li lage kò l' atè, li bese twa fwa devan Jonatan. Apre sa, li menm ak Jonatan, yo tonbe yonn nan bra lòt, yo t'ap kriye. Men David te nan pi gwo lapenn pase Jonatan.
 Apre sa, Jonatan di David konsa: -Ale ak kè poze! Nou te fè sèman devan Seyè a pou nou toujou zanmi. Bondye va fè fanmi nou toujou rete zanmi tou. Lè sa a, David leve, l' ale fè wout li. Jonatan menm tounen lavil la.
+Apre sa, Jonatan di David konsa: -Ale ak kè poze! Nou te fè sèman devan Seyè a pou nou toujou zanmi. Bondye va fè fanmi nou toujou rete zanmi tou. Lè sa a, David leve, l' ale fè wout li. Jonatan menm tounen lavil la.
 David ale lakay Akimelèk, prèt la, nan lavil Nòb. Akimelèk soti vin kontre l', li te tou ap tranble. Li di l' konsa: -Poukisa ou vin pou kont ou, san moun avè ou?
 David reponn li: -Wa a voye m' regle yon bagay pou li. Li di m' pa kite pesonn konnen sa li voye m' fè a. Pou moun ki avè m' yo, mwen ba yo randevou yon kote.
 Bon, koulye a, kisa ou gen la a pou moun manje? Ban m' senk pen ou nenpòt lòt sa ou genyen.
@@ -7787,7 +7788,6 @@ Pawòl sa yo te aji anpil sou David. Li vin pè Akich, wa lavil Gat la.
 Li pran pòz moun fou li devan yo tout. Li aji tankou yon moun fou lè yo mete men sou li. Li pran fè grabji ak dwèt li sou pòt yo, li kite bave koule sou tout bab li.
 Lè sa a, Akich di moun li yo: -Nou pa wè se yon moun fou? Poukisa nou mennen l' ban mwen?
 Mwen pa gen kont moun fou avè m' deja? Poukisa nou mennen sa a ankò vin plede fè tenten andedan lakay mwen an?
-
 David kite lavil Gat, li sove, l' al kache nan yon gwòt toupre lavil Adoulam. Lè frè l' yo ak rès fanmi li vin konn sa, yo tout desann al jwenn li la.
 Lè sa a, tout moun ki te gen pwoblèm, tout moun ki te dwe lajan, tout moun ki pa t' kontan sitiyasyon an vin jwenn li. David vin chèf yo. Te gen katsan (0400) gason konsa antou.
 David kite kote l' te ye a, l' ale lavil Mispa nan peyi Moab. Epi li di wa Moab la: -Tanpri, kite papa m' ak manman m' vin rete isit la lakay ou, jouk mwen rive konnen sa Bondye vle fè avè m'.
@@ -7839,6 +7839,7 @@ Sayil ak moun pa l' yo mete chache David. Men David vin konn sa. Li desann nan P
 Sayil ak mesye l' yo t'ap mache sou yon bò ravin lan sou flan mòn lan. David menm ak mesye pa l' yo t'ap mache sou lòt bò a, sou flan mòn anfas la tou. Li t'ap kouri pou l' te ka mete bèl distans ant li ak Sayil ki t'ap pwoche dèyè l'. Sayil te prèt pou mete men sou li.
 Lè sa a, yon mesaje vin jwenn Sayil, li di l' konsa: -Tounen touswit, paske men moun Filisti yo ap anvayi peyi a.
 Sayil sispann kouri dèyè David, l' al mache kontre moun Filisti yo. Se poutèt sa yo rele ravin sa a Galèt Separasyon.
+David menm ale nan falèz Angedi yo, li rete kache la.
 Lè Sayil tounen soti fè lagè ak moun Filisti yo, yo vin di l' David te nan dezè Angedi a.
 Sayil pran twamil (03000) sòlda nan pèp Izrayèl la, sa ki te fò anpil nan fè lagè. Epi li pati al chache David ak mesye l' yo sou solèy leve Wòch Kabrit mawon yo.
 Li rive devan yon gwòt ki te toupre yon pak mouton bò wout la. Li antre nan gwòt la al fè bezwen li. David menm te kache nan fon gwòt la ansanm ak mesye l' yo.
@@ -7861,7 +7862,6 @@ Lè yon moun jwenn okazyon pou l' mete men l' sou lènmi l', èske l'ap kite l' 
 Koulye a, mwen konnen ou gen pou ou wa vre. Avèk ou menm wa pèp Izrayèl la, gouvènman an ap kanpe fèm.
 Men tanpri, pwomèt mwen, nan non Seyè a, ou p'ap touye pitit mwen yo lè m'a mouri, pou non m' pa disparèt nan fanmi papa m'.
 David pwomèt Sayil li p'ap fè sa. Apre sa, Sayil al lakay li. David menm tounen nan kachèt li ansanm ak mesye pa l' yo.
-
 Samyèl mouri, tout pèp Izrayèl la sanble pou yo kriye lanmò li. Lèfini, yo antere l' anndan lakay li lavil Rama. Apre sa, David pati, li desann nan dezè Paran an.
 Te gen yon nonm moun lavil Maon ki te gen bitasyon l' lavil Kamèl. Nonm lan te rich anpil: li te gen twamil (03.000) tèt mouton ak mil (01000) tèt kabrit. Lè sa a, msye te lavil Kamèl pou fè taye lenn mouton l' yo.
 Msye te rele Nabal, madanm li te rele Abigayèl. Se te yon fanm ki te gen anpil lespri, lèfini li te bèl. Men, mari a te gen move jan, li pa t' konn boule byen ak moun menm. Se te fanmi moun Kalèb yo.
@@ -8511,6 +8511,7 @@ David mande l': -Ban m' nouvèl ti Absalon an non. Li byen? Akimaz reponn li: -M
 Wa a di l': -Bon. Kanpe bò la a. Tann mwen. Akimaz mete kò l' sou kote, li rete ap tann.
 Apre sa, nonm peyi Letiopi a vin rive. Li di wa a: -Monwa, mwen gen bon nouvèl pou ou! Jòdi a, Seyè a rann ou jistis. Li wete ou anba men tout moun ki te leve dèyè ou yo.
 Wa a mande l': -Ban m' nouvèl ti Absalon an non. Li byen? Nonm peyi Letiopi a reponn, li di l': -Se pou sa ki rive jenn gason sa a rive tout lènmi monwa yo ansanm ak tout lòt moun k'ap leve dèyè ou pou fè ou mal.
+Lè wa a pran nouvèl la, sa te twòp pou li. Li moute nan chanm li anwo sou tèt pòtay la pou l' kriye. Antan li prale konsa, li t'ap rele: -Absalon! Absalon, pitit mwen! Absalon! Poukisa se pa mwen ki te mouri nan plas ou! Woy! Absalon, pitit mwen! Absalon, pitit mwen!
 Yo voye di Joab jan wa a t'ap kriye, jan li te pran lapenn pou Absalon ki mouri a.
 Jou sa a, sòlda David yo pa t' fè fèt pou genyen yo genyen batay la. Yo tout te kagou, paske yo te pran nouvèl jan wa a te nan gwo lapenn pou lanmò pitit li a.
 Yo antre nan lavil la san fè ankenn bri, tankou sòlda ki wont paske yo kouri pou lagè.
@@ -8554,7 +8555,6 @@ Tout moun peyi Jida yo ak mwatye nan moun peyi Izrayèl yo janbe lòt bò larivy
 Lè sa a, moun peyi Izrayèl yo al jwenn wa a, yo di l' konsa: -Monwa, poukisa frè nou yo, moun peyi Jida yo, te vin pran ou, yo fè ou janbe larivyè Jouden ansanm ak tout fanmi ou ak tout moun pa ou yo?
 Moun Jida yo reponn: -Nou fè l' paske wa a pi fanmi moun Jida yo pase li fanmi moun Izrayèl yo. Sa ki gen la a atò pou nou fache? Li pa janm peye manje pou nou ki fanmi l', ni li pa janm fè nou kado anyen.
 Lamenm, moun peyi Izrayèl yo reponn moun peyi Jida yo: -Nou gen dis fwa plis dwa pase moun Jida yo sou wa a, menm si se fanmi yo li ye. Poukisa nou menm moun Jida yo, nou meprize moun peyi Izrayèl yo konsa? Pa bliye se nou menm premye moun ki te pale koze fè wa a tounen an. Men moun peyi Jida yo pale pi fò, yo fèmen bouch moun peyi Izrayèl yo.
-
 Nan lavil Gilgal te gen yon nonm yo te rele Cheba, pitit Bikri, nan branch fanmi Benjamen an. Se te yon vakabon. Li manche twonpèt li, li rele pèp la, epi li di yo byen fò: -Nou pa gen anyen pou nou wè ak David! Nou pa bezwen anyen nan zafè pitit Izayi a! Ann al lakay nou, nou menm moun peyi Izrayèl yo!
 Se konsa moun peyi Izrayèl yo vire do bay David pou yo swiv Cheba, pitit Bikri a. Men, moun peyi Jida yo rete ak David. Yo swiv li depi larivyè Jouden rive lavil Jerizalèm.
 Lè David rive nan palè li lavil Jerizalèm, li pran dis fanm kay li te kite pou okipe palè a, li fèmen yo nan yon kay apa ak moun pou siveye yo. Li ba yo tou sa yo bezwen, men li pa janm kouche ak yo yonn ankò. Yo rete fèmen la tout rès lavi yo, tankou fanm ki pèdi mari yo.
@@ -8865,6 +8865,20 @@ Jozafa, pitit gason Pawouk, pou zòn Isaka a.
 Chimeyi, pitit gason Ela, pou zòn Benjamen an.
 Gebè, pitit gason Ouri, pou zòn Galarad, ansyen peyi Siyon, wa moun Amon yo ak Og, wa peyi Bazan an. Te gen yon gouvènè jeneral tou pou tout peyi a.
 Pèp Izrayèl la ak pèp Jida a te anpil, yo te tankou grenn sab bò lanmè. Yo t'ap manje, yo t'ap bwè, kè yo te kontan.
+Salomon te rive gouvènen tout nasyon nan zòn ki pran depi larivyè Lefrat rive nan peyi Filisti a ak fwontyè Lejip la. Yo tout te peye Salomon taks, yo tout te soumèt devan li pandan tout rèy li jouk li mouri.
+Men pwovizyon Salomon te bezwen chak jou: sansenkant (0150) barik kè ble, twasan (0300) barik farin frans,
+dis bèf angrese nan pak, ven bèf angrese nan savann, san mouton, san konte bèt mawon, mal ak fenmèl, ak bèt volay byen gra.
+Salomon te rive chèf sou tout peyi ki sou bò solèy kouche larivyè Lefrat la depi lavil Tifsak bò larivyè Lefrat la jouk lavil Gaza nan direksyon lwès. Tout ti wa ki t'ap gouvènen sou bò solèy kouche larivyè Lefrat la te soumèt devan li. Salomon menm pa t' ni nan goumen ni nan kont ak ankenn peyi nan vwazinaj li.
+Pandan tout rèy Salomon jouk li mouri, moun peyi Izrayèl yo ak moun peyi Jida yo t'ap viv ak kè poze, san danje ni malè, chak fanmi nan lakou yo ak ti jaden rezen yo anba pye fig frans yo.
+Salomon te gen katmil (04.000) pak pou chwal cha lagè yo, ak douzmil (012.000) chwal pou sòlda.
+Douz gouvènè yo te gen pou ranmase pwovizyon wa Salomon te bezwen pou li menm ak pou moun k'ap manje nan palè a, yo chak pandan yon mwa nan lanne a. Yo pa janm kite anyen manke.
+Gouvènè yo te gen pou bay lòj ak zèb tout kote yo bezwen pou chwal cha lagè yo ak lòt bèt chay.
+Bondye te bay Salomon anpil lespri, anpil bon konprann ak yon konesans nou pa ka mezire.
+Salomon te gen plis bon konprann pase tout moun ki gen bon konprann nan peyi bò solèy leve yo, osinon pase tout moun ki gen bon konprann nan peyi Lejip.
+Li te gen plis bon konprann pase tout moun, pase Etan, moun lavil Ezrak, pase Eman, Kalkòl ak Dada, pitit gason Makòl yo. Nan tout peyi ki toupre peyi Izrayèl la yo t'ap nonmen non Salomon.
+Li te ekri twamil (03.000) pwovèb ak mil senk (01.005) chante pou pi piti.
+Li fè bèl pawoli sou pyebwa ak tout kalite plant, depi pye sèd peyi Liban yo jouk lyann izòp ki pouse sou miray. Li pale tou sou bèt kat pat, sou zwazo, sou bèt ki trennen sou vant ak sou pwason.
+Moun te soti toupatou pou vin tande Salomon ap pale. Ata wa tout lòt peyi latè yo te pran nouvèl jan li te gen anpil bon konprann. Yo menm tou yo te voye moun vin tande l'.
 Iram, wa peyi Tir, te toujou yon bon zanmi wa David. Lè li vin konnen se Salomon ki te vin moute wa nan plas David, papa l', li voye kèk chèf bò kote l'.
 Salomon ba yo mesaj sa a pou yo pote bay Iram:
 -Ou konnen ak lagè David, papa m', te genyen ak peyi ki toupre l' yo, li pa t' kapab bati yon kay kote pou yo adore Seyè a, Bondye li a, toutotan Seyè a pa t' fè l' kraze lènmi l' yo anba pye l'.
@@ -8883,20 +8897,6 @@ Salomon te gen katrevenmil (080.000) moun ap taye wòch nan min wòch, ak swasan
 san konte twamil twasan (03.300) fòmann gouvènè yo te nonmen alatèt mesye sa yo pou kontwole travay yo.
 Wa Salomon te bay lòd pou yo taye kèk gwo blòk nan bèl wòch pou sèvi fondasyon kay la.
 Se konsa bòs mason Salomon yo ak bòs mason Iram yo ansanm ak mesye lavil Gebal yo te pare blòk wòch ak bwa pou bati Tanp lan.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Lè sa a te gen katsankatreven (0480) lanne depi pèp Izrayèl la te soti kite peyi Lejip, Salomon te gen katran depi li t'ap gouvènen pèp Izrayèl la. Nan mwa Ziv la, ki dezyèm mwa nan kalandriye jwif yo, Salomon mete men nan bati kay Seyè a.
 Kay wa Salomon bati pou Seyè a te gen katrevendis pye longè, trant pye lajè ak karantsenk pye wotè.
 Premye pyès devan an te gen kenz pye longè, trant pye lajè. Li te menm lajè ak kay la.
@@ -9524,6 +9524,7 @@ Lè Akab mouri, se pitit li, Okozyas ki moute wa nan plas li.
 Akab te gen katran depi li t'ap gouvènen peyi Izrayèl la lè Jozafa, pitit Asa a, moute sou fotèy wa peyi Jida a.
 Lè sa a, li te gen trannsenkan sou tèt li. Li pase vennsenkan ap gouvènen lavil Jerizalèm. Manman li te rele Azouba. Se te pitit fi Chilki.
 Jozafa li menm te swiv Asa, papa l', pye pou pye nan tou sa l' te fè. Li te fè sa ki dwat devan Seyè a. Tansèlman, tanp zidòl yo te la toujou nan peyi a, kifè pèp la pa t' sispann fè sèvis, touye bèt pou zidòl yo.
+Jozafa li menm te swiv Asa, papa l', pye pou pye nan tou sa l' te fè. Li te fè sa ki dwat devan Seyè a. Tansèlman, tanp zidòl yo te la toujou nan peyi a, kifè pèp la pa t' sispann fè sèvis, touye bèt pou zidòl yo.
 Jozafa te siyen lapè ak wa peyi Izrayèl la.
 n'a jwenn rès istwa Jozafa a nan liv Istwa wa peyi Jida yo. Se la yo rakonte jan li te yon vanyan sòlda, ak tout lagè li te fè yo,
 jan li disparèt rès gason ak fanm ki t'ap fè jennès nan kay zidòl yo toujou depi sou rèy Asa, papa l'.
@@ -9534,7 +9535,6 @@ Lè Jozafa mouri, yo antere l' nan Lavil David, zansèt li a. Se pitit li, Joram
 Jozafa t'ap mache sou disetan depi li te wa peyi Jida a, lè Okozyas, pitit Akab, moute sou fotèy wa peyi Izrayèl la. Li pase dezan ap gouvènen peyi Izrayèl la lavil Samari.
 Li fè sa ki mal nan je Seyè a. Li swiv egzanp papa l' ak manman l'. Li fè tankou Jewoboram, pitit gason Nebat la, ki te lakòz moun pèp Izrayèl yo fè sa ki mal.
 Li sèvi Baal, li adore l' tankou papa l' te fè a. Se konsa li te fè Seyè a, Bondye pèp Izrayèl la, fache anpil.
-
 Apre lanmò Akab, wa peyi Izrayèl la, peyi Moab pran lèzam kont moun Izrayèl yo.
 Okozyas, wa peyi Izrayèl la, pran yon so, li soti nan balkon lakay li, li tonbe sou twati palè li lavil Samari. Li fraktire nan tout kò l'. Li voye moun al pale ak Baalzeboub, bondye moun Filisti yo ki te gen tanp li lavil Ekwon, pou konnen si l'ap refè.
 Men, zanj Seyè a pale ak pwofèt Eli, moun lavil Tichbe a, li di l' konsa: —Leve al kontre mesaje Okozyas, wa peyi Samari a. W'a mande yo si pa gen Bondye nan peyi Izrayèl la kifè yo pral pale ak Baalzeboub, bondye lavil Ekwon an.
@@ -9851,6 +9851,7 @@ Apre sa, Jeojada, prèt la, pase yon kontra ant Seyè a ak wa a ansanm ak pèp l
 Lèfini, tout pèp la al nan tanp Baal la, yo demoli l'. Yo kraze tout lotèl yo ak tout estati yo byen kraze. Yo touye Matan, prèt Baal la, devan lotèl yo. Jeojada mete gad veye Tanp Seyè a.
 Apre sa, li menm, kaptenn yo, gad wa yo, gad palè yo ak tout pèp la, yo soti nan Tanp lan ansanm ak wa a, y' ale nan palè wa a. Yo pase antre nan pòt gad yo. Joas al chita sou fotèy wa a.
 Tout pèp la te kontan anpil. Yo te touye Atali ak kout nepe nan palè wa a. Apre sa, pa t' gen yon ti bri nan tout lavil la.
+Joas te gen sètan lè l' moute wa.
 Lè sa a, Jeou t'ap mache sou sètan depi li t'ap gouvènen. Joas pase karantan lavil Jerizalèm ap dirije peyi a. Manman l' te yon moun lavil Bècheba ki te rele Zibya.
 Joas pase tout lavi li ap fè sa ki dwat devan Seyè a, paske se Jeojada, prèt la, ki te leve l'.
 Tansèlman, se pa sa ki te fè tanp zidòl yo disparèt nan peyi a. Moun yo te toujou ap fè ofrann, ap boule lansan nan tanp sa yo.
@@ -9872,7 +9873,6 @@ Joas, wa peyi Jida a, pran tout bagay zansèt li yo, depi Jozafa ak Joram rive s
 Tout rès istwa Joas ak tou sa li te fè, n'a jwenn yo ekri nan liv Istwa Wa peyi Jida yo.
 Se pwòp chèf li yo ki te moute yon konplo sou do l'. Yo touye l' nan kay yo te bati sou ranblè ki sou bò solèy leve lavil Jerizalèm lan, sou wout ki mennen desann bò Sila a.
 Se Jozaka, pitit Chimeya, ak Jozabab, pitit Chomè, de chèf ki t'ap sèvi ak wa a, ki touye l'. Yo antere Joas nan lavil David nan kavo fanmi an. Se Amasya, pitit gason li, ki moute wa nan plas li.
-
 Joas, pitit wa Okozyas, t'ap mache sou venntwazan depi li t'ap gouvènen peyi Jida a lè Joakaz, pitit Jeou, moute wa nan peyi Izrayèl. Li gouvènen pandan disetan nan lavil Samari.
 Men, li te fè sa ki mal nan je Seyè a, li te lage kò l' nan fè menm peche ak Jewoboram, pitit Nebat la, li lakòz pèp Izrayèl la peche tou. Li pa t' soti pou l' te kite vye chemen sa a.
 Se konsa li fè Seyè a fache sou moun peyi Izrayèl yo. Se sa ki fè Seyè a te lage yo nan men Azayèl, wa peyi Siri a, ak nan men Bennadad, pitit li, anpil fwa.
@@ -10456,21 +10456,6 @@ Moun mwatye branch fanmi Manase ki sou bò solèy leve larivyè Jouden an te ret
 Men non chèf fanmi yo: Efè, Icheyi, Eliyèl, Azryèl, Jeremi, Odavya ak Jadyèl. Mesye sa yo te vanyan sòlda, chèf fanmi yo. Tout moun t'ap nonmen non yo.
 Men, pèp la te vire do bay Bondye zansèt yo a, y' al kouri fè sèvis pou bondye lòt nasyon Bondye te disparèt pou fè plas pou yo.
 Se poutèt sa, Bondye pèp Izrayèl la fè Poul, wa peyi Lasiri a ki te rele Tiglat-Pilesè tou, anvayi peyi yo a, depòte moun branch fanmi Woubenn yo, moun branch fanmi Gad yo ak moun mwatye branch fanmi Manase yo. Li mennen yo lavil Ala, lavil Abò, lavil Ara ak bò larivyè Gozan kote yo rete jouk jounen jòdi a.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Levi te gen twa pitit gason: Gèchon, Keyat ak Merari.
 Keyat te gen kat pitit gason: Amram, Jizeya, Ebwon ak Ouzyèl.
 Amram te gen de pitit gason, Arawon ak Moyiz ak yon pitit fi yo te rele Miryam. Arawon te gen kat pitit gason: Nadab, Abiyou, Eleaza ak Itama.
@@ -10537,6 +10522,21 @@ Konsa tou, douz lavil nan pòsyon tè ki pou branch fanmi Woubenn, branch fanmi 
 Se konsa moun pèp Izrayèl yo bay moun Levi yo lavil sa yo pou yo rete ansanm ak tout savann pou bèt yo.
 Yo te tire osò tou pou yo ba yo lavil nan pòsyon tè branch fanmi Jida, branch fanmi Simeyon ak branch fanmi Benjamen, jan nou sot nonmen yo a.
 Gen kèk fanmi nan branch Keyat la ki te jwenn lavil nan pòsyon tè ki pou branch fanmi Efrayim lan.
+Yo ba yo tou lavil Sichèm, yonn nan lavil kote moun ki touye moun ka kouri al chache pwoteksyon an, ansanm ak tout savann pou bèt yo nan mòn Efrayim lan, Gezè ansanm ak tout savann pou bèt yo,
+Yokmeam ak tout savann pou bèt yo, Bètowon ak tout savann pou bèt yo,
+Ajalon ak tout savann pou bèt yo,
+Gat-Rimon ak tout savann pou bèt yo. Nan pòsyon tè ki pou lòt mwatye branch fanmi Manase a, sou bò solèy kouche, yo ba yo Tanak ak tout savann pou bèt yo, Jibleam ak tout savann pou bèt yo. Tou sa pou rès fanmi nan branch Keyat la.
+Nan pòsyon tè ki pou mwatye branch fanmi Manase a sou bò solèy leve, yo bay moun fanmi Gèchon yo lavil Golan nan peyi Bazan ak tout savann pou bèt yo, lavil Astawòt ak tout savann pou bèt yo.
+Nan pòsyon tè ki pou branch fanmi Isaka a, yo ba yo Kadès ak tout savann pou bèt yo, Dobera ak tout savann pou bèt yo,
+Ramòt ak tout savann pou bèt yo, Anèm ak tout savann pou bèt yo.
+Nan pòsyon tè ki pou branch fanmi Asè a, yo ba yo Machal ak tout savann pou bèt yo, Abdon ak tout savann pou bèt yo,
+Oukòk ak tout savann pou bèt yo, Reyòb ak tout savann pou bèt yo.
+Nan pòsyon tè pou branch fanmi Neftali a, yo ba yo Kadès nan peyi Galile ak tout savann pou bèt yo, Amon ak tout savann pou bèt yo, Kiriyatayim ak tout savann pou bèt yo.
+Nan pòsyon tè ki pou branch fanmi Zabilon an, yo bay Rimono ak tout savann pou bèt yo, Tabò ak tout savann pou bèt yo pou rès moun nan branch fanmi Merari a.
+Nan pòsyon tè ki pou branch fanmi Woubenn lan, sou bò solèy leve larivyè Jouden, anfas lavil Jeriko, yo ba yo Bezè nan dezè a ak tout savann pou bèt yo, Jaza ak tout savann pou bèt yo,
+Kedemòt ak tout savann pou bèt yo, Mefat ak tout savann pou bèt yo.
+Nan pòsyon tè ki pou branch fanmi Gad la, yo ba yo Ramòt nan peyi Galarad ak tout savann pou bèt yo, Manayim ak tout savann pou bèt yo,
+Esbon ak tout savann pou bèt yo, Jazè ak tout savann pou bèt yo.
 Isaka te gen kat pitit gason: Tola, Fwa, Yachoub ak Chimwon.
 Tola te gen sis pitit gason: Ouzi, Refaja, Jeryèl, Jakmayi, Jibsam ak Samyèl. Se yo ki te chèf fanmi Tola yo. Se te yon bann vanyan sòlda brave danje. Sou rèy David te gen venndemil sisan (022.600) moun nan branch fanmi sa a.
 Ouzi te gen yon sèl pitit gason: Jizrakya. Jizrakya te gen kat pitit gason: Mikayèl, Obadya, Joèl ak Jichiya. Sa fè antou senk chèf fanmi.
@@ -10726,6 +10726,7 @@ Lè David t'ap viv lavil Ziklag kote li te al kache pou Sayil, pitit gason Kich 
 Yo tout te gen banza. Yo te gen ladrès pou voye wòch ak pou tire flèch ni ak men gòch ni ak men dwat. Se te moun branch fanmi Benjamen yo te ye tankou Sayil.
 Alatèt yo te gen Akyezè ak Joas, pitit gason Chema, moun lavil Gibeya, Jezyèl ak Pelèt, pitit gason Azmavèt, Beraka ak Jeou, moun lavil Anatòt,
 Jismaja, moun lavil Gabawon, yonn nan trant vanyan sòlda yo ak yonn nan chèf yo, Jeremi, Jakazyèl, Joanan ak Jozabad, moun lavil Gedera.
+Jismaja, moun lavil Gabawon, yonn nan trant vanyan sòlda yo ak yonn nan chèf yo, Jeremi, Jakazyèl, Joanan ak Jozabad, moun lavil Gedera.
 Elouzayi, Jerimòt, Bealya, Chemarya ak Chefatya, moun lavil Awòf,
 Elkana, Jichija, Azariyèl, Joezè ak Jakobeyam, nan branch fanmi Kore a.
 Joela ak Zebadya, pitit gason Jewokam, moun lavil Gedò.
@@ -10762,7 +10763,6 @@ Lèfini, nan branch fanmi Woubenn lan, nan branch fanmi Gad la, ak nan mwatye br
 Tout sòlda sa yo, ki te tou pare pou fè lagè, te vin jwenn David lavil Ebwon ak tout kè yo. Yo te soti pou yo te fè l' wa sou tout peyi Izrayèl la. Tout rès pèp Izrayèl la te vini ak menm lide a tou: fè David wa.
 Yo pase twa jou la ansanm ak David, yo t'ap manje, yo t'ap bwè, paske moun Izrayèl parèy yo te pare tout bagay pou yo.
 Lèfini, moun soti nan tout vwazinaj la, jouk nan peyi Isaka, peyi Zabilon ak peyi Neftali, yo pote manje sou bourik, sou chamo, sou milèt ak sou bèf. Te gen pwovizyon farin frans, gato, fig frans, grap rezen chèch, diven, lwil ak kantite bèf, mouton ak kabrit. Tout pèp Izrayèl la t'ap fè fèt nan tout peyi a.
-
 David reyini tout chèf lamè a, ni sa ki te alatèt rejiman mil (01000) sòlda yo ni sa ki te alatèt divizyon san sòlda yo, li pran konsèy nan men yo.
 Lèfini, David di pèp Izrayèl la: -Si nou wè se yon bon lide, si se volonte Seyè a, Bondye nou an, nou pral voye misyon bay tout frè nou yo ki rete toupatou nan tout peyi a, bay tout prèt yo ak tout moun Levi yo nan lavil kote yo rete ak nan savann kote yo fè gadinaj, pou yo vin mete tèt yo ansanm ak nou,
 pou n' al chache Bwat Kontra Bondye nou an, paske nou te bliye l' pandan tout rèy Sayil la.
@@ -11214,7 +11214,6 @@ Li te sanble milkatsan (01.400) cha lagè ak douzmil (012.000) chwal pou sòlda 
 Pandan tout rèy li, ajan ak lò te tankou wòch lavil Jerizalèm. Bwa sèd menm, ou te jwenn sa an kantite tankou pye sikomò nan rakbwa ki nan plenn peyi Jida yo.
 Chwal Salomon yo te soti nan peyi Moukri ak nan peyi Silisi. Wa a te gen moun pa l' ki te konn al achte chwal yo la pou li.
 Chak cha lagè yo te achte nan peyi Lejip te koute sisan (0600) pyès ajan, chak chwal te koute sansenkant (0150) pyès ajan. Se menm moun sa yo ki te konn al achte pou revann wa peyi Et yo ak wa peyi Siri yo.
-
 Wa Salomon te deside bati yon kay kote pou yo fè sèvis pou Seyè a, ansanm ak yon palè pou l' rete.
 Li mete swasanndimil (070.000) moun ap travay pote materyo, katrevenmil (080.000) moun ap taye wòch nan mòn. Te gen twamilsisan (03.600) moun reskonsab kontwole travay la.
 Salomon voye misyon bay Iram, wa lavil Tir. Li di l': -Annou fè zafè yonn ak lòt tankou ou te fè avèk wa David, papa m', lè ou te vann li madriye sèd pou l' te bati yon kay pou l' rete.
@@ -11232,6 +11231,7 @@ Manman li se moun branch fanmi Dann. Papa l' se natif natal lavil Tir. Li konn j
 Koulye a, ou mèt voye ban nou ble, lòj, diven ak lwil oliv ou te di w'ap voye yo.
 Nou menm bò pa nou, nou pral koupe mezi bwa nan peyi Liban ou ka bezwen. N'a pote yo sou lanmè ba ou lavil Jope, n'a mare yo ansanm fè rado. Rive la, ou menm w'a fè pran yo pote moute lavil Jerizalèm.
 Lè sa a, Salomon fè konte mete sou lis tout moun lòt nasyon ki t'ap viv nan peyi Izrayèl la, menm jan David, papa l', te fè l' la. Li jwenn sansenkanntwamil sisan (0153.600) moun.
+Li pran swasanndimil (070.000) ladan yo pou pote materyo, katrevenmil (080.000) pou taye wòch nan mòn yo. Lèfini, li pran twamilsisan (03.600) ki rete yo, li mete yo fòmann reskonsab pou fè pèp la travay.
 Salomon tanmen bati Tanp Seyè a lavil Jerizalèm sou mòn Morija a, kote Seyè a te parèt devan David, papa l', sou anplasman David te pare pou sa a, ki vle di kote Onan, moun Jebis la, te gen glasi l' la.
 Lè sa a, Salomon te gen twazan yon mwa de jou depi li te wa.
 Salomon te bati Tanp lan sou yon fondasyon ki te gen katrevendis pye longè sou trant pye lajè.
@@ -11478,7 +11478,6 @@ Abija kouri dèyè Jewoboram, li pran lavil Betèl, lavil Jesana ak lavil Efwon 
 Jewoboram pa janm pran pye ankò pandan tout rèy Abija. Bout pou bout, Seyè a frape l', li mouri.
 Abija menm te vin pi fò toujou, li te gen katòz fanm ki te fè vennde pitit gason ak sèz pitit fi pou li.
 Tout rès istwa Abija a, tou sa li te fè ak tou sa li te di, nou jwenn yo nan liv istwa pwofèt Ido te ekri a.
-
 Lè Abija mouri, yo antere l' lavil David la. Se Asa, pitit gason li, ki moute wa nan plas li. Sou rèy Asa, peyi a viv ak kè poze pandan dizan.
 Asa te fè sa ki byen ak sa ki dwat devan Seyè a, Bondye l' la.
 Li fè disparèt tout lotèl yo te bati pou bondye lòt nasyon yo ak tout kote yo te konn fè sèvis pou yo. Li fè kraze zidòl yo, li koupe estati Achera yo voye jete.
@@ -11493,6 +11492,7 @@ Asa lapriyè Seyè a, Bondye li a, li di l' konsa: -Bondye sèl Mèt, kit w'ap e
 Se konsa, Seyè a fè Asa ak lame peyi Jida a bat lame Letiopi a. Lame Letiopi a kouri met deyò.
 Men Asa ak sòlda li yo kouri dèyè yo jouk lavil Gera. Yo touye sòlda lame Letiopi yo, yo pa kite yonn ladan yo chape. Seyè a te kraze yo tout ak lame li a. Lame a pran yon pakèt bagay lènmi yo te kite.
 Lèfini, yo detwi tout ti bouk ki te nan zòn Gera a, paske moun la yo te pè Seyè a anpil. Lame Jida a piye lavil yo. Yo pote anpil anpil bagay ale paske moun sa yo te gen anpil byen.
+Yo atake gadò mouton yo anba tant yo. Yo pran yon bon valè mouton ak chamo. Apre sa, yo tounen tounen yo lavil Jerizalèm.
 Lespri Bondye te desann sou Azarya, pitit Obèd.
 Azarya soti al kontre wa Asa, li di l' konsa: -Koute sa m'ap di nou, ou menm Asa ansanm ak tout moun fanmi Jida ak fanmi Benjamen yo! Seyè a ap kanpe ak nou si nou menm tou nou kanpe avè l'. Si nou chache l', l'ap kite nou jwenn li. Men, si nou vire do ba li, l'ap vire do ban nou tou.
 Pandan lontan, pèp Izrayèl la t'ap viv san Bondye tout bon an, san prèt pou moutre yo sa pou yo fè, san lalwa Bondye a.
@@ -12362,12 +12362,6 @@ Zadòk, pitit Imè a, te repare pòsyon ki vin apre a, anfas lakay li a. Chemaya
 Ananya, pitit Chelemaya a, ak Anoun, sizyèm gason Zalaf la, rebati pòsyon ki vin apre a. Se te dezyèm pòsyon yo te repare. Mechoulam, pitit gason Berekya a, rebati pòsyon ki te vin apre a, anfas lakay li a.
 Malchiya, yon òfèv, te repare pòsyon ki vin apre a, jouk kote travayè tanp yo ak kòmèsan yo rete, anfas Pòtay Mifkad la ki bay sou tanp lan, toupre pyès chanm ki anwo kwen sou bò miray la.
 Efèv yo ak kòmèsan yo te rebati pòsyon miray ki soti bò pyès chanm anwo kwen nò a rive Pòtay Mouton yo.
-
-
-
-
-
-
 Lè Sanbala vin konnen nou menm jwif yo nou t'ap rebati miray ranpa a, li fache, li move.
 Li konmanse pase nou nan betiz. Li t'ap di devan moun pa l' yo ak devan sòlda lame peyi Samari a: -Kisa jwif yo konprann y'ap fè la a? Yo ta renmen rebati lavil la. Yo konprann avèk tout bèt y'ap ofri pou touye yo, nan yon jou yo pral fini? Yo mete nan tèt yo avèk demoli ki fin tounen pousyè ak sann dife yo ka fè wòch pou rebati lavil la.
 Tobija, moun peyi Amon an, te kanpe bò kote Sanbala. Li t'ap di: -Anhan! Y'ap rebati! Kite yon chat mawon vole sou miray wòch yo a, sa kont pou jete l' atè!
@@ -12385,6 +12379,12 @@ Lè m' wè pèp la te gen kè sote, mwen leve, mwen pale ak chèf yo ak majistra
 Lè lènmi nou yo wè nou te konnen sa yo t'ap konplote a, yo vin konprann Bondye te soti pou gate plan yo. Apre sa, nou tounen al travay nan miray ranpa a, chak moun bò pa yo.
 Depi lè sa a, mwatye nan gason yo al nan travay, lòt mwatye a t'ap veye avèk frenn yo, pwotèj pou bra yo, banza yo ak gwo plak fè sou lestonmak yo pou pwoteje yo. Tout chèf yo te la dèyè pèp Jida a
 ki t'ap rebati ranpa a. Tout moun ki t'ap bwote materyo te gen zam tou. Yo t'ap travay ak yon men, nan lòt men an yo te kenbe zam yo.
+Moun ki t'ap travay yo menm te toujou gen yon nepe pase nan ren yo. Nèg ki te konn kònen klewon an te toujou bò kote m'.
+Mwen di chèf yo, majistra yo ansanm ak tout rès pèp la: -Chantye a se yon gwo chantye. Travay la gaye, kifè nou yonn pa pre lòt sou ranpa a.
+Depi nou tande klewon an bay siyal la, n'a kouri vin sanble bò kote m'. Bondye nou an va goumen pou nou.
+Se konsa, chak jou, depi bajou kase jouk zetwal parèt nan syèl la, mwatye nan nou t'ap mennen travay la sou ranpa a, lòt mwatye a t'ap veye avèk zam yo nan men yo.
+Nan menm epòk la, mwen pale ak pèp la. Mwen di yo konsa: -Se pou tout moun rete pase nwit lavil Jerizalèm ansanm ak domestik yo. Konsa, n'a pase tout nwit la ap veye. Lajounen, n'a travay.
+Se konsa, lannwit, nou pa janm wete rad sou nou, ni mwen, ni frè parèy mwen yo, ni domestik nou yo, ni gad kò m' yo. Nou tout nou te gen zam nou bò kote nou.
 Yon lè, moun pèp Izrayèl yo ansanm ak tout madanm yo konmanse plenyen sou do kèk chèf jwif parèy yo.
 Genyen ki t'ap di: Nou gen anpil moun nan fanmi nou, anpil pitit gason ak anpil pitit fi. Nou bezwen manje pou n' manje pou n' pa mouri grangou.
 Gen lòt ki t'ap di: Nou te gen yon sèl grangou ki t'ap bat nou, nou setoblije pran potèk sou jaden nou, sou pye rezen nou yo, sou kay nou pou n' ka jwenn manje pou n' manje.
@@ -12490,11 +12490,11 @@ Moun sa yo pa t' ka jwenn rejis pou moutre ki moun ki zansèt yo. Konsa yo pa t'
 Gouvènè jwif la te di yo yo pa t' kapab manje nan manje yo mete apa pou Bondye a toutotan pa t' gen prèt ki konn sèvi ak Ourim yo ansanm ak Tourim yo pou wè sa Bondye di nan sa.
 Antou nèt, te gen karanndemil twasanswasant (042.360) moun ki tounen soti nan peyi kote yo te depòte yo a.
 Avèk yo te gen sètmil twasantrannsèt (07.337) gason ak fanm ki te sèvi yo domestik. Te gen tou desan (0200) gason ak fanm ki te konn fè mizik ak konn chante.
-Te gen sètsanswasannsis (0766) chwal, desankarannsenk (0245) milèt,
-katsantrannsenk (0435) chamo ak simil sètsanven (06.720) bourik.
+Te gen sètsanswasannsis (0766) chwal, desankarannsenk (0245) milèt, katsantrannsenk (0435) chamo ak simil sètsanven (06.720) bourik.
 Te gen kèk chèf ki te fè ofrann pa yo pou travay la san pesonn pa fòse yo. Gouvènè a te bay pou mete nan kès la desanswasanndis (0270) ons lò, senkant gwo plat pou sèvis, senksantrant (0530) rad pou prèt yo mete sou yo ak onzmil sisankatreventrèz (011.693) ons ajan.
 Chèf fanmi yo te bay pou mete nan kès la pou fè travay la: senkmil katsan (05.400) ons lò ak senkanteyenmil katsansenkant (051.450) ons ajan.
 Rès moun pèp la te fè anpil kado tou. Antou, yo te bay senkmil katsan (05.400) ons lò, karannsimil sètsanswasanndis (046.770) ons ajan ak swasannsèt rad pou prèt yo.
+Prèt yo, moun Levi yo, gad pòtay tanp yo, mizisyen yo ak anpil nan moun pèp Izrayèl yo ansanm ak travayè tanp yo, wi tout pèp Izrayèl la al rete nan lavil kote yo moun.
 Lè setyèm mwa lanne jwif yo rive, tout moun pèp Izrayèl yo te chita lakay yo nan lavil yo. Lè sa a, yo tout nèt, yo te sanble sou plas piblik ki devan pòtay Dlo yo. Yo mande Esdras, direktè lalwa a, pou li pote liv lalwa Seyè a te bay Moyiz pou pèp Izrayèl la.
 Esdras, prèt la, pran liv la, li pote l' kote tout moun yo te reyini an: fanm, gason ak tout timoun ki te gen laj konprann. Se te premye jou nan setyèm mwa a.
 Se konsa, sou plas ki devan pòtay Dlo yo, Esdras li nan liv lalwa a pou yo, depi granmaten jouk rive midi. Tout pèp la, fanm, gason ak tout timoun ki te gen laj konprann, te louvri zòrèy yo pou yo tande sa ki te nan liv lalwa a.
@@ -12550,6 +12550,7 @@ Wi, wa nou yo, chèf nou yo, prèt nou yo ak zansèt nou yo pa t' fè sa ki nan 
 Lè yo t'ap viv nan peyi yo a avèk pwòp wa yo, avèk tout gwo benediksyon ou te ba yo, nan gwo peyi plen bon venn tè ou te mete nan men yo a, yo pa t' sèvi ou, yo pa t' sispann fè move bagay.
 Jòdi a, nou tounen esklav nan pwòp peyi nou, nan peyi ou te bay zansèt nou yo, pou yo te ka pwofite rekòt tè a bay ak tout lòt riches ki ladan l'. Nou tounen esklav lakay nou!
 Tout rekòt peyi a al nan pòch wa ou mete sou kou nou. Tou sa, paske nou te fè peche. Yo fè sa yo vle ak nou ansanm ak bèt nou yo. Aa! Gade nan ki mizè nou ye non!
+Avèk tout bagay sa yo ki rive nou, jòdi a nou menm pèp Izrayèl la, n'ap pran yon angajman, n'ap kouche l' sou papye. Epi tout chèf nou yo, tout moun Levi nou yo ak tout prèt nou yo pral siyen dokiman an anvan nou mete so sou li.
 Premye moun ki siyen dokiman sele a se te gouvènè Neemi, pitit gason Akalya a. Apre li, Sidkiya vin siyen.
 Men non pret ki te siyen dokiman an: Seraja, Azarya, Jiremeja,
 Pachou, Amarya, Malkija,
@@ -12589,7 +12590,6 @@ Jan sa ekri nan lalwa Bondye a, n'a pote bay prèt yo k'ap sèvi nan tanp Bondye
 Konsa tou, n'a pote bay prèt yo kote y'ap viv nan tanp lan pen n'a fè ak premye grenn n'a rekòlte chak lanne yo, ansanm ak lòt ofrann fwi pyebwa nou yo va donnen, diven ki fenk fèt ak lwil oliv fre. N'a pote ladim tout rekòt n'a fè nan jaden nou bay moun Levi yo. Se yo menm ki va mache nan tout ti bouk nou yo pou ranmase ladim kote yo fè jaden.
 Yonn nan pret yo, ki soti nan branch fanmi Arawon an, va toujou ale avèk moun Levi yo lè yo pral ranmase ladim lan. Lèfini, moun Levi yo va pote mete nan depo pwovizyon tanp lan yon dizyèm nan tout ladim y'a ranmase a pou sèvis Tanp lan.
 Se nan chanm depo tanp lan moun pèp Izrayèl yo ak moun Levi yo va pote tout grenn, tout diven ak tout lwil yo fèt pou bay la. Se la tou y'a mete tout veso ak tout lòt bagay ki pou sèvi nan tanp lan. Epitou, prèt desèvis yo, gad pòtay tanp yo ak mizisyen tanp yo va gen kote pou yo rete la tou. Se konsa nou pran angajman nou p'ap janm neglije kay Bondye nou an ankò!
-
 Tout moun ki te chèf pèp la te rete lavil Jerizalèm. Men pou rès pèp la, yo tire osò pou yo chwazi yon fanmi sou chak dis fanmi pou al viv nan lavil Bondye a, Jerizalèm. Tout rès yo va rete nan lòt lavil yo.
 Pèp la te fè lwanj tout moun ki te ofri tèt yo pou yo rete lavil Jerizalèm.
 Men lis chèf ki t'ap dirije pwovens Jida a, epi ki te rete lavil Jerizalèm. Rès moun pèp Izrayèl la, prèt yo, moun Levi yo, travayè tanp yo ak pitit domestik wa Salomon yo t'ap viv nan lòt lavil peyi Jida a, chak moun nan lavil kote yo te moun lan, sou pòsyon tè ki te pou yo a.
@@ -13890,14 +13890,6 @@ Li kouche anba raje. Li kache nan mitan wozo marekay yo.
 Raje yo fè lonbray pou li. Pye sikren bò larivyè yo ap pwoteje l'.
 Larivyè ap desann, sa pa di l' anyen. Larivyè Jouden gonfle rive wotè bouch li, li kè pòpòz.
 Ki moun ki ka pete je l' pou mete men sou li? Ki moun ki ka pèse bwa nen l' ak yon fwenn bwa.
-
-
-
-
-
-
-
-
 Eske ou ka pran levyatan an nan zen? Eske ou ka mare lang li ak yon kòd?
 Eske ou ka pase yon bwa wozo nan nen l'? Eske ou ka pèse machwè l' ak yon gwo zen?
 Eske li pral mande ou: Tanpri souple, kite m' ale? Eske l'ap pale dous avè ou?
@@ -13924,6 +13916,14 @@ Po li fè kal kal sou tout kò li. Yo kole yonn ak lòt. Yo di kou wòch.
 Kè li di kou wòch, li pa pè anyen. Li fèm kou wòl moulen.
 Lè li leve kanpe, ata gwonèg yo pè. Yo kouri san gad dèyè.
 Pa gen nepe ki ka blese l'. Ni fwenn, ni lans, ni flèch pa ka fè l' anyen.
+Pou li, nenpòt bout fè lejè kou pay, nenpòt bout asye mou tankou bannann mi.
+Pa gen kout flèch ki pou fè l' kouri. Wòch fistibal, se boul koton pou li.
+Yon baton fè se yon bwa mayi pou li. Li ri lè yo voye lans sou li.
+Anba vant li graj graj tankou moso kannari kraze. Kote li pase nan labou a, li make l' tankou machin k'ap kraze boul tè nan jaden.
+Lè l' plonje, li boulvèse fon lanmè a, se tankou dlo nan chodyè k'ap bouyi sou dife. Li fè l' bouyi tankou dlo nan veso y'ap boule odè.
+Lè l'ap naje, li kite nan dlo a yon chemen ki klere nan solèy la. Li fè tout lanmè a kimen.
+Pa gen bèt tankou l' sou latè. Bondye kreye l' pou l' pa janm pè anyen.
+Li gade bèt ki pi fewòs yo nan je. Se li ki wa tout bèt sovaj yo.
 Men sa Jòb reponn Seyè a:
 -Mwen konnen, Seyè, ou gen tout pouvwa. W'ap fè tou sa ou mete nan tèt ou pou ou fè.
 Ou mande kisa mwen ye menm pou m'ap poze keksyon sou plan travay ou, ak yon bann diskou ki pa vle di anyen. Mwen te louvri bouch mwen pale sou sa m' pa konprann, sou bèl bagay ki twò fò pou mwen.
@@ -13959,6 +13959,7 @@ W'ap kraze ren yo avèk yon baton fè, w'ap kraze yo an miyèt moso tankou yon k
 Koulye a, nou menm wa yo, manyè konprann. Nou menm k'ap dirije moun sou latè, manyè koute.
 Sèvi Seyè a avèk krentif, tranble nan tout kò nou,
 bese tèt devan li. Si se pa sa, n'a fè l' fache, n'a mouri, paske kòlè l' moute fasil. Ala bon sa bon pou moun k'ap chache pwoteksyon anba zèl li!
+
 (03:1) David t'ap kouri pou Absalon, pitit li, lè li ekri sòm sa a. (03:2) Seyè, ala anpil lènmi m' yo anpil! Ala anpil moun k'ap leve dèyè m' yo anpil!
 (03:3) Ala anpil moun k'ap pale sou mwen yo anpil! Y'ap di: Aa! Bondye p'ap delivre l'!
 (03:4) Men ou menm, Seyè, w'ap toujou pran defans mwen. W'ap fè m' genyen batay la. Ou p'ap kite m' wont devan lènmi m' yo.
@@ -14049,7 +14050,6 @@ bese tèt devan li. Si se pa sa, n'a fè l' fache, n'a mouri, paske kòlè l' mo
 (09:19) Se pa tout tan yo ka bliye moun ki nan mizè. Se pa tout tan yo ka wete espwa moun ki nan lafliksyon.
 (09:20) Leve non, Seyè! Pa kite lèzòm genyen batay la! Mennen moun lòt nasyon yo vin jije devan ou.
 (09:21) Fè kè yo kase, Seyè! Fè yo konnen se moun ase yo ye.
-
 Poukisa ou rete lwen konsa, Seyè? Poukisa ou kache kò ou konsa lè nou nan ka?
 Mechan an ap gonfle lestonmak li, l'ap pèsekite malere yo. Se pou pye l' pran nan pèlen limenm li tann lan.
 Mechan an ap vante tèt li pou move lanvi li gen nan kè l'. Lanbisyon fè l' pale mal, li vire do bay Bondye.
@@ -14075,6 +14075,7 @@ Seyè a nan kay ki apa pou li a, li gen fotèy li nan syèl la. L'ap gade lèzò
 Kit yo bon, kit yo mechan, Bondye ap gade sa y'ap fè. li pa vle wè moun k'ap fè mechanste.
 Li voye chabon dife ak souf cho sou mechan yo tankou lapli. Li soufle yon van cho kou dife sou yo. Se sa yo tout yo merite.
 Seyè a pa nan patipri, li renmen lè moun fè bagay ki byen. Moun ki mache dwat yo va parèt devan li.
+
 (012:1) Pou chèf sanba yo. Sou wityèm lan. Se yon sòm David. (012:2) vin sove nou non, Seyè! Pa gen moun ki renmen ou ankò! Pa gen moun sou latè k'ap sèvi ou ak tout kè yo ankò!
 (012:3) Yonn ap bay lòt manti. Yonn ap flate lòt, yonn ap twonpe lòt.
 (012:4) Seyè, fèmen bouch bann flatè sa yo, bann moun sa yo k'ap vante tèt yo.
@@ -14088,8 +14089,7 @@ Seyè a pa nan patipri, li renmen lè moun fè bagay ki byen. Moun ki mache dwat
 (013:3) Konbe tan ankò pou m' soufri? Konbe tan ankò pou m' gen lapenn nan kè mwen, pou m' gen lapenn lajounen kou lannwit? Konbe tan ankò lènmi m' yo va pilonnen m' anba pye yo?
 (013:4) Gade m' non, Seyè! Reponn mwen non, Bondye mwen! Kenbe m' pou m' pa mouri.
 (013:5) Konsa, moun k'ap pèsekite m' yo p'ap ka di: Nou fini avè l'! Yo p'ap gen chans wè m' tonbe pou yo kontan!
-(013:6) Pou mwen menm, se sou ou mwen konte, paske ou renmen m' anpil. Kè m' kontan, paske ou delivre mwen.
-(013:7) M'ap chante pou Seyè a, paske li te bon pou mwen.
+<range>
 Pou chèf sanba yo. Se yon sòm David. Moun fou yo di nan kè yo: Pa gen Bondye. Yo tout fin pouri. Y'ap fè yon bann vye bagay sal. Pa gen yonn ki fè sa ki byen.
 Seyè a rete nan syèl la, l'ap gade lèzòm anba, pou l' wè si gen ladan yo ki gen konprann, si gen ladan yo k'ap chache l'.
 Men yo tout pèdi chemen yo. Yo tout lage kò yo nan vis. Pa gen yonn ladan yo ki fè sa ki byen, non, pa menm yon sèl ladan yo.
@@ -14128,6 +14128,7 @@ Yo tankou lyon, yo pa konn sa yo ta bay pou yo devore m'. Yo tankou jenn ti lyon
 Leve non, Seyè. Mache pran lènmi m' yo. Fese yo atè. Rale nepe ou, delivre m' anba men mechan yo.
 Sove m' anba moun alekile yo avèk fòs ponyèt ou. Tout byen yo se byen latè. Ou pran nan richès ou yo, ou ba yo tou sa yo bezwen. Pitit yo pa manke anyen. Yo kite rès pou pitit pitit yo.
 Men pou mwen menm, m'ap parèt devan ou, paske mwen inonsan. Lè m'a leve, m'ap kontan nèt ale, paske w'ap toujou la avèk mwen.
+
 (018:1) Pou chèf sanba yo. Se chante sa a David, sèvitè Seyè a, te chante pou Bondye lè Bondye te delivre l' anba Sayil ansanm ak tout lòt lènmi l' yo. (018:2) Ala renmen mwen renmen ou, Seyè! Se ou menm ki tout fòs mwen.
 (018:3) Se ou menm ki twou wòch kote m' kache a. Se ou menm ki sèvi m' ranpa. Se ou menm ki delivre m'. Ou se Bondye mwen, se ou menm ki pwoteje m'. Se nan ou mwen mete tout konfyans mwen. Se ou ki tout defans mwen. Se fòs ou k'ap sove m'. Se anba zèl ou mwen jwenn kote pou m' kache.
 (018:4) Mwen rele Seyè a: Li delivre m' anba lènmi m' yo. Lwanj pou Seyè a!
@@ -14249,7 +14250,6 @@ Men pou mwen menm, m'ap parèt devan ou, paske mwen inonsan. Lè m'a leve, m'ap 
 (022:30) Tout grannèg sou latè va bese tèt devan li. Yo tout ki la pou mouri, yo tout ki la pou al anba tè, yo pral adore li.
 (022:31) Jenerasyon k'ap vini yo va sèvi li. Moun va rakonte istwa Seyè a bay pitit yo.
 (022:32) Pitit yo menm, lè y'a fè pitit, y'a fè konnen jan Seyè a te delivre yo ansanm ak tou sa li te fè pou yo.
-
 Se yon sòm David. Seyè a se gadò mwen, mwen p'ap janm manke anyen.
 Kote zèb yo pi bèl, se la li fè m' pran repo. Kote dlo a koule poze, se la li mennen m' bwè.
 Li fè m' reprann fòs. Li fè m' mache nan chemen dwat, pou sa sèvi yon lwanj pou non li.
@@ -14334,6 +14334,7 @@ Vwa Seyè a fè dezè a tranble. Wi, li fè dezè Kadès la tranble.
 Vwa Seyè a tòde pye chenn yo. Li fè tout fèy nan rakbwa tonbe. Nan tanp li, tout moun ap fè lwanj pou li.
 Seyè a te chita sou fotèy li lè te gen gwo inondasyon an. L'ap gouvènen tankou wa pou tout tan.
 Seyè a va bay pèp li a fòs, l'a beni yo, l'a ba yo kè poze.
+
 (030:1) Kantik pou fèt Benediksyon Tanp lan. Se yon sòm David. (030:2) M'ap fè lwanj ou, Seyè, paske ou mete m' sou de pye m' ankò, paske ou pa bay lènmi m' yo chans pou yo pase m' nan rizib.
 (030:3) Seyè, Bondye mwen, mwen rele nan pye ou, epi ou geri mwen.
 (030:4) Ou rale m' soti nan bouch twou a. Ou ban m' lavi ankò, ou pa kite m' mouri.
@@ -14371,7 +14372,6 @@ Seyè a va bay pèp li a fòs, l'a beni yo, l'a ba yo kè poze.
 (031:23) Mwen te pè, mwen t'ap di nan kè m': -Gen lè ou voye m' jete byen lwen ou. Men, ou te tande rèl mwen, lè m' t'ap mande ou sekou.
 (031:24) Nou tout k'ap sèvi Seyè a, se pou nou renmen l'. Wi, Seyè a pwoteje tout moun ki kenbe fèm nan li. Men, se pa ti pini l'ap pini moun k'ap vante tèt yo.
 (031:25) Nou tout ki met espwa nou nan Seyè a, pran kouraj, kenbe fèm.
-
 Se yon kantik David. Ala bon sa bon pou yon moun lè Bondye pa gade sou fòt li fè, lè Bondye padonnen peche l' yo!
 Ala bon sa bon pou yon moun lè Seyè a pa mande l' kont pou sa li fè ki mal, lè li pa gen okenn lide twonpe Bondye!
 Tank mwen pa t' ankò vle rekonèt peche m' yo, mwen t'ap cheche sou pye. Tout lajounen, mwen t'ap plenn.
@@ -14405,6 +14405,7 @@ L'ap rache yo anba lanmò. L'ap kenbe yo vivan lè grangou tonbe sou peyi a.
 Nou mete tout espwa nou nan Seyè a. Se li menm ki tout sekou nou. Se li menm ki tout pwoteksyon nou.
 Se li ki fè kè nou kontan. Nou mete konfyans nou nan li ki yon Bondye apa.
 Tanpri, Seyè, toujou fè nou favè, menm jan nou menm nou mete tout espwa nou nan ou.
+
 (034:1) Yon jou David te pran pòz moun fou li devan Abimelèk, pou Abimelèk te kite l' ale. Se aprè sa David ekri sòm sa a. (034:2) Se tout tan m'ap di Seyè a mesi, mwen p'ap janm sispann fè lwanj li.
 (034:3) M'ap fè lwanj li pou sa li te fè. Se pou tout moun ki anba tray tande sa pou yo ka fè kè yo kontan.
 (034:4) Mete tèt nou ansanm avè m' pou fè konnen jan Seyè a gen pouvwa. Ann fè lwanj li ansanm!
@@ -14427,7 +14428,6 @@ Tanpri, Seyè, toujou fè nou favè, menm jan nou menm nou mete tout espwa nou n
 (034:21) L'ap pwoteje l' nèt ale. Pa yon ti zo nan kò l' p'ap kraze.
 (034:22) Malè gen pou fini ak mechan yo. Moun ki pa vle wè moun k'ap mache dwat yo gen pou yo tonbe anba chatiman.
 (034:23) Seyè a ap delivre moun k'ap sèvi l' yo, li p'ap kondannen okenn moun ki chache pwoteksyon bò kote l'.
-
 Se yon sòm David. Seyè, atake moun ki pa vle wè m' yo, goumen ak moun k'ap fè m' lagè yo.
 Pran zam ou sèvi pou pare kou a, leve non, vin pote m' sekou.
 Pran fwenn ou, pran rach ou. Atake moun k'ap pousib mwen yo. Fè m' konnen se ou menm k'ap delivre m'.
@@ -14456,6 +14456,7 @@ Pa kite yo di nan kè yo: -Wi! se sa menm nou te vle rive li! Pa kite yo di: -No
 Tout moun ki kontan wè jan m'ap soufri a, se pou yo wont jouk yo pa konn sa pou yo fè. Se pou moun k'ap gonfle lestonmak yo sou mwen pèdi fil, se pou yo kouri al kache!
 Se pou moun ki kontan wè jan m' inonsan an pran rele byen fò san rete. Se pou yo di: -Seyè a gen gwo pouvwa! Li vle pou sèvitè li viv ak kè poze.
 Lè sa a, m'a fè konnen jistis ou, m'a fè lwanj ou tout lajounen.
+
 (036:1) Pou chèf sanba yo. Se yon sòm David, sèvitè Seyè a. (036:2) Peche a pale nan fon kè mechan an: li mete nan tèt li pa gen rezon pou gen krentif Bondye.
 (036:3) Li kwè li pi bon pase sa l' ye a: konsa, li pa vle rekonèt peche l' yo.
 (036:4) Tout pawòl nan bouch li se move pawòl, se manti ase l'ap bay. Li fin pèdi tèt li, li pa ka fè anyen ki byen anko.
@@ -14468,7 +14469,6 @@ Lè sa a, m'a fè konnen jistis ou, m'a fè lwanj ou tout lajounen.
 (036:11) Toujou renmen moun ki konnen ou! Toujou fè byen pou moun ki san repwòch devan ou!
 (036:12) Pa kite awogan yo mete pye sou kou m'. Pa kite mechan yo fè m' kouri.
 (036:13) Gade jan moun k'ap fè mal yo tonbe non! Yo rete atè a, yo pa ka kanpe sou pye yo ankò!
-
 Se yon sòm David. Pa fè kòlè lè ou wè mechan yo! Pa anvye sò moun k'ap fè mal yo!
 Talè konsa, y'ap rache yo tankou raje. Yo gen pou yo fennen tankou zèb gazon.
 Mete konfyans ou nan Seyè a, fè sa ki byen! Pran peyi a fè kay ou, viv ak kè poze!
@@ -14509,6 +14509,7 @@ Gade moun k'ap mache dwat la byen gade. Gade tout vire tounen l'. Moun ki viv by
 Men, moun k'ap fè mal yo, y'ap rete konsa y'ap disparèt. Tout pitit ak pitit pitit yo ap disparèt tou.
 Se Seyè a k'ap sove moun ki mache dwat yo. L'ap sèvi yo defans lè yo nan tray.
 L'ap pote yo sekou, l'ap delivre yo. L'ap wete yo anba men mechan yo, paske se anba zèl li y' al chache pwoteksyon.
+
 (038:1) Se yon sòm David. Pou Bondye pa bliye nou. (038:2) Seyè, pa pini m' lè ou fache! Pa kale m' lè ou an kòlè!
 (038:3) Ou bat mwen jouk ou blese m'. Ou kale m' byen kale.
 (038:4) Ou te fache anpil, se sa ki fè pa gen yon pati nan kò m' ki pa malad. Mwen te peche, se sa ki fè tout zo nan kò m' ap fè m' mal.
@@ -14589,12 +14590,12 @@ L'ap pote yo sekou, l'ap delivre yo. L'ap wete yo anba men mechan yo, paske se a
 (042:10) Mwen di Bondye ki twou wòch kote pou m' kache a: -Poukisa ou bliye m' konsa? Poukisa pou m'ap viv ak tout lapenn sa a nan kè m', lè lènmi m' yo ap kraze m' anba pye yo?
 (042:11) Mwen santi tout zo nan kò m' ap fè m' mal. lè moun k'ap pèsekite m' yo ap joure m', lè tout tan y'ap mande m': -Kote Bondye ou la?
 (042:12) Wi, poukisa mwen kagou konsa? Poukisa m'ap plenn konsa nan kè mwen? M'ap mete espwa m' nan Bondye, paske mwen gen pou m' fè lwanj li ankò. Se li k'ap delivre m', se li ki Bondye mwen.
-
 Fè m' jistis, Bondye. Defann kòz mwen kont moun sa yo ki pa konnen ou. Delivre m' anba moun sa yo k'ap bay manti, k'ap fè mechanste.
 Se ou ki Bondye mwen, se ou ki tout pwoteksyon mwen. Poukisa ou lage m' konsa? Poukisa pou m'ap viv ak tout lapenn sa a nan kè m', lè lènmi m' yo ap kraze m' anba pye yo?
 Voye limyè ou, moutre m' verite ou la. Fè yo fè m' wè chemen pou m' pran an. Fè yo mennen m' sou mòn ki apa pou ou a, nan kay kote ou rete a.
 Lè sa a, m'a tounen vin bò lotèl Bondye a, Bondye ki fè kè m' kontan an, Bondye k'ap fè m' fè fèt la. M'a jwe enstriman mizik pou Bondye, pou Bondye pa m' lan.
 Wi, men poukisa m' kagou konsa? Poukisa m'ap plenn konsa nan kè m'? M'ap mete espwa mwen nan Bondye, paske mwen gen pou m' fè lwanj li ankò. Se li k'ap delivre m', se li ki Bondye mwen.
+
 (044:1) Pou chèf sanba yo. Se yonn nan chante pitit Kore yo. (044:2) Bondye, nou te tande ak zòrèy nou tout gwo bagay ou te fè nan tan lontan. Wi, granmoun nou yo te rakonte nou tou sa ou te fè pou yo nan tan lontan.
 (044:3) Yo di nou se avèk fòs kouraj ou ou te chase moun lòt nasyon yo, pou ou te kapab tabli yo nan peyi a. Yo di nou jan ou te maltrete anpil lòt nasyon pou ou te ka fè plas pou zansèt nou yo.
 (044:4) Se pa t' avèk nepe pèp ou a te pran peyi a, se pa t' fòs ponyèt yo ki te fè yo genyen batay la. Men, se te pouvwa ou ak fòs ponyèt pa ou ki te penmèt yo fè tou sa. Ou te la avèk yo pou ba yo kouraj. Ou te fè tou sa paske ou renmen yo.
@@ -14697,7 +14698,6 @@ Wi, men poukisa m' kagou konsa? Poukisa m'ap plenn konsa nan kè m'? M'ap mete e
 (049:19) Li te mèt kontan jan l' t'ap viv la, yo te mèt ap fè lwanj li pou jan afè l' ap mache byen,
 (049:20) yon lè, li gen pou l' mouri tankou zansèt li yo ki p'ap janm wè limyè ankò.
 (049:21) Yon moun te mèt grannèg kou l' grannèg, si li pa gen konprann, li tankou zannimo y'ap mennen labatwa.
-
 Se yon sòm Asaf. Seyè ki Bondye tout bondye yo pale. Li rele tout moun ki rete sou latè, depi moun ki rete kote solèy leve jouk moun ki rete kote solèy kouche. Li fè yo tout sanble.
 Bondye parèt, li klere byen bèl depi Siyon, mòn ki bèl tout bon an.
 Bondye nou an ap vini. Li p'ap rete ak bouch li fèmen. Devan li gen yon gwo dife k'ap boule tout bagay, l'ap vini nan mitan yon gwo van k'ap fè dega.
@@ -14721,6 +14721,8 @@ Nou chita, n'ap pale frè nou mal. N'ap bay manti sou frè nou ki menm manman ak
 Nou fè tou sa, epi nou te vle pou m' pe bouch mwen? Nou mete nan tèt nou se menm moun ak nou mwen ye? Men koulye a, mwen pral fè nou pran men nou. Mwen pral mete tout bagay aklè devan je nou.
 Koute sa byen, nou menm ki bliye si gen Bondye. Si se pa sa, m'ap dechire nou. Lè sa a, p'ap gen moun ki ka delivre nou.
 Lè yon moun chonje di m' mèsi pou tout bagay, se lè sa a li fè lwanj mwen. M'ap delivre tout moun k'ap veye kote y'ap mete pye yo.
+
+
 (051:1) Pou chèf sanba yo. Se David ki te ekri sòm sa a (051:2) lè pwofèt Natan te vin pale avè l' aprè adiltè li te fè avèk Batcheba. (051:3) Gen pitye pou mwen, Bondye. Jan ou gen bon kè sa a! Tanpri, efase tou sa mwen fè ki mal, paske ou gen kè sansib.
 (051:4) Lave m', foubi m' pou wete fòt mwen fè a. Netwaye m' pou efase peche m' lan.
 (051:5) Mwen rekonèt sa m' fè a pa bon. Se tout tan peche m' lan devan je m'.
@@ -14752,13 +14754,13 @@ Lè yon moun chonje di m' mèsi pou tout bagay, se lè sa a li fè lwanj mwen. M
 (052:10) Men, mwen tankou yon bèl pye oliv tou vèt nan kay Bondye a. M'ap toujou mete tout konfyans mwen nan li, paske li p'ap janm sispann renmen mwen.
 (052:11) M'ap toujou di ou mèsi pou sa ou fè, Bondye. Tout espwa mwen se nan ou li ye. M'ap kanpe nan mitan moun k'ap sevi ou yo pou m' fè konnen jan ou bon.
 
-
 (053:1) Pou chèf sanba yo. Fè yo chante ansanm, tankou timoun lekòl. Se yon sòm David. (053:2) Moun fou di nan kè yo: -Pa gen Bondye! Yo tout fin pouri. Y'ap fè yon bann mechanste. Pa gen yonn ki fè sa ki byen.
 (053:3) Bondye rete nan syèl la, l'ap gade lèzòm anba, pou l' wè si gen ladan yo ki gen konprann, si gen ladan yo k'ap chache l'.
 (053:4) Men, yo tout vire do bay Bondye. Yo tout yo mete tèt ansanm pou fè sa ki mal. Pa gen yonn ladan yo k'ap fè sa ki byen, non, pa menm gen yon sèl ladan yo.
 (053:5) Bondye di: -Moun sa yo k'ap fè mechanste, se konnen yo pa konnen? Yo rete, y'ap souse pèp mwen an pou yo ka viv. Pa gen yonn ladan yo ki rele non mwen.
 (053:6) Men tou, yo pral sezi, yo pral tranble, san pa gen rezon pou yo tranble. Men Bondye pral gaye zo tout lènmi ou yo, w'ap fè yo wont, paske Bondye lage yo.
 (053:7) Oo! Kilè Bondye va soti sou mòn Siyon an pou l' delivre pèp Izrayèl li a? Lè Bondye va fè pèp li a kanpe ankò, pitit pitit Jakòb yo pral fè fèt. Se vre wi, pèp Izrayèl la pral kontan.
+
 
 (054:1) Pou chèf sanba yo. Se yon chante David (054:2) te ekri lè moun peyi Zif yo te al di Sayil men David kache lakay yo. (054:3) Bondye, delivre m' non avèk pouvwa ou! Fè m' jistis avèk fòs kouraj ou!
 (054:4) Bondye, koute m' non lè m'ap lapriyè! Panche zòrèy ou pou tande pawòl k'ap soti nan bouch mwen!
@@ -14767,7 +14769,6 @@ Lè yon moun chonje di m' mèsi pou tout bagay, se lè sa a li fè lwanj mwen. M
 (054:7) L'ap fè mechanste moun ki pa vle wè m' yo tonbe sou tèt yo; l'ap fini nèt ak yo paske l'ap toujou kenbe pawòl li.
 (054:8) Seyè, m'a ofri bèt pou yo touye pou ou ak kè kontan, m'a fè lwanj ou, paske ou bon pou mwen.
 (054:9) Ou delivre m' anba tray mwen te ye a; ou fè m' wè lènmi m' yo pèdi batay la.
-
 
 (055:1) Pou chèf sanba yo. Se sou enstriman mizik akòd pou yo jwe mizik la. Se yon chante David. (055:2) Bondye, panche zòrèy ou bò kote m'! Koute m' non lè m'ap lapriyè! Piga ou vire do ban mwen lè m'ap rele nan pye ou!
 (055:3) Pran ka mwen, koute m', reponn mwen non! Kè m' sere, m'ap plenn!
@@ -14849,6 +14850,7 @@ Lè yon moun chonje di m' mèsi pou tout bagay, se lè sa a li fè lwanj mwen. M
 (059:17) Men mwen menm, m'ap chante pou m' di jan ou gen pouvwa. Chak maten m'a fè lwanj ou pou m' di jan ou pa janm sispann renmen nou. Paske, se ou ki tout defans mwen, se bò kote ou mwen te jwenn pwoteksyon lè m' te anba tray.
 (059:18) Wi, m'ap fè lwanj ou, ou menm ki tout defans mwen. Se bò kot Bondye mwen jwenn pwoteksyon, bò kot Bondye ki renmen m' lan.
 
+
 (060:1) Pou chèf sanba yo. Se pou yo chante sou menm lè ak chante ki di: Bèl flè savann blan yo. Se yon chante David te fè pou moutre moun anpil bagay. (060:2) Li te ekri l' lè li t'ap fè lagè ak moun Aram yo ki te soti nan peyi Naarayen ak peyi Soba. Sa te rive aprè Joab te tounen nan batay la pou l' te touye douz mil (012.000) moun peyi Edon nan Fon Sèl la. (060:3) Bondye, ou vire do ban nou. Ou gaye nou toupatou. Ou te fache ak nou. Tanpri, fè nou kanpe ankò!
 (060:4) Ou fè peyi a tranble, ou mete l' tèt anba. Mete l' sou de pye l' ankò, paske li prèt pou tonbe nèt.
 (060:5) Ou kite pèp ou a pase anba kont tray li. Ou ba li bwè yon bweson ki fè tèt li vire.
@@ -14861,7 +14863,6 @@ Lè yon moun chonje di m' mèsi pou tout bagay, se lè sa a li fè lwanj mwen. M
 (060:12) Eske se pa ou menm, Bondye, ki pou fè sa pou mwen, ou menm ki te vire do ban nou, ou menm ki pa soti ansanm ak lame nou yo ankò?
 (060:13) Tanpri, ede nou goumen kont lènmi nou yo, paske sekou lèzòm se pawòl nan bouch.
 (060:14) Avèk Bondye bò kote nou, n'a fè bèl bagay nan lagè. Se li menm k'ap kraze lènmi nou yo anba pye l'.
-
 
 (061:1) Pou chèf sanba yo. Se sou enstriman akòd pou yo jwe mizik la. Se yon sòm David. (061:2) Bondye, tande jan m'ap rele nan pye ou! Koute lè m'ap lapriyè ou!
 (061:3) Kè m' kase, mwen lwen lakay mwen. M'ap rele ou. Tanpri, mennen m' al chache pwoteksyon sou wòch kote mwen pa ka rive a.
@@ -14921,7 +14922,6 @@ Lè yon moun chonje di m' mèsi pou tout bagay, se lè sa a li fè lwanj mwen. M
 (065:12) Ala yon bèl rekòt ou ban nou lè lanne a fini! Tout kote ou pase gen abondans an kantite!
 (065:13) Jaden ki nan dezè a jwenn kont dlo yo. Ti mòn yo kontan.
 (065:14) Jaden yo plen zannimo. Jaden mayi kouvri tout fon yo. Fon yo kontan, y'ap chante sitèlman yo kontan.
-
 Pou chèf sanba yo. Chante sa a se yon sòm li ye. Nou tout ki rete sou latè, rele ak kè kontan pou Bondye! Fe fèt pou fè lwanj Bondye!
 Chante pouvwa Bondye! Fè gwo fèt pou fè lwanj li!
 Di Bondye: -Sa ou fè yo se bagay ki pou fè moun respekte ou. Ou sitèlman gen pouvwa, lènmi ou yo ap flate ou.
@@ -14942,6 +14942,7 @@ Mwen rele nan pye l', mwen te deja pare pou m' te fè lwanj li.
 Si mwen te gen move lide nan tèt mwen, Seyè a pa ta koute sa m' t'ap di l' la.
 Men Bondye te koute sa m' t'ap di l' la, li te tande m' lè m' t'ap lapriyè.
 Lwanj pou Bondye! Mèsi Bondye! Ou pa t' kite m' lapriyè pou gremesi. Ou pa t' refize fè m' wè jan ou gen bon kè.
+
 (067:1) Pou chèf sanba yo. Se sou enstriman akòd pou yo jwe mizik la. Sòm sa a se yon chante. (067:2) Tanpri, Bondye, gen pitye pou nou! Voye benediksyon ou sou nou! Fè nou santi ou la avèk nou,
 (067:3) pou tout moun sou latè ka konnen sa ou vle, pou tout lòt nasyon yo ka konnen se ou ki delivre lèzòm.
 (067:4) Se pou tout pèp sou latè fè lwanj ou, Bondye. Wi, se pou tout pèp sou latè fè lwanj ou.
@@ -15028,7 +15029,6 @@ Lwanj pou Bondye! Mèsi Bondye! Ou pa t' kite m' lapriyè pou gremesi. Ou pa t' 
 (070:4) Moun k'ap lonje dwèt sou mwen yo, se pou sezisman pran yo sitèlman yo wont.
 (070:5) Men, tout moun ki vin jwenn ou, se pou yo kontan, se pou yo fè fèt. Tout moun ki renmen jan ou delivre yo a, se tout tan pou yo di: Bondye gen gwo pouvwa!
 (070:6) Pou mwen menm, se yon pòv malere san sekou mwen ye. Men ou menm, prese vin delivre m'! Se ou ki tout sekou mwen, se ou ki tout delivrans mwen. Prese non, Seyè!
-
 Seyè, se nan ou mwen mete tout konfyans mwen! Pa janm kite m' wont!
 Ou se yon jij ki pa nan patipri. Tanpri, sove m' non, delivre mwen. Panche zòrèy ou bò kote m'. Pote m' sekou!
 Se ou menm ki twou wòch kote pou m' kache. Se ou menm ki pou sèvi m' ranpa ki pou sove mwen. Se ou menm k'ap pwoteje mwen. Se ou menm k'ap pran defans mwen.
@@ -15124,6 +15124,7 @@ Chonje kontra ou te siyen avèk yo a! Paske, nan tout ti kwen peyi a, nan tout m
 Pa kite moun y'ap peze yo wont! Fè pou pòv malere yo ka fè lwanj ou.
 Leve non, Bondye! Defann kòz ou! Pa bliye jan moun fou sa yo ap joure ou tout lajounen!
 Pa bliye jan lènmi ou yo ap rele byen fò! Pa bliye jan moun ki pa vle wè ou yo ap fè eskandal san rete.
+
 (075:1) Pou chèf sanba yo. Se pou yo chante l' sou menm lè ak chante ki di: Pa detwi. Sòm Asaf sa a se yon chante li ye. (075:2) N'ap fè lwanj ou, Bondye! N'ap fè lwanj ou! Se tout tan n'ap nonmen non ou! N'ap fè konnen bèl mèvèy ou fè yo!
 (075:3) Bondye di: -Mwen fikse yon dat pou jijman an. Lè sa a, m'a jije jan sa dwe fèt.
 (075:4) Nou te mèt wè latè a ansanm ak tout sa k'ap viv sou li yo pran tranble, m'ap kenbe fondasyon li yo byen fèm.
@@ -15168,7 +15169,6 @@ Pa bliye jan lènmi ou yo ap rele byen fò! Pa bliye jan moun ki pa vle wè ou y
 (077:19) Bri loraj la pran woule nan syèl la. Kout zèklè klere toupatou. Tè a soti pè, li pran tranble.
 (077:20) Ou louvri yon chemen pou ou nan mitan lanmè a. Ou pase nan mitan gwo lanmè fon fon an. Men pesonn pa ka wè mak pye kote ou pase.
 (077:21) Ou pran Moyiz ak Arawon, ou fè yo mennen pèp ou a tankou yon bann mouton y'ap mennen.
-
 Se yon chante Asaf. Pèp mwen yo, koute sa m'ap moutre nou! Louvri zòrèy nou pou n' tande sa m'ap di!
 Mwen pral pale ak nou, pou m' fè nou konnen sa ki te pase nan tan lontan,
 bagay nou te tande nan zòrèy nou, bagay nou tout te konnen, bagay zansèt nou yo te konn rakonte nou.
@@ -15254,6 +15254,7 @@ Poukisa moun lòt nasyon yo ap mande nou: -Kote Bondye nou an! Fè yo wè, devan
 Koute jan prizonye yo ap plenn non! Avèk fòs ponyèt ou, delivre moun yo kondannen amò yo non.
 Seyè, rann moun lòt nasyon yo sèt fwa laparèy pou tout joure yo joure ou yo.
 Lè sa a nou menm, pèp ou a, mouton ki nan savann ou yo, nou p'ap janm sispann di ou mèsi. Pitit an pitit, n'a fè lwanj ou.
+
 (080:1) Pou chèf sanba yo. Se pou yo chante l' sou menm lè ak chante ki di: Bèl ti flè savann blan yo. Se pou yo jwe mizik la sou enstriman akòd. Se yon sòm Asaf. (080:2) Ou menm ki gadò pèp Izrayèl la, ou menm k'ap mennen pitit pitit Jozèf yo tankou bann mouton ou, panche zòrèy ou pou koute nou. Ou menm ki chita sou fotèy ou anwo zanj cheriben yo, parèt nan mitan gwo limyè ou la.
 (080:3) Fè pitit Efrayim, pitit Benjamen ansanm ak pitit Manase yo wè jan ou gen pouvwa. vin delivre nou.
 (080:4) Bondye, mete nou sou pye nou ankò! Fè nou santi ou la avèk nou, epi n'a delivre.
@@ -15290,7 +15291,6 @@ Lè sa a nou menm, pèp ou a, mouton ki nan savann ou yo, nou p'ap janm sispann 
 (081:15) Anvan yo ta bat je yo, mwen ta fè lènmi yo wont, mwen ta kraze tout lènmi yo.
 (081:16) Moun ki rayi Seyè a ta vin flate yo. Pèp Izrayèl la t'ap alèz pou tout tan.
 (081:17) Mwen ta ba yo pi bon kalite manje pou yo manje. Mwen ta plen vant yo ak bon siwo myèl ki soti nan twou wòch!
-
 Se yon sòm Asaf. Bondye kanpe nan mitan konsèy ki nan syèl la, li kanpe nan mitan bondye yo, l'ap jije.
 Li di: -Kilè n'a sispann fè mechanste lè n'ap jije? Kilè n'a sispann achte figi mechan yo?
 Pran defans pòv malere yo ak timoun ki san papa yo! Pran defans malere yo ak moun ki san sekou yo!
@@ -15299,6 +15299,7 @@ Nou sòt, nou pa konprann anyen! N'ap mache nan fènwa. Pa gen jistis sou latè 
 Mwen te di se bondye nou ye, nou tout se pitit Bondye ki anwo nan syèl la nou ye.
 Men, nou gen pou nou mouri tankou tout moun, wi, nou gen pou nou mouri tankou nenpòt chèf.
 Leve non, Bondye, vin jije latè! Paske, se pou ou tout nasyon yo ye.
+
 (083:1) Chante sa a se yon sòm Asaf li ye. (083:2) O Bondye, pa rete ak bouch ou fèmen! Pa rete san ou pa di anyen, Bondye! Pa rete konsa san ou pa fè anyen!
 (083:3) Men li! Lènmi ou yo ap revòlte. Moun ki pa vle wè ou yo ap leve dèyè ou!
 (083:4) Y'ap fè konplo an kachèt sou do pèp ou a, y'ap mete tèt yo ansanm sou do moun w'ap pwoteje yo.
@@ -15344,7 +15345,6 @@ Leve non, Bondye, vin jije latè! Paske, se pou ou tout nasyon yo ye.
 (085:12) Sou latè moun p'ap vire do bay Bondye. Bondye menm, bò pa li, va rete nan syèl la, l'a gade anba san patipri.
 (085:13) Seyè a va fè nou jwenn tout kalite bon bagay. Jaden nou yo va bay bèl rekòt.
 (085:14) Moun k'ap mache dwat yo va pran devan. Kote yo pase moun ap viv byen yonn ak lòt.
-
 Se yon lapriyè David te fè. Seyè, tanpri panche zòrèy ou bò kote m', reponn mwen, paske se yon pòv malere san sekou mwen ye.
 Pa kite m' mouri, paske mwen fè tou sa ou mande m' fè. Bondye mwen, delivre m' non, paske se ou menm m'ap sèvi, se nan ou menm sèl mwen mete konfyans mwen.
 Gen pitye pou mwen, Seyè, paske se tout lajounen m'ap kriye nan pye ou!
@@ -15369,6 +15369,7 @@ Lè m'ap nonmen non moun k'ap sèvi m' yo, m'ap mete moun peyi Lejip, moun peyi 
 Lè moun ap pale sou mòn Siyon an yo di: -Yo rele l' manman, paske se la yo tout fèt. Se Bondye anwo nan syèl la ki mete l' kanpe.
 Seyè a fè lis tout pèp yo, li fè yo tout pase pou moun lavil Jerizalèm.
 Moun k'ap chante yo ansanm ak moun k'ap danse yo ap repete byen fò: -Se ou menm ki manman nou tout.
+
 (088:1) Chante sa a se yon sòm pitit Kore yo. Pou chèf sanba yo. Fè yo chante ansanm tankou timoun lekòl. Se chante Eman, moun lavil Ezra. (088:2) Seyè, Bondye, se ou menm ki delivrans mwen! Lajounen kou lannwit m'ap rele nan pye ou!
 (088:3) Se pou lapriyè m' rive nan zòrèy ou. Koute byen sa m'ap mande ou.
 (088:4) Anpil malè tonbe sou mwen, mwen pa kapab ankò. Mwen prèt pou mouri.
@@ -15440,7 +15441,6 @@ Moun k'ap chante yo ansanm ak moun k'ap danse yo ap repete byen fò: -Se ou menm
 (089:51) Seyè, pa bliye jan y'ap pase sèvitè ou yo nan betiz! Pa bliye jan moun lòt nasyon yo ap joure mwen!
 (089:52) Seyè, pa bliye jan lènmi ou yo ap joure, jan y'ap joure wa ou te chwazi a kote l' pase.
 (089:53) Ann toujou fè lwanj Seyè a! Wi, se vre! Amèn!
-
 Lapriyè Moyiz, sèvitè Bondye a. Seyè, ou te toujou yon pwoteksyon pou nou depi sou tan zansèt nou yo jouk koulye a.
 Anvan menm ou te kreye mòn yo, anvan ou te fè latè ak tout sa ki ladan l', depi tout tan ak pou tout tan se Bondye ou ye.
 Ou di moun se pou yo tounen sa yo te ye. Ou fè yo tounen pousyè ankò.
@@ -15474,6 +15474,7 @@ W'ap mache sou lyon ak sou sèpan, w'ap kraze jenn ti lyon yo ak eskòpyon yo an
 Bondye di: M'ap sove moun ki renmen mwen, m'ap pwoteje moun ki konnen mwen.
 Lè l' rele m', m'ap reponn li. Lè l' nan tray, m'ap la avèk li. M'ap delivre l', m'ap fè yo respekte l'.
 M'ap fè l' viv lontan, m'a fè l' wè jan m'ap delivre l'.
+
 (092:1) Sòm sa a se yon chante espesyal pou jou repo a. (092:2) Sa bon nèt pou nou di Seyè a mèsi, pou nou chante pou ou, Bondye ki anwo nan syèl la.
 (092:3) Sa bon nèt pou chak maten nou fè konnen jan ou gen kè sansib, pou chak swa nou fè konnen jan ou toujou kenbe pawòl ou.
 (092:4) Avèk mizik yo jwe sou enstriman akòd yo, avèk mizik yo jwe sou gita, sa bon nèt pou nou fè lwanj ou.
@@ -15489,7 +15490,6 @@ M'ap fè l' viv lontan, m'a fè l' wè jan m'ap delivre l'.
 (092:14) Yo tankou pyebwa yo plante nan kay Seyè a, y'ap pouse bèl branch nan tanp Bondye nou an.
 (092:15) Yo te mèt granmoun, y'ap donnen, y'ap toujou vèt, y'ap toujou gen fòs.
 (092:16) Sa fè nou wè jan Seyè a pa gen patipri. Se li ki tout pwoteksyon mwen. Pa gen lenjistis nan kè li.
-
 Seyè a ap gouvènen. Gade jan li gen pouvwa! Gade jan li gen fòs! Latè kanpe fèm nan plas li, anyen pa ka brannen l'.
 Seyè, gouvènman ou lan chita fèm depi nan tan lontan. Ou menm, ou la depi tout tan.
 Larivyè yo desann, Seyè, larivyè yo ap fè bri. Larivyè yo desann, y'ap fè gwo bri.
@@ -15585,6 +15585,7 @@ M'ap disparèt tout moun k'ap pale zanmi yo mal an kachèt. Mwen p'ap tolere mou
 M'ap pran swen moun nan peyi a ki kenbe Bondye fèm. M'ap kite yo rete bò kote m'. Moun k'ap mache dwat yo, se yo m'ap pran pou sèvi lakay mwen.
 Mwen p'ap kite moun k'ap twonpe moun rete lakay mwen. Moun k'ap bay manti p'ap rete kanpe devan mwen.
 Chak maten m'ap fini avèk tout mechan ki nan peyi a. Konsa, m'ap mete tout moun k'ap fè sa ki mal yo deyò nan lavil Seyè a.
+
 (0102:1) Lapriyè yon moun ki anba tray. Li pa kapab sipòte ankò. L'ap rakonte Bondye ka li. (0102:2) Seyè, koute m' non lè m'ap lapriyè, se pou rèl mwen rive nan zòrèy ou.
 (0102:3) Pa vire do ban mwen lè mwen nan traka. Panche zòrèy ou bò kote m'. Prese vin reponn mwen lè m'ap rele ou.
 (0102:4) Lavi m' ap disparèt tankou lafimen. Mwen gen yon lafyèb nan zo.
@@ -15613,7 +15614,6 @@ Chak maten m'ap fini avèk tout mechan ki nan peyi a. Konsa, m'ap mete tout moun
 (0102:27) Yo gen pou yo disparèt, men ou menm w'ap toujou la. Yo gen pou yo vin vye tankou rad. W'ap chanje yo tankou yo chanje rad, w'a mete yo sou kote.
 (0102:28) Men ou menm, ou p'ap janm chanje, ou p'ap janm mouri.
 (0102:29) Pitit sèvitè ou yo va rete nan peyi a san danje. Pitit pitit yo va toujou viv devan je ou.
-
 Se yon sòm David. Kite m' di Seyè a mèsi! Kite m' di Seyè ki pa tankou tout moun lan mèsi ak tout nanm mwen!
 Wi, kite m' di Seyè a mèsi. Mwen pa dwe janm bliye tout byen li fè pou mwen.
 Li padonnen tout peche m' yo, li geri tout maladi m' yo.
@@ -15807,6 +15807,7 @@ Men, Bondye ki moutre jan li ka meprize grannèg yo, li menm ki fè yo moute des
 se li ki wete pòv malere yo nan mizè. Se li ki fè yo fè pitit tankou chini.
 Moun ki mache dwat yo wè sa, yo kontan. Men, mechan yo rete ak bouch yo fèmen.
 Se pou moun ki gen konprann chache konprann bagay sa yo! Se pou yo rekonèt jan Seyè a gen bon kè!
+
 (0108:1) Se yon chante David. (0108:2) Mwen pare, Bondye. Mwen pral chante, mwen pral fè lwanj ou ak tout kè mwen.
 (0108:3) M'ap pran gita mwen, m'ap pran bandjo mwen, mwen pral fè solèy leve!
 (0108:4) Seyè, m'a fè lwanj ou nan mitan pèp yo! M'a chante pou ou nan mitan tout nasyon yo!
@@ -15820,7 +15821,6 @@ Se pou moun ki gen konprann chache konprann bagay sa yo! Se pou yo rekonèt jan 
 (0108:12) Eske se pa ou menm, Bondye, ki pou fè sa pou mwen, ou menm ki te vire do ban nou, ou menm ki pa soti ansanm ak lame nou yo ankò?
 (0108:13) Tanpri, ede nou goumen kont lènmi nou yo, paske sekou lèzòm se pawòl nan bouch.
 (0108:14) Avèk Bondye bò kote nou, n'a fè bèl bagay nan lagè. Se li menm k'ap kraze lènmi nou yo anba pye l'.
-
 Pou chèf sanba yo. Se yon sòm David. Bondye, m'ap fè lwanj ou! Tanpri, pa rete san ou pa di anyen.
 Yon bann mechan ak yon bann mantò ap pale m' mal. Y'ap fè manti sou mwen.
 Kote m' pase, moun ki rayi m' yo ap pale m' mal. Y'ap fè m' lagè san mwen pa fè yo anyen.
@@ -16329,6 +16329,7 @@ Seyè, kouman ou ta vle pou m' pa rayi moun ki rayi ou yo! Kouman ou ta vle pou 
 Mwen pa manke rayi yo. Mwen konsidere yo tankou lènmi m'.
 Sonde m', Bondye! Wè tou sa ki nan kè m'! Fouye m'! Wè tou sa ki nan lide m'!
 Gade wè si m' sou yon move chemen. Mennen m' sou chemen ki la pou tout tan an.
+
 (0140:1) Pou chèf sanba yo. Se yon sòm David. (0140:2) Seyè, delivre m' anba mechan yo non! Pwoteje m' anba ansasen yo non,
 (0140:3) anba moun k'ap kalkile move lide nan tèt yo, ki tout tan ap pouse dife.
 (0140:4) Lang yo se razwa. Pawòl nan bouch yo se pwazon, ou ta di venen sèpan aspik.
@@ -16342,7 +16343,6 @@ Gade wè si m' sou yon move chemen. Mennen m' sou chemen ki la pou tout tan an.
 (0140:12) Se pou moun k'ap pale moun mal yo pèdi pye nan peyi a. Se pou malè tonbe sou ansasen yo pou l' touye yo.
 (0140:13) Mwen konnen Seyè a va fè pòv yo jistis. L'a defann kòz moun ki san sekou yo.
 (0140:14) Wi, moun k'ap mache dwat yo va fè lwanj li. Moun ki obeyi l' yo va toujou viv devan l'.
-
 Se yon sòm David. Seyè, m'ap rele ou, prese vin kote m' non! Panche zòrèy ou pou tande lè m'ap rele nan pye ou!
 Se pou lapriyè m' moute devan ou tankou lansan y'ap boule pou ou a! Wi, se pou lè m' leve men m' pou m' lapriyè, se tankou ofrann yo fè pou ou chak swa a.
 Seyè, mete yon mò nan bouch mwen. Veye pawòl k'ap soti nan bouch mwen!
@@ -16353,6 +16353,7 @@ Tankou lè y'ap fann bwa pou fè l' fè ti moso, se konsa zosman nou yo pral gay
 Men, Seyè, Bondye, se sou ou m'ap gade. Se bò kote ou m'ap chache pwoteksyon. Tanpri, pa kite m' san sekou!
 Pa kite m' pran nan pèlen yo tann pou mwen, nan pèlen moun k'ap fè mal yo.
 Se pou mechan yo pran nan pèlen y'ap pare pou lòt moun, epi mwen menm, pou m' fè chemen mwen!
+
 (0142:1) Chante David te chante lè li te kache nan gwo twou wòch la. Se yon lapriyè. (0142:2) M'ap louvri bouch mwen, m'ap rele Seyè a. M'ap louvri bouch mwen, m'ap kriye nan pye Seyè a.
 (0142:3) M'ap louvri kè m' bay Bondye, m'ap rakonte l' mizè mwen.
 (0142:4) Lè m' santi mwen pa kapab ankò, ou menm, ou konnen sa pou m' fè. Sou chemen kote m'ap pase a yo tann yon pèlen pou mwen.
@@ -16360,7 +16361,6 @@ Se pou mechan yo pran nan pèlen y'ap pare pou lòt moun, epi mwen menm, pou m' 
 (0142:6) Mwen kriye nan pye ou, Seyè! Mwen di: Se ou menm ki tout pwoteksyon mwen. Se ou menm ki tout mwen nan lavi sa a.
 (0142:7) Panche zòrèy ou, koute sa m'ap di ou! Mwen fin dekouraje. Delivre m' anba men moun k'ap pèsekite m' yo, paske yo pi fò pase m'.
 (0142:8) Wete m' nan prizon sa a pou m' ka di ou mèsi. Lè sa a, m'a kanpe nan mitan moun ki mache dwat devan ou yo, paske ou te bon pou mwen.
-
 Se yon sòm David. Seyè, koute m' lè m'ap lapriyè. Panche zòrèy ou pou tande jan m'ap kriye nan pye ou. Reponn mwen, paske ou toujou kenbe pawòl ou. Ou pa nan patipri.
 Pa jije m' sou sa m' fè, se sèvitè ou mwen ye. Pa gen moun ki inonsan devan je ou.
 Lènmi pousib mwen, li mache sou mwen. Li fè m' rete nan fènwa tankou moun ki mouri depi lontan.
@@ -17465,7 +17465,6 @@ Kote dezòm ka kenbe tèt ak yon moun k'ap atake yo, yon sèl p'ap kapab. Yon k�
 Yon nonm ka soti nan mizè pou l' rive chèf nan peyi l'. Ou ankò li ka soti nan prizon epi yo mete l' chèf pou gouvènen. Pito ou annafè ak yon ti moun ki pòv men ki gen lespri pase pou ou annafè ak yon wa ki fin granmoun, ki fin gaga, ki pa ka pran konsèy.
 Mwen kalkile, mwen gade tout moun k'ap viv sou latè, mwen di nan mitan tout moun sa yo gen jenn gason ki pral pran plas wa a.
 Ou pa ka konte kantite moun yon wa ka gouvènen, kantite moun yon wa ka dirije. Men lè l' mouri, pesonn p'ap chonje di l' mèsi pou sa li te fè pou yo. Tou sa pa vo anyen. Sa pa rapòte anyen.
-
 Gade byen ki jan w'ap mete pye ou lakay Bondye a. Pito ou ale la pou ou ka aprann kichòy pase pou ou al ofri bèt pou touye pou Bondye tankou moun san konprann sa yo ki pa konn sa ki byen ak sa ki mal.
 Fè tèt ou travay anvan ou louvri bouch ou pale. Pa prese fè ankenn pwomès bay Bondye. Bondye, se nan syèl li ye, ou menm ou sou latè. Pa di plis pase sa ou dwe di a.
 Plis ou kite bagay chaje tèt ou, se plis ou ka fè move rèv. Plis ou pale anpil, se plis ou ka di pawòl ki pa fè sans menm.
@@ -17485,6 +17484,7 @@ Wi, sa se bagay ki pou fann kè nou ak lapenn: Jan nou vini an, se konsa nou pra
 Sa ki pi rèd la, nou pase tout lavi nou nan fènwa, nan lapenn, nan kè sere, nan maladi, nan fè kòlè.
 Men sa mwen jwenn ankò: Pi bon bagay yon moun ka fè sou latè, se manje, se bwè, se jwi sa li travay di fè a, pandan de twa jou Bondye ba li pou li viv la. Men, se sa ase ki pou yon moun nan lavi.
 Si Bondye bay yon moun richès ak byen, se pou li jwi yo, se pou l' di Bondye mèsi, se pou l' jwi tou sa li travay fè. Sa se kado Bondye ba li.
+Li pa bezwen chonje jan lavi a kout, paske Bondye ba li kont bagay pou l' fè pou fè kè l' kontan.
 Mwen wè yon lòt malè sou latè ankò, se bagay ki rive fasil.
 Bondye bay yon moun richès, pozisyon, byen, lwanj. Wi, Bondye ba li tou sa li bezwen san manke yonn. Men Bondye pa kite l' jwi yo. Se yon etranje k'ap jwi yo pito. Tou sa pa vo anyen. Se bagay ki rèd anpil.
 Yon nonm te mèt gen san (0100) pitit, li te mèt viv lontan, wi li te mèt rive vye granmoun, si li pa jwi anyen nan lavi, si yo pa ka fè bèl lantèman pou li, enben, mwen di nou: Yon timoun ki fèt tou mouri miyò pase l'.
@@ -17694,6 +17694,7 @@ Men, pa gen tankou jenn ti pijon mwen an. Li menm ase mwen renmen. Se sèl pitit
 Kilès sa a k'ap parèt tankou solèy ki fèk leve? Li bèl tankou lalin, li klere tankou solèy. Kote ou pase tout moun pèdi nan ou!
 Mwen desann nan jaden zanmann yo pou m' te wè jenn ti plant yo nan fon an, pou m' wè si pye rezen yo ap boujonnen, si pye grenad yo ap fleri.
 Apre sa, m' pa konn sa ki pase m'. M' santi m' tankou yon sòlda sou cha lagè ki anvi al goumen.
+Tounen non, fanm lavil Choulam! Tounen! Tounen non pou n' ka gade ou! Poukisa nou vle gade fanm lavil Choulam lan k'ap danse nan mitan de ran moun?
 Ala bèl pye ou bèl nan sapat ou yo, nègès mwen! Ren ou tankou si li te dekore ak bon lò. Ou ta di travay yon bòs ki gen anpil ladrès ak gou!
 Lonbrit ou tankou yon bòl won ki pa janm manke diven melanje ak fèy santi bon. Anba vant ou menm tankou yon bèl jaden ble ak bèl ti flè sou tout arebò li.
 Tete ou yo doubout tankou de ti gazèl, de ti gazèl menm fòs, menm pòte.
@@ -17707,7 +17708,6 @@ Se pou mennaj mwen mwen ye! Se mwen menm li anvi.
 Vini non, mennaj mwen! Ann al andeyò. N'a pase nwit lan nan jaden yo.
 Nan maten, n'apral gade pye rezen yo pou wè si yo konmanse boujonnen, si flè yo ap louvri, si pye grenad yo ap fleri. Se la n'a karese nèt ale.
 Ou ka pran sant mandragò yo. Devan papòt nou an gen tout kalite bon fwi, fwi ki fèk keyi ak fwi ki byen mi. Mennaj mwen, se mwen ki te sere yo pou ou.
-
 Poukisa se pa t' frè m' ou te ye, frè ki tete menm manman avè m'? Lè m' ta kontre avè ou nan lari, m' ta gen dwa bo ou, pesonn pa ta wè mal nan sa.
 Mwen ta mennen ou lakay manman m', mwen ta fè ou antre. Ou ta moutre m' sa pou m' fè. M' ta ba ou diven melanje ak fèy santi bon ak ji grenad mwen yo pou ou bwè.
 Li pase men gòch li anba tèt mwen, l'ap karese m' ak men dwat li.
@@ -17897,7 +17897,6 @@ Si pèp la mande nou pou n' al kay divinò ak moun k'ap rele mò, yon bann moun 
 W'a reponn yo: Koute pawòl Seyè a, koute sa li te moutre nou an! Si nou koute moun k'ap di nou fè lòt bagay, n'ap toujou rete nan fènwa.
 Moun pral pwonmennen mache nan tout peyi a, y'ap dekouraje, y'ap grangou. Grangou pral fè yo move, y'a rive rele madichon pou wa yo a ansanm ak Bondye yo a. Y'a leve je yo gade nan syèl,
 y'a bese je yo gade atè. Toupatou se va renk kè sere ak fènwa, yon fènwa k'ap fè kè tout moun kase. Y'ap pèdi nan gwo fènwa. Tout moun nan peyi a te mèt gen kè kase, rive yon lè sa gen pou chanje, fènwa a p'ap toujou rete la.
-
 Te gen yon lè, peyi fanmi Zabilon yo ak peyi fanmi Neftali yo t'ap drive nan labou. Men pita, va rive yon lè tout rejyon an, pran depi lanmè Meditèrane rive bò larivyè Jouden, moute peyi Galile kote moun lòt nasyon yo rete a, tout rejyon an va kanpe ankò.
 Pèp ki t'ap mache nan fènwa a wè yon gwo limyè. Yo te rete nan yon peyi kouvri ak fènwa. Men, koulye a yon limyè vin klere yo!
 Ou fè yo vin anpil, Seyè! Ou ba yo gwo kè kontan. Yo te kontan wè sa ou fè pou yo, tankou moun k'ap fè fèt lè sezon rekòt, tankou moun k'ap fè gwo fèt lè y'ap separe sa yo pran nan lagè.
@@ -17918,6 +17917,7 @@ Se poutèt sa, Seyè a p'ap pran priyè nan men jenn gason yo. L'ap san pitye po
 Mechanste kaye nan mitan pèp la, tankou dife nan pikan ak nan raje. Dife a pran nan rakbwa yo, yo tounen lafimen k'ap moute nan syèl la.
 Seyè ki gen tout pouvwa a te sitèlman move, li fini ak peyi a. Se tankou yon dife k'ap boule tout moun nan peyi a. Pesonn pa ka sove pesonn.
 Yo vire adwat, yo pran sa yo jwenn, yo grangou toujou. Yo vire agoch, yo devore sa yo jwenn, se atò yo grangou. Yo menm rive manje pwòp pitit yo!
+Moun Manase yo ak moun Efrayim yo, yonn ap devore lòt. Lèfini, yo mete tèt ansanm pou atake moun Jida yo. Men, se poko sa toujou! Se atò Seyè a move. Li poko fin regle ak yo!
 Madichon pou chèf k'ap bay move lòd pou kache lenjistis y'ap fè, k'ap ekri move lwa pou peze pèp la!
 Se konsa, yo enpoze pòv malere yo defann dwa yo. Yo fè jijman ki pou ta nan avantaj pèp la tounen nan avantaj pa yo. Y'ap piye fanm ki pèdi mari yo, y'ap vòlò byen timoun ki san papa yo!
 Kisa n'a fè lè Bondye va fè malè soti byen lwen vin tonbe sou nou? Kay ki moun n'a kouri al chache sekou ak pwoteksyon? Ki kote n' aval kache tout richès nou yo?
@@ -18953,8 +18953,7 @@ Se ou menm ki papa nou. Abraram pa konnen nou. Izrayèl pa rekonèt nou! Se ou m
 Poukisa atò ou kite nou pèdi chemen ou te mete devan nou an, ou kite nou lage kò nou nan raje? Poukisa ou kite nou fè tèt di, ou kite nou pèdi krentif nou te gen pou ou a? Tanpri, tounen vin jwenn nou non, poutèt moun k'ap sèvi ou yo, poutèt pèp ki toujou moun pa ou la!
 Nou poko chita, lènmi nou yo te gen tan pran peyi a nan men nou, yo derespekte tanp ou a.
 Depi kèk tan ou sèvi ak nou tankou si se pa ou ki chèf nou ankò, tankou si nou pa pèp ou a ankò.
-Si ou te ka chire syèl la desann! Mòn yo ta annik wè ou, yo ta pran tranble.
-Yo ta moute desann tankou dlo k'ap bouyi sou gwo dife bwa. Desann non pou fè lènmi ou yo konnen ki moun ou ye, pou fè tout nasyon yo tranble devan ou!
+Si ou te ka chire syèl la desann! Mòn yo ta annik wè ou, yo ta pran tranble. Yo ta moute desann tankou dlo k'ap bouyi sou gwo dife bwa. Desann non pou fè lènmi ou yo konnen ki moun ou ye, pou fè tout nasyon yo tranble devan ou!
 Yon lè, ou te desann, ou te fè yon bann bagay nou pa t'ap tann, bagay ki fè moun pè: mòn yo te wè sa, yo te pran tranble.
 Pesonn pa janm wè ni yo pa janm tande yon Bondye tankou ou ki ka fè tou sa pou moun ki met espwa yo nan li.
 Men, ou louvri bra ou pou ou resevwa moun ki te kontan mache dwat devan ou yo, moun ki te mache nan chemen ou mete devan yo epi ki pa janm bliye ou yo. Men, ou te move dèske nou pa t' sispann fè sa ki mal. Sa lakòz n'ap soufri jouk jou w'a vin delivre nou.
@@ -18964,6 +18963,7 @@ Men, Seyè, se ou ki papa nou! Se tè krich nou ye. Se ou menm k'ap ban nou fòm
 Tanpri, Seyè, pa fache tout fache sa a ak nou ankò! Pa kenbe nou nan kè ou poutèt peche nou yo! Se pèp pa ou la menm nou te ye! Tanpri, pitye pou nou!
 Lavil yo mete apa pou ou yo rete san moun ladan yo. Mòn Siyon an tankou yon dezè. Lavil Jerizalèm tounen yon savann.
 Tanp nou an, bèl kay yo te mete apa pou ou a, kay kote tout zansèt nou yo t'ap fè lwanj ou a, dife fin boule sa. Tout bèl kote nou te renmen yo fin kraze.
+Seyè, tou sa pa di ou anyen? Ou p'ap fè anyen pou nou? Ou pral kite nou soufri jouk nou p'ap kapab ankò?
 Seyè a te di: -Mwen te tou pare pou m' te reponn lapriyè pèp mwen an, menm lè yo pa t' lapriyè m'. Mwen te toupre yo, menm lè yo pa t' chache m'. Pèp la pa lapriyè nan pye m', atout mwen te toujou pare pou m' di yo: Men mwen! Men mwen!
 Chak jou mwen t'ap lonje men m' bay yon pèp ki t'ap kenbe tèt ak mwen, ki t'ap fè sa ki mal, ki t'ap fè sa yo pito.
 Nan figi m' konsa, yo t'ap plede fè bagay pou fè m' fache. Yo ofri bèt pou touye pou zidòl nan jaden yo, yo boule lansan sou lotèl zidòl yo.
@@ -19242,7 +19242,6 @@ Koute jan pèp mwen an ap rele mande sekou toupatou nan peyi a. Gen lè Seyè a 
 Pèp la ap rele: -Sezon chalè a fini. Sezon rekòt la pase. Nou pa sove jouk koulye a!
 Kè m' ap fann lè m' wè jan y'ap kraze pèp mwen an. M' pa wè sa pou m' fè ankò! M' dekouraje nèt.
 Pa gen renmèd pou yo nan peyi Galarad? Pa gen dòktè ankò laba a? Poukisa atò pèp mwen an pa ka jwenn lasante?
-
 Jan mwen ta renmen wè tèt mwen tounen yon sous dlo, de je m' yo tounen de fontenn k'ap bay dlo, pou m' kriye lajounen kou lannwit, pou moun yo touye nan pèp mwen an!
 Jan mwen ta renmen jwenn yon ti kote pou m' rete nan mitan dezè a, pou m' manyè kite pèp mwen an, pou m' al byen lwen yo. Yo yonn pa kenbe pawòl yo ak Bondye. Se yon bann trèt yo ye.
 Yo toujou pare pou bay manti. Se metye yo sa. Se sa ki penmèt yo rive vin chèf nan peyi a. Y'ap fè dezaksyon sou dezaksyon. Yo pa konnen m' ankò. Se Seyè a menm ki di sa.
@@ -19268,6 +19267,7 @@ Seyè a di: -Kadav yo gaye toupatou, tankou fimye yo simen nan jaden, tankou gra
 Piga moun ki gen lespri yo fè grandizè dèske yo gen bon konprann, ni moun ki vanyan yo dèske yo vanyan, ni moun rich yo dèske yo rich.
 Men si yon moun vle fè grandizè, l'a fè grandizè dèske li konnen m', dèske li konprann mwen. Paske mwen gen bon kè, Mwen fè sa ki dwat ak sa ki kòrèk sou latè. Se bagay sa yo ki fè m' plezi. Se mwen Seyè a ki di sa.
 Seyè a di ankò: -Yon jou pral rive kote mwen pral regle moun ki pote mak kontra m' lan sou kò yo, men ki pa konnen m' nan kè yo:
+moun peyi Lejip yo, moun peyi Jida yo, moun peyi Edon yo, moun peyi Amon yo, moun peyi Moab yo, moun ki koupe cheve yo kout epi ki rete nan dezè a. Yo yonn pa kenbe kontra m' lan. Wi, ni moun peyi sa yo ni moun pèp Izrayèl yo, yo yonn pa kenbe kontra m' lan.
 Men, koute sa Seyè a di sou nou, nou menm moun pèp Izrayèl yo.
 Li di konsa: -Piga nou swiv lòt nasyon yo. Nou pa bezwen pèdi tèt nou lè nou wè siy nan syèl la. Se moun lòt nasyon yo ki pou pè lè konsa.
 Relijyon moun sa yo pa vo anyen. Yo koupe yon pyebwa nan rakbwa, yo fè yon bòs atizan travay li ak sizo.
@@ -21006,6 +21006,11 @@ Lè m'a fè nou soti nan mitan lòt pèp yo, lè m'a ranmase nou nan tout peyi k
 Lè m'a mennen nou tounen nan peyi Izrayèl, peyi mwen te fè sèman m'ap bay zansèt nou yo, n'a konnen se mwen menm ki Seyè a.
 Lè sa a, n'a chonje tou sa nou te konn fè, jan nou te konn avili tèt nou nan fè move bagay. Nou pral wont tèt nou paske se pa ti fè nou te fè.
 Lè sa a, n'a konnen se mwen menm ki Seyè a, paske sa m'ap fè pou nou an se pou respè tèt mwen m'ap fè l'. Se pa sa lenkondite nou ak vye bagay derespektan nou fè yo merite. Se mwen menm, Seyè sèl Mèt la, ki di sa.
+Seyè a pale avè m' ankò, li di konsa:
+-Nonm o! Voye je gade nan direksyon sid la. Denonse sa y'ap fè bò la. Bay mesaj sa a pou gwo rakbwa ki nan zòn Negèv la.
+W'a di rakbwa Negèv la: Koute sa Seyè a di. Men mesaj Seyè sèl Mèt la voye ba ou: Gade rakbwa! Mwen pral limen yon sèl dife ki pral boule dènye pyebwa ou genyen, kit yo vèt, kit yo chèch. Anyen p'ap ka touye dife sa a. L'ap gaye depi nan sid rive nan nò. Tout moun pral santi chalè dife a.
+Tout moun pral wè se mwen menm, Seyè a, ki limen dife a. Anyen p'ap ka touye l'.
+Lè sa a mwen di: -Aa! Seyè sèl Mèt mwen! Pa fè m' di sa non! Moun deja ap plenyen se an daki ase m'ap pale!
 Seyè a pale avè m' ankò. Li di m' konsa:
 -Nonm o! Vire figi ou gade nan direksyon lavil Jerizalèm. Denonse sa y'ap fè nan tanp yo. Avèti moun peyi Izrayèl yo!
 W'a di yo: Men mesaj Seyè a bay pou nou: Mwen leve dèyè nou koulye a. Mwen pral rale nepe m' nan djenn li, mwen pral touye nou tout, bon kou move.
@@ -21038,11 +21043,6 @@ Vizyon nou t'ap fè yo pa bon vizyon. Sa yo te di ki gen pou rive a p'ap rive. N
 Remete nepe a nan djenn li. Mwen pral jije ou kote yo te kreye ou la, nan peyi kote ou te fèt la.
 M'ap fè ou santi jan m' move. Tankou yon gwo dife k'ap boule, m'ap soufle sou ou, m'ap lage ou nan men lwijanboje yo ki pa konnen pase kraze moun.
 Dife pral boule tout kò ou. San ou pral koule nan tout peyi a. Pesonn p'ap janm chonje ou ankò. Se mwen menm, Seyè a, ki pale.
-
-
-
-
-
 Seyè a pale avè m' ankò, li di m' konsa:
 -Nonm o! Eske ou vle jije lavil ki renmen fè san koule a? W'a fè l' konnen tout vye bagay derespektan li te fè yo.
 W'a di li: Men mesaj Seyè sèl Mèt la voye ba li. Ou reskonsab lanmò anpil moun ki t'ap viv nan mitan ou. Ou fè vye zidòl pou ou avili tèt ou nan fè sèvis pou yo.
@@ -21904,9 +21904,6 @@ Tout gwo zotobre yo: prefè, kòmandan, gouvènè ansanm ak tout lòt chèf yo s
 Wa a di konsa: -Lwanj pou Bondye Chadrak, Mechak ak Abèdnego a! Li voye zanj li delivre sèvitè l' yo ki te mete konfyans yo nan li. Yo te derefize obeyi lòd mwen. Yo te pito mouri pase pou yo ta mete ajenou pou adore yon bondye ki pa bondye pa yo a.
 Koulye a, men lòd mwen bay pou tout pèp, moun tout peyi ak moun tout ras ki pale lòt lang yo: si yonn nan nou pale Bondye Chadrak, Mechak ak Abèdnego a mal, se pou yo depatcha l'. Lèfini, se pou yo kraze kay li nèt mete atè. Paske pa gen lòt bondye ki ka delivre moun konsa.
 Wa a moute Chadrak, Mechak ak Abèdnego grad nan pwovens Babilòn lan.
-
-
-
 Men mesaj wa Nèbikadneza voye bay tout pèp, moun tout ras nan tout peyi ki pale lòt lang toupatou sou latè: -Gwo bonjou ak anpil kè poze pou nou tout.
 Se yon plezi pou mwen pou m' fè nou konnen mirak ak bèl bagay Bondye ki anwo nan syèl la fè pou mwen.
 Bèl bagay li fè yo pa piti! Mirak li fè yo se gwo zafè! Bondye ap gouvènen pou tout tan. Otorite l' la la jouk sa kaba nèt.
@@ -21941,6 +21938,9 @@ Wa a pa t' ankò fèmen bouch li, lè yon vwa rete nan syèl la, li di: -Wa Nèb
 Yo p'ap kite ou mache sou moun. Ou pral rete ak bèt nan bwa. Ou pral manje zèb tankou bèf pandan sètan, jouk w'a rekonèt se Bondye nan syèl la ki kontwole tout chèf sou latè. Se li menm ki bay moun li vle dwa pou yo gouvènen.
 Lamenm sa pawòl la te di a rive vre. Yo mete wa a deyò pou l' pa mache sou moun. Li t'ap manje zèb tankou bèf. Lawouze tonbe sou tout kò l'. Cheve nan tèt li pouse tankou plim malfini, zong li yo vin long tankou grif zwezo.
 Wa a di ankò: -Apre sètan sa yo, mwen menm Nèbikadneza, mwen leve je m' mwen gade syèl la. Bonnanj mwen vin sou mwen. Mwen di Bondye nan syèl la mèsi, mwen fè lwanj Bondye k'ap viv pou tout tan tout tan an, mwen rekonèt jan li gen pouvwa. L'ap donminen pou tout tan. Gouvènman li ap la jouk sa kaba.
+Li pa pran moun k'ap viv sou latè yo pou anyen. Li fè sa li vle ak lame zanj ki nan syèl la, ansanm ak tout moun ki sou latè. Pesonn pa ka kenbe tèt avè l'. Pesonn pa ka mande l' kont!
+Lè bonnanj mwen tounen sou mwen, yo renmèt mwen pouvwa mwen, otorite mwen ak tout bèl bagay mwen te genyen. Konseye mwen yo ak chèf k'ap sèvi mwen yo voye chache m', yo mete m' wa ankò. Mwen vin gen plis pouvwa pase anvan.
+Koulye a, mwen menm Nèbikadneza, m'ap fè fèt pou wa ki nan syèl la, m'ap fè lwanj pou li, m'ap di jan li gen pouvwa. Tou sa li fè bon. Li pa fè paspouki pou pesonn. Li konn jan pou l' fè ak moun ki kite lògèy vire tèt yo. L'ap desann kòlèt yo.
 Yon jou, wa Bèlchaza bay yon gwo resepsyon pou mil moun nan gwo zotobre peyi a. Yo t'ap bwè diven ansanm.
 Antan yo t'ap bwè konsa, Bèlchaza bay lòd pou y' al pran gwo gode fèt an lò ak gode fèt an ajan papa l', Nèbikadneza, te pran nan tanp lavil Jerizalèm lan. Li te fè chache yo pou l' te bwè ladan yo ansanm ak chèf li yo, madanm li yo ak fanm kay li yo.
 Lamenm, yo pote gode an lò ak gode an ajan yo, epi yo tout yo tanmen bwè ladan yo.
@@ -21971,6 +21971,7 @@ Peze: Li mete ou nan balans, li jwenn ou manke pèz.
 Separe: yo pral separe peyi ki sou lòd ou a bay moun Medi yo ak moun Pès yo.
 Lamenm, wa Bèlchaza bay lòd pou yo mete gwo manto wouj la sou Danyèl, pou yo pase yon chenn an lò nan kou li, lèfini pou yo fè tout moun konnen Danyèl se twazyèm chèf apre li nan gouvènman peyi kote l' wa a.
 Menm jou lannwit sa a, yo touye Bèlchaza, wa lavil Babilòn lan.
+Epi, Dariyis, moun peyi Medi a, pran pouvwa a. Dariyis te gen swasanndezan sou tèt li lè sa a.
 Dariyis deside chwazi sanven (0120) prefè li mete chèf nan tout peyi a.
 Lèfini, li chwazi Danyèl ak de lòt moun li mete alatèt prefè yo. Reskonsablite yo se te kontwole travay prefè yo pou yo te ka defann enterè wa a.
 Danyèl sa a te fè travay li pi byen pase tout lòt gwo chèf ak prefè yo paske li te gen lespri pase yo. Se konsa wa a te fè lide mete l' reskonsab tout peyi a.
@@ -21999,7 +22000,6 @@ Apre sa, wa Dariyis ekri yon lèt voye bay tout moun sou latè, moun tout peyi, 
 Men lòd mwen bay pou tout peyi ki sou zòd mwen: Se pou tout moun gen krentif pou Bondye Danyèl la. Se pou yo respekte l'. Se yon Bondye vivan li ye! Se li menm ki chèf pou tout tan! Gouvènman li p'ap janm tonbe. Pouvwa li p'ap janm fini.
 Li sove, li delivre, li fè bèl bagay ak gwo mirak nan syèl la ak sou latè. Li sove Danyèl, li pa kite lyon yo devore l'!
 Zafè Danyèl te mache byen pandan tout rèy wa Dariyis ak wa Siris, moun peyi Pès la.
-
 Nan menm lanne Bèlchaza te moute wa peyi Babilòn, Danyèl fè yon rèv, li wè yon vizyon antan li t'ap dòmi sou kabann li. Apre sa, li kouche tou sa li te wè nan rèv la sou papye. Men sa li te ekri a:
 -Jou lannwit sa a, mwen fè yon vizyon. Mwen wè kat gwo van yo t'ap soufle, yo t'ap boulvèse gwo lanmè a.
 Kat gwo bèt moute soti nan lanmè a, yonn pa t' sanble lòt.
@@ -22170,6 +22170,8 @@ Gomè vin ansent ankò. Li fè yon pitit fi. Lè sa a, Seyè a di Oze konsa: -W'
 Men, m'ap gen pitye pou moun peyi Jida yo. Mwen menm, Seyè a, Bondye yo a, m'ap delivre yo. Men, mwen p'ap fè l' ni avèk flèch, ni avèk nepe, ni nan goumen, ni avèk chwal ak kavalye.
 Apre Gomè fin sevre Lowouchama, li vin ansent ankò. Li fè yon pitit gason.
 Lè sa a, Seyè a di Oze: -W'ap rele l' Lorami, paske moun peyi Izrayèl yo pa moun pa m' ankò. Mwen menm, mwen pa Bondye yo ankò.
+Moun pèp Izrayèl yo va tankou sab bò lanmè: moun p'ap ka ni konte yo, ni konnen kantite ki va genyen. Si koulye a Bondye ap di: Nou pa moun pa m' ankò, yon jou l'a di yo: Nou se pitit Bondye vivan an.
+Moun peyi Jida ak moun peyi Izrayèl va mete tèt yo ansanm ankò. Y'a chwazi yon sèl chèf pou mache alatèt yo. Y'a grandi. Zafè yo va mache nan peyi a. Wi, jou Jizreyèl la pral yon gwo jou.
 Se konsa n'a rele frè nou yo moun Bondye. N'a rele sè nou yo moun Bondye gen pitye pou yo.
 Pitit mwen yo, pale ak manman nou. Paske li pa madanm mwen ankò. Mwen pa mari l' non plis. Pale avè l' pou l' sispann sèvi tankou jennès, pou l' wete nan kòsaj li bann zidòl li renmen anpil yo.
 Si li pa fè sa, m'ap dezabiye l' nèt, pou l' rete toutouni jan manman l' te fè l'. M'ap fè l' tounen tankou tè sèk ki pa jwenn lapli. M'ap fè l' mouri swaf dlo.
@@ -22193,8 +22195,6 @@ M'ap kenbe pwomès mwen, w'ap pou mwen nèt. Konsa, w'a konnen ki moun mwen menm
 Jou sa a, m'a reponn lapriyè tout moun. Se Seyè a menm ki di sa. M'ap fè lapli soti nan syèl tonbe sou latè.
 Tè a va bay manje, diven ak lwil. Se konsa m'a reponn lapriyè moun Jizreyèl yo.
 M'ap fè yo peple nan peyi a. M'a gen pitye pou moun mwen te meprize yo. M'a pale ak moun ki pa moun pa m' yo, m'a di yo: Se pèp mwen nou ye. Yo menm, y'a reponn: Wi, se Bondye nou ou ye.
-
-
 Seyè a pale ak mwen ankò, li di m' konsa: -Ale non, Oze! Al renmen yon fanm k'ap fè adiltè sou mari l' ak yon lòt gason. Se pou ou renmen l' menm jan mwen menm, Seyè a, mwen renmen pèp Izrayèl la, atout l'ap vire do ban mwen al jwenn lòt bondye, atout li renmen ofri gato rezen ba yo.
 Se konsa, m' al achte yon fanm k'ap fè adiltè, mwen peye kenz pyès ajan ak sèt barik lòj pou li.
 Mwen di l'. -Ou pral rete avè m' atò, machè! Ou pral sispann lage kò ou nan dezòd. Ou pa pral kouche ak ankenn gason. Mwen menm tou, mwen p'ap nan kouche avè ou.
@@ -22318,6 +22318,7 @@ Nou menm moun Efrayim yo, kouman nou ta vle pou m' lage nou? Nou menm moun Izray
 Mwen p'ap fè sa m' te di mwen t'ap fè lè m' te ankòlè a. Mwen p'ap detwi moun Efrayim yo ankò. Paske se Bondye mwen ye, mwen pa tankou lèzòm. Se yon bondye apa mwen ye. Mwen la avèk nou. Mwen p'ap fè kòlè pou m' vin detwi nou.
 Y'a pran mache dèyè m' ankò. Lè m'a gwonde tankou yon lyon, y'a tranble kou fèy bwa, y'a kouri kite peyi bò kote solèy kouche a, y'a vin jwenn mwen.
 Y'a vole tankou zwazo, y'a kouri kite peyi Lejip. Y'a pran zèl tankou toutrèl, y'a kouri kite peyi Lasiri. M'a fè yo tounen vin rete nan peyi yo a. Se mwen menm, Seyè a, ki di sa.
+Seyè a di ankò: Moun Efrayim yo kouvri m' anba manti. Moun Izrayèl yo vlope m' ak bèl pawòl. Men, moun peyi Jida yo ap kenbe tèt avè m' toujou, mwen menm Bondye ki toujou kenbe pawòl mwen, mwen menm ki yon Bondye apa!
 Pèp Efrayim lan ap fè yon bann bagay ki p'ap rapòte yo anyen. Y'ap kouri siyen kontra ak moun k'ap fini ak yo. Tout lajounen y'ap plede bay manti sou manti. Se fè mechanste. Yo fè kontra avèk peyi Lasiri, y'ap fè kòmès lwil avèk peyi Lejip.
 Seyè a gen yon kont pou l' regle ak moun Jida yo tou. Li pral pini moun Jakòb yo dapre ajisman yo. Li pral fè yo peye sa yo fè a.
 Depi nan vant manman l', Jakòb, zansèt yo, t'ap goumen ak Ezaou, frè jimo li a. Lè li vin gran li goumen ak Bondye.
@@ -22332,7 +22333,6 @@ Pèp la ap adore zidòl lavil Galarad. Men, sa p'ap sèvi yo anyen. Y'ap ofri to
 Jakòb, zansèt nou an, te blije al kache nan peyi Aram. Lè l' te la, li te travay pou moun pou l' te ka jwenn yon fanm pou l' marye. Wi, li te fè metye gadò mouton pou l' te ka jwenn yon fanm.
 Seyè a voye yon pwofèt pou fè pèp Izrayèl la soti kite peyi Lejip. Li fè menm pwofèt la pran swen yo.
 Men, pèp Efrayim lan te fè bagay ki te fè Seyè a fache anpil. Se poutèt sa, l'ap fè yo peye krim yo fè a. L'ap fè yo peye wont yo te fè l' wont la.
-
 Nan tan lontan, lè moun Efrayim yo te pale, tout moun te pran tranble. Yo te rive chèf sou tout lòt branch fanmi Izrayèl la. Men, y' al fè sa ki mal. Y' al adore Baal. Se poutèt sa yo pèdi pye.
 Jouk koulye a, y'ap fè peche toujou. Y'ap pran kwiv, y'ap fonn li pou fè estati zidòl. Y'ap fè bèl zidòl an ajan jan yo konnen. Tou sa se travay atizan fè ak men yo. Apre sa yo di: Ann ofri bèt pou touye ba yo! Koulye a nou wè se moun k'ap bo estati bèf!
 Konsa, moun sa yo ap disparèt tankou yon vapè ki leve granmaten, tankou lawouze lè solèy fin leve. Y'ap tankou pay van an ap leve soti sou glasi. Y'ap tankou lafimen k'ap soti nan yon fetay kizin.
@@ -22348,6 +22348,7 @@ Mwen make tou sa Efrayim fè ki mal sou papye. Mwen sere l' byen lwen.
 Nan tout malè sa a, Efrayim te gen yon chans ankò pou l' ta sove. Men, li twò sòt, l'ap pèdi chans lan. Se tankou yon ti bebe ki rive sou dat pou l' fèt men ki pa vle soti nan vant manman l'.
 Mwen p'ap sove pèp la anba lanmò. Mwen p'ap anpeche yo desann nan peyi kote mò yo ye a. Annavan, lanmò! Vini ak tout malè ou yo! Nou menm ki chèf nan peyi kote mò yo ye a, vin detwi pèp la. Mwen p'ap janm gen pitye pou pèp sa a ankò.
 Menm si Izrayèl ta fleri tankou wozo bò dlo, m'ap fè yon van leve nan dezè kote solèy leve a, m'ap fè l' vante sou li, l'ap cheche tout sous dlo ak tout fontenn li yo. L'ap pran tout bagay ki gen valè nan byen l' yo, l'ap pote yo ale.
+Peyi Samari a pral peye pou sa l' fè a, paske li te leve sou do Bondye li a. Yo pral mouri nan lagè. Y'ap pran pitit yo, y'ap kraze yo atè, y'ap fann vant fanm ansent yo.
 Tounen vin jwenn Bondye nou non, nou menm pitit Izrayèl yo! Se peche nou yo ki te fè nou tonbe.
 Tounen vin jwenn Seyè a! Men sa pou nou di li: Padonnen tout peche nou yo. Asepte sa n'ap mande ou la a. Nou p'ap ofri ou towo bèf ankò, n'ap fè lwanj ou pito.
 Moun Lasiri yo p'ap janm ka sove nou. Nou p'ap mete konfyans nou ankò nan chwal pou fè lagè. Nou p'ap janm gade zidòl nou fè ak men nou pou nou di yo se yo ki bondye nou. Nou rekonèt, Seyè, se ou menm ki gen pitye pou timoun ki san papa.
@@ -22357,7 +22358,6 @@ Yo pral boujonnen sou tout kò yo. Y'ap bèl tankou pye oliv. Y'ap santi bon tan
 Yo gen pou yo tounen vin rete anba zèl mwen pou m' pwoteje yo. Jaden ble yo pral donnen ankò. Yo pral fleri tankou pye rezen. Non yo ap nan tout bouch tankou bon mak diven yo fè nan peyi Liban.
 Nou menm moun Izrayèl, konnen mwen pa gen anyen pou mwen wè ak zidòl. Mwen menm m'a reponn yo lè y'ap lapriyè. M'ap okipe yo tankou pye bwapen ki rete toujou vèt, m'ap ba yo lonbraj. Se mwen menm k'ap ba yo tout kalite benediksyon.
 Se pou moun ki gen konprann chache konprann sa ki ekri la a. Se pou moun ki gen lespri chache konprann li. Paske chemen Bondye se chemen ki dwat. Moun k'ap viv dapre volonte Bondye ap mache ladan l' san anyen p'ap rive yo. Men, moun ki vire do yo bay Bondye ap bite sou wout la.
-
 Men mesaj Seyè a te bay Joèl, pitit gason Petwèl la.
 Nou menm vye granmoun yo, koute byen! Nou menm ki rete nan peyi Jida a, louvri zòrèy nou! Eske nan tan pa nou, osinon nan tan zansèt nou yo bagay konsa te janm rive?
 N'a rakonte pitit nou yo sa. Yo menm, y'a rakonte pitit pa yo sa. Lèfini, pitit yo menm va rakonte l' bay moun k'ap vin apre yo.
@@ -22405,32 +22405,32 @@ Glasi yo pral plen grenn. Barik yo pral plen diven ak lwil fre.
 M'a ban nou ankò tou sa nou te pèdi pandan tout tan bann gwo krikèt yo, ti krikèt yo, ti chini yo ak gwo chini yo te devore rekòt nou yo. Se mwen menm ki te voye lame sa a sou nou.
 Nou pral manje plen vant nou. N'a fè lwanj Seyè a, Bondye nou an, ki te fè tout bèl bagay sa yo pou nou. Yo p'ap janm pase pèp mwen an nan betiz ankò.
 Lè sa a, n'a konnen mwen kanpe la nan mitan pèp Izrayèl la. Se mwen menm Seyè a ki Bondye nou. Pa gen tankou m'. Yo p'ap janm pase pèp mwen an nan betiz ankò.
+Apre sa, m'a vide lespri mwen sou tout moun. Pitit gason ak pitit fi nou yo va bay mesaj m'a ba yo. Granmoun nou yo va fè rèv. Jennmoun nou yo va gen vizyon.
+Wi, lè sa a, m'a vide lespri m' sou tout moun, ata sou moun k'ap travay lakay nou, fi kou gason.
+M'apral fè mèvèy parèt nan syèl la ak sou latè a. Va gen san, dife ak gwo nwaj lafimen.
+Solèy la pral vin tou nwa, lalin lan pral vin wouj kou san anvan jou Seyè a va rive. Aa! Se va yon gwo jou, yon jou k'ap fè moun tranble.
+Lè sa a, tout moun ki va rele nan pye Seyè a va sove. Paske sou mòn Siyon ak nan lavil Jerizalèm va gen moun ki va chape, jan Seyè a te di l' la. Wi, tout moun Seyè a va chwazi, se yo ki va chape.
 Seyè a di ankò: -Lè sa a, jou sa yo, m'a fè peyi Jida a ak lavil Jerizalèm kanpe ankò.
 Apre sa, m'a sanble tout nasyon yo. M'a fè yo desann nan Fon Jijman Bondye a. Se la mwen pral jije yo pou tou sa yo fè Izrayèl, pèp mwen an, moun pa m' yo. Paske, se yo ki te gaye moun pèp Izrayèl yo nan mitan lòt nasyon yo. Lèfini, yo te separe peyi mwen an.
 Yo te tire osò pou konnen pou ki moun prizonye yo ap ye. Yo te vann ti gason yo pou yo te ka gen lajan pou al nan jennès. Yo te vann tifi yo pou yo te ka gen lajan pou achte bweson, Lèfini, yo bwè jouk yo sou.
 Nou menm moun lavil Tir ak moun lavil Sidon, sa n'ap chache fè m' konsa? Nou menm tou ki rete nan tout zòn peyi Filisti a, se chache n'ap chache fè m' peye pou sa m' te fè nou? Si nou vle tire revanj nou sou mwen, enben, anvan nou bat je nou, m'ap fè nou peye sa.
 Nou te pran tout ajan ak tout lò mwen yo, nou pote tout bèl gwo richès mwen yo ale nan tanp nou yo.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Nou pran moun peyi Jida yo ak moun lavil Jerizalèm yo, nou mennen yo byen lwen peyi yo: n' al vann yo bay moun peyi Lagrès.
+Koulye a, mwen pral fè yo soti kote nou te vann yo a. Mwen pral fè nou sa nou te fè yo a.
+Mwen pral vann pitit gason ak pitit fi nou yo. Mwen pral lage yo nan men moun Jida yo. Yo menm, yo pral vann yo bay sabeyen yo ki rete nan yon peyi byen lwen. Se mwen menm, Seyè a, ki di sa.
+Mache fè piblikasyon sa a nan mitan tout nasyon yo! Pare nou pou n' al fè lagè pou Bondye! Rele tout vanyan gason yo! Sanble tout sòlda yo! Fè yo mache pran yo!
+Pran lam fè ki nan chari nou yo fè nepe. Pran kouto digo nou yo, fè fwenn ak yo. Menm moun ki pi fèb yo pral di yo vanyan gason.
+Nou menm, tout nasyon ki sou lizyè fwontyè peyi a, prese non! Kouri vini! Sanble nan fon an! Seyè, voye vanyan sòlda ou yo al atake yo!
+Se pou tout nasyon ki sou lizyè fwontyè peyi a sanble tout lame yo pou yo vini nan Fon Jijman an, paske se la mwen pral chita pou m' jije tout nasyon ki sou lizyè fwontyè peyi a.
+Moun sa yo twò mechan. Koupe tèt yo tankou lè n'ap ranmase rekòt ki mi. Kraze yo anba pye nou tankou lè n'ap kraze rezen nan basen pou fè diven. Barik ji rezen yo plen ap debòde.
+Foul moun sou foul moun nan Fon Jijman an! Paske jou Seyè a pa lwen rive nan Fon Jijman an.
+Solèy la ak lalin lan vin tou nwa. Zetwal yo pa klere nan syèl la.
+Seyè a rete sou mòn Siyon, l'ap gwonde. Li rete lavil Jerizalèm, l'ap pale byen fò. Syèl la ak latè a ap tranble. Men, se Seyè a k'ap pwoteje pèp li a. Se li k'ap pran defans moun Izrayèl yo.
+Lè sa a, n'a konnen se mwen menm ki Seyè a, Bondye nou an. Mwen rete sou mòn Siyon, mòn yo mete apa pou mwen an. Jerizalèm va yon lavil apa pou Bondye. Moun lòt nasyon yo p'ap ka pran l' pou yo ankò.
+Jou sa a, mòn yo pral kouvri ak jaden rezen. Bèf pral sou tout ti mòn yo. Va gen kont dlo nan larivyè peyi Jida yo. Yon sous dlo pral koule soti nan kay Seyè a. Li pral wouze bafon zakasya yo.
+Peyi Lejip pral tounen yon savann dezole. Peyi Edon pral tounen yon dezè. Paske, yo te fè moun peyi Jida yo mechanste, yo te touye yon bann inonsan nan peyi yo.
+-(we vèsè pwochen)
+Men, m'a pran revanj moun yo te touye yo. Mwen p'ap fè pa moun ki koupab yo. Men, va gen moun rete nan peyi Jida a ak nan lavil Jerizalèm pou tout tan. Epitou, mwen menm, Seyè a, m'a fè mòn Siyon an tounen kay mwen ankò.
 Men mesaj Amòs, yonn nan gadò mouton lavil Tekoa a, te bay. Se bagay Bondye te fè l' konnen sou pèp Izrayèl la, dezan anvan tranblemanntè a. Lè sa a, se Ozyas ki te wa nan peyi Jida, epi se Jewoboram, pitit Joas, ki te wa nan peyi Izrayèl.
 Amòs di: -Seyè a rete sou mòn Siyon, l'ap gwonde. Li rete lavil Jerizalèm, li pale byen fò. Lamenm, savann mouton yo fennen. Zèb ki sou tèt mòn Kamèl la cheche.
 Seyè a di konsa: Moun peyi Damas yo ap plede fè peche sou peche san rete. Mwen fin pran desizyon m', mwen p'ap chanje lide. Yo maltrete moun peyi Galarad yo. Yo krabinen yo anba kout baton fè.
@@ -22614,6 +22614,7 @@ Marin yo menm t'ap naje zaviwon pou wè si yo ta mennen batiman an ale atè. Men
 Lè yo wè sa, yo rele nan pye Seyè a, yo lapriyè l' konsa: -O Seyè! Tanpri, pa kite nou mouri poutèt nonm sa a. Pa rann nou reskonsab lanmò yon moun ki inonsan. Paske, se ou menm, Seyè, ki vle l' konsa.
 Epi yo pran Jonas, yo lage l' nan lanmè. Lamenm, kalmi fèt.
 Lè marin yo wè sa, yo te vin pè Seyè a anpil. Yo ofri bèt pou touye ba li. Yo pwomèt pou yo sèvi l'.
+Seyè a fè yon gwo pwason vin vale Jonas. Jonas te pase twa jou twa nwit nan vant pwason an.
 Antan li te nan vant pwason an, Jonas lapriyè Seyè a, Bondye li a, li di:
 Nan mizè mwen te ye a, Seyè, mwen te rele nan pye ou, ou te reponn mwen. Byen fon nan peyi kote mò yo ye a, mwen te mande ou sekou, ou te tande vwa mwen.
 Ou te voye m' jete byen fon, nan fon lanmè. Dlo te sènen m' toupatou. Tout kouran dlo ak tout lanm lanmè yo te pase sou mwen.
@@ -22624,7 +22625,6 @@ Lè m' santi mwen taprale vre, mwen vin chonje ou, Seyè! Mwen lapriyè nan pye 
 Moun k'ap sèvi zidòl ki pa vo anyen yo, se moun ki vire do bay Bondye ki bay favè a.
 Men, m'ap chante pou m' fè lwanj ou, m'a ofri bèt pou yo touye pou ou. M'a kenbe angajman mwen te pran an. Se Seyè a ki delivrans nou.
 Lè sa a, Seyè a bay pwason an lòd pou li vonmi Jonas sou rivaj lanmè a.
-
 Bondye pale yon dezyèm fwa ankò ak Jonas,
 li di l' konsa: -Leve non! Ale lavil Niniv, gwo kapital la. Fè yo konnen mesaj mwen te ba ou pou yo a.
 Se konsa, Jonas leve, li ale lavil Niniv jan Seyè a te di l' la. Niniv te yon gwo lavil ki mande twa jou pou mache soti nan yon bout ale nan lòt bout la.
@@ -22700,7 +22700,6 @@ Tòde kò nou, nou menm moun lavil Jerizalèm! Plenn tankou fanm ki sou choukèt
 Anpil nasyon ap reyini pou atake nou. Y'ap di konsa: Se pou yo avili lavil Jerizalèm. Se pou nou wè lavil Siyon an kraze nèt.
 Men, moun sa yo pa konnen lide Bondye gen nan tèt li. Yo pa konprann plan travay li. Li te sanble yo pou l' ka pini yo tankou lè yo sanble pwa sou glasi anvan yo bat yo.
 Seyè a di: Nou menm moun lavil Siyon, leve non! Foule lènmi nou yo anba pye nou! M'ap ban nou fòs, n'ap tankou towo bèf ki gen kòn ak zago fè. N'ap kraze anpil nasyon an miyèt moso. N'a pran tou sa yo genyen ansanm ak tout richès yo, n'a ofri yo ban mwen, mwen menm Seyè a, ki mèt tout latè.
-
 Nou menm, moun lavil Jerizalèm, sanble moun nou yo! Mete yon lame sou pye! Men yo sènen lavil la toupatou. Y'ap leve men yo sou chèf pèp Izrayèl la. Y'ap ba li baton, y'ap souflete l'.
 Seyè a di ankò: Men ou menm, lavil Betleyèm, Efrata, ou se yonn nan pi piti nan tout lavil peyi Jida yo, se vre! Men, se nan mitan ou m'ap fè soti pou mwen yon chèf pou pèp Izrayèl la, yon chèf k'ap soti nan yon fanmi ki la depi lontan lontan.
 Se konsa, Seyè a ap lage pèp li a nan men lènmi li yo jouk lè fi ki pou fè pitit la va gen yon pitit gason. Lè sa a, rès pèp Izrayèl yo te depòte a va tounen pou mete tèt ansanm ak pèp la.
@@ -22715,6 +22714,7 @@ M'ap detwi tout lavil nou bati nan peyi a, m'ap kraze tout fò ak tout ranpa nou
 M'a wete tout wanga nan peyi a. Nou p'ap jwenn moun ki pou bat kat pou nou ankò.
 M'ap detwi tout estati ak tout moniman nou te moute pou zidòl yo. Nou p'ap gen lide adore bagay nou fè ak men nou ankò.
 M'ap derasinen tout pyebwa repozwa nan peyi a. M'ap detwi tout lavil nou yo.
+Lè sa a, m'ap fache, m'ap fè gwo kòlè, m'ap pran revanj mwen sou tout nasyon ki pa t' obeyi m' yo.
 Koute sa Seyè a ap di: -Leve non! Vin plede kòz ou devan gwo mòn yo! Kite ti mòn yo tande sa ou gen pou di a!
 Nou menm, mòn yo, nou menm ki fondasyon tè a pou tout tan, tande plent Seyè a ap vin pote pou pèp li a! Wi, li pral pote plent pou pèp Izrayèl la! Li gen yon kòz pou l' plede ak li!
 Seyè a di: Ooo! Pèp mwen! Kisa mwen fè nou kifè nou bouke avè m' konsa? Reponn mwen non!
@@ -22765,6 +22765,7 @@ Yon nonm soti lavil Niniv. Li gen yon bann move lide nan tèt li, l'ap fè konpl
 Men sa Seyè a di pèp li a: -Moun peyi Lasiri yo te mèt anpil, yo te mèt gwonèg, y'ap mouri, y'ap disparèt. Mwen te fè nou soufri. Men, mwen p'ap fè nou sa ankò!
 Koulye a, mwen pral kraze pouvwa peyi Lasiri k'ap peze nou an. M'ap kase tout chenn yo te pran pou mare nou yo.
 Men lòd Seyè a bay sou moun peyi Lasiri yo: -Yo pral bliye non nou nèt. Mwen pral detwi tout ras nou. M'ap kraze tout estati zidòl nou gen nan tanp bondye nou yo, kit yo te an bwa, kit yo te an fè. M'ap pare yon tonm pou nou. Nou pa vo anyen ankò!
+Gade! Men yon mesaje k'ap vin sou mòn yo! L'ap pote bon nouvèl k'ap ban nou kè poze. Nou menm moun peyi Jida, nou mèt fete tout fèt nou yo! Fè ofrann nou te pwomèt Bondye yo. Mechan yo p'ap pase lakay nou ankò! Mwen detwi yo nèt.
 Nou menm moun lavil Niniv, men yon gwo lame ap moute vin atake nou. Mete gad nan fò nou. Mete moun veye gran chemen an! Mare ren nou! Mete tout kouraj nou sou nou!
 Paske, Seyè a pral bay pèp Izrayèl la pouvwa li te gen anvan an, pouvwa fanmi Jakòb la te gen anvan piyajè yo te ravaje l' la, anvan yo te koupe tout branch rezen li yo.
 Vanyan sòlda l' yo gen plak pwotèj pentire tou wouj sou bra yo. Yo abiye ak rad wouj violèt. Cha lagè yo klere kou dife! Y'ap vin pou atake nou! Y'ap souke zam yo nan men yo.
@@ -22778,7 +22779,6 @@ Yo piye lavil la. Yo touye tout moun ladan l'. Yo devaste l' nèt. Moun pèdi ko
 Koulye a, kote twou kachèt lyon yo ye a, twou nich kote ti lyon yo manje a, twou kote lyon yo ansanm ak ti lyon yo te konn ale pou pesonn pa ka fè yo anyen an?
 Lyon an te konn dechire vyann bèt yo pou pitit li yo, li te konn trangle bèt pou fenmèl lyon yo. Lè konsa yo plen twou yo ak bèt yo pran, yo plen nich yo ak moso vyann dechikete.
 Koulye a, se mwen menm k'ap regle ak nou! Se Seyè ki gen tout pouvwa a menm ki di sa. Moun pral boule tout cha lagè nou yo nan dife. Nan lagè a, m'ap fè yo touye tout jenn ti lyon nou yo. M'ap rache nan men nou tou sa nou te pran lakay lòt yo. Yo p'ap janm tande vwa delege nou yo ankò nan okenn peyi sou latè.
-
 Madichon pou lavil ki renmen fè san koule a! Se manti ase l'ap mache bay. Li plen richès li vòlò nan fè mètdam. Li chaje ak byen li piye kay lòt.
 Koute bri fwèt kach yo, bri wou cha yo k'ap woule vini. Koute bri chwal yo k'ap galope, bri cha lagè yo k'ap kouri vini.
 Kavalye yo ap zeponnen chwal yo. Nepe yo klere kou fèman nan solèy. Lans yo, ou ta di zèklè. Moun tonbe kou mouch. Kadav yo fè pil sou pil. Ou pa ka konte yo. Moun ap bite sou moun mouri.
@@ -22962,6 +22962,10 @@ Lèfini, zanj ki t'ap pale avè m' lan di m': -Men sa pou ou fè moun yo konnen:
 Men, mwen move anpil sou nasyon k'ap mennen lavi dous yo. Mwen te fache sou pèp mwen an, se vre. Men, mwen pa t' twò fache pase sa. Men, nasyon yo pwofite, yo fè gwo malè sou li.
 Se poutèt sa, men sa Seyè a di: M'ap tounen vin jwenn lavil Jerizalèm ankò, m'ap gen pitye pou li. Yo pral rebati tanp mwen an nan lavil la. Jerizalèm pral kanpe ankò. Se mwen men, Seyè a, ki di sa:
 Zanj lan di m': -Men yon lòt bagay pou fè yo konnen ankò. Seyè a pale, li di konsa: Lavil mwen yo pral wè zafè yo mache byen ankò. M'ap gen pitye pou mòn Siyon an ankò. Mwen pral chwazi lavil Jerizalèm pou li rele m' pa m' ankò.
+Apre sa, mwen fè yon lòt vizyon, mwen leve je m' gade. Mwen wè kat kòn bèf.
+Mwen mande zanj ki t'ap pale avè m' lan: -Kisa kòn sa yo ye, mèt? Li reponn mwen: -Kòn sa yo, se nasyon ki te depòte moun peyi Jida yo, pèp Izrayèl la ansanm ak moun lavil Jerizalèm yo.
+Apre sa, Seyè a fè m' wè kat bòs fòjon ak mato nan men yo.
+Mwen mande l': -Kisa moun sa yo vin fè la a? Li reponn mwen: -Kòn sa yo, se nasyon ki te depòte tout pèp peyi Jida a, ki te fè tout moun Jida yo t'ap mache tèt bese. Men, bòs fòjon sa yo vini pou yo fè nasyon yo pè, pou kraze pouvwa tout nasyon ki t'ap pwofite sou pèp peyi Jida a, lèfini ki te gaye yo toupatou.
 Apre sa, mwen fè yon lòt vizyon, mwen leve je m' gade. Mwen wè yon nonm avèk yon chenn pou mezire nan men l'.
 Mwen mande l': -Kote ou prale? Li reponn mwen: -Mwen pral pran mezi lavil Jerizalèm, pou m' wè ki longè ak ki lajè li genyen.
 Zanj ki t'ap pale avèk mwen an te rete kanpe. Yon lòt zanj pwoche devan l' vin jwenn li.
@@ -22975,10 +22979,6 @@ Seyè a di ankò: -Nou menm moun lavil Jerizalèm, chante! Fè kè nou kontan! M
 Lè sa a, anpil nasyon va vin jwenn Seyè a pou yo sèvi l'. Se pèp pa li menm y'ap ye. L'a vin rete nan mitan yo. Lè sa a, n'a konnen se Seyè ki gen tout pouvwa a ki te voye m' kote nou.
 Seyè a va pran peyi Jida a pou li tankou pòsyon pa l' nan tè yo mete apa pou li a. L'a chwazi lavil Jerizalèm ankò.
 Se pou tout moun pe bouch yo devan Seyè a, paske l'ap soti kote ki apa pou li a, l'ap vin delivre nou!
-
-
-
-
 Apre sa, Seyè a fè m' wè Jozye, granprèt la, ki te kanpe devan zanj Seyè a. Satan menm te kanpe sou bò dwat Jozye pou l' te ka akize l'.
 Zanj Seyè a di Satan konsa: -Se pou Seyè a regle ou, Satan. Wi, se pou Seyè a ki renmen lavil Jerizalèm lan regle ou! Nonm sa a tankou yon bout bwa tou limen yo kouri wete nan dife pou l' pa fin boule nèt.
 Jozye te kanpe la devan zanj Seyè a, ak rad li tou sal.
@@ -23205,12 +23205,12 @@ Koulye a, nou tou wè se awogan yo k'ap viv ak kè kontan. Moun k'ap fè mal yo,
 Men koze ki te nan bouch moun ki gen krentif pou Bondye yo. Tansèlman, Seyè a t'ap swiv yo, li tande tou sa yo t'ap di. Li pran yon liv, li fè ekri non tout moun ki gen krentif pou li epi ki respekte l'.
 Seyè a di konsa: Y'ap yon pèp apa pou mwen. Jou m'a deside pou m' aji a, se moun pa m' nèt y'ap ye. m'a gen pitye pou yo, menm jan yon papa gen pitye pou pitit gason l' k'ap sèvi l'.
 Lè sa a ankò, n'a wè diferans ant moun k'ap mache dwat ak moun k'ap fè sa ki mal, ant moun k'ap sèvi Bondye ak moun ki p'ap sèvi l'.
-
-
-
-
-
-
+Gade! Jou a ap vini: Pral fè cho anpil tankou nan yon fou. Tout awogan yo ansanm ak tout mechan yo pral boule tankou pay chèch. Se Seyè a menm ki di sa. Wi, jou sa a, y'ap boule nèt san kite tras.
+Men, pou moun k'ap sèvi m' yo, pouvwa mwen ki la pou delivre yo a ap leve tankou yon bèl solèy byen klere. Yo pral sote ponpe tankou jenn ti towo gra ki lage nan savann.
+Nou pral pilonnen mechan yo, yo pral tankou sann dife anba pye nou, jou m'a deside pou m' aji a. Se Seyè ki gen tout pouvwa a ki di sa.
+Pa bliye sa Moyiz, sèvitè m' lan, te moutre nou, tout lòd ak tout regleman mwen te ba li sou mòn Orèb la pou tout pèp Izrayèl la.
+Jou m' lan pral yon gwo jou, yon jou ki pral fè moun tranble. Men, anvan li rive, mwen gen pou m' voye pwofèt Eli.
+Li gen pou l' fè papa byen ankò ak pitit, pitit vin byen ankò ak papa. Si se pa sa, m'ap vini, m'ap detwi peyi nou an nèt ale.
 Men non zansèt Jezikri ki te pitit pitit David, pitit pitit Abraram.
 Abraram te papa Izarak; Izarak te papa Jakòb; Jakòb te papa Jida ak lòt frè l' yo.
 Jida menm te papa Perèz ak Zara. Se Tama ki te manman yo. Perèz te papa Eswòm; Eswòm te papa Aram.
@@ -27691,7 +27691,7 @@ Pesonn pa ka di se pa vre. Se sa ki fè, se pou n' mete tèt nou an plas pou n' 
 Bon. Mesye sa yo nou mennen isit la, se pa vòlò yo vòlò nan tanp yo, ni se pa pale yo pale mal sou Atemis, bondye fanm nou an.
 Si Demetriyis ak ouvriye l' yo gen yon kont yo vle regle ak yon moun, gen jou pou tribinal la travay, epi gen chèf pou sa tou: se la pou y' al pote plent.
 Apre sa, si nou gen lòt reklamasyon nou vle fè, n'a regle sa yon lè tout sitwayen yo va reyini dapre lalwa.
-Avèk sa ki pase jòdi a, yo kapab al pote plent pou nou, yo kapab al di n'ap fè revolisyon. Pa gen okenn rezon pou tout dezòd sa a. Nou p'ap kapab bay okenn esplikasyon pou sa.
+Avèk sa ki pase jòdi a, yo kapab al pote plent pou nou, yo kapab al di n'ap fè revolisyon. Pa gen okenn rezon pou tout dezòd sa a. Nou p'ap kapab bay okenn esplikasyon pou sa. Lè li fin di sa, li voye tout moun lakay yo.
 Lè dezòd la sispann, Pòl reyini disip yo, li ba yo kèk pawòl ankourajman, li di yo orevwa, epi l' pati pou Masedwan.
 Li pase nan tout zòn lan, li t'ap ankouraje fidèl yo avèk anpil mesaj. Apre sa, li pati, li ale Lagrès.
 Rive la, li ret pase twa mwa. Li tapral pran yon batiman pou peyi Siri lè l' vin konnen jwif yo t'ap pare yon pèlen tann li. Se konsa, li deside tounen pase Masedwan ankò.

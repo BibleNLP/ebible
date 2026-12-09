@@ -926,6 +926,7 @@ Labano disse ancora a Giacobbe: “Ecco questo mucchio di pietre, ed ecco il mon
 Sia questo mucchio un testimonio e sia questo monumento un testimonio che io non passerò oltre questo mucchio per andare a te, e che tu non passerai oltre questo mucchio e questo monumento, per far del male.
 L’Iddio d’Abrahamo e l’Iddio di Nahor, l’Iddio del padre loro, sia giudice fra noi!” E Giacobbe giurò per il Terrore d’Isacco suo padre.
 Poi Giacobbe offrì un sacrifizio sul monte, e invitò i suoi fratelli a mangiar del pane. Essi dunque mangiarono del pane, e passarono la notte sul monte.
+La mattina, Labano si levò di buon’ora, baciò i suoi figliuoli e le sue figliuole, e li benedisse. Poi Labano se ne andò, e tornò a casa sua.
 Giacobbe continuò il suo cammino, e gli si fecero incontro degli angeli di Dio.
 E come Giacobbe li vide, disse: “Questo è il campo di Dio”; e pose nome a quel luogo Mahanaim.
 Giacobbe mandò davanti a sé dei messi a Esaù suo fratello, nel paese di Seir, nella campagna di Edom.
@@ -958,7 +959,6 @@ E Giacobbe gli chiese: “Deh, palesami il tuo nome”. E quello rispose: “Per
 E lo benedisse quivi. E Giacobbe chiamò quel luogo Peniel, “perché”, disse, “ho veduto Iddio a faccia a faccia, e la mia vita è stata risparmiata”.
 Il sole si levava com’egli ebbe passato Peniel; e Giacobbe zoppicava dell’anca.
 Per questo, fino al dì d’oggi, gl’Israeliti non mangiano il nervo della coscia che passa per la commessura dell’anca, perché quell’uomo avea toccato la commessura dell’anca di Giacobbe, al punto del nervo della coscia.
-
 Giacobbe alzò gli occhi, guardò, ed ecco Esaù che veniva, avendo seco quattrocento uomini. Allora divise i figliuoli fra Lea, Rachele e le due serve.
 E mise davanti le serve e i loro figliuoli, poi Lea e i suoi figliuoli, e da ultimo Rachele e Giuseppe.
 Ed egli stesso passò dinanzi a loro, s’inchinò fino a terra sette volte, finché si fu avvicinato al suo fratello.
@@ -1709,10 +1709,6 @@ E i magi d’Egitto fecero lo stesso con le loro arti occulte; e il cuore di Far
 E Faraone, volte ad essi le spalle, se ne andò a casa sua, e neanche di questo fece alcun caso.
 E tutti gli Egiziani fecero degli scavi ne’ pressi del fiume per trovare dell’acqua da bere, perché non potevan bere l’acqua del fiume.
 E passaron sette interi giorni, dopo che l’Eterno ebbe percosso il fiume.
-
-
-
-
 Poi l’Eterno disse a Mosè: “Va’ da Faraone, e digli: Così dice l’Eterno: Lascia andare il mio popolo perché mi serva.
 E se rifiuti di lasciarlo andare, ecco, io colpirò tutta l’estensione del tuo paese col flagello delle rane;
 e il fiume brulicherà di rane, che saliranno ed entreranno nella tua casa, nella camera ove dormi, sul tuo letto, nelle case de’ tuoi servitori e fra il tuo popolo, ne’ tuoi forni e nelle tue madie.
@@ -1741,6 +1737,10 @@ Faraone chiamò Mosè ed Aaronne e disse: “Andate, offrite sacrifizi al vostro
 Ma Mosè rispose: “Non si può far così; poiché offriremmo all’Eterno, ch’è l’Iddio nostro, dei sacrifizi che sono un abominio per gli Egiziani. Ecco, se offrissimo sotto i loro occhi dei sacrifizi che sono un abominio per gli Egiziani, non ci lapiderebbero essi?
 Andremo tre giornate di cammino nel deserto, e offriremo sacrifizi all’Eterno, ch’è il nostro Dio, com’egli ci ordinerà”.
 E Faraone disse: “Io vi lascerò andare, perché offriate sacrifizi all’Eterno, ch’è il vostro Dio, nel deserto; soltanto, non andate troppo lontano; pregate per me”.
+E Mosè disse: “Ecco, io esco da te e pregherò l’Eterno, e domani le mosche s’allontaneranno da Faraone, dai suoi servitori e dal suo popolo; soltanto, Faraone non si faccia più beffe, impedendo al popolo d’andare a offrir sacrifizi all’Eterno”.
+E Mosè uscì dalla presenza di Faraone, e pregò l’Eterno.
+E l’Eterno fece quel che Mosè domandava, e allontanò le mosche velenose da Faraone, dai suoi servitori e dal suo popolo; non ne restò neppur una.
+Ma anche questa volta Faraone si ostinò in cuor suo, e non lasciò andare il popolo.
 Allora l’Eterno disse a Mosè: “Va’ da Faraone, e digli: Così dice l’Eterno, l’Iddio degli Ebrei: Lascia andare il mio popolo, perché mi serva;
 che se tu rifiuti di lasciarlo andare e lo rattieni ancora,
 ecco, la mano dell’Eterno sarà sul tuo bestiame ch’è nei campi, sui cavalli, sugli asini, sui cammelli, sui buoi e sulle pecore; ci sarà una tremenda mortalità.
@@ -2112,7 +2112,6 @@ Se uno apre una fossa, o se uno scava una fossa e non la copre, e un bue o un as
 il padron della fossa rifarà il danno: pagherà in danaro il valore della bestia al padrone, e la bestia morta sarà sua.
 Se il bue d’un uomo perisce il bue d’un altro sì ch’esso muoia, si venderà il bue vivo e se ne dividerà il prezzo; e anche il bue morto sarà diviso fra loro.
 Se poi è noto che quel bue era già da tempo uso cozzare, e il suo padrone non l’ha tenuto rinchiuso, questi dovrà pagare bue per bue, e la bestia morta sarà sua.
-
 Se uno ruba un bue o una pecora e li ammazza o li vende, restituirà cinque buoi per il bue e quattro pecore per la pecora.
 Se il ladro, còlto nell’atto di fare uno scasso, è percosso e muore, non v’è delitto d’omicidio.
 Se il sole era levato quand’avvenne il fatto, vi sarà delitto d’omicidio. Il ladro dovrà risarcire il danno; se non ha di che risarcirlo, sarà venduto per ciò che ha rubato.
@@ -2143,6 +2142,7 @@ perché esso è l’unica sua coperta, è la veste con cui si avvolge il corpo. 
 Non bestemmierai contro Dio, e non maledirai il principe del tuo popolo.
 Non indugerai a offrirmi il tributo dell’abbondanza delle tue raccolte e di ciò che cola dai tuoi strettoi. Mi darai il primogenito de’ tuoi figliuoli.
 Lo stesso farai del tuo grosso e del tuo minuto bestiame: il loro primo parto rimarrà sette giorni presso la madre; l’ottavo giorno, me lo darai.
+Voi mi sarete degli uomini santi; non mangerete carne di bestia trovata sbranata nei campi; gettatela ai cani.
 Non spargere alcuna voce calunniosa e non tener di mano all’empio nell’attestare il falso.
 Non andar dietro alla folla per fare il male; e non deporre in giudizio schierandoti dalla parte dei più per pervertire la giustizia.
 Parimente non favorire il povero nel suo processo.
@@ -2848,13 +2848,6 @@ E risarcirà il danno fatto al santuario, aggiungendovi un quinto in più e lo d
 E quand’uno peccherà facendo, senza saperlo, qualcuna delle cose che l’Eterno ha vietato di fare, sarà colpevole e porterà la pena della sua iniquità.
 Presenterà al sacerdote, come sacrifizio di riparazione, un montone senza difetto, preso dal gregge, secondo la tua stima; e il sacerdote farà per lui l’espiazione dell’errore commesso per ignoranza, e gli sarà perdonato.
 Questo è un sacrifizio di riparazione; quel tale si è realmente reso colpevole verso l’Eterno”.
-
-
-
-
-
-
-
 E l’Eterno parlò a Mosè dicendo:
 “Quand’uno peccherà e commetterà una infedeltà verso l’Eterno, negando al suo prossimo un deposito da lui ricevuto, o un pegno messo nelle sue mani, o una cosa che ha rubata o estorta con frode al prossimo,
 o una cosa perduta che ha trovata, e mentendo a questo proposito e giurando il falso circa una delle cose nelle quali l’uomo può peccare,
@@ -2878,6 +2871,13 @@ L’Eterno parlò ancora a Mosè, dicendo:
 Essa sarà preparata con olio, sulla gratella; la porterai quando sarà fritta; l’offrirai in pezzi, come offerta divisa di soave odore all’Eterno;
 e il sacerdote che, tra i figliuoli d’Aaronne, sarà unto per succedergli, farà anch’egli quest’offerta; è la parte assegnata in perpetuo all’Eterno; sarà fatta fumare per intero.
 Ogni oblazione del sacerdote sarà fatta fumare per intero; non sarà mangiata”.
+L’Eterno parlò ancora a Mosè, dicendo:
+“Parla ad Aaronne e ai suoi figliuoli, e di’ loro: Questa è la legge del sacrifizio per il peccato. Nel luogo dove si sgozza l’olocausto, sarà sgozzata, davanti all’Eterno, la vittima per il peccato. E’ cosa santissima.
+Il sacerdote che l’offrirà per il peccato, la mangerà; dovrà esser mangiata in luogo santo, nel cortile della tenda di convegno.
+Chiunque ne toccherà la carne dovrà esser santo; e se ne schizza del sangue sopra una veste, il posto ove sarà schizzato il sangue lo laverai in luogo santo.
+Ma il vaso di terra che avrà servito a cuocerla, sarà spezzato; e se è stata cotta in un vaso di rame, questo si strofini bene e si sciacqui con acqua.
+Ogni maschio, fra i sacerdoti, ne potrà mangiare; è cosa santissima.
+Ma non si mangerà alcuna vittima per il peccato, quando si deve portare del sangue d’essa nella tenda di convegno per fare l’espiazione nel santuario. Essa sarà bruciata col fuoco.
 Questa è la legge del sacrifizio di riparazione; è cosa santissima.
 Nel luogo ove si scanna l’olocausto, si scannerà la vittima di riparazione; e se ne spanderà il sangue sull’altare tutt’intorno;
 e se ne offrirà tutto il grasso, la coda, il grasso che copre le interiora,
@@ -4229,6 +4229,21 @@ E scesero vivi nel soggiorno de’ morti; la terra si richiuse su loro, ed essi 
 Tutto Israele ch’era attorno ad essi fuggì alle loro grida; perché dicevano: “Che la terra non inghiottisca noi pure!”
 E un fuoco uscì dalla presenza dell’Eterno e divorò i duecentocinquanta uomini che offrivano il profumo.
 Poi l’Eterno parlò a Mosè, dicendo:
+“Di’ a Eleazar, figliuolo del sacerdote Aaronne, di trarre i turiboli di mezzo all’incendio e di disperdere qua e là il fuoco, perché quelli son sacri;
+e dei turiboli di quegli uomini che hanno peccato al prezzo della loro vita si facciano tante lamine battute per rivestirne l’altare, poiché sono stati presentati davanti all’Eterno e quindi son sacri; e serviranno di segno ai figliuoli d’Israele”.
+E il sacerdote Eleazar prese i turiboli di rame presentati dagli uomini ch’erano stati arsi; e furon tirati in lamine per rivestirne l’altare,
+affinché servissero di ricordanza ai figliuoli d’Israele, e niun estraneo che non sia della progenie d’Aaronne s’accosti ad arder profumo davanti all’Eterno ed abbia la sorte di Kore e di quelli ch’eran con lui. Eleazar fece come l’Eterno gli avea detto per mezzo di Mosè.
+Il giorno seguente, tutta la raunanza de’ figliuoli d’Israele mormorò contro Mosè ed Aaronne dicendo: “Voi avete fatto morire il popolo dell’Eterno”.
+E avvenne che, come la raunanza si faceva numerosa contro Mosè e contro Aaronne, i figliuoli d’Israele si volsero verso la tenda di convegno; ed ecco che la nuvola la ricoprì, e apparve la gloria dell’Eterno.
+Mosè ed Aaronne vennero davanti alla tenda di convegno.
+E l’Eterno parlò a Mosè, dicendo:
+“Toglietevi di mezzo a questa raunanza, e io li consumerò in un attimo”. Ed essi si prostrarono con la faccia a terra.
+E Mosè disse ad Aaronne: “Prendi il turibolo, mettivi del fuoco di sull’altare, ponvi su del profumo, e portalo presto in mezzo alla raunanza e fa’ l’espiazione per essi; poiché l’ira dell’Eterno è scoppiata, la piaga è già cominciata”.
+E Aaronne prese il turibolo, come Mosè avea detto; corse in mezzo all’assemblea, ed ecco che la piaga era già cominciata fra il popolo; mise il profumo nel turibolo e fece l’espiazione per il popolo.
+E si fermò tra i morti e i vivi, e la piaga fu arrestata.
+Or quelli che morirono di quella piaga furono quattordicimila settecento, oltre quelli che morirono per il fatto di Kore.
+Aaronne tornò a Mosè all’ingresso della tenda di convegno e la piaga fu arrestata.
+Poi l’Eterno parlò a Mosè, dicendo:
 “Parla ai figliuoli d’Israele, e fatti dare da loro delle verghe: una per ogni casa dei loro padri: cioè, dodici verghe da parte di tutti i loro principi secondo le case dei loro padri; scriverai il nome d’ognuno sulla sua verga;
 e scriverai il nome d’Aaronne sulla verga di Levi; poiché ci sarà una verga per ogni capo delle case dei loro padri.
 E riporrai quelle verghe nella tenda di convegno, davanti alla testimonianza, dove io mi ritrovo con voi.
@@ -4241,21 +4256,6 @@ E l’Eterno disse a Mosè: “Riporta la verga d’Aaronne davanti alla testimo
 Mosè fece così; fece come l’Eterno gli avea comandato.
 E i figliuoli d’Israele dissero a Mosè: “Ecco, periamo! siam perduti! siam tutti perduti!
 Chiunque s’accosta, chiunque s’accosta al tabernacolo dell’Eterno, muore; dovrem perire tutti quanti?”
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 E l’Eterno disse ad Aaronne: “Tu, i tuoi figliuoli e la casa di tuo padre con te porterete il peso delle iniquità commesse nel santuario; e tu e i tuoi figliuoli porterete il peso delle iniquità commesse nell’esercizio del vostro sacerdozio.
 E anche i tuoi fratelli, la tribù di Levi, la tribù di tuo padre, farai accostare a te, affinché ti siano aggiunti e ti servano quando tu e i tuoi figliuoli con te sarete davanti alla tenda della testimonianza.
 Essi faranno il servizio sotto i tuoi ordini in tutto quel che concerne la tenda; soltanto non si accosteranno agli utensili del santuario né all’altare affinché non moriate e gli uni e gli altri.
@@ -4647,6 +4647,7 @@ e offrirete come olocausto, come sacrifizio fatto mediante il fuoco, di soave od
 con le loro oblazioni e le loro libazioni per il giovenco, il montone e gli agnelli, secondo il loro numero, seguendo le regole stabilite;
 e un capro, come sacrifizio per il peccato, oltre l’olocausto perpetuo, la sua oblazione e la sua libazione.
 Tali sono i sacrifizi che offrirete all’Eterno nelle vostre solennità, oltre i vostri voti e le vostre offerte volontarie, sia che si tratti de’ vostri olocausti o delle vostre oblazioni o delle vostre libazioni o de’ vostri sacrifizi di azioni di grazie”.
+E Mosè riferì ai figliuoli d’Israele tutto quello che l’Eterno gli aveva ordinato.
 Mosè parlò ai capi delle tribù de’ figliuoli d’Israele, dicendo: “Questo è quel che l’Eterno ha ordinato:
 Quand’uno avrà fatto un voto all’Eterno od avrà con giuramento contratta una solenne obbligazione, non violerà la sua parola, ma metterà in esecuzione tutto quello che gli è uscito di bocca.
 Così pure quando una donna avrà fatto un voto all’Eterno e si sarà legata con un impegno essendo in casa dei padre, durante la sua giovinezza,
@@ -4663,7 +4664,6 @@ Il marito può ratificare e il marito può annullare qualunque voto e qualunque 
 Ma se il marito, giorno dopo giorno, non dice nulla in proposito, egli ratifica così tutti i voti di lei e tutti gl’impegni per i quali ella si è legata; li ratifica, perché non ha detto nulla a questo proposito il giorno che ne ha avuto conoscenza.
 Ma se li annulla qualche tempo dopo averne avuto conoscenza, sarà responsabile del peccato della moglie”.
 Tali sono le leggi che l’Eterno prescrisse a Mosè, riguardo al marito e alla moglie, al padre e alla figliuola, quando questa è ancora fanciulla, in casa di suo padre.
-
 Poi l’Eterno parlò a Mosè, dicendo: “Vendica i figliuoli d’Israele dei Madianiti;
 poi sarai raccolto col tuo popolo”.
 E Mosè parlò al popolo, dicendo: “Mobilitate tra voi uomini per la guerra, e marcino contro Madian per eseguire la vendetta dell’Eterno su Madian.
@@ -5271,6 +5271,7 @@ Osserva e ascolta tutte queste cose che ti comando, affinché sii sempre felice 
 Quando l’Eterno, l’Iddio tuo, avrà sterminate davanti a te le nazioni là dove tu stai per entrare a spodestarle, e quando le avrai spodestate e ti sarai stanziato nel loro paese,
 guardati bene dal cadere nel laccio, seguendo il loro esempio, dopo che saranno state distrutte davanti a te, e dall’informarti de’ loro dèi, dicendo: “Queste nazioni come servivano esse ai loro dèi? Anch’io vo’ fare lo stesso”.
 Non così farai riguardo all’Eterno, all’Iddio tuo; poiché esse praticavano verso i loro dèi tutto ciò ch’è abominevole per l’Eterno e ch’egli detesta; davan perfino alle fiamme i loro figliuoli e le loro figliuole, in onore dei loro dèi.
+Avrete cura di mettere in pratica tutte le cose che vi comando; non vi aggiungerai nulla, e nulla ne toglierai.
 Quando sorgerà in mezzo a te un profeta o un sognatore che ti mostri un segno o un prodigio,
 e il segno o il prodigio di cui t’avrà parlato succeda, ed egli ti dica: “Andiamo dietro a dèi stranieri (che tu non hai mai conosciuto) e ad essi serviamo”,
 tu non darai retta alle parole di quel profeta o di quel sognatore; perché l’Eterno, il vostro Dio, vi mette alla prova per sapere se amate l’Eterno, il vostro Dio, con tutto il vostro cuore e con tutta l’anima vostra.
@@ -5289,7 +5290,6 @@ allora metterai senz’altro a fil di spada gli abitanti di quella città, la vo
 E radunerai tutto il bottino in mezzo alla piazza, e darai interamente alle fiamme la città con tutto il suo bottino, come sacrifizio arso interamente all’Eterno, ch’è il vostro Dio; essa sarà in perpetuo un mucchio di rovine, e non sarà mai più riedificata.
 E nulla di ciò che sarà così votato allo sterminio s’attaccherà alle tue mani, affinché l’Eterno si distolga dall’ardore della sua ira, ti faccia misericordia, abbia pietà di te e ti moltiplichi, come giurò di fare ai tuoi padri,
 quando tu obbedisca alla voce dell’Eterno, del tuo Dio, osservando tutti i suoi comandamenti che oggi ti do, e facendo ciò ch’è retto agli occhi dell’Eterno, ch’è il tuo Dio.
-
 Voi siete i figliuoli dell’Eterno, ch’è l’Iddio vostro; non vi fate incisioni addosso, e non vi radete i peli tra gli occhi per lutto d’un morto;
 poiché tu sei un popolo consacrato all’Eterno, all’Iddio tuo, e l’Eterno ti ha scelto perché tu gli fossi un popolo specialmente suo, fra tutti i popoli che sono sulla faccia della terra.
 Non mangerai cosa alcuna abominevole.
@@ -5499,6 +5499,7 @@ ma non farai niente alla fanciulla; nella fanciulla non c’è colpa degna di mo
 poiché egli l’ha trovata per i campi; la fanciulla fidanzata ha gridato, ma non c’era nessuno per salvarla.
 Se un uomo trova una fanciulla vergine che non sia fidanzata, e l’afferra, e si giace con lei, e sono sorpresi,
 l’uomo che s’è giaciuto con lei darà al padre della fanciulla cinquanta sicli d’argento, ed ella sarà sua moglie, perché l’ha disonorata; e non potrà mandarla via per tutto il tempo della sua vita.
+Nessuno prenderà la moglie di suo padre ne solleverà il lembo della coperta di suo padre.
 L’eunuco a cui sono state infrante o mutilate le parti, non entrerà nella raunanza dell’Eterno.
 Il bastardo non entrerà nella raunanza dell’Eterno; nessuno de’ suoi, neppure alla decima generazione, entrerà nella raunanza dell’Eterno.
 L’Ammonita e il Moabita non entreranno nella raunanza dell’Eterno; nessuno dei loro discendenti, neppure alla decima generazione, entrerà nella raunanza dell’Eterno;
@@ -5524,7 +5525,6 @@ ma se ti astieni dal far voti, non commetti peccato.
 Mantieni e compi la parola uscita dalle tue labbra; fa’ secondo il voto che avrai fatto volontariamente all’Eterno, al tuo Dio, e che la tua bocca avrà pronunziato.
 Quando entrerai nella vigna del tuo prossimo, potrai a tuo piacere mangiar dell’uva a sazietà, ma non ne metterai nel tuo paniere.
 Quando entrerai nelle biade del tuo prossimo, potrai coglierne delle spighe con la mano; ma non metterai la falce nelle biade del tuo prossimo.
-
 Quand’uno avrà preso una donna e sarà divenuto suo marito, se avvenga ch’ella poi non gli sia più gradita perché ha trovato in lei qualcosa di vergognoso, e scriva per lei un libello di ripudio e glielo consegni in mano e la mandi via di casa sua,
 s’ella, uscita di casa di colui, va e divien moglie d’un altro marito,
 e quest’altro marito la prende in odio, scrive per lei un libello di ripudio, glielo consegna in mano e la manda via di casa sua, o se quest’altro marito che l’avea presa per moglie viene a morire,
@@ -5679,7 +5679,6 @@ E fra quelle nazioni non avrai requie, e non vi sarà luogo di riposo per la pia
 La tua vita ti starà dinanzi come sospesa; tremerai notte e giorno, e non sarai sicuro della tua esistenza.
 La mattina dirai: “Fosse pur sera!” e la sera dirai: “Fosse pur mattina!” a motivo dello spavento ond’avrai pieno il cuore, e a motivo delle cose che vedrai cogli occhi tuoi.
 E l’Eterno ti farà tornare in Egitto su delle navi, per la via della quale t’avevo detto: “Non la rivedrai mai più!” E là sarete offerti in vendita ai vostri nemici come schiavi e come schiave, e mancherà il compratore!
-
 Queste sono le parole del patto che l’Eterno comandò a Mosè di stabilire coi figliuoli d’Israele nel paese di Moab, oltre il patto che avea stabilito con essi a Horeb.
 Mosè convocò dunque tutto Israele, e disse loro: “Voi avete veduto tutto quello che l’Eterno ha fatto sotto gli occhi vostri, nel paese d’Egitto, a Faraone, a tutti i suoi servitori e a tutto il suo paese;
 gli occhi tuoi han vedute le calamità grandi con le quali furon provati, quei miracoli, quei gran prodigi;
@@ -5708,6 +5707,7 @@ E si risponderà: “Perché hanno abbandonato il patto dell’Eterno, dell’Id
 perché sono andati a servire ad altri dèi e si son prostrati dinanzi a loro: dèi, ch’essi non aveano conosciuti, e che l’Eterno non aveva assegnati loro.
 Per questo s’è accesa l’ira dell’Eterno contro questo paese per far venire su di esso tutte le maledizioni scritte in questo libro;
 e l’Eterno li ha divelti dal loro suolo con ira, con furore, con grande indignazione, e li ha gettati in un altro paese, come oggi si vede”.
+Le cose occulte appartengono all’Eterno, al nostro Dio, ma le cose rivelate sono per noi e per i nostri figliuoli, in perpetuo, perché mettiamo in pratica tutte le parole di questa legge.
 Or quando tutte queste cose che io t’ho poste dinanzi, la benedizione e la maledizione, si saranno effettuate per te, e tu te le ridurrai a memoria fra tutte le nazioni dove l’Eterno, il tuo Dio, t’avrà sospinto,
 e ti convertirai all’Eterno, al tuo Dio, e ubbidirai alla sua voce, tu e i tuoi figliuoli, con tutto il tuo cuore e con tutta l’anima tua, secondo tutto ciò che oggi io ti comando,
 l’Eterno, il tuo Dio, farà ritornare i tuoi dalla schiavitù, avrà pietà di te, e ti raccoglierà di nuovo di fra tutti i popoli, fra i quali l’Eterno, il tuo Dio, t’aveva disperso.
@@ -7772,6 +7772,7 @@ Or il ragazzo non sapeva nulla; Gionathan e Davide soli sapevano di che si tratt
 Gionathan diede le sue armi al suo ragazzo, e gli disse: “Va’, portale alla città”.
 E come il ragazzo se ne fu andato, Davide si levò di dietro il mucchio di pietre, si gettò con la faccia a terra, e si prostrò tre volte; poi i due si baciarono l’un l’altro e piansero assieme; Davide soprattutto diè in pianto dirotto.
 E Gionathan disse a Davide: “Va’ in pace, ora che abbiam fatto ambedue questo giuramento nel nome dell’Eterno: L’Eterno sia testimonio fra me e te e fra la mia progenie e la progenie tua, in perpetuo”. (H20-43) Davide si levò e se ne andò, e Gionathan tornò in città.
+E Gionathan disse a Davide: “Va’ in pace, ora che abbiam fatto ambedue questo giuramento nel nome dell’Eterno: L’Eterno sia testimonio fra me e te e fra la mia progenie e la progenie tua, in perpetuo”. (H20-43) Davide si levò e se ne andò, e Gionathan tornò in città.
 Davide andò a Nob dal sacerdote Ahimelec; e Ahimelec gli venne incontro tutto tremante, e gli disse: “Perché sei solo e non hai alcuno teco?”
 Davide rispose al sacerdote Ahimelec: “Il re m’ha dato un’incombenza, e m’ha detto: Nessuno sappia nulla dell’affare per cui ti mando e dell’ordine che t’ho dato; e quanto alla mia gente, le ho detto di trovarsi in un dato luogo.
 E ora che hai tu sotto mano? Dammi cinque pani o quel che si potrà trovare”.
@@ -7787,7 +7788,6 @@ Davide si tenne in cuore queste parole, ed ebbe gran timore di Akis, re di Gath.
 Mutò il suo modo di fare in loro presenza, faceva il pazzo in mezzo a loro, tracciava de’ segni sui battenti delle porte, e si lasciava scorrer la saliva sulla barba.
 E Akis disse ai suoi servi: “Guardate, e un pazzo; perché me l’avete menato?
 Mi mancan forse de’ pazzi, che m’avete condotto questo a fare il pazzo in mia presenza? Costui non entrerà in casa mia!”
-
 Or Davide si partì di là e si rifugiò nella spelonca di Adullam, e quando i suoi fratelli e tutta la famiglia di suo padre lo seppero, scesero quivi per unirsi a lui.
 E tutti quelli ch’erano in angustie, che avean dei debiti o che erano scontenti, si radunaron presso di lui, ed egli divenne loro capo, ed ebbe con sé circa quattrocento uomini.
 Di là Davide andò a Mitspa di Moab, e disse al re di Moab: “Deh, permetti che mio padre e mia madre vengano a stare da voi, fino a tanto ch’io sappia quel che Iddio farà di me”.
@@ -7839,6 +7839,7 @@ Saul con la sua gente partì in cerca di lui; ma Davide, che ne fu informato, sc
 Saul camminava da un lato del monte, e Davide con la sua gente dall’altro lato; e come Davide affrettava la marcia per sfuggire a Saul e Saul e la sua gente stavano per circondare Davide e i suoi per impadronirsene,
 arrivò a Saul un messo che disse: “Affrettati a venire, perché i Filistei hanno invaso il paese”.
 Così Saul cessò d’inseguire Davide e andò a far fronte ai Filistei; perciò a quel luogo fu messo nome Sela-Hammahlekoth.
+(H24-1) Poi Davide si partì di là e si stabilì nei luoghi forti di En-Ghedi.
 (H24-2) E quando Saul fu tornato dall’inseguire i Filistei, gli vennero a dire: “Ecco, Davide è nel deserto di En-Ghedi”.
 (H24-3) Allora Saul prese tremila uomini scelti fra tutto Israele, e andò in traccia di Davide e della sua gente fin sulle rocce delle capre salvatiche;
 (H24-4) e giunse ai parchi di pecore ch’eran presso la via; quivi era una spelonca, nella quale Saul entrò per fare i suoi bisogni. Or Davide e la sua gente se ne stavano in fondo alla spelonca.
@@ -7861,7 +7862,6 @@ Così Saul cessò d’inseguire Davide e andò a far fronte ai Filistei; perciò
 (H24-21) Ora, ecco, io so che per certo tu regnerai, e che il regno d’Israele rimarrà stabile nelle tue mani.
 (H24-22) Or dunque giurami nel nome dell’Eterno che non distruggerai la mia progenie dopo di me, e che non estirperai il mio nome dalla casa di mio padre”.
 (H24-23) E Davide lo giurò a Saul. Poi Saul se ne andò a casa sua, e Davide e la sua gente risaliron al loro forte rifugio.
-
 Samuele morì, e tutto Israele si radunò e ne fece cordoglio; e lo seppellirono nella sua proprietà, a Rama. Allora Davide si levò, e scese verso il deserto di Paran.
 Or v’era un uomo a Maon, che aveva i suoi beni a Carmel; era molto ricco, avea tremila pecore e mille capre, e si trovava a Carmel per la tosatura delle sue pecore.
 Quest’uomo avea nome Nabal, e il nome di sua moglie era Abigail, donna di buon senso e di bell’aspetto; ma l’uomo era duro e malvagio nell’agir suo; discendeva da Caleb.
@@ -8511,6 +8511,7 @@ Il re disse: “Il giovine Absalom sta egli bene?” Ahimaats rispose: “Quando
 Il re gli disse: “Mettiti là da parte”. E quegli si mise da parte, e aspettò.
 Quand’ecco arrivare l’Etiopo, che disse: “Buone notizie per il re signore! L’Eterno t’ha reso oggi giustizia, liberandoti dalle mani di tutti quelli ch’erano insorti contro di te”.
 Il re disse all’Etiopo: “Il giovine Absalom sta egli bene?” L’Etiopo rispose: “Possano i nemici del re mio signore, e tutti quelli che insorgono contro di te per farti del male, subir la sorte di quel giovane!”
+Allora il re, vivamente commosso, salì nella camera che era sopra la porta, e pianse; e, nell’andare, diceva: “Absalom figliuolo mio! Figliuolo mio, Absalom figliuol mio! Oh foss’io pur morto in vece tua, o Absalom figliuolo mio, figliuolo mio!”
 Or vennero a dire a Joab: “Ecco, il re piange e fa cordoglio a motivo di Absalom”.
 E la vittoria in quel giorno si cangiò in lutto per tutto il popolo, perché il popolo sentì dire in quel giorno: “Il re è molto afflitto a cagione del suo figliuolo”.
 E il popolo in quel giorno rientrò furtivamente in città, com’avrebbe fatto gente coperta di vergogna per esser fuggita in battaglia.
@@ -8554,7 +8555,6 @@ Così il re passò oltre, e andò a Ghilgal; e Kimham lo accompagnò. Tutto il p
 Allora tutti gli altri Israeliti vennero dal re e gli dissero: “Perché i nostri fratelli, gli uomini di Giuda, ti hanno portato via di nascosto, e hanno fatto passare il Giordano al re, alla sua famiglia e a tutta la gente di Davide?”
 E tutti gli uomini di Giuda risposero agli uomini d’Israele: “Perché il re appartiene a noi più dappresso; e perché vi adirate voi per questo? Abbiam noi mangiato a spese del re? O abbiam noi ricevuto qualche regalo?”
 E gli uomini d’Israele risposero agli uomini di Giuda: “Il re appartiene a noi dieci volte più che a voi, e quindi Davide è più nostro che vostro; perché dunque ci avete disprezzati? Non siamo stati noi i primi a proporre di far tornare il nostro re?” Ma il parlare degli uomini di Giuda fu più violento di quello degli uomini d’Israele.
-
 Or quivi si trovava un uomo scellerato per nome Sheba, figliuolo di Bicri, un Beniaminita, il quale sonò la tromba, e disse: “Noi non abbiamo nulla da spartire con Davide, non abbiamo nulla in comune col figliuolo d’Isai! O Israele, ciascuno alla sua tenda!”
 E tutti gli uomini di Israele ripresero la via delle alture, separandosi da Davide per seguire Sheba, figliuolo di Bicri; ma quei di Giuda non si staccarono dal loro re, e l’accompagnarono dal Giordano fino a Gerusalemme.
 Quando Davide fu giunto a casa sua a Gerusalemme, prese le dieci concubine che avea lasciate a custodia della casa, e le fece rinchiudere; egli somministrava loro gli alimenti, ma non si accostava ad esse; e rimasero così rinchiuse, vivendo come vedove, fino al giorno della loro morte.
@@ -8865,6 +8865,20 @@ Giosafat, figliuolo di Parna, in Issacar;
 Scimei, figliuolo di Ela, in Beniamino;
 Gheber, figliuolo di Uri, nel paese di Galaad, il paese di Sihon, re degli Amorei, e di Og, re di Basan. V’era un solo intendente per tutta questa regione.
 Giuda e Israele erano numerosissimi, come la rena ch’è sulla riva del mare. Essi mangiavano e bevevano allegramente.
+E Salomone dominava su tutti i regni di qua dal fiume, fino al paese dei Filistei e sino ai confini dell’Egitto. Essi gli recavano dei doni, e gli furon soggetti tutto il tempo ch’ei visse.
+Or la provvisione de’ viveri di Salomone, per ogni giorno, consisteva in trenta cori di fior di farina e sessanta cori di farina ordinaria;
+in dieci bovi ingrassati, venti bovi di pastura e cento montoni, senza contare i cervi, le gazzelle, i daini e il pollame di stia.
+Egli dominava su tutto il paese di qua dal fiume, da Tifsa fino a Gaza, su tutti i re di qua dal fiume, ed era in pace con tutti i confinanti all’intorno.
+E Giuda ed Israele, da Dan fino a Beer-Sceba, vissero al sicuro ognuno all’ombra della sua vite e del suo fico, tutto il tempo che regnò Salomone.
+Salomone avea pure quarantamila greppie da cavalli per i suoi carri, e dodicimila cavalieri.
+E quegli intendenti, un mese all’anno per uno, provvedevano al mantenimento del re Salomone e di tutti quelli che si accostavano alla sua mensa; e non lasciavano mancar nulla.
+Facevano anche portar l’orzo e la paglia per i cavalli da tiro e da corsa nel luogo dove si trovava il re, ciascuno secondo gli ordini che avea ricevuti.
+E Dio diede a Salomone sapienza, una grandissima intelligenza e una mente vasta com’è la rena che sta sulla riva del mare.
+E la sapienza di Salomone superò la sapienza di tutti gli Orientali e tutta la sapienza degli Egiziani.
+Era più savio d’ogni altro uomo, più di Ethan l’Ezrahita, più di Heman, di Calcol e di Darda, figliuoli di Mahol; e la sua fama si sparse per tutte le nazioni circonvicine.
+Pronunziò tremila massime e i suoi inni furono in numero di mille e cinque.
+Parlò degli alberi, dal cedro del Libano all’issopo che spunta dalla muraglia; parlò pure degli animali, degli uccelli, dei rettili, dei pesci.
+Da tutti i popoli veniva gente per udire la sapienza di Salomone, da parte di tutti i re della terra che avean sentito parlare della sua sapienza.
 Or Hiram, re di Tiro, avendo udito che Salomone era stato unto re in luogo di suo padre, gli mandò i suoi servi; perché Hiram era stato sempre amico di Davide.
 E Salomone mandò a dire a Hiram:
 “Tu sai che Davide, mio padre, non poté edificare una casa al nome dell’Eterno, del suo Dio, a motivo delle guerre nelle quali fu impegnato da tutte le parti, finché l’Eterno non gli ebbe posti i suoi nemici sotto la pianta de’ piedi.
@@ -8883,20 +8897,6 @@ Salomone aveva inoltre settantamila uomini che portavano i pesi, e ottantamila s
 senza contare i capi, in numero di tremila trecento, preposti da Salomone ai lavori, e incaricati di dirigere gli operai.
 Il re comandò che si scavassero delle pietre grandi, delle pietre di pregio, per fare i fondamenti della casa con pietre da taglio.
 E gli operai di Salomone e gli operai di Hiram e i Ghiblei tagliarono e prepararono il legname e le pietre per la costruzione della casa.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Or il quattrocentottantesimo anno dopo l’uscita dei figliuoli d’Israele dal paese d’Egitto, nel quarto anno del suo regno sopra Israele, nel mese di Ziv, che è il secondo mese, Salomone cominciò a costruire la casa consacrata all’Eterno.
 La casa che il re Salomone costruì per l’Eterno, avea sessanta cubiti di lunghezza, venti di larghezza, trenta di altezza.
 Il portico sul davanti del luogo santo della casa avea venti cubiti di lunghezza rispondenti alla larghezza della casa, e dieci cubiti di larghezza sulla fronte della casa.
@@ -9524,6 +9524,7 @@ Così Achab s’addormentò coi suoi padri, e Achazia suo figliuolo, regnò in l
 Giosafat, figliuolo di Asa, cominciò a regnare sopra Giuda l’anno quarto di Achab, re d’Israele.
 Giosafat avea trentacinque anni quando cominciò a regnare, e regnò venticinque anni a Gerusalemme. Il nome di sua madre era Azuba, figliuola di Scilhi.
 Egli camminò in tutto per le vie di Asa suo padre, e non se ne allontanò, facendo ciò ch’è giusto agli occhi dell’Eterno. (H22-44) Nondimeno gli alti luoghi non scomparvero; il popolo offriva ancora sacrifizi e profumi sugli alti luoghi.
+Egli camminò in tutto per le vie di Asa suo padre, e non se ne allontanò, facendo ciò ch’è giusto agli occhi dell’Eterno. (H22-44) Nondimeno gli alti luoghi non scomparvero; il popolo offriva ancora sacrifizi e profumi sugli alti luoghi.
 (H22-45) E Giosafat visse in pace col re d’Israele.
 (H22-46) Or il resto delle azioni di Giosafat, le prodezze che fece e le sue guerre son cose scritte nel libro delle Cronache dei re di Giuda.
 (H22-47) Egli fece sparire dal paese gli avanzi degli uomini che si prostituivano, che v’eran rimasti dal tempo di Asa suo padre.
@@ -9534,7 +9535,6 @@ Egli camminò in tutto per le vie di Asa suo padre, e non se ne allontanò, face
 (H22-52) Achazia, figliuolo di Achab, cominciò a regnare sopra Israele a Samaria l’anno diciassettesimo di Giosafat, re di Giuda, e regnò due anni sopra Israele.
 (H22-53) E fece ciò ch’è male agli occhi dell’Eterno, e camminò per la via di suo padre, per la via di sua madre, e per la via di Geroboamo, figliuolo di Nebat che avea fatto peccare Israele.
 (H22-54) E servì a Baal, si prostrò dinanzi a lui, e provocò a sdegno l’Eterno, l’Iddio d’Israele, esattamente come avea fatto suo padre.
-
 Or dopo la morte di Achab, Moab si ribellò contro Israele.
 Achazia cadde dalla cancellata della sala superiore di un suo appartamento a Samaria, e ne restò ammalato; e spedì dei messi, dicendo loro: “Andate a consultare Baal-Zebub, dio di Ekron, per sapere se mi riavrò di questa malattia”.
 Ma un angelo dell’Eterno disse ad Elia il Tishbita: “Lèvati, sali incontro ai messi del re di Samaria, e di’ loro: E’ forse perché non v’è Dio in Israele che voi andate a consultare Baal-Zebub, dio di Ekron?
@@ -9851,6 +9851,7 @@ E Jehoiada fermò tra l’Eterno, il re ed il popolo il patto, per il quale Isra
 E tutto il popolo del paese entrò nel tempio di Baal, e lo demolì; fece interamente in pezzi i suoi altari e le sue immagini, e uccise dinanzi agli altari Mattan, sacerdote di Baal. Poi, il sacerdote Jehoiada pose delle guardie alla casa dell’Eterno.
 E prese i capi-centurie, le guardie del corpo, i soldati e tutto il popolo del paese; e fecero scendere il re dalla casa dell’Eterno, e giunsero alla casa del re per la strada della porta dei soldati. E Joas si assise sul trono dei re.
 E tutto il popolo del paese fu in festa, e la città rimase tranquilla, quando Athalia fu uccisa di spada, nella casa del re.
+Joas avea sette anni quando cominciò a regnare.
 L’anno settimo di Jehu, Joas cominciò a regnare, e regnò quarant’anni a Gerusalemme. Sua madre si chiamava Tsibia di Beer-Sceba.
 Joas fece ciò ch’è giusto agli occhi dell’Eterno per tutto il tempo in cui fu diretto dal sacerdote Jehoiada.
 Nondimeno, gli alti luoghi non scomparvero; il popolo continuava ad offrir sacrifizi e profumi sugli alti luoghi.
@@ -9872,7 +9873,6 @@ Allora Joas, re di Giuda, prese tutte le cose sacre che i suoi padri Giosafat, J
 Il rimanente delle azioni di Joas e tutto quello che fece, si trova scritto nel libro delle Cronache dei re di Giuda.
 I servi di Joas si sollevarono, fecero una congiura, e lo colpirono nella casa di Millo, sulla discesa di Silla.
 Jozacar, figliuolo di Scimeath, e Jehozabad, figliuolo di Shomer, suoi servi, lo colpirono, ed egli morì e fu sepolto coi suoi padri nella città di Davide; e Amatsia, suo figliuolo, regnò in luogo suo.
-
 L’anno ventesimoterzo di Joas, figliuolo di Achazia, re di Giuda, Joachaz, figliuolo di Jehu, cominciò a regnare sopra Israele a Samaria; e regnò diciassette anni.
 Egli fece ciò ch’è male agli occhi dell’Eterno, imitò i peccati coi quali Geroboamo, figliuolo di Nebat, aveva fatto peccare Israele, e non se ne ritrasse.
 E l’ira dell’Eterno si accese contro gl’Israeliti, ed ei li diede nelle mani di Hazael, re di Siria, e nelle mani di Ben-Hadad, figliuolo di Hazael, per tutto quel tempo.
@@ -10456,21 +10456,6 @@ I figliuoli della mezza tribù di Manasse abitarono anch’essi in quel paese, d
 e questi sono i capi delle loro case patriarcali: Efer, Isci, Eliel, Azriel, Geremia, Hodavia, Jahdiel, uomini forti e valorosi, di gran rinomanza, capi delle loro case patriarcali.
 Ma furono infedeli all’Iddio dei loro padri, e si prostituirono andando dietro agli dèi dei popoli del paese, che Dio avea distrutti dinanzi a loro.
 E l’Iddio d’Israele eccitò lo spirito di Pul, re di Assiria, e lo spirito di Tilgath-Pilneser, re di Assiria; e Tilgath-Pilneser menò in cattività i Rubeniti, i Gaditi e la mezza tribù di Manasse, e li trasportò a Halah, ad Habor, ad Hara e presso al fiume di Gozan, dove son rimasti fino al dì d’oggi.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Figliuoli di Levi: Ghershom, Kehath e Merari.
 Figliuoli di Kehath: Amram, Itsehar, Hebron ed Uziel.
 Figliuoli di Amram: Aaronne, Mosè e Maria. Figliuoli d’Aaronne: Nadab, Abihu, Eleazar ed Ithamar.
@@ -10537,6 +10522,21 @@ Ai figliuoli di Merari, secondo le loro famiglie, toccarono a sorte dodici citt�
 I figliuoli d’Israele dettero ai Leviti quelle città coi loro contadi;
 dettero a sorte, della tribù dei figliuoli di Giuda, della tribù dei figliuoli di Simeone e della tribù dei figliuoli di Beniamino, le dette città che furono designate per nome.
 Quanto alle altre famiglie dei figliuoli di Kehath, le città del territorio assegnato loro appartenevano alla tribù di Efraim.
+Dettero loro Sichem, città di rifugio, col suo contado, nella contrada montuosa di Efraim, Ghezer col suo contado,
+Jokmeam col suo contado, Beth-Horon col suo contado,
+Ajalon col suo contado, Gath-Rimmon col suo contado; e della mezza tribù di Manasse, Aner col suo contado, Bileam col suo contado.
+Queste furon le città date alle famiglie degli altri figliuoli di Kehath.
+Ai figliuoli di Ghershom toccarono: della famiglia della mezza tribù di Manasse, Golan in Bashan col suo contado e Ashtaroth col suo contado; della tribù d’Issacar,
+Kedesh col suo contado, Dobrath col suo contado;
+Ramoth col suo contado, ed Anem col suo contado;
+della tribù di Ascer: Mashal col suo contado, Abdon col suo contado,
+Hukok col suo contado, Rehob col suo contado;
+della tribù di Neftali: Kedesh in Galilea col suo contado, Hammon col suo contado, e Kiriathaim col suo contado.
+Al rimanente dei Leviti, ai figliuoli di Merari, toccarono: della tribù di Zabulon, Rimmon col suo contado e Tabor col suo contado;
+e di là dal Giordano di Gerico, all’oriente del Giordano: della tribù di Ruben, Betser, nel deserto, col suo contado; Jahtsa col suo contado,
+Kedemoth col suo contado, e Mefaath col suo contado;
+e della tribù di Gad: Ramoth in Galaad, col suo contado, Mahanaim col suo contado,
+Heshbon col suo contado, e Jaezer col suo contado.
 Figliuoli d’Issacar: Tola, Puah, Jashub e Scimron: quattro in tutto.
 Figliuoli di Tola: Uzzi, Refaia, Jeriel, Jahmai, Jbsam e Samuele, capi delle case patriarcali discese da Tola; ed erano uomini forti e valorosi nelle loro generazioni; il loro numero, al tempo di Davide, era di ventiduemila seicento.
 Figliuoli d’Uzzi: Jzrahia. Figliuoli di Jzrahia: Micael, Abdia, Joel ed Jsshia: cinque in tutto, e tutti capi.
@@ -10726,6 +10726,7 @@ Or questi son quelli che vennero a Davide a Tsiklag, mentr’egli era ancora fug
 Erano armati d’arco, abili a scagliar sassi ed a tirar frecce tanto con la destra quanto con la sinistra; erano della tribù di Beniamino, de’ fratelli di Saul.
 Il capo Ahiezer e Joas, figliuoli di Scemaa, da Ghibea; Jeziel e Pelet, figliuoli di Azmaveth; Beraca; Jehu da Anathoth;
 Jshmaia da Gabaon, valoroso fra i trenta e capo dei trenta; Geremia; Jahaziel; Johanan; Jozabad da Ghedera;
+Jshmaia da Gabaon, valoroso fra i trenta e capo dei trenta; Geremia; Jahaziel; Johanan; Jozabad da Ghedera;
 Eluzai; Jerimoth; Bealia; Scemaria; Scefatia da Haruf;
 Elkana; Jscia; Azareel; Joezer e Jashobeam, Koraiti;
 Joela e Zebadia, figliuoli di Jeroham, da Ghedor.
@@ -10762,7 +10763,6 @@ E di là dal Giordano, dei Rubeniti, dei Gaditi e della mezza tribù di Manasse,
 Tutti questi uomini, gente di guerra, pronti a ordinarsi in battaglia, giunsero a Hebron, con sincerità di cuore, per proclamare Davide re sopra tutto Israele; e anche tutto il rimanente d’Israele era unanime per fare re Davide.
 Essi rimasero quivi tre giorni con Davide a mangiare e a bere, perché i loro fratelli avean preparato per essi dei viveri.
 E anche quelli ch’eran loro vicini, e perfino gente da Issacar, da Zabulon e da Neftali, portavan dei viveri sopra asini, sopra cammelli, sopra muli e su buoi: farina, fichi secchi, uva secca, vino, olio, buoi e pecore in abbondanza; perché v’era gioia in Israele.
-
 Davide tenne consiglio coi capi di migliaia e di centinaia, cioè con tutti i principi del popolo,
 poi disse a tutta la raunanza d’Israele: “Se vi par bene, e se l’Eterno, il nostro Dio, l’approva, mandiamo da per tutto a dire ai nostri fratelli che son rimasti in tutte le regioni d’Israele, e così pure ai sacerdoti ed ai Leviti nelle loro città e nei loro contadi, che si uniscano a noi;
 e riconduciamo qui da noi l’arca del nostro Dio; poiché non ce ne siamo occupati ai tempi di Saul”.
@@ -11214,7 +11214,6 @@ Salomone radunò carri e cavalieri, ed ebbe mille quattrocento carri e dodicimil
 E il re fece sì che l’argento e l’oro erano a Gerusalemme così comuni come le pietre, e i cedri tanto abbondanti quanto i sicomori della pianura.
 I cavalli che Salomone aveva, gli venian menati dall’Egitto; le carovane di mercanti del re li andavano a prendere a mandre, per un prezzo convenuto;
 e facevano uscire dall’Egitto e giungere a destinazione un equipaggio per il costo di seicento sicli d’argento; un cavallo per il costo di centocinquanta. Nello stesso modo, per mezzo di que’ mercanti, se ne facean venire per tutti i re degli Hittei e per i re della Siria.
-
 Salomone decise di costruire una casa per il nome dell’Eterno, e una casa reale per sé.
 Salomone arruolò settantamila uomini per portar pesi, ottantamila per tagliar pietre nella montagna, e tremila seicento per sorvegliarli.
 Poi Salomone mandò a dire a Huram, re di Tiro: “Fa’ con me come facesti con Davide mio padre, al quale mandasti de’ cedri per edificarsi una casa di abitazione.
@@ -11232,6 +11231,7 @@ figliuolo d’una donna della tribù di Dan e di padre Tiro, il quale è abile a
 Ora dunque mandi il mio signore ai suoi servi il grano, l’orzo, l’olio ed il vino, di cui egli ha parlato;
 e noi, dal canto nostro, taglieremo del legname del Libano, quanto te ne abbisognerà; te lo spediremo per mare su zattere fino a Jafo, e tu lo farai trasportare a Gerusalemme”.
 Salomone fece fare il conto di tutti gli stranieri che si trovavano nel paese d’Israele, e dei quali già Davide suo padre avea fatto il censimento; e se ne trovò centocinquanta tremila seicento;
+e ne prese settantamila per portar pesi, ottantamila per tagliar pietre nella montagna, e tremila seicento per sorvegliare e far lavorare il popolo.
 Salomone cominciò a costruire la casa dell’Eterno a Gerusalemme, sul monte Moriah, dove l’Eterno era apparso a Davide suo padre, nel luogo che Davide aveva preparato, nell’aia di Ornan, il Gebuseo.
 Egli cominciò la costruzione il secondo giorno del secondo mese del quarto anno del suo regno.
 Or queste son le misure dei fondamenti gettati da Salomone per la costruzione della casa di Dio. La lunghezza, in cubiti dell’antica misura, era di sessanta cubiti; la larghezza, di venti cubiti.
@@ -11478,7 +11478,6 @@ Abija inseguì Geroboamo, e gli prese delle città: Bethel e le città che ne di
 E Geroboamo, al tempo d’Abija, non ebbe più forza; e colpito dall’Eterno, egli morì.
 Ma Abija divenne potente, prese quattordici mogli, e generò ventidue figliuoli e sedici figliuole.
 Il resto delle azioni di Abija, la sua condotta e le sue parole, trovasi scritto nelle memorie del profeta Iddo.
-
 (H13-23) E Abija s’addormentò coi suoi padri, e fu sepolto nella città di Davide; e Asa, suo figliuolo, regnò in luogo suo; e al suo tempo il paese ebbe requie per dieci anni.
 (H14-1) Asa fece ciò ch’è buono e retto agli occhi dell’Eterno, del suo Dio.
 (H14-2) Tolse via gli altari degli dèi stranieri, e gli alti luoghi; spezzò le statue, abbatté gl’idoli d’Astarte;
@@ -11493,6 +11492,7 @@ Il resto delle azioni di Abija, la sua condotta e le sue parole, trovasi scritto
 (H14-11) E l’Eterno sconfisse gli Etiopi davanti ad Asa e davanti a Giuda, e gli Etiopi si diedero alla fuga.
 (H14-12) Ed Asa e la gente ch’era con lui li inseguirono fino a Gherar; e degli Etiopi ne caddero tanti, che non ne rimase più uno di vivo; poiché furono rotti davanti all’Eterno e davanti al suo esercito. E Asa ed i suoi portaron via un immenso bottino;
 (H14-13) e batteron tutte le città nei dintorni di Gherar, perché lo spavento dell’Eterno s’era impadronito d’esse; e quelli saccheggiarono tutte le città; perché v’era molto bottino;
+(H14-14) fecero pure man bassa sui chiusi delle mandre, e menaron via gran numero di pecore e di cammelli. Poi tornarono a Gerusalemme.
 Allora lo spirito di Dio s’impadronì di Azaria, figliuolo di Oded,
 il quale uscì ad incontrare Asa, e gli disse: “Asa, e voi tutto Giuda e Beniamino, ascoltatemi! L’Eterno è con voi, quando voi siete con lui; se lo cercate, egli si farà trovare da voi; ma, se lo abbandonate, egli vi abbandonerà.
 Per lungo tempo Israele è stato senza vero Dio, senza sacerdote che lo ammaestrasse, e senza legge;
@@ -12362,12 +12362,6 @@ Dopo di loro Tsadok, figliuolo d’Immer, lavorò dirimpetto alla sua casa. Dopo
 Dopo di lui Hanania, figliuolo di Scelemia, e Hanun, sesto figliuolo di Tsalaf, restaurarono un’altra parte delle mura. Dopo di loro Meshullam, figliuolo di Berekia, lavorò difaccia alla sua camera.
 Dopo di lui Malkja, uno degli orefici, lavorò fino alle case de’ Nethinei e de’ mercanti, dirimpetto alla porta di Hammifkad e fino alla salita dell’angolo.
 E gli orefici e i mercanti lavorarono alle riparazioni fra la salita dell’angolo e la porta delle Pecore.
-
-
-
-
-
-
 Quando Samballat udì che noi edificavamo le mura, si adirò, s’indignò fuor di modo, si fe’ beffe de’ Giudei,
 e disse in presenza de’ suoi fratelli e de’ soldati di Samaria: “Che fanno questi spossati Giudei? Si lasceranno fare? Offriranno sacrifizi? Finiranno in un giorno? Faranno essi rivivere delle pietre sepolte sotto mucchi di polvere e consumate dal fuoco?”
 Tobia l’Ammonita, che gli stava accanto, disse: “Edifichino pure! Se una volpe vi salta su, farà crollare il loro muro di pietra!”
@@ -12385,6 +12379,12 @@ E, dopo aver tutto ben esaminato, mi levai, e dissi ai notabili, ai magistrati e
 Quando i nostri nemici udirono ch’eravamo informati della cosa, Iddio frustrò il loro disegno, e noi tutti tornammo alle mura, ognuno al suo lavoro.
 Da quel giorno, la metà de’ miei servi lavorava, e l’altra metà stava armata di lance, di scudi, d’archi, di corazze; e i capi eran dietro a tutta la casa di Giuda.
 Quelli che costruivan le mura e quelli che portavano o caricavano i pesi, con una mano lavoravano, e con l’altra tenevano la loro arma;
+e tutti i costruttori, lavorando, portavan ciascuno la spada cinta ai fianchi. Il trombettiere stava accanto a me.
+E io dissi ai notabili, ai magistrati e al resto del popolo: “L’opera è grande ed estesa, e noi siamo sparsi sulle mura, e distanti l’uno dall’altro.
+Dovunque udrete il suon della tromba, quivi raccoglietevi presso di noi; l’Iddio nostro combatterà per noi”.
+Così continuavamo i lavori, mentre la metà della mia gente teneva impugnata la lancia, dallo spuntar dell’alba all’apparir delle stelle.
+In quel medesimo tempo, io dissi al popolo: Ciascuno di voi resti la notte dentro Gerusalemme coi suoi servi, per far con noi la guardia durante la notte e riprendere il lavoro di giorno”.
+Io poi, i miei fratelli, i miei servi e gli uomini di guardia che mi seguivano, non ci spogliavamo; ognuno avea l’arma a portata di mano.
 Or si levò un gran lamento da parte di que’ del popolo e delle loro mogli contro ai Giudei, loro fratelli.
 Ve n’eran che dicevano: “Noi, i nostri figliuoli e le nostre figliuole siamo numerosi; ci si dia del grano perché possiam mangiare e vivere!”
 Altri dicevano: “Impegnamo i nostri campi, le nostre vigne e le nostre case per assicurarci del grano durante la carestia!”
@@ -12490,11 +12490,11 @@ Questi cercarono i loro titoli genealogici, ma non li trovarono, e furon quindi 
 e il governatore disse loro di non mangiare cose santissime finché non si presentasse un sacerdote per consultar Dio con l’Urim e il Thummim.
 La raunanza, tutt’assieme, noverava quarantaduemila trecentosessanta persone,
 senza contare i loro servi e le loro serve, che ammontavano a settemila trecento trentasette. Avevan pure duecento quarantacinque cantori e cantatrici.
-Avevano settecento trentasei cavalli, duecento quarantacinque muli,
-quattrocento trentacinque cammelli, seimila settecentoventi asini.
+Avevano settecento trentasei cavalli, duecento quarantacinque muli, quattrocento trentacinque cammelli, seimila settecentoventi asini.
 Alcuni dei capi famiglia offriron dei doni per l’opera. Il governatore diede al tesoro mille dariche d’oro, cinquanta coppe, cinquecentotrenta vesti sacerdotali.
 E tra i capi famiglia ve ne furono che dettero al tesoro dell’opera ventimila dariche d’oro e duemila duecento mine d’argento.
 Il resto del popolo dette ventimila dariche d’oro, duemila mine d’argento e sessantasette vesti sacerdotali.
+I sacerdoti, i Leviti i portinai, i cantori, la gente del popolo, i Nethinei e tutti gl’Israeliti si stabilirono nelle loro città.
 Come fu giunto il settimo mese, e i figliuoli d’Israele si furono stabiliti nelle loro città, tutto il popolo si radunò come un sol uomo sulla piazza ch’è davanti alla porta delle Acque, e disse a Esdra, lo scriba, che portasse il libro della legge di Mosè che l’Eterno avea data a Israele.
 E il primo giorno del settimo mese, il sacerdote Esdra portò la legge davanti alla raunanza, composta d’uomini, di donne e di tutti quelli ch’eran capaci d’intendere.
 E lesse il libro sulla piazza ch’è davanti alla porta delle Acque, dalla mattina presto fino a mezzogiorno, in presenza degli uomini, delle donne, e di quelli ch’eran capaci d’intendere; e tutto il popolo teneva tese le orecchie a sentire il libro della legge.
@@ -12550,6 +12550,7 @@ I nostri re, i nostri capi, i nostri sacerdoti, i nostri padri non hanno messa i
 Ed essi, mentre godevano del loro regno, dei grandi benefizi che tu largivi loro e del vasto e fertile paese che tu avevi messo a loro disposizione, non ti servirono e non abbandonarono le loro opere malvage.
 E oggi eccoci schiavi! eccoci schiavi nel paese che tu desti ai nostri padri, perché ne mangiassero i frutti e ne godessero i beni.
 Ed esso moltiplica i suoi prodotti per i re ai quali tu ci hai sottoposti a cagion dei nostri peccati, e che son padroni dei nostri corpi e del nostro bestiame a loro talento; e noi siamo in gran distretta”.
+A motivo di tutto questo, noi fermammo un patto stabile e lo mettemmo per iscritto; e i nostri capi, i nostri Leviti e i nostri sacerdoti vi apposero il loro sigillo.
 Quelli che v’apposero il loro sigillo furono i seguenti: Nehemia, il governatore, figliuolo di Hacalia, e Sedecia,
 Seraia, Azaria, Geremia,
 Pashur, Amaria, Malkija,
@@ -12589,7 +12590,6 @@ come anche i primogeniti de’ nostri figliuoli e del nostro bestiame conforme s
 E c’impegnammo pure di portare ai sacerdoti nelle camere della casa del nostro Dio, le primizie della nostra pasta, le nostre offerte prelevate, le primizie de’ frutti di qualunque albero, del vino e dell’olio, di dare la decima delle rendite del nostro suolo ai Leviti, i quali debbon prendere essi stessi queste decime in tutti i luoghi da noi coltivati.
 E un sacerdote, figliuolo d’Aaronne, sarà coi Leviti quando preleveranno le decime; e i Leviti porteranno la decima della decima alla casa del nostro Dio nelle stanze che servono di magazzino,
 poiché in quelle stanze i figliuoli d’Israele e i figliuoli di Levi debbon portare l’offerta prelevata sul frumento, sul vino e sull’olio; quivi sono gli utensili del santuario, i sacerdoti che fanno il servizio, i portinai e i cantori. Noi c’impegnammo così a non abbandonare la casa del nostro Dio.
-
 I capi del popolo si stabilirono a Gerusalemme; il resto del popolo tirò a sorte per farne venire uno su dieci ad abitar Gerusalemme, la città santa; gli altri nove doveano rimanere nelle altre città.
 E il popolo benedisse tutti quelli che s’offrirono volenterosamente d’abitare in Gerusalemme.
 Ecco i capi della provincia che si stabilirono a Gerusalemme, mentre che, nelle città di Giuda, ognuno si stabilì nella sua proprietà, nella sua città: Israeliti, Sacerdoti, Leviti, Nethinei, e figliuoli dei servi di Salomone.
@@ -13890,14 +13890,6 @@ Si giace sotto i loti, nel folto de’ canneti, in mezzo alle paludi.
 I loti lo copron dell’ombra loro, i salci del torrente lo circondano.
 Straripi pure il fiume, ei non trema; rimane calmo, anche se avesse un Giordano alla gola.
 Potrebbe alcuno impadronirsene assalendolo di fronte? o prenderlo colle reti per forargli il naso?
-
-
-
-
-
-
-
-
 (H40-25) Prenderai tu il coccodrillo all’amo? Gli assicurerai la lingua colla corda?
 (H40-26) Gli passerai un giunco per le narici? Gli forerai le mascelle con l’uncino?
 (H40-27) Ti rivolgerà egli molte supplicazioni? Ti dirà egli delle parole dolci?
@@ -13924,6 +13916,14 @@ Potrebbe alcuno impadronirsene assalendolo di fronte? o prenderlo colle reti per
 (H41-16) Il suo cuore è duro come il sasso, duro come la macina di sotto.
 (H41-17) Quando si rizza, tremano i più forti, e dalla paura son fuori di sé.
 (H41-18) Invano lo si attacca con la spada; a nulla valgon lancia, giavellotto, corazza.
+(H41-19) Il ferro è per lui come paglia; il rame, come legno tarlato.
+(H41-20) La figlia dell’arco non lo mette in fuga; le pietre della fionda si mutano per lui in stoppia.
+(H41-21) Stoppia gli par la mazza e si ride del fremer della lancia.
+(H41-22) Il suo ventre è armato di punte acute, e lascia come tracce d’erpice sul fango.
+(H41-23) Fa bollire l’abisso come una caldaia, del mare fa come un gran vaso da profumi.
+(H41-24) Si lascia dietro una scia di luce; l’abisso par coperto di bianca chioma.
+(H41-25) Non v’è sulla terra chi lo domi; è stato fatto per non aver paura.
+(H41-26) Guarda in faccia tutto ciò ch’è eccelso, è re su tutte le belve più superbe”.
 Allora Giobbe rispose all’Eterno e disse:
 “Io riconosco che tu puoi tutto, e che nulla può impedirti d’eseguire un tuo disegno.
 Chi è colui che senza intendimento offusca il tuo disegno?… Sì, ne ho parlato; ma non lo capivo; son cose per me troppo maravigliose ed io non le conosco.
@@ -13959,6 +13959,7 @@ Tu le fiaccherai con uno scettro di ferro; tu le spezzerai come un vaso di vasel
 Ora dunque, o re, siate savi; lasciatevi correggere, o giudici della terra.
 Servite l’Eterno con timore, e gioite con tremore.
 Rendete omaggio al figlio, che talora l’Eterno non si adiri e voi non periate nella vostra via, perché d’un tratto l’ira sua può divampare. Beati tutti quelli che confidano in lui!
+
 Salmo di Davide composto quand’egli fuggì dinanzi ad Absalom suo figliuolo. O Eterno, quanto numerosi sono i miei nemici! Molti son quelli che si levano contro di me,
 molti quelli che dicono dell’anima mia: Non c’è salvezza per lui presso Dio! Sela.
 Ma tu, o Eterno, sei uno scudo attorno a me, sei la mia gloria, colui che mi rialza il capo.
@@ -14049,7 +14050,6 @@ Gli empi se n’andranno al soggiorno de’ morti, sì, tutte le nazioni che dim
 Poiché il povero non sarà dimenticato per sempre, né la speranza de’ miseri perirà in perpetuo.
 Lèvati, o Eterno! Non lasciar che prevalga il mortale; sian giudicate le nazioni in tua presenza.
 O Eterno, infondi spavento in loro; sappian le nazioni che non son altro che mortali. Sela.
-
 O Eterno, perché te ne stai lontano? Perché ti nascondi in tempi di distretta?
 L’empio nella sua superbia perseguita con furore i miseri; essi rimangon presi nelle macchinazioni che gli empi hanno ordite;
 poiché l’empio si gloria delle brame dell’anima sua, benedice il rapace e disprezza l’Eterno.
@@ -14075,6 +14075,7 @@ L’Eterno è nel tempio della sua santità; l’Eterno ha il suo trono nei ciel
 L’Eterno scruta il giusto, ma l’anima sua odia l’empio e colui che ama la violenza.
 Egli farà piovere sull’empio carboni accesi; zolfo e vento infocato sarà la parte del loro calice.
 Poiché l’Eterno è giusto; egli ama la giustizia; gli uomini retti contempleranno la sua faccia.
+
 Al Capo de’ musici. Sopra l’ottava. Salmo di Davide. Salva, o Eterno, poiché l’uomo pio vien meno, e i fedeli vengono a mancare tra i figliuoli degli uomini.
 Ciascuno mentisce parlando col prossimo; parlano con labbro lusinghiero e con cuor doppio.
 L’Eterno recida tutte le labbra lusinghiere, la lingua che parla alteramente,
@@ -14088,8 +14089,7 @@ Al Capo de’ musici. Salmo di Davide. Fino a quando, o Eterno, mi dimenticherai
 Fino a quando avrò l’ansia nell’anima e l’affanno nel cuore tutto il giorno? Fino a quando s’innalzerà il mio nemico sopra me?
 Riguarda, rispondimi, o Eterno, Iddio mio! Illumina gli occhi miei che talora io non m’addormenti del sonno della morte,
 che talora il mio nemico non dica: L’ho vinto! e i miei avversari non festeggino se io vacillo.
-Quant’è a me, io confido nella tua benignità; il mio cuore giubilerà per la tua salvazione;
-(H13-5) io canterò all’Eterno perché m’ha fatto del bene.
+<range>
 Al Capo de’ musici. Di Davide. Lo stolto ha detto nel suo cuore: Non c’è Dio. Si sono corrotti, si son resi abominevoli nella loro condotta; non v’è alcuno che faccia il bene.
 L’Eterno ha riguardato dal cielo sui figliuoli degli uomini per vedere se vi fosse alcuno che avesse intelletto, che cercasse Iddio.
 Tutti si sono sviati, tutti quanti si son corrotti, non v’è alcuno che faccia il bene, neppur uno.
@@ -14128,6 +14128,7 @@ Il mio nemico somiglia ad un leone che brama lacerare, ad un leoncello che s’a
 Lèvati, o Eterno, vagli incontro, abbattilo; libera l’anima mia dall’empio con la tua spada;
 liberami, con la tua mano, dagli uomini, o Eterno, dagli uomini del mondo la cui parte è in questa vita, e il cui ventre tu empi co’ tuoi tesori; hanno figliuoli in abbondanza, e lasciano il resto de’ loro averi ai loro fanciulli.
 Quanto a me, per la mia giustizia, contemplerò la tua faccia, mi sazierò, al mio risveglio, della tua sembianza.
+
 Al Capo de’ musici. Di Davide, servo dell’Eterno, il quale rivolse all’Eterno le parole di questo cantico quando l’Eterno l’ebbe riscosso dalla mano di tutti i suoi nemici e dalla mano di Saul. Egli disse: Io t’amo, o Eterno, mia forza!
 L’Eterno è la mia ròcca, la mia fortezza, il mio liberatore; il mio Dio, la mia rupe, in cui mi rifugio, il mio scudo, il mio potente salvatore, il mio alto ricetto.
 Io invocai l’Eterno ch’è degno d’ogni lode e fui salvato dai miei nemici.
@@ -14249,7 +14250,6 @@ Poiché all’Eterno appartiene il regno, ed egli signoreggia sulle nazioni.
 Tutti gli opulenti della terra mangeranno e adoreranno; tutti quelli che scendon nella polvere e non possono mantenersi in vita s’inchineranno dinanzi a lui.
 La posterità lo servirà; si parlerà del Signore alla ventura generazione.
 Essi verranno e proclameranno la sua giustizia, al popolo che nascerà diranno come egli ha operato.
-
 Salmo di Davide. L’Eterno è il mio pastore, nulla mi mancherà.
 Egli mi fa giacere in verdeggianti paschi, mi guida lungo le acque chete.
 Egli mi ristora l’anima, mi conduce per sentieri di giustizia, per amor del suo nome.
@@ -14334,6 +14334,7 @@ La voce dell’Eterno fa tremare il deserto; l’Eterno fa tremare il deserto di
 La voce dell’Eterno fa partorire le cerve e sfronda le selve. E nel suo tempio tutto esclama: Gloria!
 L’Eterno sedeva sovrano sul diluvio, anzi l’Eterno siede re in perpetuo.
 L’Eterno darà forza al suo popolo; l’Eterno benedirà il suo popolo dandogli pace.
+
 Salmo. Cantico per la dedicazione della Casa. Di Davide. Io t’esalto, o Eterno, perché m’hai tratto in alto, e non hai permesso che i miei nemici si rallegrassero di me.
 O Eterno, Dio mio, io ho gridato a te, e tu m’hai sanato.
 O Eterno, tu hai fatto risalir l’anima mia dal soggiorno de’ morti, tu m’hai ridato la vita perch’io non scendessi nella fossa.
@@ -14371,7 +14372,6 @@ Sia benedetto l’Eterno! poich’egli ha reso mirabile la sua benignità per me
 Quanto a me, nel mio smarrimento, dicevo: Io son reietto dalla tua presenza; ma tu hai udita la voce delle mie supplicazioni, quand’ho gridato a te.
 Amate l’Eterno, voi tutti i suoi santi! L’Eterno preserva i fedeli, e rende ampia retribuzione a chi procede alteramente.
 Siate saldi, e il vostro cuore si fortifichi, o voi tutti che sperate nell’Eterno!
-
 Di Davide. Cantico. Beato colui la cui trasgressione e rimessa e il cui peccato è coperto!
 Beato l’uomo a cui l’Eterno non imputa l’iniquità e nel cui spirito non è frode alcuna!
 Mentr’io mi son taciuto le mie ossa si son consumate pel ruggire ch’io facevo tutto il giorno.
@@ -14405,6 +14405,7 @@ per liberare l’anima loro dalla morte e per conservarli in vita in tempo di fa
 L’anima nostra aspetta l’Eterno; egli è il nostro aiuto e il nostro scudo.
 In lui, certo, si rallegrerà il cuor nostro, perché abbiam confidato nel nome della sua santità.
 La tua benignità, o Eterno, sia sopra noi, poiché noi abbiamo sperato in te.
+
 Di Davide, quando si finse insensato davanti ad Abimelec e, cacciato da lui, se ne andò. Io benedirò l’Eterno in ogni tempo; la sua lode sarà del continuo nella mia bocca.
 L’anima mia si glorierà nell’Eterno; gli umili l’udranno e si rallegreranno.
 Magnificate meco l’Eterno, ed esaltiamo il suo nome tutti insieme.
@@ -14427,7 +14428,6 @@ Molte sono le afflizioni del giusto; ma l’Eterno lo libera da tutte.
 Egli preserva tutte le ossa di lui, non uno ne è rotto.
 La malvagità farà perire il malvagio, e quelli che odiano il giusto saranno condannati.
 L’Eterno riscatta l’anima de’ suoi servitori, e nessun di quelli che confidano in lui sarà condannato.
-
 Di Davide. O Eterno, contendi con quelli che contendono meco, combatti con quelli che combattono meco.
 Prendi lo scudo e la targa e lèvati in mio aiuto.
 Tira fuori la lancia e chiudi il passo ai miei persecutori; di’ all’anima mia: Io son la tua salvezza.
@@ -14456,6 +14456,7 @@ che non dicano in cuor loro: Ah, ecco il nostro desiderio! che non dicano: L’a
 Siano tutti insieme svergognati e confusi quelli che si rallegrano del mio male; sian rivestiti d’onta e di vituperio quelli che si levano superbi contro di me.
 Cantino e si rallegrino quelli che si compiacciono della mia giustizia, e dican del continuo: Magnificato sia l’Eterno che vuole la pace del suo servitore!
 E la mia lingua parlerà della tua giustizia, e dirà del continuo la tua lode.
+
 Per il Capo de’ musici. Di Davide, servo dell’Eterno. L’iniquità parla all’empio nell’intimo del suo cuore; non c’è timor di Dio davanti ai suoi occhi.
 Essa lo lusinga che la sua empietà non sarà scoperta né presa in odio.
 Le parole della sua bocca sono iniquità e frode; egli ha cessato d’esser savio e di fare il bene.
@@ -14468,7 +14469,6 @@ Poiché in te è la fonte della vita, e per la tua luce noi vediamo la luce.
 Continua la tua benignità verso di quelli che ti conoscono, e la tua giustizia verso i retti di cuore.
 Non mi venga sopra il piè del superbo, e la mano degli empi non mi metta in fuga.
 Ecco là, gli operatori d’iniquità sono caduti; sono atterrati, e non possono risorgere.
-
 Di Davide. Non ti crucciare a cagion de’ malvagi; non portare invidia a quelli che operano perversamente;
 perché saran di subito falciati come il fieno, e appassiranno come l’erba verde.
 Confidati nell’Eterno e fa’ il bene; abita il paese e coltiva la fedeltà.
@@ -14509,6 +14509,7 @@ Osserva l’uomo integro e considera l’uomo retto; perché v’è una posterit
 Mentre i trasgressori saranno tutti quanti distrutti; la posterità degli empi sarà sterminata.
 Ma la salvezza dei giusti procede dall’Eterno; egli è la loro fortezza nel tempo della distretta.
 L’Eterno li aiuta e li libera: li libera dagli empi e li salva, perché si sono rifugiati in lui.
+
 Salmo di Davide. Per far ricordare. O Eterno, non mi correggere nella tua ira, e non castigarmi nel tuo cruccio!
 Poiché le tue saette si sono confitte in me, e la tua mano m’è calata addosso.
 Non v’è nulla d’intatto nella mia carne a cagion della tua ira; non v’è requie per le mie ossa a cagion del mio peccato.
@@ -14589,12 +14590,12 @@ L’Eterno, di giorno, mandava la sua benignità, e la notte eran meco i suoi ca
 Io dirò a Dio, ch’è la mia ròcca: Perché mi hai dimenticato? Perché vo io vestito a bruno per l’oppression del nemico?
 Trafiggendomi le ossa, i miei nemici mi fanno onta dicendomi continuamente: Dov’è il tuo Dio?
 Perché t’abbatti anima mia? perché ti commuovi in me? Spera in Dio, perché lo celebrerò ancora; egli è la mia salvezza e il mio Dio.
-
 Fammi ragione, o Dio, difendi la mia causa contro un’empia gente; liberami dall’uomo frodolento e iniquo.
 Poiché tu sei l’Iddio ch’è la mia fortezza; perché mi hai rigettato? Perché vo io vestito a bruno per l’oppression del nemico?
 Manda la tua luce e la tua verità; mi guidino esse, mi conducano al monte della tua santità, nei tuoi tabernacoli.
 Allora andrò all’altare di Dio, all’Iddio, ch’è la mia allegrezza ed il mio giubilo; e ti celebrerò con la cetra, o Dio, Dio mio!
 Perché t’abbatti anima mia? perché ti commuovi in me? Spera in Dio, perché lo celebrerò ancora; egli è la mia salvezza ed il mio Dio.
+
 Al capo de’ musici. Dei figliuoli di Core. Cantico. O Dio, noi abbiamo udito coi nostri orecchi, i nostri padri ci hanno raccontato l’opera che compisti ai loro giorni, ai giorni antichi.
 Tu con la tua mano scacciasti le nazioni e stabilisti i nostri padri; distruggesti dei popoli per estender loro.
 Poiché essi non conquistarono il paese con la loro spada, né fu il loro braccio che li salvò, ma la tua destra, il tuo braccio, la luce del tuo volto, perché li gradivi.
@@ -14697,7 +14698,6 @@ Perché, quando morrà, non porterà seco nulla; la sua gloria non scenderà die
 Benché tu, mentre vivi, ti reputi felice, e la gente ti lodi per i godimenti che ti procuri,
 tu te ne andrai alla generazione de’ tuoi padri, che non vedranno mai più la luce.
 L’uomo ch’è in onore e non ha intendimento è simile alle bestie che periscono.
-
 Salmo di Asaf. Il Potente, Iddio, l’Eterno ha parlato e ha convocato la terra dal sol levante al ponente.
 Da Sion, perfetta in bellezza, Dio è apparso nel suo fulgore.
 L’Iddio nostro viene e non se ne starà cheto; lo precede un fuoco divorante, lo circonda una fiera tempesta.
@@ -14721,6 +14721,8 @@ Tu siedi e parli contro il tuo fratello, tu diffami il figlio di tua madre.
 Tu hai fatto queste cose, ed io mi son taciuto, e tu hai pensato ch’io fossi del tutto come te; ma io ti riprenderò, e ti metterò tutto davanti agli occhi.
 Deh, intendete questo, voi che dimenticate Iddio; che talora io non vi dilanii e non vi sia chi vi liberi.
 Chi mi offre il sacrifizio della lode mi glorifica, e a chi regola bene la sua condotta, io farò vedere la salvezza di Dio.
+
+
 Per il Capo de’ musici. Salmo di Davide, quando il profeta Natan venne a lui, dopo che Davide era stato da Batseba. Abbi pietà di me, o Dio, secondo la tua benignità; secondo la moltitudine delle tue compassioni, cancella i miei misfatti.
 Lavami del tutto della mia iniquità e nettami del mio peccato!
 Poiché io conosco i miei misfatti, e il mio peccato è del continuo davanti a me.
@@ -14752,13 +14754,13 @@ Ecco l’uomo che non avea fatto di Dio la sua fortezza, ma confidava nell’abb
 Ma io sono come un ulivo verdeggiante nella casa di Dio; io confido nella benignità di Dio in sempiterno.
 Io ti celebrerò del continuo per quel che tu avrai operato, e, nel cospetto dei tuoi fedeli, spererò nel tuo nome, perch’esso è buono.
 
-
 Al Capo de’ musici. Mestamente. Cantico di Davide. Lo stolto ha detto nel suo cuore: Non c’è Dio. Si sono corrotti, si son resi abominevoli con la loro malvagità, non v’è alcuno che faccia il bene.
 Iddio ha riguardato dal cielo sui figliuoli degli uomini per vedere se vi fosse alcuno che avesse intelletto, che cercasse Iddio.
 Tutti si son tratti indietro, tutti quanti si son corrotti, non v’è alcuno che faccia il bene, neppur uno.
 Son essi senza conoscenza questi operatori d’iniquità, che mangiano il mio popolo come mangiano il pane, e non invocano Iddio?
 Ecco là, son presi da grande spavento, ove prima non c’era spavento; poiché Dio ha disperse le ossa di quelli che ti assediavano; tu li hai coperti di confusione, perché Iddio li disdegna.
 Oh chi recherà da Sion la salvezza d’Israele? Quando Iddio farà ritornare gli esuli del suo popolo, Giacobbe festeggerà, Israele si rallegrerà.
+
 
 Per il Capo de’ musici. Per strumenti a corda. Cantico di Davide quando gli Zifei vennero a dire a Saul: Davide non si tiene egli nascosto fra noi? O Dio, salvami per il tuo nome, e fammi giustizia per la tua potenza.
 O Dio, ascolta la mia preghiera, porgi orecchio alle parole della mia bocca!
@@ -14767,7 +14769,6 @@ Ecco, Iddio e colui che m’aiuta; il Signore è fra quelli che sostengon l’an
 Egli farà ricadere il male sopra i miei nemici. Nella tua fedeltà, distruggili!
 Con animo volonteroso io t’offrirò sacrifizi; celebrerò il tuo nome, o Eterno, perch’esso è buono;
 perché m’ha liberato da ogni distretta, e l’occhio mio ha visto sui miei nemici quel che desideravo.
-
 
 Per il Capo de’ musici. Per strumenti a corda. Cantico di Davide. Porgi orecchio alla mia preghiera o Dio, e non rifiutar di udir la mia supplicazione.
 Attendi a me, e rispondimi; io non ho requie nel mio lamento, e gemo,
@@ -14849,6 +14850,7 @@ Vadano vagando per trovar da mangiare, e se non trovano da saziarsi, passino cos
 Ma io canterò la tua potenza, e al mattino loderò ad alta voce la tua benignità, perché tu sei stato per me un alto ricetto, un rifugio nel giorno della mia distretta.
 O mia forza, a te salmeggerò, perché Dio è il mio alto ricetto, l’Iddio benigno per me.
 
+
 Per il Capo de’ musici. Su “il giglio della testimonianza”. Inno di Davide da insegnare; quand’egli mosse guerra ai Siri di Mesopotamia e ai Siri di Soba e Joab tornò, e sconfisse 12.000 Idumei nella valle del Sale. O Dio, tu ci hai rigettati, ci hai dispersi, tu ti sei adirato; deh, ci ristabilisci!
 Tu hai fatto tremare la terra, tu l’hai schiantata; restaura le sue rotture, perché vacilla.
 Tu hai fatto vedere al tuo popolo cose dure; tu ci hai dato a bere un vino che stordisce.
@@ -14861,7 +14863,6 @@ Chi mi condurrà nella città forte? Chi mi menerà fino in Edom?
 Non sarai tu, o Dio, che ci hai rigettati e non esci più, o Dio, coi nostri eserciti?
 Dacci aiuto per uscir dalla distretta, poiché vano è il soccorso dell’uomo.
 Con Dio noi faremo prodezze, ed egli schiaccerà i nostri nemici.
-
 
 Per il Capo de’ musici. Per strumenti a corda. Di Davide. O Dio, ascolta il mio grido, attendi alla mia preghiera.
 Dall’estremità della terra io grido a te, con cuore abbattuto; conducimi alla ròcca ch’è troppo alta per me;
@@ -14921,7 +14922,6 @@ tu adacqui largamente i suoi solchi, ne pareggi le zolle, l’ammollisci con le 
 Tu coroni de’ tuoi beni l’annata, e dove passa il tuo carro stilla il grasso.
 Esso stilla sui pascoli del deserto, e i colli son cinti di gioia.
 I pascoli si riveston di greggi, e le valli si copron di frumento; dan voci di allegrezza e cantano.
-
 Al Capo de’ musici. Canto. Salmo. Fate acclamazioni a Dio, voi tutti abitanti della terra!
 Cantate la gloria del suo nome, rendete gloriosa la sua lode!
 Dite a Dio: Come son tremende le opere tue! Per la grandezza della tua forza i tuoi nemici ti aduleranno.
@@ -14942,6 +14942,7 @@ Io gridai a lui con la mia bocca, ed egli fu esaltato dalla mia lingua.
 Se nel mio cuore avessi avuto di mira l’iniquità, il Signore non m’avrebbe ascoltato.
 Ma certo Iddio m’ha ascoltato; egli ha atteso alla voce della mia preghiera.
 Benedetto sia Iddio, che non ha rigettato la mia preghiera, né m’ha ritirato la sua benignità.
+
 Per il Capo de’ musici. Per strumenti a corda. Salmo. Canto. Iddio abbia mercé di noi, e ci benedica, Iddio faccia risplendere il suo volto su noi; Sela.
 affinché la tua via sia conosciuta sulla terra, e la tua salvezza fra tutte le genti.
 Ti celebrino i popoli, o Dio, tutti quanti i popoli ti celebrino!
@@ -15028,7 +15029,6 @@ Sian confusi e svergognati quelli che cercano l’anima mia! Voltin le spalle e 
 Indietreggino, in premio del loro vituperio, quelli che dicono: Ah! Ah!…
 Gioiscano e si rallegrino in te, tutti quelli che ti cercano; e quelli che amano la tua salvezza dicano del continuo: Sia magnificato Iddio!
 Quanto a me son misero e bisognoso; o Dio, affrettati a venire a me; tu sei il mio aiuto e il mio liberatore, o Eterno, non tardare!
-
 In te, o Eterno, io mi confido, fa’ ch’io non sia giammai confuso.
 Per la tua giustizia, liberami, fammi scampare! Inchina a me il tuo orecchio, e salvami!
 Siimi una ròcca, una dimora ove io possa sempre rifugiarmi! Tu hai prescritto ch’io sia salvato, perché sei la mia rupe e la mia fortezza.
@@ -15124,6 +15124,7 @@ Abbi riguardo al patto, poiché i luoghi tenebrosi della terra son pieni di rice
 L’oppresso non se ne torni svergognato; fa’ che il misero e il bisognoso lodino il tuo nome.
 Lèvati, o Dio, difendi la tua causa! Ricordati dell’oltraggio che ti è fatto del continuo dallo stolto.
 Non dimenticare il grido de’ tuoi nemici, lo strepito incessante di quelli che si levano contro di te.
+
 Per il Capo de’ musici. “Non distruggere”. Salmo di Asaf. Canto. Noi ti celebriamo, o Dio, ti celebriamo; quelli che invocano il tuo nome narrano le tue maraviglie.
 Quando verrà il tempo che avrò fissato, io giudicherò dirittamente.
 Si dissolva la terra con tutti i suoi abitanti, io ne rendo stabili le colonne. Sela.
@@ -15168,7 +15169,6 @@ Le nubi versarono diluvi d’acqua; i cieli tuonarono; ed anche i tuoi strali vo
 La voce del tuo tuono era nel turbine; i lampi illuminarono il mondo; la terra fu scossa e tremò.
 La tua via fu in mezzo al mare, i tuoi sentieri in mezzo alle grandi acque, e le tue orme non furon riconosciute.
 Tu conducesti il tuo popolo come un gregge, per mano di Mosè e d’Aaronne.
-
 Cantico di Asaf. Ascolta, popolo mio, il mio insegnamento; porgete gli orecchi alle parole della mia bocca!
 Io aprirò la mia bocca per proferir parabole, esporrò i misteri de’ tempi antichi.
 Quel che noi abbiamo udito e conosciuto, e che i nostri padri ci hanno raccontato,
@@ -15254,6 +15254,7 @@ Perché direbbero le nazioni: Dov’è l’Iddio loro? Fa’ che la vendetta del
 Giunga dinanzi a te il gemito de’ prigionieri; secondo la potenza del tuo braccio, scampa quelli che son condannati a morte.
 E rendi ai nostri vicini a sette doppi in seno il vituperio che t’hanno fatto, o Signore!
 E noi, tuo popolo e gregge del tuo pasco, ti celebreremo in perpetuo, pubblicheremo la tua lode per ogni età.
+
 Per il Capo de’ musici. Sopra “i gigli della testimonianza”. Salmo di Asaf. Porgi orecchio, o Pastore d’Israele, che guidi Giuseppe come un gregge; o tu che siedi sopra i cherubini, fa’ risplender la tua gloria!
 Dinanzi ad Efraim, a Beniamino ed a Manasse, risveglia la tua potenza, e vieni a salvarci!
 O Dio, ristabiliscici, fa’ risplendere il tuo volto, e saremo salvati.
@@ -15290,7 +15291,6 @@ Oh se il mio popolo volesse ascoltarmi, se Israele volesse camminar nelle mie vi
 Tosto farei piegare i loro nemici, e rivolgerei la mia mano contro i loro avversari.
 Quelli che odiano l’Eterno dovrebbero sottomettersi a lui, ma la loro durata sarebbe in perpetuo.
 Io li nutrirei del fior di frumento, e li sazierei di miele stillante dalla roccia.
-
 Salmo di Asaf. Iddio sta nella raunanza di Dio; egli giudica in mezzo agli dèi.
 Fino a quando giudicherete ingiustamente, e avrete riguardo alle persone degli empi? Sela.
 Fate ragione al misero e all’orfano, rendete giustizia all’afflitto e al povero!
@@ -15299,6 +15299,7 @@ Essi non conoscono né intendono nulla; camminano nelle tenebre; tutti i fondame
 Io ho detto: Voi siete dii, siete tutti figliuoli dell’Altissimo.
 Nondimeno morrete come gli altri uomini, e cadrete come qualunque altro de’ principi.
 Lèvati, o Dio, giudica la terra, poiché tutte le nazioni hanno da esser la tua eredità.
+
 Canto. Salmo di Asaf. O Dio, non startene cheto; non rimaner muto ed inerte, o Dio!
 Poiché, ecco, i tuoi nemici si agitano rumorosamente, e quelli che t’odiano alzano il capo.
 Tramano astuti disegni contro il tuo popolo, e si concertano contro quelli che tu nascondi presso di te.
@@ -15344,7 +15345,6 @@ La benignità e la verità si sono incontrate, la giustizia e la pace si son bac
 La verità germoglia dalla terra, e la giustizia riguarda dal cielo.
 Anche l’Eterno largirà ogni bene, e la nostra terra produrrà il suo frutto.
 La giustizia camminerà dinanzi a lui, e seguirà la via dei suoi passi.
-
 Preghiera di Davide. Inclina l’orecchio tuo, o Eterno, e rispondimi, perché io sono afflitto e misero.
 Proteggi l’anima mia, perché sono di quelli che t’amano. Tu, mio Dio, salva il tuo servitore che confida in te!
 Abbi pietà di me, o Signore, perché io grido a te tutto il giorno.
@@ -15369,6 +15369,7 @@ Io mentoverò l’Egitto e Babilonia fra quelli che mi conoscono: Ecco la Filist
 E si dirà di Sion: Questo qui e quello là son nati in lei; e l’Altissimo stesso la renderà stabile.
 L’Eterno iscriverà, passando in rassegna i popoli: Questo è nato là. Sela.
 E cantando e danzando diranno: Tutte le fonti della mia gioia sono in te.
+
 Canto. Salmo dei figliuoli di Kore. Per il Capo de’ musici. Da cantarsi mestamente. Cantico di Heman, l’Ezrahita. O Eterno, Dio della mia salvezza, io grido giorno e notte nel tuo cospetto.
 Venga la mia preghiera dinanzi a te, inclina il tuo orecchio al mio grido;
 poiché l’anima mia è sazia di mali, e la mia vita è giunta presso al soggiorno dei morti.
@@ -15440,7 +15441,6 @@ Signore, dove sono le tue benignità antiche, le quali giurasti a Davide nella t
 Ricorda, o Signore, il vituperio fatto ai tuoi servitori: ricordati ch’io porto in seno quello di tutti i grandi popoli,
 il vituperio di cui t’hanno coperto i tuoi nemici, o Eterno, il vituperio che han gettato sui passi del tuo unto.
 Benedetto sia l’Eterno in perpetuo. Amen, Amen!
-
 Preghiera di Mosè, uomo di Dio. O Signore, tu sei stato per noi un rifugio d’età in età.
 Avanti che i monti fossero nati e che tu avessi formato la terra e il mondo, anzi, ab eterno in eterno, tu sei Dio.
 Tu fai tornare i mortali in polvere e dici: Ritornate, o figliuoli degli uomini.
@@ -15474,6 +15474,7 @@ Tu camminerai sul leone e sull’aspide, calpesterai il leoncello e il serpente.
 Poich’egli ha posta in me la sua affezione, io lo libererò; lo leverò in alto, perché conosce il mio nome.
 Egli m’invocherà, ed io gli risponderò; sarò con lui nella distretta; lo libererò, e lo glorificherò.
 Lo sazierò di lunga vita, e gli farò vedere la mia salvezza.
+
 Salmo. Canto per il giorno del sabato. Buona cosa è celebrare l’Eterno, e salmeggiare al tuo nome, o Altissimo;
 proclamare la mattina la tua benignità, e la tua fedeltà ogni notte,
 sul decacordo e sul saltèro, con l’accordo solenne dell’arpa!
@@ -15489,7 +15490,6 @@ Il giusto fiorirà come la palma, crescerà come il cedro sul Libano.
 Quelli che son piantati nella casa dell’Eterno fioriranno nei cortili del nostro Dio.
 Porteranno ancora del frutto nella vecchiaia; saranno pieni di vigore e verdeggianti,
 per annunziare che l’Eterno è giusto; egli è la mia ròcca, e non v’è ingiustizia in lui.
-
 L’Eterno regna; egli s’è rivestito di maestà; l’Eterno s’è rivestito, s’è cinto di forza; il mondo quindi è stabile, e non sarà smosso.
 Il tuo trono è saldo ab antico, tu sei ab eterno.
 I fiumi hanno elevato, o Eterno, i fiumi hanno elevato la loro voce; i fiumi elevano il lor fragore.
@@ -15585,6 +15585,7 @@ Io sterminerò chi sparla in segreto del suo prossimo; e chi ha l’occhio alter
 Avrò gli occhi sui fedeli del paese perché dimorino meco; chi cammina per la via dell’integrità, quello sarà mio servitore.
 Chi pratica la frode non abiterà nella mia casa; chi proferisce menzogna non sussisterà davanti agli occhi miei.
 Ogni mattina distruggerò tutti gli empi del paese per estirpare dalla città dell’Eterno tutti gli operatori d’iniquità.
+
 Preghiera dell’afflitto quand’è abbattuto e spande il suo lamento dinanzi all’Eterno. Deh ascolta la mia preghiera, o Eterno, e venga fino a te il mio grido!
 Non mi nasconder la tua faccia nel dì della mia distretta; inclina a me il tuo orecchio; nel giorno che io grido, affrettati a rispondermi.
 Poiché i miei giorni svaniscono come fumo, e le mie ossa si consumano come un tizzone.
@@ -15613,7 +15614,6 @@ Tu fondasti ab antico la terra, e i cieli son l’opera delle tue mani.
 Essi periranno, ma tu rimani; tutti quanti si logoreranno come un vestito; tu li muterai come una veste e saranno mutati.
 Ma tu sei sempre lo stesso, e gli anni tuoi non avranno mai fine.
 I figliuoli de’ tuoi servitori avranno una dimora, e la loro progenie sarà stabilita nel tuo cospetto.
-
 Di Davide. Benedici, anima mia, l’Eterno; e tutto quello ch’è in me, benedica il nome suo santo.
 Benedici, anima mia l’Eterno, e non dimenticare alcuno de’ suoi benefici.
 Egli è quel che ti perdona tutte le tue iniquità, che sana tutte le tue infermità,
@@ -15807,6 +15807,7 @@ Egli spande lo sprezzo sui principi, e li fa errare per deserti senza via;
 ma innalza il povero traendolo dall’afflizione, e fa moltiplicar le famiglie a guisa di gregge.
 Gli uomini retti lo vedono e si rallegrano, ed ogni iniquità ha la bocca chiusa.
 Chi è savio osservi queste cose, e consideri la benignità dell’Eterno.
+
 Canto. Salmo di Davide. Il mio cuore è ben disposto, o Dio, io canterò e salmeggerò, e la mia gloria pure.
 Destatevi, saltèro e cetra, io voglio risvegliare l’alba.
 Io ti celebrerò fra i popoli, o Eterno, e a te salmeggerò fra le nazioni.
@@ -15820,7 +15821,6 @@ Chi mi condurrà nella città forte? Chi mi menerà fino in Edom?
 Non sarai tu, o Dio, che ci hai rigettati e non esci più, o Dio, coi nostri eserciti?
 Dacci aiuto per uscir dalla distretta, poiché vano è il soccorso dell’uomo.
 Con Dio noi faremo prodezze, ed egli schiaccerà i nostri nemici.
-
 Per il Capo de’ musici. Salmo di Davide. O Dio della mia lode, non tacere,
 perché la bocca dell’empio e la bocca di frode si sono aperte contro di me; hanno parlato contro di me con lingua bugiarda.
 M’hanno assediato con parole d’odio, e m’hanno fatto guerra senza cagione.
@@ -16329,6 +16329,7 @@ O Eterno, non odio io quelli che t’odiano? E non aborro io quelli che si levan
 Io li odio di un odio perfetto; li tengo per miei nemici.
 Investigami, o Dio, e conosci il mio cuore. Provami, e conosci i miei pensieri.
 E vedi se v’è in me qualche via iniqua, e guidami per la via eterna.
+
 Per il Capo de’ musici. Salmo di Davide. Liberami, o Eterno, dall’uomo malvagio; guardami dall’uomo violento,
 i quali macchinano delle malvagità nel loro cuore, e continuamente muovono guerre.
 Aguzzano la loro lingua come il serpente, hanno un veleno d’aspide sotto le loro labbra. Sela.
@@ -16342,7 +16343,6 @@ Cadano loro addosso dei carboni accesi! Siano gettati nel fuoco, in fosse profon
 Il maldicente non sarà stabilito sulla terra; il male darà senza posa la caccia all’uomo violento.
 Io so che l’Eterno farà ragione all’afflitto e giustizia ai poveri.
 Certo i giusti celebreranno il tuo nome; li uomini retti abiteranno alla tua presenza.
-
 Salmo di Davide. O Eterno io t’invoco; affrettati a rispondermi. Porgi l’orecchio alla mia voce quand’io grido a te.
 La mia preghiera stia nel tuo cospetto come l’incenso, l’elevazione delle mie mani come il sacrifizio della sera.
 O Eterno, poni una guardia dinanzi alla mia bocca, guarda l’uscio delle mie labbra.
@@ -16353,6 +16353,7 @@ Come quando si ara e si rompe la terra, le nostre ossa sono sparse all’ingress
 Poiché a te son vòlti gli occhi miei, o Eterno, o Signore; in te mi rifugio, non abbandonare l’anima mia.
 Guardami dal laccio che m’hanno teso, e dagli agguati degli operatori d’iniquità.
 Cadano gli empi nelle loro proprie reti, mentre io passerò oltre.
+
 Cantico di Davide, quand’era nella spelonca. Preghiera. Io grido con la mia voce all’Eterno; con la mia voce supplico l’Eterno.
 Effondo il mio lamento dinanzi a lui, espongo dinanzi a lui la mia tribolazione.
 Quando lo spirito mio è abbattuto in me, tu conosci il mio sentiero. Sulla via per la quale io cammino, essi hanno nascosto un laccio per me.
@@ -16360,7 +16361,6 @@ Guarda alla mia destra e vedi; non v’è alcuno che mi riconosca. Ogni rifugio 
 Io grido a te, o Eterno. Io dico: Tu sei il mio rifugio, la mia parte nella terra dei viventi.
 Sii attento al mio grido, perché son ridotto in molto misero stato. Liberami da quelli che mi perseguitano, perché sono più forti di me.
 Trai di prigione l’anima mia, ond’io celebri il tuo nome. I giusti trionferanno meco, perché m’avrai colmato di beni.
-
 Salmo di Davide. O Eterno, ascolta la mia preghiera, porgi l’orecchio alle mie supplicazioni; nella tua fedeltà e nella tua giustizia, rispondimi,
 e non venire a giudicio col tuo servitore, perché nessun vivente sarà trovato giusto nel tuo cospetto.
 Poiché il nemico perseguita l’anima mia; egli calpesta al suolo la mia vita; mi fa abitare in luoghi tenebrosi come quelli che son morti già da lungo tempo.
@@ -17465,7 +17465,6 @@ Meglio un giovinetto povero e savio, d’un re vecchio e stolto che non sa più 
 E’ uscito di prigione per esser re: egli, ch’era nato povero nel suo futuro regno.
 Io ho visto tutti i viventi che vanno e vengono sotto il sole unirsi al giovinetto, che dovea succedere al re e regnare al suo posto.
 Senza fine eran tutto il popolo, tutti quelli alla testa dei quali ei si trovava. Eppure, quelli che verranno in seguito non si rallegreranno di lui! Anche questo è vanità e un correr dietro al vento.
-
 Bada ai tuoi passi quando vai alla casa di Dio, e appressati per ascoltare, anziché per offrire il sacrifizio degli stolti, i quali non sanno neppure che fanno male.
 Non esser precipitoso nel parlare, e il tuo cuore non s’affretti a proferir verbo davanti a Dio; perché Dio è in cielo e tu sei sulla terra; le tue parole sian dunque poche;
 poiché colla moltitudine delle occupazioni vengono i sogni, e colla moltitudine delle parole, i ragionamenti insensati.
@@ -17485,6 +17484,7 @@ Anche questo è un male grave: ch’ei se ne vada tal e quale era venuto; e qual
 E per di più, durante tutta la vita egli mangia nelle tenebre, e ha molti fastidi, malanni e crucci.
 Ecco quello che ho veduto: buona e bella cosa è per l’uomo mangiare, bere, godere del benessere in mezzo a tutta la fatica ch’ei dura sotto il sole, tutti i giorni di vita che Dio gli ha dati; poiché questa è la sua parte.
 E ancora se Dio ha dato a un uomo delle ricchezze e dei tesori, e gli ha dato potere di goderne, di prenderne la sua parte e di gioire della sua fatica, è questo un dono di Dio;
+poiché un tal uomo non si ricorderà troppo dei giorni della sua vita, giacché Dio gli concede gioia nel cuore.
 V’è un male che ho veduto sotto il sole e che grava di frequente sugli uomini:
 eccone uno a cui Dio dà ricchezze, tesori e gloria, in guisa che nulla manca all’anima sua di tutto ciò che può desiderare, ma Dio non gli dà il potere di goderne; ne gode uno straniero. Ecco una vanità e un male grave.
 Se uno generasse cento figliuoli, vivesse molti anni sì che i giorni de’ suoi anni si moltiplicassero, se l’anima sua non si sazia di beni ed ei non ha sepoltura, io dico che un aborto è più felice di lui;
@@ -17694,6 +17694,7 @@ ma la mia colomba, la perfetta mia, è unica; è l’unica di sua madre, la pres
 Chi è colei che appare come l’alba, bella come la luna, pura come il sole, tremenda come un esercito a bandiere spiegate?
 Io son discesa nel giardino de’ noci a vedere le piante verdi della valle, a veder se le viti mettevan le loro gemme, se i melagrani erano in fiore.
 Io non so come, il mio desiderio m’ha resa simile ai carri d’Amminadab.
+(H7-1) Torna, torna, o Sulamita, torna, torna, che ti miriamo. Perché mirate la Sulamita come una danza a due schiere?
 (H7-2) Come son belli i tuoi piedi ne’ loro calzari, o figliuola di principe! I contorni delle tue anche son come monili, opera di mano d’artefice.
 (H7-3) Il tuo seno e una tazza rotonda, dove non manca mai vino profumato. Il tuo corpo è un mucchio di grano, circondato di gigli.
 (H7-4) Le tue due mammelle paion due gemelli di gazzella.
@@ -17707,7 +17708,6 @@ Io non so come, il mio desiderio m’ha resa simile ai carri d’Amminadab.
 (H7-12) Vieni, amico mio, usciamo ai campi, passiam la notte ne’ villaggi!
 (H7-13) Fin dal mattino andremo nelle vigne; vedremo se la vite ha sbocciato, se il suo fiore s’apre, se i melagrani fioriscono. Quivi ti darò le mie carezze.
 (H7-14) Le mandragole mandano profumo, e sulle nostre porte stanno frutti deliziosi d’ogni sorta, nuovi e vecchi, che ho serbati per te, amico mio.
-
 Oh perché non sei tu come un mio fratello, allattato dalle mammelle di mia madre! Trovandoti fuori, ti bacerei, e nessuno mi sprezzerebbe.
 Ti condurrei, t’introdurrei in casa di mia madre, tu mi ammaestreresti, e io ti darei a bere del vino aromatico, del succo del mio melagrano.
 La sua sinistra sia sotto il mio capo, e la sua destra m’abbracci!
@@ -17897,7 +17897,6 @@ Se vi si dice: “Consultate quelli che evocano gli spiriti e gli indovini, quel
 Alla legge! alla testimonianza! Se il popolo non parla così, non vi sarà per lui alcuna aurora!
 Andrà errando per il paese, affranto, affamato; e quando avrà fame, s’irriterà, maledirà il suo re e il suo Dio. Volgerà lo sguardo in alto,
 lo volgerà verso la terra, ed ecco, non vedrà che distretta, tenebre, oscurità piena d’angoscia, e sarà sospinto in fitta tenebria.
-
 (H8-23) Ma le tenebre non dureranno sempre per la terra ch’è ora nell’angoscia. Come ne’ tempi passati Iddio coprì d’obbrobrio il paese di Zabulon e il paese di Neftali, così nei tempi avvenire coprirà di gloria la terra vicina al mare, di là del Giordano, la Galilea de’ Gentili.
 (H9-1) Il popolo che camminava nelle tenebre, vede una gran luce; su quelli che abitavano il paese dell’ombra della morte, la luce risplende.
 (H9-2) Tu moltiplichi il popolo, tu gli largisci una gran gioia; ed egli si rallegra nel tuo cospetto come uno si rallegra al tempo della mèsse, come uno giubila quando si spartisce il bottino.
@@ -17918,6 +17917,7 @@ lo volgerà verso la terra, ed ecco, non vedrà che distretta, tenebre, oscurit�
 (H9-17) Poiché la malvagità arde come il fuoco, che divora rovi e pruni e divampa nel folto della foresta, donde s’elevano vorticosamente colonne di fumo.
 (H9-18) Per l’ira dell’Eterno degli eserciti il paese è in fiamme, e il popolo è in preda al fuoco; nessuno risparmia il fratello.
 (H9-19) Si saccheggia a destra, e si ha fame; si divora a sinistra, e non si è saziati; ognuno divora la carne del proprio braccio:
+(H9-20) Manasse divora Efraim, ed Efraim Manasse; e insieme piomban su Giuda. E, con tutto ciò, l’ira sua non si calma, e la sua mano rimane distesa.
 Guai a quelli che fanno decreti iniqui e a quelli che redigono in iscritto sentenze ingiuste,
 per negare giustizia ai miseri, per spogliare del loro diritto i poveri del mio popolo, per far delle vedove la loro preda e degli orfani il loro bottino!
 E che farete nel giorno che Dio vi visiterà, nel giorno che la ruina verrà di lontano? A chi fuggirete in cerca di soccorso? e dove lascerete quel ch’è la vostra gloria?
@@ -18953,8 +18953,7 @@ Nondimeno, tu sei nostro padre; poiché Abrahamo non sa chi siamo, e Israele non
 O Eterno, perché ci fai errare lungi dalla tue vie, e induri il nostro cuore perché non ti tema? Ritorna, per amor dei tuoi servi, delle tribù della tua eredità!
 Per ben poco tempo il tuo popolo santo ha posseduto il paese; i nostri nemici han calpestato il tuo santuario.
 Noi siam diventati come quelli che tu non hai mai governati, come quelli che non portano il tuo nome!
-Oh squarciassi tu pure i cieli, e scendessi! Dinanzi a te sarebbero scossi i monti.
-Come il fuoco accende i rami secchi, come il fuoco fa bollir l’acqua, tu faresti conoscere il tuo nome ai tuoi avversari, e le nazioni tremerebbero dinanzi a te.
+Oh squarciassi tu pure i cieli, e scendessi! Dinanzi a te sarebbero scossi i monti. Come il fuoco accende i rami secchi, come il fuoco fa bollir l’acqua, tu faresti conoscere il tuo nome ai tuoi avversari, e le nazioni tremerebbero dinanzi a te.
 Quando facesti delle cose tremende che noi non aspettavamo, tu discendesti, e i monti furono scossi dinanzi a te.
 Mai s’era inteso, mai orecchio avea sentito dire, mai occhio aveva veduto che un altro Dio, fuori di te, agisse a pro di quegli che spera in lui.
 Tu vai incontro a chi gode nel praticar la giustizia, a chi, camminando nelle tue vie, si ricorda di te; ma tu ti sei adirato contro di noi, perché abbiamo peccato; e ciò ha durato da tanto tempo… sarem noi salvati?
@@ -18964,6 +18963,7 @@ Nondimeno, o Eterno, tu sei nostro padre; noi siamo l’argilla; tu, colui che c
 Non t’adirare fino all’estremo, o Eterno! e non ti ricordare dell’iniquità in perpetuo; ecco, guarda, ten preghiamo; noi siamo tutti tuo popolo.
 Le tue città sante sono un deserto; Sion è un deserto, Gerusalemme, una desolazione.
 La nostra casa santa e magnifica, dove i nostri padri ti celebrarono, è stata preda alle fiamme, e tutto quel che avevamo di più caro è stato devastato.
+Dinanzi a queste cose ti conterrai tu, o Eterno? tacerai tu e ci affliggerai fino all’estremo?
 Io sono stato ricercato da quelli che prima non chiedevano di me, sono stato trovato da quelli che prima non mi cercavano; ho detto: “Eccomi, eccomi”, a una nazione che non portava il mio nome.
 Ho stese tutto il giorno le mani verso un popolo ribelle che cammina per una via non buona, seguendo i propri pensieri;
 verso un popolo che del continuo mi provoca sfacciatamente ad ira, che offre sacrifizi nei giardini e fa fumare profumi sui mattoni;
@@ -19242,7 +19242,6 @@ Ecco il grido d’angoscia della figliuola del mio popolo da terra lontana: “L
 “La mèsse è passata, l’estate è finita, e noi non siamo salvati”.
 Per la piaga della figliuola del mio popolo io son tutto affranto; sono in lutto, sono in preda alla costernazione.
 Non v’è egli balsamo in Galaad? Non v’è egli colà alcun medico? Perché dunque la piaga della figliuola del mio popolo non è stata medicata?
-
 Oh fosse pur la mia testa mutata in acqua, e fosser gli occhi miei una fonte di lacrime! Io piangerei giorno e notte gli uccisi della figliuola del mio popolo!
 Oh se avessi nel deserto un rifugio da viandanti! Io abbandonerei il mio popolo e me n’andrei lungi da costoro, perché son tutti adulteri, un’adunata di traditori.
 Tendono la lingua, ch’è il loro arco, per scoccar menzogne; son diventati potenti nel paese, ma non per agir con fedeltà; poiché procedono di malvagità in malvagità, e non conoscono me, dice l’Eterno.
@@ -19268,6 +19267,7 @@ Di’: Così parla l’Eterno: I cadaveri degli uomini giaceranno come letame su
 Così parla l’Eterno: Il savio non si glori della sua saviezza, il forte non si glori della sua forza, il ricco non si glori della sua ricchezza;
 ma chi si gloria si glori di questo: che ha intelligenza e conosce me, che sono l’Eterno, che esercita la benignità, il diritto e la giustizia sulla terra; perché di queste cose mi compiaccio, dice l’Eterno.
 Ecco, i giorni vengono, dice l’Eterno, ch’io punirò tutti i circoncisi che sono incirconcisi:
+l’Egitto, Giuda, Edom, i figliuoli di Ammon, Moab, e tutti quelli che si tagliano i canti della barba, e abitano nel deserto; poiché tutte le nazioni sono incirconcise, e tutta la casa d’Israele e incirconcisa di cuore.
 Ascoltate la parola che l’Eterno vi rivolge, o casa d’Israele!
 Così parla l’Eterno: Non imparate a camminare nella via delle nazioni, e non abbiate paura de’ segni del cielo, perché sono le nazioni quelle che ne hanno paura.
 Poiché i costumi dei popoli sono vanità; giacché si taglia un albero nella foresta e le mani dell’operaio lo lavorano con l’ascia;
@@ -21006,6 +21006,11 @@ Io mi compiacerò di voi come d’un profumo d’odore soave, quando vi avrò tr
 e voi conoscerete che io sono l’Eterno, quando v’avrò condotti nella terra d’Israele, paese che giurai di dare ai vostri padri.
 E là vi ricorderete della vostra condotta e di tutte le azioni con le quali vi siete contaminati, e sarete disgustati di voi stessi, per tutte le malvagità che avete commesse;
 e conoscerete che io sono l’Eterno, quando avrò agito con voi per amor del mio nome, e non secondo la vostra condotta malvagia, né secondo le vostre azioni corrotte, o casa d’Israele! dice il Signore, l’Eterno”.
+(H21-1) E la parola dell’Eterno mi fu rivolta in questi termini:
+(H21-2) “Figliuol d’uomo, vòlta la faccia dal lato di mezzogiorno, rivolgi la parola al mezzogiorno, e profetizza contro la foresta della campagna meridionale,
+(H21-3) e di’ alla foresta del mezzodì: ascolta la parola dell’Eterno! Così parla il Signore, l’Eterno: Ecco, io accendo in te un fuoco che divorerà in te ogni albero verde e ogni albero secco; la fiamma dell’incendio non si estinguerà, e tutto ciò ch’è sulla faccia del suolo ne sarà divampato, dal mezzogiorno al settentrione;
+(H21-4) e ogni carne vedrà che io, l’Eterno, son quegli che ho acceso il fuoco, che non s’estinguerà”.
+(H21-5) E io dissi: “Ahimè, Signore, Eterno! Costoro dicon di me: Egli non fa che parlare in parabole”.
 (H21-6) E la parola dell’Eterno mi fu rivolta in questi termini:
 (H21-7) “Figliuol d’uomo, vòlta la faccia verso Gerusalemme, e rivolgi la parola ai luoghi santi, e profetizza contro il paese d’Israele;
 (H21-8) e di’ al paese d’Israele: Così parla l’Eterno: Eccomi a te! Io trarrò la mia spada dal suo fodero, e sterminerò in mezzo a te giusti e malvagi.
@@ -21038,11 +21043,6 @@ e conoscerete che io sono l’Eterno, quando avrò agito con voi per amor del mi
 (H21-35) Riponi la spada nel suo fodero! Io ti giudicherò nel luogo stesso dove fosti creata, nel paese della tua origine;
 (H21-36) e riverserò su di te la mia indignazione, soffierò contro di te nel fuoco della mia ira, e ti darò in mano d’uomini brutali, artefici di distruzione.
 (H21-37) Tu sarai pascolo al fuoco, il tuo sangue sarà in mezzo al paese; tu non sarai più ricordata, perché io, l’Eterno, son quegli che ho parlato”.
-
-
-
-
-
 E la parola dell’Eterno mi fu rivolta in questi termini:
 “Ora, figliuol d’uomo, non giudicherai tu, non giudicherai tu questa città di sangue? Falle dunque conoscere tutte le sue abominazioni! e di’:
 Così parla il Signore, l’Eterno: O città, che spandi il sangue in mezzo a te perché il tuo tempo giunga, e che ti fai degl’idoli per contaminarti!
@@ -21904,9 +21904,6 @@ E i satrapi, i prefetti, i governatori e i consiglieri del re, essendosi adunati
 E Nebucadnetsar prese a dire: “Benedetto sia l’Iddio di Shadrac, di Meshac e di Abed-nego, il quale ha mandato il suo angelo, e ha liberato i suoi servi che hanno confidato in lui, hanno trasgredito l’ordine del re, e hanno esposto i loro corpi, per non servire e non adorare altro dio che il loro!
 Perciò, io faccio questo decreto: che chiunque, a qualsiasi popolo, nazione o lingua appartenga, dirà male dell’Iddio di Shadrac, Meshac e Abed-nego, sia fatto a pezzi, e la sua casa sia ridotta in un immondezzaio; perché non v’è alcun altro dio che possa salvare a questo modo”.
 Allora il re fece prosperare Shadrac, Meshac e Abed-nego nella provincia di Babilonia.
-
-
-
 “Il re Nebucadnetsar a tutti i popoli, a tutte le nazioni e le lingue, che abitano su tutta la terra. La vostra pace abbondi.
 M’è parso bene di far conoscere i segni e i prodigi che l’Iddio altissimo ha fatto nella mia persona.
 Come son grandi i suoi segni! Come son potenti i suoi prodigi! Il suo regno è un regno eterno, e il suo dominio dura di generazione in generazione.
@@ -21941,6 +21938,9 @@ Il re aveva ancora la parola in bocca, quando una voce discese dal cielo: “Sap
 e tu sarai cacciato di fra gli uomini, la tua dimora sarà con le bestie de’ campi; ti sarà data a mangiare dell’erba come ai buoi, e passeranno su di te sette tempi, finché tu non riconosca che l’Altissimo domina sul regno degli uomini e lo dà a chi vuole”.
 In quel medesimo istante quella parola si adempì su Nebucadnetsar. Egli fu cacciato di fra gli uomini, mangiò l’erba come ai buoi, e il suo corpo fu bagnato dalla rugiada del cielo, finché il pelo gli crebbe come le penne alle aquile, e le unghie come agli uccelli.
 “Alla fine di que’ giorni, io, Nebucadnetsar, alzai gli occhi al cielo, la ragione mi tornò, e benedissi l’Altissimo, e lodai e glorificai colui che vive in eterno, il cui dominio è un dominio perpetuo, e il cui regno dura di generazione in generazione.
+Tutti gli abitanti della terra son da lui reputati un nulla; egli agisce come vuole con l’esercito del cielo e con gli abitanti della terra; e non v’è alcuno che possa fermare la sua mano o dirgli: Che fai?
+In quel tempo la ragione mi tornò; la gloria del mio regno, la mia maestà, il mio splendore mi furono restituiti; i miei consiglieri e i miei grandi mi cercarono, e io fui ristabilito nel mio regno, e la mia grandezza fu accresciuta più che mai.
+Ora, io, Nebucadnetsar, lodo, esalto e glorifico il Re del cielo, perché tutte le sue opere sono, verità, e le sue vie, giustizia, ed egli ha il potere di umiliare quelli che camminano superbamente.
 Il re Belsatsar fece un gran convito a mille de’ suoi grandi; e bevve del vino in presenza dei mille.
 Belsatsar, mentre stava assaporando il vino, ordinò che si recassero i vasi d’oro e d’argento che Nebucadnetsar suo padre aveva portati via dal tempio di Gerusalemme, perché il re, i suoi grandi, le sue mogli e le sue concubine se ne servissero per bere.
 Allora furono recati i vasi d’oro ch’erano stati portati via dal tempio, dalla casa di Dio, ch’era in Gerusalemme; e il re, i suoi grandi, le sue mogli e le sue concubine se ne servirono per bere.
@@ -21971,6 +21971,7 @@ TEKEL: tu sei stato pesato con la bilancia, e sei stato trovato mancante.
 PERES: il tuo regno è diviso, e dato ai Medi e ai Persiani”.
 Allora, per ordine di Belsatsar, Daniele fu rivestito di porpora, gli fu messa al collo una collana d’oro, e fu proclamato che egli sarebbe terzo nel governo del regno.
 In quella stessa notte, Belsatsar, re de’ Caldei, fu ucciso;
+e Dario il Medo, ricevette il regno, all’età di sessantadue anni.
 Parve bene a Dario di stabilire sul regno centoventi satrapi, i quali fossero per tutto il regno;
 E sopra questi, tre capi, uno de’ quali era Daniele, perché questi satrapi rendessero loro conto, e il re non avesse a soffrire alcun danno.
 Or questo Daniele si distingueva più dei capi e dei satrapi, perché c’era in lui uno spirito straordinario; e il re pensava di stabilirlo sopra tutto il regno.
@@ -21999,7 +22000,6 @@ Allora il re Dario scrisse a tutti i popoli, a tutte le nazioni e lingue che abi
 Io decreto che in tutto il dominio del mio regno si tema e si tremi nel cospetto dell’Iddio di Daniele; perch’egli è l’Iddio vivente, che sussiste in eterno; il suo regno non sarà mai distrutto, e il suo dominio durerà sino alla fine.
 Egli libera e salva, e opera segni e prodigi in cielo e in terra; egli è quei che ha liberato Daniele dalle branche dei leoni”.
 E questo Daniele prosperò sotto il regno di Dario, e sotto il regno di Ciro, il Persiano.
-
 Il primo anno di Belsatsar, re di Babilonia, Daniele, mentr’era a letto, fece un sogno, ed ebbe delle visioni nella sua mente. Poi scrisse il sogno, e narrò la sostanza delle cose.
 Daniele dunque prese a dire: Io guardavo, nella mia visione notturna, ed ecco scatenarsi sul mar grande i quattro venti del cielo.
 E quattro grandi bestie salirono dal mare, una diversa dall’altra.
@@ -22170,6 +22170,8 @@ Ed essa concepì di nuovo, e partorì una figliuola. E l’Eterno disse ad Osea:
 Ma avrò compassione della casa di Giuda; li salverò mediante l’Eterno, il loro Dio; non li salverò mediante arco, né spada, né battaglia, né cavalli, né cavalieri”.
 Or quand’ella ebbe divezzato Lo-ruhama, concepì e partorì un figliuolo.
 E l’Eterno disse ad Osea: “Mettigli nome Lo-ammi; poiché voi non siete mio popolo, e io non son vostro”.
+Nondimeno, il numero de’ figliuoli d’Israele sarà come la rena del mare, che non si può misurare né contare; e avverrà che invece di dir loro, come si diceva: “Voi non siete mio popolo”, sarà loro detto: “Siete figliuoli dell’Iddio vivente”.
+E i figliuoli di Giuda e i figliuoli d’Israele si aduneranno assieme, si daranno un capo unico, e saliranno fuor dal paese; poiché grande è il giorno di Jizreel.
 Dite ai vostri fratelli: “Ammi!” e alle vostre sorelle “Ruhama!”
 Contendete con vostra madre, contendete! poich’essa non è mia moglie, né io son suo marito! Allontani dalla sua faccia le sue prostituzioni, e i suoi adulteri di fra le sue mammelle;
 altrimenti, io la spoglierò nuda, la metterò com’era nel dì che nacque, la renderò simile a un deserto, la ridurrò come una terra arida, e la farò morir di sete.
@@ -22193,8 +22195,6 @@ Ti fidanzerò a me in fedeltà, e tu conoscerai l’Eterno.
 E in quel giorno avverrà ch’io ti risponderò, dice l’Eterno: risponderò al cielo, ed esso risponderà alla terra;
 e la terra risponderà al grano, al vino, all’olio, e questi risponderanno a Jizreel.
 Io lo seminerò per me in questa terra, e avrò compassione di Lo-ruhama; e dirò a Lo-ammi: “Tu sei il popolo mio!” ed egli mi risponderà: “Mio Dio!”
-
-
 E l’Eterno mi disse: “Va’ ancora, e ama una donna amata da un amante e adultera, come l’Eterno ama i figliuoli d’Israele, i quali anch’essi si volgono ad altri dèi, e amano le schiacciate d’uva”.
 Io me la comprai dunque per quindici sicli d’argento, per un omer d’orzo e per un lethec d’orzo,
 e le dissi: “Stattene per parecchio tempo aspettando me: non ti prostituire e non darti ad alcun uomo; e io farò lo stesso per te”.
@@ -22318,6 +22318,7 @@ Il mio popolo persiste a sviarsi da me; lo s’invita a guardare in alto, ma nes
 Io non sfogherò l’ardente mia ira, non distruggerò Efraim di nuovo, perché sono Dio, e non un uomo, sono il Santo in mezzo a te, e non verrò nel mio furore.
 Essi seguiranno l’Eterno, che ruggirà come un leone, perch’egli ruggirà, e i figliuoli accorreranno in fretta dall’occidente.
 Accorreranno in fretta dall’Egitto come uccelli, e dal paese d’Assiria come colombe; e io li farò abitare nelle loro case, dice l’Eterno.
+(H12-1) Efraim mi circonda di menzogne, e la casa d’Israele, di frode. Giuda pure è sempre ancora incostante di fronte a Dio, di fronte al Santo fedele.
 (H12-2) Efraim si pasce di vento e va dietro al vento d’oriente; ogni giorno moltiplica le menzogna e le violenze; fa alleanza con l’Assiria, e porta dell’olio in Egitto.
 (H12-3) L’Eterno è anche in lite con Giuda, e punirà Giacobbe per la sua condotta, gli renderà secondo le sue opere.
 (H12-4) Nel seno materno egli prese il fratello per il calcagno, e, nel suo vigore, lottò con Dio;
@@ -22332,7 +22333,6 @@ Accorreranno in fretta dall’Egitto come uccelli, e dal paese d’Assiria come 
 (H12-13) Giacobbe fuggì nella pianura d’Aram, e Israele servì per una moglie, e per una moglie si fe’ guardiano di greggi.
 (H12-14) Mediante un profeta, l’Eterno trasse Israele fuori d’Egitto; e Israele fu custodito da un profeta.
 (H12-15) Efraim ha provocato amaramente il suo Signore; perciò questi gli farà ricadere addosso il sangue che ha versato; e farà tornare su lui i suoi obbrobri.
-
 Quando Efraim parlava, era uno spavento; egli s’era innalzato in Israele, ma, quando si rese colpevole col servire a Baal, morì.
 E ora continuano a peccare, si fanno col loro argento delle immagini fuse, degl’idoli di loro invenzione, che son tutti opera d’artefici. E di loro si dice: “Scannano uomini, baciano vitelli!”
 Perciò saranno come la nuvola mattutina, come la rugiada che di buon’ora scompare, come la pula che il vento porta via dall’aia, come il fumo ch’esce dalla finestra.
@@ -22348,6 +22348,7 @@ L’iniquità di Efraim è legata in fascio, il suo peccato è tenuto in serbo.
 Dolori di donna di parto verranno per lui; egli è un figliuolo non savio; poiché, quand’è giunto il momento, non si presenta per nascere.
 Io li riscatterei dal potere del soggiorno de’ morti, li redimerei dalla morte; sarei la tua peste, o morte, sarei la tua distruzione, o soggiorno de’ morti; ma il lor pentimento è nascosto agli occhi miei!
 Sia egli pur fertile tra i suoi fratelli, il vento d’oriente verrà, il vento dell’Eterno, che sale dal deserto; e le sue sorgenti saranno essiccate, e le sue fonti, prosciugate. Il nemico porterà via il tesoro de’ suoi oggetti preziosi.
+Samaria sarà punita della sua colpa, perché si è ribellata al suo Dio. Cadranno per la spada; i loro bambini saranno schiacciati, le loro donne incinte saranno sventrate.
 O Israele, torna all’Eterno, al tuo Dio! poiché tu sei caduto per la tua iniquità.
 Prendete con voi delle parole, e tornate all’Eterno! Ditegli: “Perdona tutta l’iniquità, e accetta questo bene; e noi t’offriremo, invece di giovenchi, l’offerta di lode delle nostre labbra.
 L’Assiria non ci salverà, noi non monteremo più su cavalli, e non diremo più Dio nostro all’opera delle nostre mani; poiché presso di te l’orfano trova misericordia”.
@@ -22357,7 +22358,6 @@ I suoi rami si stenderanno; la sua bellezza sarà come quella dell’ulivo, e la
 Quelli che abiteranno alla sua ombra faranno di nuovo crescere il grano, e fioriranno come la vite; saranno famosi come il vino del Libano.
 Efraim potrà dire: “Che cosa ho io più da fare con gl’idoli?” Io lo esaudirò, e veglierò su lui; io, che sono come un verdeggiante cipresso; da me verrà il tuo frutto.
 Chi è savio ponga mente a queste parole! Chi è intelligente le riconosca! Poiché le vie dell’Eterno sono rette; i giusti cammineranno per esse, ma i trasgressori vi cadranno.
-
 La parola dell’Eterno che fu rivolta a Gioele, figliuolo di Pethuel.
 Udite questo, o vecchi! Porgete orecchio, voi tutti abitanti del paese! Avvenne egli mai simil cosa ai giorni vostri o ai giorni de’ vostri padri?
 Raccontatelo ai vostri figliuoli, e i vostri figliuoli ai loro figliuoli, e i loro figliuoli all’altra generazione!
@@ -22405,32 +22405,32 @@ Le aie saran piene di grano, e i tini traboccheranno di vino e d’olio;
 e vi compenserò delle annate che han mangiato il grillo, la cavalletta, la locusta e il bruco, il mio grande esercito che avevo mandato contro di voi.
 E voi mangerete a sazietà, e loderete il nome dell’Eterno, del vostro Dio, che avrà operato per voi delle maraviglie, e il mio popolo non sarà mai più coperto d’onta.
 E voi conoscerete che io sono in mezzo ad Israele, e che io sono l’Eterno, il vostro Dio, e non ve n’è alcun altro; e il mio popolo non sarà mai più coperto d’onta.
+E, dopo questo, avverrà che io spanderò il mio spirito sopra ogni carne, e i vostri figliuoli e le vostre figliuole profetizzeranno, i vostri vecchi avranno dei sogni, i vostri giovani avranno delle visioni.
+E anche sui servi e sulle serve, spanderò in quei giorni il mio spirito.
+E farò dei prodigi nei cieli e sulla terra: sangue, fuoco, e colonne di fumo.
+Il sole sarà mutato in tenebre, e la luna in sangue prima che venga il grande e terribile giorno dell’Eterno.
+E avverrà che chiunque invocherà il nome dell’Eterno sarà salvato; poiché sul monte Sion ed in Gerusalemme vi sarà salvezza, come ha detto l’Eterno, e fra gli scampati che l’Eterno chiamerà.
 Poiché ecco, in quei giorni, in quel tempo, quando ricondurrò dalla cattività quei di Giuda e di Gerusalemme,
 io radunerò tutte le nazioni, e le farò scendere nella valle di Giosafat; e verrò quivi in giudizio con esse, a proposito del mio popolo e d’Israele, mia eredità, ch’esse hanno disperso fra le nazioni, e del mio paese che hanno spartito fra loro.
 Han tirato a sorte il mio popolo; han dato un fanciullo in cambio d’una meretrice, han venduto una fanciulla per del vino, e si son messi a bere.
 E anche voi, che pretendete da me, Tiro e Sidone, e voi tutte, regioni di Filistia? Volete voi darmi una retribuzione, o volete far del male contro di me? Tosto, in un attimo, io farò ricadere la vostra retribuzione sul vostro capo,
 poiché avete preso il mio argento e il mio oro, e avete portato nei vostri templi il meglio delle mie cose preziose,
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+e avete venduto ai figliuoli degli Javaniti i figliuoli di Giuda e i figliuoli di Gerusalemme, per allontanarli dai loro confini.
+Ecco, io li farò muovere dal luogo dove voi li avete venduti, e farò ricadere la vostra retribuzione sul vostro capo;
+e venderò i vostri figliuoli e le vostre figliuole ai figliuoli di Giuda, che li venderanno ai Sabei, nazione lontana; poiché l’Eterno ha parlato.
+Proclamate questo fra le nazioni! Preparate la guerra! Fate sorgere i prodi! S’accostino, salgano tutti gli uomini di guerra!
+Fabbricate spade con i vostri vomeri, e lance con le vostre roncole! Dica il debole: “Son forte!”
+Affrettatevi, venite, nazioni d’ogn’intorno, e radunatevi! Là, o Eterno, fa’ scendere i tuoi prodi!
+Si muovano e salgan le nazioni alla valle di Giosafat! Poiché là io mi assiderò a giudicar le nazioni d’ogn’intorno.
+Mettete la falce, poiché la mèsse è matura! Venite, calcate, poiché lo strettoio è pieno, i tini traboccano; poiché grande è la loro malvagità.
+Moltitudini! moltitudini! Nella valle del Giudizio! Poiché il giorno dell’Eterno è vicino, nella valle del Giudizio.
+Il sole e la luna s’oscurano, e le stelle ritirano il loro splendore.
+L’Eterno ruggirà da Sion, farà risonar la sua voce da Gerusalemme, e i cieli e la terrà saranno scossi; ma l’Eterno sarà un rifugio per il suo popolo, una fortezza per i figliuoli d’Israele.
+E voi saprete che io sono l’Eterno, il vostro Dio, che dimora in Sion, mio monte santo; e Gerusalemme sarà santa, e gli stranieri non vi passeranno più.
+E in quel giorno avverrà che i monti stilleranno mosto, il latte scorrerà dai colli, e l’acqua fluirà da tutti i rivi di Giuda; e dalla casa dell’Eterno sgorgherà una fonte, che irrigherà la valle di Sittim.
+L’Egitto diventerà una desolazione, e Edom diventerà un desolato deserto a motivo della violenza fatta ai figliuoli di Giuda, sulla terra de’ quali hanno sparso sangue innocente.
+Ma Giuda sussisterà per sempre, e Gerusalemme, d’età in età;
+Io vendicherò il loro sangue, non lo lascerò impunito; e l’Eterno dimorerà in Sion.
 Parole di Amos, uno dei pastori di Tekoa, rivelategli in visione, intorno ad Israele, ai giorni di Uzzia, re di Giuda, e ai giorni di Geroboamo, figliuolo di Joas, re d’Israele, due anni prima del terremoto.
 Egli disse: L’Eterno rugge da Sion, e fa risonar la sua voce da Gerusalemme; i pascoli dei pastori fanno cordoglio, e la vetta del Carmelo è inaridita.
 Così parla l’Eterno: Per tre misfatti di Damasco, anzi per quattro, io non revocherò la mia sentenza. Perché hanno tritano Galaad con trebbie di ferro,
@@ -22614,6 +22614,7 @@ Nondimeno quegli uomini davan forte nei remi per ripigliar terra; ma non potevan
 Allora gridarono all’Eterno, e dissero: “Deh, o Eterno, non lasciar che periamo per risparmiar la vita di quest’uomo, e non ci mettere addosso del sangue innocente; poiché tu, o Eterno, hai fatto quel che ti è piaciuto”.
 Poi presero Giona e lo gettarono in mare; e la furia del mare si calmò.
 E quegli uomini furon presi da un gran timore dell’Eterno; offrirono un sacrifizio all’Eterno, e fecero dei voti.
+(H2-1) E l’Eterno fece venire un gran pesce per inghiottir Giona; e Giona fu nel ventre del pesce tre giorni e tre notti.
 (H2-2) E Giona pregò l’Eterno, il suo Dio, nel ventre del pesce, e disse:
 (H2-3) Io ho gridato all’Eterno dal fondo della mia distretta, ed egli m’ha risposto; dalle viscere del soggiorno dei morti ho gridato, e tu hai udito la mia voce.
 (H2-4) Tu m’hai gettato nell’abisso, nel cuore del mare; la corrente mi ha circondato e tutte le tue onde e tutti i tuoi flutti mi son passati sopra.
@@ -22624,7 +22625,6 @@ E quegli uomini furon presi da un gran timore dell’Eterno; offrirono un sacrif
 (H2-9) Quelli che onorano le vanità bugiarde abbandonano la fonte della loro grazia;
 (H2-10) ma io t’offrirò sacrifizi, con canti di lode; adempirò i voti che ho fatto. La salvezza appartiene all’Eterno.
 (H2-11) E l’Eterno diè l’ordine al pesce, e il pesce vomitò Giona sull’asciutto.
-
 E la parola dell’Eterno fu rivolta a Giona per la seconda volta, in questi termini:
 “Lèvati, va’ a Ninive, la gran città e proclamale quello che io ti comando”.
 E Giona si levò, e andò a Ninive, secondo la parola dell’Eterno. Or Ninive era una grande città dinanzi a Dio, di tre giornate di cammino.
@@ -22700,7 +22700,6 @@ Soffri e gemi, o figliuola di Sion, come donna che partorisce! Poiché ora uscir
 Ora molte nazioni si son radunate contro di te, le quali dicono: “Sia profanata! e i nostri si pascan della vista di Sion!”
 Ma esse non conoscono i pensieri dell’Eterno, non intendono i suoi disegni: poich’egli le raduna come mannelle sull’aia.
 Figliuola di Sion, lèvati, trebbia! perché io farò che sia di ferro il tuo corno, che le tue unghie sian di rame; e tu triterai molti popoli; e consacrerò come interdetto i loro guadagni all’Eterno, e le loro ricchezze al Signore di tutta la terra.
-
 (H4-14) Ora, o figliuola di schiere, raduna le tue schiere! Ci cingono d’assedio: colpiscon con la verga la guancia del giudice d’Israele!
 (H5-1) Ma da te, o Bethlehem Efrata, piccola per essere tra i migliaia di Giuda, da te mi uscirà colui che sarà dominatore in Israele, le cui origini risalgono ai tempi antichi, ai giorni eterni.
 (H5-2) Perciò egli li darà in man dei loro nemici, fino al tempo in cui colei che deve partorire, partorirà; e il resto de’ suoi fratelli tornerà a raggiungere i figliuoli d’Israele.
@@ -22715,6 +22714,7 @@ Figliuola di Sion, lèvati, trebbia! perché io farò che sia di ferro il tuo co
 (H5-11) sterminerò dalla tua mano i sortilegi, e tu non avrai più pronosticatori;
 (H5-12) sterminerò in mezzo a te le tue immagini scolpite e le tue statue, e tu non ti prostrerai più davanti all’opera delle tue mani.
 (H5-13) Io estirperò di mezzo a te i tuoi idoli d’Astarte, e distruggerò le tue città.
+(H5-14) E farò vendetta nella mia ira e nel mio furore delle nazioni che non avran dato ascolto.
 Deh, ascoltate ciò che dice l’Eterno: Lèvati, perora davanti a questi monti, e odano i colli la tua voce!
 Ascoltate, o monti, la causa dell’Eterno, e voi, saldi fondamenti della terra! poiché l’Eterno ha una causa col suo popolo, e vuol discutere con Israele.
 Popolo mio, che t’ho io fatto? In che t’ho io travagliato? Testimonia pure contro di me!
@@ -22765,6 +22765,7 @@ Da te è uscito colui che ha meditato del male contro l’Eterno, che ha macchin
 Così parla l’Eterno: Anche se in piena forza e numerosi, saranno falciati e scompariranno, e s’io t’ho afflitta non t’affliggerò più.
 Ora spezzerò il suo giogo d’addosso a te, e infrangerò i tuoi legami.
 E quanto a te, popolo di Ninive, l’Eterno ha dato quest’ordine: Che non vi sia più posterità del tuo nome; io sterminerò dalla casa delle tue divinità le immagini scolpite e le immagini fuse; io ti preparerò la tomba perché sei divenuto spregevole.
+Ecco, sui monti, i piedi di colui che reca buone novelle, che annunzia la pace! Celebra le tue feste, o Giuda, sciogli i tuoi voti; poiché lo scellerato non passerà più in mezzo a te; egli è sterminato interamente.
 Un distruttore sale contro di te, o Ninive; custodisci bene la fortezza, sorveglia le strade, fortìficati i fianchi, raccogli tutte quante le tue forze!
 Poiché l’Eterno ristabilisce la gloria di Giacobbe, e la gloria d’Israele, perché i saccheggiatori li han saccheggiati, e han distrutto i loro tralci.
 Lo scudo de’ suoi prodi è tinto in rosso, i suoi guerrieri veston di scarlatto; il giorno in cui ei si prepara, l’acciaio dei carri scintilla, e si brandiscon le lance di cipresso.
@@ -22778,7 +22779,6 @@ Essa è vuotata, spogliata, devastata; i cuori si struggono, le ginocchia treman
 Dov’è questo ricetto di leoni, questo luogo dove facevano il pasto i leoncelli, dove passeggiavano il leone, la leonessa e i leoncini, senza che alcuno li spaventasse?
 Quivi il leone sbranava per i suoi piccini, strangolava per le sue leonesse, ed empiva le sue grotte di preda, e le sue tane di rapina.
 Eccomi a te, dice l’Eterno degli eserciti; io arderò i tuoi carri che andranno in fumo, e la spada divorerà i tuoi leoncelli; io sterminerò dalla terra la tua preda, e più non s’udrà la voce de’ tuoi messaggeri.
-
 Guai alla città di sangue, che è tutta piena di menzogna e di violenza e che non cessa di far preda!
 S’ode rumor di sferza, strepito di ruote, galoppo di cavalli, balzar di carri.
 I cavalieri dànno la carica, fiammeggiano le spade, sfolgoran le lance, i feriti abbondano, s’ammontano i cadaveri, sono infiniti i morti, s’inciampa nei cadaveri.
@@ -22962,6 +22962,10 @@ E l’angelo che parlava meco mi disse: “Grida e di’: Così parla l’Eterno
 e provo un grande sdegno contro le nazioni che se ne stanno ora tranquille, e che, quand’io m’indignai un poco contro di essa, contribuirono ad accrescer la sua disgrazia.
 Perciò così parla l’Eterno: Io mi volgo di nuovo a Gerusalemme con compassione; la mia casa vi sarà ricostruita, dice l’Eterno degli eserciti, e la corda sarà di nuovo tirata su Gerusalemme.
 Grida ancora, e di’: Così parla l’Eterno degli eserciti: le mie città rigurgiteranno ancora di beni, e l’Eterno consolerà ancora Sion, e sceglierà ancora Gerusalemme”.
+Poi alzai gli occhi, e guardai, ed ecco quattro corna.
+E io dissi all’angelo che parlava meco: “Che son queste?” Egli mi rispose: “Queste son le corna che hanno disperso Giuda, Israele e Gerusalemme”.
+E l’Eterno mi fece vedere quattro fabbri.
+E io dissi: “Questi, che vengono a fare?” Egli rispose e mi disse: “Quelle là son le corna che hanno disperso Giuda, sì che nessuno alzava più il capo; ma questi qui vengono per spaventarle, per abbattere le corna della nazioni, che hanno alzato il loro corno contro il paese di Giuda per disperderne gli abitanti”.
 E alzai gli occhi, guardai, ed ecco un uomo che aveva in mano una corda da misurare.
 E io dissi: “Dove vai?” Egli mi rispose: “Vado a misurar Gerusalemme, per vedere qual ne sia la larghezza, e quale la lunghezza”.
 Ed ecco, l’angelo che parlava meco si fece avanti, e un altro gli uscì incontro,
@@ -22975,10 +22979,6 @@ Manda gridi di gioia, rallegrati, o figliuola di Sion! poiché ecco, io sto per 
 E in quel giorno molte nazioni s’uniranno all’Eterno, e diventeranno mio popolo; e io abiterò in mezzo a te, e tu conoscerai che l’Eterno degli eserciti m’ha mandato a te.
 E l’Eterno possederà Giuda come sua parte nella terra santa, e sceglierà ancora Gerusalemme.
 Ogni carne faccia silenzio in presenza dell’Eterno! poich’egli s’è destato dalla sua santa dimora”.
-
-
-
-
 E mi fece vedere il sommo sacerdote Giosuè, che stava in piè davanti all’angelo dell’Eterno, e Satana che gli stava alla destra per accusarlo.
 E l’Eterno disse a Satana: “Ti sgridi l’Eterno, o Satana! ti sgridi l’Eterno che ha scelto Gerusalemme! Non è questi un tizzone strappato dal fuoco?”
 Or Giosuè era vestito di vestiti sudici, e stava in piè davanti all’angelo.
@@ -23205,12 +23205,12 @@ Ora dunque noi proclamiam beati i superbi; sì, quelli che operano malvagiamente
 Allora quelli che temono l’Eterno si son parlati l’un all’altro e l’Eterno è stato attento ed ha ascoltato; e un libro è stato scritto davanti a lui, per conservare il ricordo di quelli che temono l’Eterno e rispettano il suo nome.
 Essi saranno, nel giorno ch’io preparo, saranno la mia proprietà particolare, dice l’Eterno degli eserciti; e io li risparmierò, come uno risparmia il figlio che lo serve.
 E voi vedrete di nuovo la differenza che v’è fra il giusto e l’empio, fra colui che serve Dio e colui che non lo serve.
-
-
-
-
-
-
+Poiché, ecco, il giorno viene, ardente come una fornace; e tutti i superbi e chiunque opera empiamente saranno come stoppia; e il giorno che viene li divamperà, dice l’Eterno degli eserciti, e non lascerà loro né radice né ramo.
+Ma per voi che temete il mio nome si leverà il sole della giustizia, e la guarigione sarà nelle sue ali; e voi uscirete e salterete, come vitelli di stalla.
+E calpesterete gli empi, perché saran come cenere sotto la pianta de’ vostri piedi, nel giorno ch’io preparo, dice l’Eterno degli eserciti.
+Ricordatevi della legge di Mosè, mio servo, al quale io diedi in Horeb, per tutto Israele, leggi e prescrizioni.
+Ecco, io vi mando Elia, il profeta, prima che venga il giorno dell’Eterno, giorno grande e spaventevole.
+Egli ricondurrà il cuore dei padri verso i figliuoli, e il cuore dei figliuoli verso i padri, ond’io, venendo, non abbia a colpire il paese di sterminio.
 Genealogia di Gesù Cristo figliuolo di Davide, figliuolo d’Abramo.
 Abramo generò Isacco; Isacco generò Giacobbe; Giacobbe generò Giuda e i suoi fratelli;
 Giuda generò Fares e Zara da Tamar; Fares generò Esrom; Esrom generò Aram;
@@ -27691,7 +27691,7 @@ Essendo dunque queste cose fuor di contestazione, voi dovete acquetarvi e non fa
 poiché avete menato qua questi uomini, i quali non sono né sacrileghi, né bestemmiatori della nostra dea.
 Se dunque Demetrio e gli artigiani che son con lui hanno qualcosa contro qualcuno, ci sono i tribunali, e ci sono i proconsoli; si facciano citare gli uni e gli altri.
 Se poi volete ottenere qualcosa intorno ad altri affari, la questione si risolverà in un’assemblea legale.
-Perché noi siamo in pericolo d’essere accusati di sedizione per la raunata d’oggi, non essendovi ragione alcuna con la quale noi possiamo giustificare questo assembramento.
+Perché noi siamo in pericolo d’essere accusati di sedizione per la raunata d’oggi, non essendovi ragione alcuna con la quale noi possiamo giustificare questo assembramento. E dette queste cose, sciolse l’adunanza.
 Or dopo che fu cessato il tumulto, Paolo, fatti chiamare i discepoli ed esortatili, li abbracciò e si partì per andare in Macedonia.
 E dopo aver traversato quelle parti, e averli con molte parole esortati, venne in Grecia.
 Quivi si fermò tre mesi; poi, avendogli i Giudei teso delle insidie mentre stava per imbarcarsi per la Siria, decise di tornare per la Macedonia.

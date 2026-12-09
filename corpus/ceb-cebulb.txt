@@ -926,6 +926,7 @@ Miingon si Laban kang Jacob, “Tan-awa kining gipatong-patong nga mga bato, ug 
 Kining gipatong-patong nga mga bato, ug ang haligi mao ang saksi, nga dili ako molatas niining gipatong-patong nga mga bato paingon kanimo, ug dili usab ikaw molatas niining gipatong-patong nga mga bato ug haligi paingon kanako aron sa pagbuhat ug daotan.
 Ang Dios ni Abraham, ug ang Dios ni Nahor, ang Dios sa ilang amahan, maghukom unta tali kanato.” Nanumpa si Jacob sa Dios, nga mao ang gikahadlokan ni Isaac.
 Naghalad ug usa ka sakripisyo si Jacob didto sa bukid ug gidapit niya ang iyang mga paryente aron mangaon. Nangaon sila ug nagpagabii sila didto sa bukid.
+Sayo sa kabuntagon mibangon si Laban ug gihagkan niya ang iyang mga apo nga lalaki ug ang iyang mga anak nga babaye ug gipanalanginan niya sila. Unya mibiya si Laban ug mibalik sa iyang panimalay.
 Mipadayon usab si Jacob sa iyang panaw, ug misugat ang mga anghel sa Dios kaniya.
 Sa pagkakita ni Jacob kanila, miingon siya, “Kampo kini sa Dios,” busa gitawag niya ang dapit ug Mahanaim.
 Nagpadala si Jacob ug mga sulugoon nga mouna kaniya ngadto kang Esau, sa yuta sa Seir, sa rehiyon sa Edumea.
@@ -958,7 +959,6 @@ Nangutana si Jacob kaniya, “Palihog suginli ako sa imong ngalan.” Mitubag si
 Gitawag ni Jacob ang dapit ug Peniel kay miingon siya, “Nakita ko ang panagway sa Dios, ug naluwas ang akong kinabuhi.''
 Misubang na ang adlaw samtang mibiya si Jacob sa Peniel. Nagtakiang siya tungod sa iyang dapidapi.
 Mao nga hangtod karong adlawa, ang mga Israelita dili na mokaon sa unod sa luta-lutahan sa may dapidapi, tungod kay mao kini ang gibikil sa tawo sa dihang iyang gikasa sa dapidapi ni Jacob.
-
 Mihangad si Jacob ug, tan-awa, si Esau nagpadulong na, ug uban kaniya ang 400 ka mga kalalakin-an. Gibahin ni Jacob ang mga kabataan diha kang Lea, Raquel, ug ang duha ka babaye nga mga sulugoon.
 Unya gibutang niya ang mga babaye nga mga sulugoon ug ang ilang mga anak sa unahan, ug gisundan ni Lea ug sa iyang mga anak, ug gisundan kini ni Raquel ug Jose nga anaa sa pinakaulahian sa tanan.
 Nag-una si Jacob kanila. Miyukbo siya sa yuta sa makapito ka higayon, hangtod nahiduol siya sa iyang igsoon.
@@ -1709,10 +1709,6 @@ Apan gibuhat usab sa mga salamangkero sa Ehipto ang samang butang pinaagi sa ila
 Unya mitalikod ang Faraon ug mibalik sa iyang balay. Wala gani siya manumbaling niini.
 Nagkalot ang tanang Ehiptohanon palibot sa suba alang sa tubig nga mainom, apan dili nila mainom ang tubig.
 Pito ka adlaw ang milabay human sa paghampak ni Yahweh sa suba.
-
-
-
-
 Unya nakigsulti si Yahweh kang Moises, “Adtoa ang Faraon ug sultihi siya, 'Nag-ingon si Yahweh niini: “Palakwa ang akong katawhan aron nga makasimba sila kanako.
 Kung modumili ka sa pagpalakaw kanila, silotan ko ang tanan ninyong nasod pinaagi sa mga baki.
 Malukop ug mga baki ang suba. Motungha kini ug moadto sa imong balay, sa imong lawak, ug sa imong higdaanan. Moadto kini sa mga balay sa imong mga sulugoon. Moadto kini ngadto sa imong katawhan, ngadto sa imong mga pugon, ug ngadto sa imong panaksan nga masahanan.
@@ -1741,6 +1737,10 @@ Gipatawag sa Faraon si Moises ug si Aaron ug miingon, “Lakaw, paghalad sa inyo
 Miingon si Moises, “Dili maayo alang kanamo nga himoon kini, kay dulumtanan alang sa mga Ehiptohanon ang paghalad nga among himoon ngadto kang Yahweh nga among Dios. Kung maghimo kami ug mga paghalad sa atubangan sa ilang mga mata nga dulumtanan alang sa mga Ehiptohanon, dili ba nila kami pagabatohon?
 Dili, kinahanglan nga himoon namo ang pagpanaw sulod sa tulo ka adlaw, aron nga makahalad kang Yahweh nga among Dios, sumala sa gimando niya nganhi kanamo.”
 Miingon ang Faraon, Tugotan ko kamo nga molakaw ug mohalad kang Yahweh nga inyong Dios ngadto sa kamingawan. Apan kinahanglan nga dili kamo magpalayo ug maayo. Pag-ampo alang kanako.”
+Miingon si Moises, “Ug samtang mobiya ako gikan kanimo, mag-ampo ako kang Yahweh nga mobiya ugma ang panon sa mga langaw diha kanimo, Faraon, ug sa imong mga sulugoon ug sa imong katawhan. Apan kinahanglan nga dili ka mamakak sa dili pagtugot sa among katawhan sa pagpalakaw aron nga mohalad ngadto kang Yahweh.”
+Mibiya si Moises sa Faraon, ug miampo kang Yahweh.
+Gibuhat ni Yahweh ang gihangyo ni Moises: gikuha niya ang panon sa mga langaw gikan kang Faraon, sa iyang mga sulugoon, ug sa iyang katawhan. Wala gayoy nahibilin.
+Apan nagmagahi na usab ang kasingkasing sa Faraon niining higayona, ug wala niya palakwa ang katawhan.
 Unya miingon si Yahweh kang Moises, “Adtoa ang Faraon ug sultihi siya, 'Si Yahweh, nga Dios sa mga Hebreo, miingon niini: “Palakwa ang akong katawhan aron nga mosimba sila kanako.”
 Apan kung modumili ka sa pagpalakaw kanila, kung ipabilin gihapon nimo sila,
 nan maanaa ang kamot ni Yahweh sa imong mga baka sa kaumahan ug sa mga kabayo, mga asno, mga kamelyo, mga panon sa baka, ug panon sa mga karnero, ug mao kini ang hinungdan sa makalilisang nga sakit.
@@ -2112,7 +2112,6 @@ Kung ang usa ka tawo magkuha sa tabon sa usa ka lungag, o magbangag ug dili niya
 kinahanglan bayran sa tag-iya ang nawala. Bayaran niyag salapi ang tag-iya sa namatay nga mananap, ug maiya na ang patay nga mananap.
 Kung ang baka sa usa ka tawo makapatay sa torong baka sa laing tawo, nan kinahanglan ibaligya nila ang buhi nga torong baka ug bahinon nila ang halin niini, ug bahinon usab nila ang namatay nga torong baka.
 Apan kung ilado na nga gapanungag ang maong torong baka kaniadto, ug wala kini bantayi sa tag-iya, bayran gayod niya ang torong baka alang sa torong baka, ug maiya ang patay nga mananap.
-
 Kung ang usa ka tawo mangawat ug usa ka torong baka o karnero ug ihawon kini ug ibaligya, nan bayran niya ug lima ka torong baka alang sa usa ka torong baka, ug ang upat ka karnero alang niadtong usa ka karnero.
 Kung ang kawatan nasakpan nga nanglungkab sa balay aron makasulod, ug kung siya masamaran ug maoy hinungdan nga mamatay siya, niana nga kahimtang walay sala ang si bisan kinsa nga makapatay kaniya.
 Apan kung misubang na ang adlaw ayha siya makasulod, sad-an ang tawo nga makapatay kaniya. Ug ang kawatan kinahanglan nga magbayad. Apan kung wala gayod siyay ikabayad, nan ibaligya siya tungod sa iyang gikawat.
@@ -2143,6 +2142,7 @@ kay mao lamang kini ang iyang pangtabon; mao kini ang iyang bisti alang sa iyang
 Ayaw ako pasipad-i ang Dios, ni tunglohon ang magmamando sa inyong katawhan.
 Ayaw ninyo ihikaw ang halad gikan sa inyong abot o sa pugaanan sa bino. Kinahanglan nga ihalad ninyo kanako ang kamagulangan ninyong anak nga mga lalaki.
 Buhaton usab ninyo kana sa inyong mga baka ug sa inyong mga karnero. Sulod sa pito ka adlaw magpabilin sila sa ilang mga inahan, apan sa ikawalo nga adlaw kinahanglan nga ihatag ninyo sila kanako.
+Mahimo kamong mga tawo nga gilain alang kanako. Busa dili kamo magakaon sa bisan unsang karne nga gikuniskunis sa mga mananap diha sa kapatagan. Hinuon, kinahanglan nga ilabay ninyo kini ngadto sa mga iro.
 Ayaw kamo pagbalita ug bakak mahitungod kang bisan kinsa. Ayaw pagtipon sa mga tawong daotan aron magsaksi ug bakak.
 Ayaw kamo pagpahiuyon sa panon sa katawhan nga nagabuhat ug daotan, ni magpamatuod kamo samtang tuison ang hustisya aron matuman ang panon sa katawhan.
 Ayaw dapigi ang tawong kabos kung husayon siya.
@@ -2848,13 +2848,6 @@ Kinahanglan nga mopasig-uli siya kang Yahweh alang sa iyang nabuhat nga sayop ub
 Kung nakasala ang si bisan kinsa ug nagbuhat sa mga butang nga wala gipabuhat ni Yahweh, bisan ug wala siyay kasayoran niini, sad-an gihapon siya ug kinahanglan nga manubag siya sa iyang sala.
 Kinahanglan nga magdala siya ug torong karnero nga walay tatsa nga gikan sa panon sa mga karnero, sumala sa insaktong kantidad, ingon nga halad alang sa dili tinuyoan nga sala ngadto sa pari. Unya maghimo ug pagpapas ang pari alang sa sala nga iyang nahimo, nga dili tinuyoan, ug pasayloon siya.
 Mao kini ang halad alang sa dili tinuyoan nga sala, ug sad-an gayod siya sa atubangan ni Yahweh.”
-
-
-
-
-
-
-
 Nakigsulti si Yahweh kang Moises, nga nag-ingon,
 “Kung makasala ang si bisan kinsa ug mosupak sa sugo batok kang Yahweh, pinaagi sa pagpanglimbong sa iyang silingan sa usa ka butang nga gipiyal kaniya, o kung nanikas o nangawat siya kaniya, o nagdaugdaog sa iyang silingan,
 o nakakaplag siya ug usa ka butang nga nawala nga iya sa iyang silingan ug namakak mahitungod niini, ug nanumpa pa gani niini sa bakak, o kung makasala ang tawo sa mga butang nga sama niini,
@@ -2878,6 +2871,13 @@ Busa nakigsulti na usab si Yahweh kang Moises, nga nag-ingon,
 Lutoon kini didto sa karahay nga adunay lana. Sa dihang motuhop na kini, dad-on mo kini didto. Ihalad nimo ang halad nga trigo nga gipikaspikas aron nga mohatag kini ug kahumot nga makapahimuot alang kang Yahweh.
 Ang mohalad niini mao ang anak nga lalaki sa labawng pari nga mahimong bag-ong labawng pari gikan sa iyang mga anak nga lalaki. Ingon nga gimando kini hangtod sa kahangtoran, pagasunogon kining tanan ngadto kang Yahweh.
 Pagasunogon sa hingpit ang matag trigo nga ihalad sa pari. Ug kinahanglan nga dili kini kaonon.”
+Nakigsulti na usab si Yahweh kang Moises, nga nag-ingon,
+“Pagpakigsulti kang Aaron ug sa iyang mga anak nga lalaki, ug ingna, 'Mao kini ang balaod sa halad alang sa sala: Kinahanglan nga ihawon ang halad alang sa sala ngadto sa dapit kung asa giihaw ang halad sinunog sa atubangan ni Yahweh. Labing balaan kini.
+Kan-on kini sa pari nga maoy naghalad niini alang sa sala. Kinahanglan nga kan-on lamang kini ngadto sa balaang dapit sa hawanan sa tolda nga tigomanan.
+Mahimong balaan ang bisan unsang masaghiran sa karne niini, ug kung mawisikan ug dugo ang bisan unsa nga panapton, kinahanglan nga labhan, ang bahin nga nawisikan, ngadto sa balaang dapit.
+Apan kinahanglan nga buakon ang kolon nga gipabukalan niini. Kung gipabukalan kini diha sa tumbaga nga kolon, kinahanglan nga hinisan kini ug hugasan sa hinlo nga tubig.
+Makahimo sa pagkaon ang si bisan kinsang lalaki diha sa mga pari tungod kay labing balaan man kini.
+Apan kinahanglan nga dili ka-on ang bisan unsa nga halad sa sala nga diin ang dugo gidala ngadto sa tolda nga tigomanan aron sa paghimo ug pagpapas alang sa sala ngadto sa balaang dapit. Kinahanglan nga pagasunogon kini.
 Mao kini ang balaod sa dili tinuyoan nga sala. Labing balaan kini.
 Kinahanglan nga ihawon nila ang halad sa dili tinuyoan nga sala ngadto sa dapit nga ihawanan niini, ug kinahanglan nga iwisikwisik nila ang dugo sa matag kilid sa halaran.
 Ihalad usab ang tanang tambok niini: ang tambok nga ikog, ang tambok nga nagaputos sa sulod sa ginhawaang mga bahin,
@@ -4228,6 +4228,21 @@ Mibuka ang baba sa yuta ug gilamoy sila, ilang mga pamilya, ug ang tanang katawh
 Sila ug ang tanan sa ilang mga pamilya nangahulog nga buhi ngadto sa Seol. Mitiklop ang yuta kanila, ug sa niini nga paagi nahanaw sila gikan sa taliwala sa mga katilingban.
 Ang tanang Israelita nga nakapalibot kanila mipahilayo nga naghilak. Naniyagit sila, “Tingali ug lamuyon usab kita sa yuta!”
 Unya sa kalit lang mihugpa ang kalayo nga gikan Kang Yahweh ug gilamoy ang 250 ka kalalakin-an nga naghalad ug insenso.
+Nakigsulti pag-usab si Yahweh ngadto kang Moises ug nag-ingon,
+“Sultihi si Eleazar nga anak ni Aaron nga pari ug tugoti siya nga mokuha sa mga butanganan sa insenso pagawas sa kalayo, kay ang mga butanganan sa insenso gilain alang kanako. Unya ipakatag kaniya ang nagdilaab nga mga uling ngadto sa layo.
+Ipakuha ang mga butangan sa insenso niadtong nawad-an sa ilang mga kinabuhi tungod sa ilang sala. Ipahimo kining dinukdok nga mga plato ingon nga tabon ibabaw sa halaran. Kadtong mga tawhana naghalad niini atubangan kanako, mao nga gilain kini alang kanako. Mahimo kining timaan sa akong presensya ngadto sa katawhan sa Israel.”
+Gikuha ni Eleazar nga pari ang tumbaga nga mga butanganan sa insenso nga gigamit sa mga tawo nga nangasunog, ug gidukdok kini aron mahimong tabon alang sa halaran,
+isip nga pahinumdom sa katawhan sa Israel, aron nga walay tagagawas nga wala naggikan kang Aaron nga moduol aron sa pagsunog sa insenso sa atubangan ni Yahweh, aron nga dili sila mahisama kang Kora ug sa iyang pundok—sama sa gimando ni Yahweh ngadto kang Moises.
+Apan pagkasunod buntag ang tanang katilingban nga katawhan sa Israel nagbagulbol batok kang Moises ug kang Aaron. Miingon sila, “Gipangpatay nimo ang katawhan ni Yahweh.”
+Unya nahitabo kini, sa dihang ang mga katilingban nagtigom batok kang Moises ug kang Aaron, nga naglantaw sila sa atubangan sa tolda nga tigomanan, ug, tan-awa, mitabon ang panganod niini. Mipakita ang himaya ni Yahweh,
+ug miduol si Moises ug si Aaron ngadto sa atubangan sa tolda nga tigomanan.
+Unya nakigsulti si Yahweh ngadto kang Moises. Miingon siya,
+“Pahilayo gikan sa atubangan niining katilingban aron lamyon ko dayon sila.” Ug mihapa si Moises ug si Aaron sa yuta.
+Miingon si Moises ngadto kang Aaron, “Kuhaa ang butanganan sa insenso, butangi kini ug kalayo gikan sa halaran, butangi kini ug insenso, dad-a dayon kini ngadto sa katilingban, ug paghimo ug pagpapas sa sala alang kanila, tungod kay moabot ang kasuko gikan kang Yahweh. Ang hampak nagsugod na.”
+Busa gibuhat ni Aaron ang gisulti ni Moises. Midagan siya ngadto sa tunga-tunga sa katilingban. Ang hampak misugod dayon sa pagkuyanap ngadto sa taliwala sa katawhan, busa gibutang niya ang insenso ug naghimo ug pagpapas sa sala alang sa katawhan.
+Mibarog si Aaron taliwala sa mga buhi ug sa mga patay; niini nga paagi miundang ang hampak.
+Kadtong nangamatay sa hampak mokabat ug 14, 700 ang gidaghanon, wala pay labot kadtong nangamatay sa panghitabo kang Kora.
+Mibalik si Aaron ngadto kang Moises didto sa pultahan sa tolda nga tigomanan, ug mihunong na gayod ang hampak.
 Nakigsulti si Yahweh kang Moises. Miingon siya,
 “Pakigsulti ngadto sa katawhan sa Israel ug kuhaa ang mga sungkod gikan kanila, usa alang sa matag tribo sa katigulangan, napulo ug duha ka mga sungkod. Isulat ang ngalan sa matag tawo ngadto sa iyang sungkod.
 Kinahanglan isulat mo ang ngalan ni Aaron sa sungkod ni Levi. Kinahanglan nga adunay usa ka sungkod sa matag pangulo gikan sa tribo sa iyang katigulangan.
@@ -4241,21 +4256,6 @@ Miingon si Yahweh kang Moises, “Ibutang ang sungkod ni Aaron sa atubangan sa k
 Gibuhat ni Moises ang gimando ni Yahweh ngadto kaniya.
 Ang katawhan sa Israel misulti kang Moises ug miingon, “Mangamatay kami dinhi. Mangahanaw kaming tanan!
 Ang tanan nga mosaka, nga moduol sa tabernakulo ni Yahweh, mangamatay. Kinahanglan ba nga mangahanaw kaming tanan?”
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Miingon si Yahweh kang Aaron, “Ikaw, ug ang imong mga anak nga lalaki, ug ang banay sa imong mga katigulangan maoy manubag alang sa tanang mga sala nga nabuhat batok sa balaan nga dapit. Apan ikaw lamang ug ang imong mga anak nga lalaki nga uban kanimo ang manubag alang sa tanang mga sala nga nabuhat ni bisan kinsa nga diha sa pagkapari.
 Ingon man sa imong mga kaubanan sa tribo ni Levi, nga tribo sa imong katigulangan, kinahanglan nga ubanon mo sila aron nga makig-uban sila kanimo ug motabang kanimo sa dihang ikaw ug ang imong mga anak nga lalaki moalagad atubangan sa tolda sa kasugoan sa kasabotan.
 Kinahanglan nga moalagad sila kanimo ug sa tibuok tolda. Apan, kinahanglan dili sila mopaduol sa bisan unsang butang ngadto sa balaang dapit o may kalabotan sa halaran, o sila ug ikaw usab mamatay.
@@ -4647,6 +4647,7 @@ Kinahanglan kamong maghimo og sinunog nga halad, usa ka halad nga pinaagig kalay
 Kinahanglan ninyong ihalad ang ilang mga trigo nga halad ug ang ilang ilimnon nga mga halad alang sa torong baka, alang sa torong karnero, ug alang sa mga nating karnero, buhata sama kadaghan sa mga halad nga gisugo.
 Kinahanglan nga maghalad kamo og usa ka torong kanding ingon nga halad alang sa sala dungag sa naandan nga sinunog nga halad, trigo nga halad, ug ang ilang ilimnon nga mga halad.
 Mao kini ang kinahanglan ninyong ihalad ngadto kang Yahweh sa inyong mga kapistahan. Mao kini ang dungag sa inyong mga panaad ug kinabubut-on nga mga halad. Kinahanglan ninyo kining ihalad ingon nga sinunog nga mga halad, trigo nga mga halad, ilimnon nga mga halad, ug ang pagpakigdait nga halad.”
+Gisultihan ni Moises ang katawhan sa Israel sa tanan nga gisugo ni Yahweh kaniya nga isulti.
 Nakigsulti si Moises ngadto sa pangulo sa mga tribo sa katawhan sa Israel. Miingon siya, ''Mao kini ang gisugo ni Yahweh.
 Si bisan kinsa nga mohimo ug panumpa o panaad kang Yahweh nga mogapos kaniya uban sa usa ka saad, kinahanglan nga dili niya pakyason ang iyang pulong. Kinahanglan tumanon niya ang tanan niyang gisaad nga buhaton nga migula sa iyang baba.
 Sa dihang ang usa ka batan-ong babaye nga nagpuyo sa balay sa iyang amahan nanumpa kang Yahweh ug migapos sa iyang kaugalingon uban sa usa ka saad,
@@ -4663,7 +4664,6 @@ Ang tanang panaad o panumpa sa usa ka babaye nga naggapos kaniya aron sa pagwala
 Apan kung wala siyay isulti kaniya sa matag adlaw, gilig-on niya ang tanan niyang panaad ug panumpa nga iyang gihimo. Giuyonan niya kini tungod kay wala siyay gisulti kaniya niana nga higayon sa iyang pagkadungog niini.
 Ug kung ang iyang bana naghulat pa ug dugay sa pagwagtang sa panaad nga dugay nang gisaad sa iyang asawa, nagpasabot nga ang bana ang manubag sa iyang sala.”
 Mao kini ang balaod nga gimando ni Yahweh kang Moises aron ipahibalo—ang balaod taliwala sa usa ka lalaki ug sa iyang asawa ug taliwala sa usa ka amahan ug sa iyang anak nga babaye sa dihang anaa pa siya sa iyang pagkabatan-on diha sa panimalay sa iyang amahan.
-
 Nakig-istorya si Yahweh kang Moises ug miingon,
 “Panimasli ang mga Midianhon tungod sa ilang gibuhat sa mga Israelita. Human niana, mamatay ka na ug motipon sa imong katawhan.”
 Busa giingnan ni Moises ang katawhan. “Paandama ang pipila sa inyong kalalakin-an alang sa pakiggubat batok sa mga Midianhon ug dalha ang pagpanimalos ni Yahweh kanila.
@@ -5271,6 +5271,7 @@ Tumana ug paminawa ang tanang pulong nga akong gisugo kaninyo, aron mamaayo kini
 Sa dihang pamutlon ni Yahweh nga inyong Dios ang mga nasod gikan sa inyong atubangan, sa dihang mosulod kamo ug hinginlan sila, ug hinginlan ninyo sila, ug magpuyo sa ilang yuta,
 bantayi ang inyong kaugalingon nga dili kamo malit-ag ngadto sa pagsunod kanila, human sila malaglag sa inyong atubangan—malit-ag sa pagsusi sa ilang mga dios, sa pagpangutana, 'Giunsa pagsimba niini nga mga nasod ang ilang dios? Mao usab ang akong buhaton.'
 Dili ninyo kana buhaton isip pagtahod kang Yahweh nga inyong Dios, kay ang tanang butang nga gikasilagan ni Yahweh, mga butang nga iyang gidumtan—gibuhat nila kini sa ilang dios; gisunog pa gani nila ang ilang mga anak nga lalaki ug babaye sa kalayo alang sa ilang dios.
+Bisan unsa nga akong gisugo kaninyo, tumana kini. Ayaw pagdugang niini o pagkuha gikan niini.
 Kung adunay motungha taliwala kaninyo nga propeta o magdadamgo, ug kung mohatag siya kaninyo ug ilhanan o kahibulongan,
 ug kung ang ilhanan ug kahibulongan mahitabo, nga iyang gisulti kaninyo nga nag-ingon, 'Moadto kita sa laing mga dios, nga wala ninyo mailhi, ug simbahon nato sila,'
 ayaw paminawa ang mga pulong niana nga propeta, o niana nga magdadamgo; tungod kay si Yahweh nga inyong Dios nagsulay kaninyo aron masayran kung nahigugma ba gayod kamo kang Yahweh nga inyong Dios sa tibuok ninyong kasingkasing ug sa tibuok ninyong kalag.
@@ -5289,7 +5290,6 @@ Kinahanglan gayod nga inyong hasmagan ang mga lumolupyo niana nga siyudad pinaag
 Tigomon ninyo ang tanang inilog gikan niini ngadto sa tungatunga sa dalan ug sunogon ang siyudad, ingon usab ang tanang inilog— alang kang Yahweh nga inyong Dios. Ang siyudad mahimong tipun-og sa pagkaguba hangtod sa hangtod; dili na kini angay nga tukoron pag-usab.
 Kinahanglan nga wala niadtong mga butanga nga nakatagana alang sa kalaglagan ang motapot sa inyong kamot. Mao kini ang hinungdan, aron ipalayo ni Yahweh ang kaligutgot sa iyang kasuko, magpakita kaninyo ug kaluoy, magmahigugmaon diha kaninyo, ug mopadaghan kaninyo, sama sa iyang gisaad ngadto sa inyong mga katigulangan.
 Buhaton niya kini tungod kay naminaw man kamo sa tingog ni Yahweh nga inyong Dios, nga nagtipig sa tanan niyang kasugoan nga akong gisugo kaninyo karong adlawa, nagbuhat kung unsa ang maayo sa panan-aw ni Yahweh nga inyong Dios.
-
 Kamo ang katawhan ni Yahweh nga inyong Dios. Ayaw samari ang inyong mga kaugalingon, o kiskisan ang bisan asang bahin sa inyong nawong alang sa patay.
 Kay kamo ang nasod nga gitagana alang kang Yahweh nga inyong Dios, ug gipili kamo ni Yahweh nga mahimo niyang katawhan alang sa iyang kaugalingong gipanag-iyahan, labaw sa tanang tawo nga anaa ibabaw sa kalibotan.
 Kinahanglan nga dili kamo mokaon sa mahugaw nga mga butang.
@@ -5499,6 +5499,7 @@ Apan sa babaye wala kay buhaton; tungod kay walay sayop ang babaye nga angay sa 
 Kay nakaplagan man niya siya sa uma; misinggit ang babayeng kaslonon, apan walay bisan usa nga makaluwas kaniya.
 Kung ang usa ka lalaki makakaplag ug babayeng ulay nga dili pa kaslonon, ug kung kuhaon niya siya ug makigdulog kaniya, ug kung masayran man sila,
 nan ang lalaki nga nakigdulog sa babaye kinahanglan mohatag ug 50 ka salapi nga plata ngadto sa amahan sa babaye, ug maasawa na niya siya, tungod kay gipakaulawan na niya ang babaye. Dili niya siya isalikway sa tanan niyang mga adlaw.
+Ang usa ka tawo dili gayod mokuha sa asawa sa iyang amahan; dili gayod niya kuhaon ang katungod sa kaminyoon gikan sa iyang amahan.
 Dili makasulod sa panagtigom ni Yahweh ang tawong nasamaran pinaagi sa pagdugmok o pagputol.
 Walay anak sa gawas ang makaapil sa panagtigom ni Yahweh; hangtod sa ikanapulo sa iyang kaliwatan, dili sila makasulod sa panagtigom ni Yahweh.
 Ang usa ka Amonihanon o ang Moabihanon dili makaapil sa panagtigom ni Yahweh; bisan hangtod sa ikanapulo nga kaliwatan sa iyang mga kaliwat, dili sila makasulod sa panagtigom ni Yahweh.
@@ -5524,7 +5525,6 @@ Apan kung maglikay ka sa pagbuhat ug panaad, dili kini mahimong sala alang kanim
 Ang gipamulong sa imong mga ngabil kinahanglan matngonan ug buhaton mo; sumala sa imong gipanaad kang Yahweh nga imong Dios, ang bisan unsang gisaad pinaagi sa imong baba.
 Kung moadto ka sa kaparasan sa imong isigka-tawo makakaon ka sa daghang mga ubas hangtod matagbaw ka, apan dili ka magbutang ug bisan unsa sa imong panudlanan.
 Kung moadto ka sa anihonon sa imong isigka-tawo, makakutlo ka sa uhay gamit ang imong kamot, apan ayaw garaba ang anihonon sa imong isigka-tawo.
-
 Sa dihang ang lalaki mangita ug pangasaw-onon ug mangasawa kaniya, kung wala siya makakaplag ug kaluoy sa iyang mga mata tungod kay adunay siyay nakaplagan nga pipila ka dili maayong butang kaniya, nan magsulat ang lalaki alang kaniya ug sulat sa pagpakigbulag, ug ihatag kini sa iyang kamot, ug pagawason siya sa iyang pinuy-anan.
 Sa paggawas niya sa pinuy-anan sa lalaki, makalakaw na siya ug mahimong asawa sa laing lalaki.
 Kung ang ikaduhang bana magdumot na usab kaniya ug magsulat kaniya ug sulat sa pagpakigbulag, ug ihatag kini sa iyang kamot, ug paggawason siya sa iyang pinuy-anan; o kung mamatay ang ikaduhang bana, ang lalaki nga nangasawa kaniya—
@@ -5679,7 +5679,6 @@ Taliwala niining kanasoran dili ka makakaplag ug kaharuhay, ug walay kapahulayan
 Magduhaduha ka sa imong kinabuhi; mahadlok ka matag gabii ug matag adlaw ug wala gayoy kasigurohan sa tibuok mong kinabuhi.
 Sa kabuntagon magasulti ka, 'Maayo unta nga magabii na!' ug sa kagabhion magasulti ka, 'Maayo unta nga mabuntag na!' tungod sa kahadlok sa imong kasingkasing ug sa mga butang nga makita sa imong mga mata.
 Dad-on ka pag-usab ni Yahweh didto sa Ehipto sakay sa usa ka sakayan, pinaagi sa dalan nga gisulti ko kanimo, “Dili mo na gayod makita pag-usab ang Ehipto.' Ug didto ibaligya ninyo ang inyong kaugalingon ngadto sa inyong mga kaaway ingon nga lalaki ug babayeng ulipon, apan walay bisan usa ang mopalit kaninyo.”
-
 Mao kini ang mga pulong nga gisugo ni Yahweh kang Moises aron isulti sa katawhan sa Israel didto sa yuta sa Moab, mga pulong nga gidugang sa kasabotan nga iyang gihimo tali kanila didto sa Horeb.
 Gitawag ni Moises ang tibuok katawhan sa Israel ug miingon kanila, “Nakita sa imong mga mata ang tanang gihimo ni Yahweh sa yuta sa Ehipto ngadto sa Paraon, sa tibuok niyang mga sulugoon, ug sa tibuok niyang kayutaan—
 nakita sa imong mga mata ang hilabihan nga pag-antos, mga ilhanan, ug kadtong mga katingalahan.
@@ -5708,6 +5707,7 @@ Unya motubag ang katawhan, “Tungod kini kay gisalikway nila ang kasabotan ni Y
 ug tungod kay nag-adto sila ug nag-alagad sa laing mga dios ug miyukbo kanila, mga dios nga wala nila mailhi ug wala niya gihatag ngadto kanila.
 Busa misilaob ang kasuko ni Yahweh batok niining yutaa, sa pagpahamtang niini sa tanang tunglo nga nahisulat niini nga basahon.
 Gipang-ibot sila ni Yahweh gikan sa ilang yuta tungod sa iyang kasuko, sa iyang kaligutgot, ug sa iyang hilabihan nga kapungot, ug gilabay sila ngadto sa laing yuta, hangtod karong adlawa.'
+Ang mga butang nga tinago alang lamang kang Yahweh nga atong Dios; apan ang mga butang nga gidayag alang kanatong tanan ug alang sa atong mga kaliwatan hangtod sa kahangtoran, aron mamahimo nato ang tanang mga pulong niini nga balaod.
 Sa dihang moabot kanimo kining tanang mga butanga, ang mga panalangin ug ang mga tunglo nga gibutang ko sa imong atubangan, ug kung mahinumdoman mo kini taliwala sa ubang kanasoran kung asa ka gipapahawa ni Yahweh nga imong Dios,
 ug kung mobalik ka kang Yahweh nga imong Dios ug motuman sa iyang tingog, mosunod sa tanang gisugo ko kanimo karong adlawa— ikaw ug ang imong mga kaanakan— sa tibuok mong kasingkasing ug uban sa tibuok mong kalag,
 unya pagabalihon ni Yahweh nga imong Dios ang imong pagkabihag ug maluoy kanimo; mobalik siya ug tigomon kamo gikan sa tanang katawhan kung asa ka gipatibulaag ni Yahweh nga imong Dios.
@@ -7772,6 +7772,7 @@ Apan walay kalibotan ang batang lalaki sa tanan. Si Jonatan ug si David lamang a
 Gihatag ni Jonatan ang iyang hinagiban sa batang lalaki ug miingon kaniya, “Lakaw, dad-a kini ngadto sa siyudad.”
 Sa pagkawala na sa batang lalaki, mitindog si David gikan sa luyo sa tinapok, mihapa sa yuta ug miyukbo sa iyang kaugalingon sa makatulo ka higayon. Naghinagkanay sila sa usag-usa ug naghinilakay, ug hilabihan ang paghilak ni David.
 Miingon si Jonatan kang David, “Lakaw nga malinawon, tungod kay kitang duha nakapanumpa na sa ngalan ni Yahweh ug miingon, 'Hinaot nga si Yahweh magapataliwala kanatong duha, ug magapataliwala sa akong mga kaliwat ug sa imong mga kaliwat, sa walay kataposan.”” Unya mitindog si David ug milakaw, ug si Jonatan mibalik sa siyudad.
+Miingon si Jonatan kang David, “Lakaw nga malinawon, tungod kay kitang duha nakapanumpa na sa ngalan ni Yahweh ug miingon, 'Hinaot nga si Yahweh magapataliwala kanatong duha, ug magapataliwala sa akong mga kaliwat ug sa imong mga kaliwat, sa walay kataposan.”” Unya mitindog si David ug milakaw, ug si Jonatan mibalik sa siyudad.
 Unya miadto si David sa Nob aron sa pagpakigkita kang Ahimelek ang pari. Misugat nga nangurog si Ahimelek kang David ug miingon kaniya, “Nganong nag-inusara ka man ug walay kauban?”
 Miingon si David kang Ahimelek ang pari, “Gipaanhi ako sa hari sa usa ka tuyo ug misulti kanako, 'Ayaw pahibal-a si bisan kinsa sa bisan unsang butang mahitungod sa tuyo nga gituga ko kanimo.' Gikasabot ko ang batan-ong mga lalaki didto sa usa ka dapit.
 Karon unsa man ang anaa sa imong kamot? Hatagi ako ug lima ka buok tinapay, o bisan unsa nga ania dinhi.”
@@ -7787,7 +7788,6 @@ Ug kining mga pulonga gikinasingkasing ni David ug nahadlok pag-ayo kang Akis, a
 Giusab niya ang iyang panlihok sa ilang atubangan ug nagpabuangbuang didto sa ilang mga kamot; gipatikan niya ang mga pultahan sa ganghaan ug gipatulo ang laway sa iyang bungot.
 Unya miingon si Akis ngadto sa iyang mga sulugoon, “Tan-awa, nakita ninyo nga buang kanang tawhana. Nganong gidala man ninyo siya dinhi kanako?
 Nakulangan ba ako ug mga tawong buang, nga nagdala man kamo ug tawo nga sama niining tawhana dinhi sa akong atubangan? Mosulod ba gayod kining tawhana sa akong pinuy-anan?”
-
 Busa mibiya si David didto ug miikyas sa langob sa Adulam. Sa pagkadungog sa iyang mga igsoon ug sa tibuok panimalay sa iyang amahan, miadto sila didto kaniya.
 Ang tanang tawo nga nagkalisodlisod, ang tanang utangan, ug ang tanang nakulangan—midangop silang tanan kaniya. Nahimong pangulo si David kanila. Mikabat sa 400 ka mga tawo ang uban kaniya.
 Unya gikan didto miadto si David sa Mispa sa Moab. Giingnan niya ang hari sa Moab, “Hangyoon ko ikaw nga paubanon mo ang akong amahan ug inahan hangtod nga masayran ko ang buhaton sa Dios alang kanako.”
@@ -7839,6 +7839,7 @@ Si Saul ug ang iyang mga tawo nangadto aron sa pagpangita kaniya. Ug gibalitaan 
 Miadto si Saul sa pikas bahin sa bukid, ug si David ug ang iyang mga tawo nangadto usab sa pikas bahin sa bukid. Nagdali si David aron sa pagpalayo gikan kang Saul. Samtang si Saul ug ang iyang mga tawo nag-alirong pa kang David ug sa iyang mga tawo aron sa pagdakop kanila,
 miabot ang usa ka sinugo kang Saul ug miingon, “Pagdali ug pag-uli, kay ang mga Filistihanon ming-asdang batok sa yuta.”
 Busa mibalik si Saul gikan sa paggukod kang David ug nakig-away sa mga Filistihanon. Busa kanang dapita gitawag ug Bato sa Pag-ikyas.
+Mitungas si David gikan didto ug mipuyo sa mga tagoanan sa Engedi.
 Sa pagbalik ni Saul gikan sa paglutos sa mga Filistihanon, gibalitaan siya, “Atua si David sa kamingawan sa Engedi.”
 Unya nagdala si Saul ug 3, 000 ka piniling mga tawo gikan sa tibuok Israel ug milakaw aron sa pagpangita kang David ug sa iyang mga tawo didto sa mga Bato sa Ihalas nga mga Kanding.
 Miabot siya sa toril sa mga karnero didto sa agianan, nga adunay langob. Misulod si Saul aron sa pagtabon sa iyang tiil. Karon si David ug ang iyang mga tawo nanglingkod sa kinasuokang bahin sa maong langob.
@@ -7861,7 +7862,6 @@ Kay kung makaplagan sa usa ka tawo ang iyang kaaway, buhian ba niya kini nga luw
 Karon, nasayran ko na nga mamahimo ka gayong hari ug ang gingharian sa Israel malig-on diha sa imong kamot.
 Ipanumpa kanako pinaagi kang Yahweh nga dili mo putlon ang akong kaliwatan sunod kanako, ug dili mo laglagon ang akong ngalan sa panimalay sa akong amahan.”
 Busa nanumpa si David kang Saul. Unya mipauli si Saul, apan mitungas si David ug ang iyang mga tawo ngadto sa tagoanan.
-
 Karon namatay na si Samuel. Ang tibuok Israel nagtigom ug nagbangotan alang kaniya, ug gilubong nila siya sa iyang balay didto sa Rama. Unya milakaw si David ug milugsong sa kamingawan sa Paran.
 Adunay usa ka tawo didto sa Maon, nga ang katigayonan atua sa Carmel. Adunahan kaayo ang maong tawo. Aduna siyay 3, 000 ka mga karnero ug 1, 000 ka mga kanding. Gitupihan niya ang iyang mga karnero didto sa Carmel.
 Ang ngalan sa tawo mao si Nabal, ug Abigail ang ngalan sa iyang asawa. Maalamon ang babaye ug maanyag ang panagway. Apan mapintas ang lalaki ug daotan sa iyang mga binuhatan. Kaliwat siya sa panimalay ni Caleb.
@@ -8511,6 +8511,7 @@ Busa mitubag ang hari, “Maayo lang ba ang batan-ong lalaki nga si Absalom?” 
 Unya miingon ang hari, “Padaplin ug tindog dinhi.” Busa nagpadaplin si Ahimaaz, ug nagpabilin sa pagtindog.
 Unya miabot dayon ang taga-Cusi ug miingon, “Adunay maayong balita alang sa akong agalong hari, kay si Yahweh nanimalos alang kanimo karong adlawa sa tanang nakigbatok kanimo.”
 Unya ang hari miingon sa taga-Cusi, “Maayo lang ba ang batan ong lalaki nga si Absalom?” Mitubag ang taga-Cusi, “Ang kaaway sa akong agalon nga hari, ug ang tanang mibarog sa pakigbatok kanimo aron sa pagsakit kanimo. Kinahanglan mahisama niadtong batan-ong lalaki.”
+Unya wala mahimutang ang Hari ug nasamok pag-ayo, ug misaka siya sa iyang lawak ibabaw sa ganghaan ug mihilak. Sa iyang paglakaw nasubo siya, “Absalom akong anak, anak ko, Absalom! Ako nalang unta ang namatay kaysa ikaw, akong anak, anak ko!”
 Gisultihan si Joab, “Tan-awa, naghilak ang hari ug nagbangotan alang kang Absalom.”
 Busa ang kadaugan nianang adlawa nahimong pagbangotan alang sa tanang kasundalohan, kay nadungog kini sa kasundalohan nga gisulti nianang adlawa, “Ang hari nagbangotan alang sa iyang anak nga lalaki.”
 Ang mga sundalo misekreto sa pagsulod sa siyudad niadtong adlawa, sama sa katawhan nga naulaw sa pagsulod sa dihang mikalagiw sila gikan sa gubat.
@@ -8554,7 +8555,6 @@ Busa ang hari mitabok latas sa Gilgal, ug mitabok uban kaniya si Kimham. Gidala 
 Sa wala madugay ang tanang kalalakin-an sa Israel nagsugod sa pagduol sa hari ug miingon ngadto sa hari, “Ngano man nga ang among mga igsoong lalaki, ang kalalakin-an sa Juda, nagkuha man kanimo palayo ug gidala ang hari ug ang iyang pamilya tabok sa Jordan, ug uban kaniya ang tanang mga tawo ni David?”
 Busa ang kalalakin-an sa Juda mitubag sa katawhan sa Israel, “Tungod kini kay ang hari suod kanamo. Unya nganong nasuko man kamo mahitungod niini? Mikaon ba kami ug bisan unsa nga kinahanglan bayaran sa hari? Gihatagan ba niya kami ug bisan unsang mga gasa?”
 Ang kalalakin-an sa Israel mitubag sa kalalakin-an sa Juda, “May napulo kami nga mga tribo nga kabanay sa hari, busa may labaw kami nga katungod kang David kaysa kaninyo. Unya nganong inyo man kaming gitamay? Dili ba nadungog ninyo nga kami ang unang naglaraw sa pagdalag balik sa among hari?” Apan ang mga pulong sa mga kalalakin-an sa Juda misamot ug kaisog labaw pa sa mga pulong sa mga kalalakin-an sa Israel.
-
 Nahitabo usab nga adunay tighimo ug kasamok nianang dapita nga ang ngalan mao si Sheba anak nga lalaki ni Bicri, usa ka Benjaminhanon. Gipatingog niya ang trumpeta ug miingon, “Wala kami bahin gikan kay David, o bisan panulondon sa anak ni Jesse. Kinahanglan nga ang matag tawo mopauli sa ilang balay, sa Israel.”
 Busa gibiyaan si David sa tanang katawhan sa Israel ug misunod sila kay Sheba anak ni Bicri. Apan ang mga katawhan sa Judah misunod sa ilang hari, gikan sa Jordan padulong sa Jerusalem.
 Sa dihang miabot si David sa iyang palasyo sa Jerusalem, gikuha niya ang iyang napulo ka mga ulipong asawa nga iyang gibiyaan aron sa pag-atiman sa palasyo, ug gidala sa iyang balay ilalom sa pagbantay sa mga guwardiya. Gihatag niya ang tanan nilang mga gikinahanglan, apan wala na siya makigdulog pa kanila. Busa wala sila gipagawas sa balay hangtod sa adlaw sa ilang kamatayon, nagpuyo sila sama sa mga biyuda.
@@ -8865,6 +8865,20 @@ si Jehoshafat nga anak ni Parua, sa Isacar;
 Shimei ang anak nga lalaki ni Ela, sa Benjamin;
 ug sa Geber nga anak nga lalaki ni Uri, sa yuta sa Gilead, ang lungsod sa Sihon nga hari sa mga Amorihanon ug sa Og nga hari sa Bashan, ug siya lamang ang opisyal nga anaa sa maong yuta.
 Ang Juda ug ang Israel labihan ang kadaghan sama sa balas sa dagat. Nangaon sila ug nanggiinom ug nagmalipayon.
+Gidumalaan ni Solomon ang tibuok gingharian gikan sa Suba sa yuta sa mga Filistihanon ug paingon sa utlanan sa Ehipto. Nagdala sila sa pahinungod ug nangalagad kang Solomon sa tibuok niyang kinabuhi.
+Ang ginahatag kang Solomon alang sa usa ka adlaw mao ang 30 ka cor nga maayong harina ug 60 ka cor nga kalan-on,
+napulo ka tambok nga baka, 20 ka baka gikan sa sibsibanan, ug 100 ka karnero, wala pay labot ang binaw, mga osa, mga lagsaw, ug gipatambok nga langgam.
+Kay iyang gimandoan ang tibuok rehiyon sa kasikbit sa Suba, gikan sa Tifsa hangtod sa Gaza. lakip ang tanang mga hari sa kasikbit niining Suba, ug aduna siyay pakigdait sa tanang nakapalibot kaniya.
+Nagpuyo ang Juda ug ang Israel sa kalinaw, ang matag tawo nailalom sa iyang parasan ug ilalom sa iyang igera nga kahoy, gikan sa Dan paingon sa Beersheba, sa tanang mga adlaw ni Solomon.
+Si Solomon adunay 40, 000 ka mga kuwadra sa mga kabayo alang sa iyang mga karwahe ug 12, 000 ka mga mangangabayo.
+Kadtong mga opisyal ang nagahatag ug pagkaon alang kang Haring Solomon ug alang sa tanan nga anaa sa lamisa ni Haring Solomon, ang matag tawo sa iyang binulan. Dili nila tugotan nga makulang.
+Nagdala usab sila ug maayong sebada ug kumpay alang sa ilang mga kabayo nga gamiton sa karwahe ug ang ginasakyan nga mga kabayo, ang matag-usa nagadala kung unsa ang iyang makaya.
+Gihatagan sa Dios si Solomon ug dakong kaalam ug pagpanabot, ug ang kalapad sa iyang panabot sama sa balas sa baybayon.
+Ang kaalam ni Solomon milabaw sa tanang kaalam sa mga tawo sa taga-sidlakan ug sa tanang kaalam sa Ehipto.
+Mas maalamon pa siya sa tanang tawo—kaysa kang Etan ang kaliwat ni Esdras, kang Heman, kang Calcol, ug kang Darda ang anak nga mga lalaki ni Mahol—ug ang iyang kabantogan miabot sa tanang nakapalibot nga mga nasod.
+Nakasulti siya sa 3, 000 ka mga panultihon ug ang iyang mga awit 2, 005 ka daghan.
+Mahulagway niya ang mga pananom, gikan sa sidro nga anaa sa Lebanon paingon sa hisopo nga mitubo sa pader. Makasaysay usab siya mahitungod sa mga mananap, mga langgam, mga nagakamang nga mananap, ug sa mga isda.
+Nangadto ang katawhan nga gikan sa tanang kanasoran aron mamati sa kaalam ni Solomon. Naggikan silang tanan sa tanang mga hari sa kalibotan nga nakadungog sa iyang kaalam.
 Si Hiram ang hari sa Tiro gipadala ang iyang sulugoon ngadto kang Solomon kay nadunggan niya nga gidihogan nila siya nga hari puli sa iyang amahan; kay si Hiram kanunay nga nahigugma kang David.
 Nagpadala si Solomon ug pulong kang Hiram, nga miingon,
 “Nasayod ka sa akong amahan nga si David nga dili makatukod sa balay alang sa ngalan ni Yahweh nga iyang Dios tungod sa mga gubat nga nag-alirong kaniya, kay sa panahon sa iyang kinabuhi gibutang ni Yahweh ang iyang mga kaaway ilalom sa tumbanan sa iyang tiil.
@@ -8883,20 +8897,6 @@ Si Solomon adunay 70, 000 ka mga tigdala sa mga bug-at ug 80, 000 ka mga tigtilt
 wala pay labot ang 3, 300 ka mga pangulong opisyal nga nagadumala sa trabahoon ug magdumala sa mga trabahante.
 Ug sa mando sa hari gilukat nila ang mga dagkong bato nga maayo ang kalidad aron gamiton alang sa pundasyon sa templo.
 Busa gitiltil sa mga magtutukod ni Solomon ug sa magtutukod ni Hiram ug sa mga taga-Gebal ug giandam ang mga kahoy ug mga bato aron tukoron ang templo.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Busa gisugdan ni Solomon pagtukod ang templo ni Yahweh. Nahitabo kini sa ika-480 ka tuig human nga nakagawas ang katawhan sa Israel gikan sa yuta sa Ehipto, sa ika-upat ka tuig nga naghari si Solomon sa Israel, sa bulan sa Ziv, nga mao ang ikaduhang bulan.
 Ang templo nga gitugod ni Solomon alang kang Yahweh adunay 60 ka cubit ang gitas-on, 20 ka cubit ang gilapdon, ug 30 ka cubit ang gihabugon.
 Ang portico nga anaa sa atubangan sa templo, adunay 20 ka cubit ang gitas-on, managsama ang gilapdon sa templo, ug napulo ka cubit ang gilalumon sa atubangan sa templo.
@@ -9524,6 +9524,7 @@ Busa mipahulay si Ahab uban sa iyang mga katigulangan, ug si Ahazia nga iyang an
 Unya nagsugod si Jehoshafat nga anak nga lalaki ni Asa sa paghari sa Juda sa ika-upat nga tuig ni Ahab nga hari sa Israel.
 35 na ang pangidaron ni Jehoshafat sa dihang nagsugod siya sa paghari, ug naghari siya sa Jerusalem sulod sa 25 ka tuig. Azuba ang ngalan sa iyang inahan, ang anak nga babaye ni Shilhi.
 Naglakaw siya sa mga dalan ni Asa, nga iyang amahan, wala siya motipas gikan niini, gibuhat niya ang husto sa mga mata ni Yahweh. Apan wala gikuha ang taas nga mga dapit. Nagpabilin ang katawhan sa paghalad ug mga sakripisyo ug sinunog nga insenso ngadto sa taas nga mga dapit.
+Naglakaw siya sa mga dalan ni Asa, nga iyang amahan, wala siya motipas gikan niini, gibuhat niya ang husto sa mga mata ni Yahweh. Apan wala gikuha ang taas nga mga dapit. Nagpabilin ang katawhan sa paghalad ug mga sakripisyo ug sinunog nga insenso ngadto sa taas nga mga dapit.
 Nakigdait si Jehoshafat ngadto sa hari sa Israel.
 Sa lain pang mga butang mahitungod kang Jehoshafat, ug sa gahom nga iyang gipakita ug kung giunsa niya pagpakiggubat, wala ba kini mahisulat sa Libro sa mga Panghitabo sa mga Hari sa Juda?
 Gipapahawa ni Jehoshafat gikan sa yuta ang tanan nga nahibilin nga mga nagabaligya sa ilang dungog sa mga adlaw ni Asa nga iyang amahan.
@@ -9534,7 +9535,6 @@ Mipahulay si Jehoshafat uban ang iyang mga katigulangan ug gilubong uban kanila 
 Nagsugod paghari si Ahazia nga anak nga lalaki ni Ahab sa Israel diha sa Samaria sa ika-17 ka tuig ni Jehoshafat nga hari sa Juda, ug naghari siya sa Israel sulod sa duha ka tuig.
 Nagbuhat siya ug daotan sa panan-aw ni Yahweh ug naglakaw sa dalan sa iyang amahan, sa dalan sa iyang inahan, ug sa dalan ni Jeroboam nga anak nga lalaki ni Nebat, tungod niini gigiyahan niya ang Israel sa pagpakasala.
 Nag-alagad siya kang Baal ug nagsimba kaniya ug gihagit niya si Yahweh, ang Dios sa Israel, sama sa gibuhat sa iyang amahan.
-
 Nakigbatok ang Moab sa Israel human sa pagkamatay ni Ahab.
 Unya nahulog si Ahazia agi sa renehasan nga bintana ibabaw sa iyang lawak sa Samaria, ug nabaldado. Busa nagpadala siya ug mga mensahero ug miingon kanila, “Lakaw, pangutan-a si Baal Zebub, ang dios sa Ekron, kung maulian pa ba ako niining pagkabaldado.”
 Apan miingon ang manulonda ni Yahweh kang Elias nga taga-Tishbe, “Bangon, tungas aron sa pagpakigkita sa mga mensahero sa hari sa Samaria, ug pangutan-a sila, 'Tungod ba kay walay Dios sa Israel mao nga mangutana kamo kang Baal Zebub, ang dios sa Ekron?
@@ -9851,6 +9851,7 @@ Unya naghimo ug kasabotan si Jehoyada taliwala kang Yahweh ug sa hari ug sa mga 
 Busa miadto ang tanang tawo sa yuta ngadto sa balay ni Baal ug gigun-ob kini. Gipulpog nila ang mga halaran ni Baal ug ang iyang mga larawan, ug ilang gipatay si Matan, ang pari ni Baal, sa atubangan niadto nga mga halaran. Unya nagpili ug mga magbalantay si Jehoyada nga pari nga magdumala sa templo ni Yahweh.
 Gidala ni Jehoyada ang mga pangulo sa mga gatosan, ang mga Carite, ang magbalantay, ug ang tanang katawhan sa yuta, ug gidala nila paubos ang hari gikan sa balay ni Yahweh ug miadto sila sa balay sa hari agi sa ganghaan sa mga magbalantay. Milingkod si Joas sa iyang trono didto sa harianong trono.
 Busa nagmaya ang tanang katawhan sa yuta, ug nagmalinawon na ang siyudad human namatay si Atalia pinaagi sa espada didto sa pinuy-anan sa hari.
+Nagsugod sa paghari si Joas sa dihang Pito pa ka tuig ang iyang pangidaron.
 Sa ikapito nga tuig ni Jehu, nagsugod ang paghari ni Joas; naghari siya sulod sa 40 ka tuig sa Jerusalem. Ang ngalan sa iyang inahan mao si Sebia, nga taga-Berseba.
 Gibuhat ni Joas ang matarong sa panan-aw ni Yahweh sa tanang panahon, tungod kay gitudloan man siya ni Jehoyada nga pari.
 Apan wala giwagtang ang anaa sa taas nga mga dapit. Nagpadayon gihapon sa paghalad ang mga tawo ug nagsunog sa insenso didto sa taas nga mga dapit.
@@ -9872,7 +9873,6 @@ Gikuha ni Joas nga hari sa Juda ang tanang mga butang nga gilain ni Jehoshafat, 
 Alang sa uban pang mga butang mahitungod kang Joas, ang tanan niyang nabuhat, wala ba kini nahisulat sa libro sa mga panghitabo sa mga hari sa Juda?
 Mibarog ang iyang mga sulugoon ug naglaraw sa tigom; gisulong nila si Joas didto sa Bet Millo, sa dalan nga palugsong paingon sa Silla.
 Gisulong siya ni Jozacar nga anak nga lalaki ni Shimeat, ug ni Jehozabad nga anak nga lalaki ni Shomer, nga iyang mga sulugoon, ug namatay siya. Gilubong nila si Joas uban sa iyang mga katigulangan didto sa siyudad ni David, ug si Amazia, nga iyang anak nga lalaki, ang nahimong hari puli kaniya.
-
 Sa ika-23 ka tuig ni Joas ang anak nga lalaki ni Ahazia nga hari sa Juda, nagsugod sa paghari sa Israel si Jehoahaz nga anak nga lalaki ni Jehu didto sa Samaria; naghari siya sulod sa 17 ka tuig.
 Gihimo niya ang daotan sa panan-aw ni Yahweh ug misunod sa mga sala ni Jeroboam ang anak nga lalaki ni Nebat, nga maoy hinungdan nga nakasala ang Israel; ug wala mibiya si Jehoahaz gikan niini.
 Misilaob ang kasuko ni Yahweh batok sa Israel, ug padayon sila nga gihatag ngadto sa kamot ni Hazael ang hari sa Aram ug ngadto sa mga kamot ni Ben Hadad nga anak nga lalaki ni Hazael.
@@ -10456,21 +10456,6 @@ Ang katunga sa tribo ni Manases nagpuyo sa yuta sa Bashan ngadto sa Baal Hermon 
 Mao kini ang mga pangulo sa ilang mga pamilya: Si Efer, Ishi, Eliel, Azriel, Jeremias, Hodavia, ug si Jadiel. Kusgan ug mga maisog sila nga mga tawo, inila nga mga tawo, mga pangulo sa ilang mga pamilya.
 Apan dili sila matinud-anon sa Dios sa ilang katigulangan. Hinuon, misimba sila sa mga dios sa katawhan niadtong yutaa, nga gigun-ob sa Dios sa wala pa sila.
 Ang Dios sa Israel nagsugo kang Pul ang hari sa Asiria (gitawag usab ug Tilgat Pileser, ang hari sa Asiria). Gibihag niya ang mga Rubenhon, Gadhanon, ug ang katunga sa tribo sa Manases. Gikuha niya ug gidala ngadto sa Hala, Habor, Hara, ug ngadto sa suba sa Gozan, diin nagpabilin sila hangtod karong adlawa.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Ang mga anak nga lalaki ni Levi mao sila Gershom, Kohat, ug si Merari.
 Ang mga anak nga lalaki ni Kohat mao sila Amram, Izhar, Hebron, ug Uziel.
 Ang mga anak nga lalaki ni Amram mao sila Aaron, Moises, ug si Miriam. Ang mga anak nga lalaki ni Aaron mao si Nadab, Abihu, Eleazar, ug si Itamar.
@@ -10537,6 +10522,21 @@ Gihatag nila ang napulo ug duha ka mga siyudad ngadto sa mga kaliwat ni Merari, 
 Busa gihatag sa katawhan sa Israel kini nga mga siyudad lakip ang ilang mga sabsabanan ngadto sa mga Levita.
 Gihatag nila ang matag luna sa mga lungsod nga gihisgotan sa nahiuna gikan sa mga tribo sa Juda, Simeon, ug sa Benjamin.
 Alang sa ubang banay sa mga Kohatihanon gihatag nila ang mga siyudad gikan sa tribo sa Efraim.
+Gihatag nila: ang Shekem (usa ka siyudad nga dalangpanan) lakip ang mga sabsabanang dapit niini sa bungtod sa kaumahan sa Efraim, Gezer lakip ang mga sabsabanang dapit niini,
+ang Jokmeam lakip ang mga sabsabanang dapit niini, ang Bet Horon lakip ang mga sabsabanang dapit niini,
+ang Ayalon lakip ang sabsabanang dapit niini, ug ang Gat Rimon lakip ang mga sabsabanang dapit niini.
+Gihatag sa katunga sa tribo ni Manases sa mga Kohatnon: ang Aner lakip ang sabsabanang dapit niini ug ang Bileam lakip ang mga sabsabanang dapit niini. Nahimo kining gipanag-iya sa ubang banay ni Kohat.
+Alang sa mga kaliwat ni Gershom gikan sa banay sa katunga sa tribo ni Manases, gihatag nila: ang Golan sa Bashan lakip ang mga sabsabanang dapit niini ug ang Ashtarot lakip ang mga sabsabanang dapit niini.
+Gihatag sa tribo ni Isacar ngadto sa mga kaliwat ni Gershom: ang Kedes lakip ang mga sabsabanang dapit niini, ang Daberat lakip ang mga sabsabanang dapit niini,
+ang Ramot lakip ang mga sabsabanang dapit niini, ug ang Anem lakip ang mga sabsabanang dapit niini.
+Nadawat ni Isacar gikan sa tribo ni Asher: ang Mashal lakip ang mga sabsabanang dapit niini, Abdon lakip ang mga sabsabanang dapit niini,
+ang Hukok lakip ang mga sabsabanang dapit niini, ug ang Rehob lakip ang mga sabsabanang dapit niini.
+Nadawat nila gikan sa tribo ni Neftali: ang Kedes sa Galilea lakip ang mga sabsabanang dapit niini, ang Hamon lakip ang mga sabsabanang dapit niini, ug ang Kiriataim lakip ang mga sabsabanang dapit niini.
+Alang sa nahibiling mga Levita, ang mga kaliwat ni Merari, gihatagan gikan sa tribo ni Zebulun: ang Rimono lakip ang mga sabsabanang dapit niini ug ang Tabor lakip ang mga sabsabanang dapit niini.
+-
+Gihatag usab alang kanila, ang laing bahin sa Jordan ug sa Jerico, sa sidlakang bahin sa suba: ang Bezer sa kamingawan lakip ang mga sabsabanang dapit niini, ang Jaza lakip ang mga sabsabanang dapit niini, ang Kedemot lakip ang mga sabsabanang dapit niini, ug ang Mefaat lakip ang mga sabsabanang dapit niini. Gihatag kini gikan sa tribo ni Ruben.
+Nadawat sa mga Levita ang gikan sa tribo ni Gad: ang Ramot sa Gilead lakip ang mga sabsabanang dapit niini, ang Mahanaim lakip ang mga sabsabanang dapit niini,
+ang Heshbon lakip ang mga sabsabanang dapit niini, ug ang Jazer lakip ang mga sabsabanang dapit niini.
 Ang upat ka mga anak nga lalaki si Isacar mao sila si Tola, Pua, Jashub, ug si Shimron.
 Ang mga anak nga lalaki ni Tola mao sila si Uzi, Refaya, Jeriel, Jamai, Ibsam, ug si Samuel. Sila mao ang mga pangulo sa panimalay sa ilang amahan, gikan sa mga kaliwat ni Tola ug sila mao ang mga nalista ingon nga maisog nga mga manggugubat taliwala sa ilang kaliwat. Mikabat sila ug 22, 600 sa mga adlaw ni David.
 Ang anak nga lalaki ni Uzi mao si Izrahia. Ang mga anak ni Izrahia mao sila si Micael, Obadia, Joel, ug si Ishia, silang lima mao ang mga pangulo sa ilang banay.
@@ -10726,6 +10726,7 @@ Mao kini ang kalalakin-an nga miadto kang David sa Ziklag, samtang gihinginlan p
 Aduna silay mga pana ug makahimo sila sa pagpana ug paglambuyog ug mga bato gamit ang ilang tuo ug wala nga kamot. Mga kaliwat sila ni Benjamin, nga katribo ni Saul.
 Ang pangulo mao si Ahi Ezer, unya si Joas, nga mga anak nga lalaki ni Shemaa nga taga-Gibea. Anaa usab si Jeziel ug si Pelet, nga anak nga lalaki ni Azmavet. Anaa usab si Beraca. Si Jehu nga taga-Anatot,
 si Ismaya nga taga-Gibeon, ang sundalo uban sa 30 (ug nagmando sa 30); si Jeremias, si Jahaziel, si Johanan, si Jozabad nga taga-Gedera,
+si Ismaya nga taga-Gibeon, ang sundalo uban sa 30 (ug nagmando sa 30); si Jeremias, si Jahaziel, si Johanan, si Jozabad nga taga-Gedera,
 Si Eluzai, si Jerimot, si Bealia, si Shemaria, si Shefatia nga taga-Haruf,
 ang taga-Kora nga si Elkana, si Isia, si Azarel, si Joezer, si Jashobeam, ug
 si Joela ug si Zebadia, nga mga anak nga lalaki ni Jeroham sa Gedor.
@@ -10762,7 +10763,6 @@ Gikan sa laing bahin sa Jordan, gikan sa banay ni Ruben, ni Gad, ug sa katungang
 Kining tanan nga kasundalohan, gisangkapan alang sa gubat, miadto sa Hebron uban ang ligdong nga mga tinguha aron himoon nga hari si David sa tibuok Israel. Nagkauyon usab ang tibuok Israel nga himoong hari si David.
 Sulod sa tulo ka adlaw atoa sila didto sa pakigsalo sa pagkaon ug pag-inom uban kang David, kay gipadad-an sila ug mga pagkaon sa ilang mga kadugo.
 Ug dugang pa, kadtong anaa duol kanila, ingon man ang anaa sa layo sama sa kaliwat ni Isacar, ni Zebulun, ug ni Neftali, nagdala ug mga tinapay, mga mamon, minasa nga mga pasas, bino, lana, nating baka, ug karnero, nga gikarga sa mga asno, sa mga kamelyo, sa mga mula, ug sa mga baka, kay nagsaulog ang Israel.
-
 Nagpakisayod si David sa mga komandante sa liboan ug sa gatosan, uban sa matag pangulo.
 Miingon si David ngadto sa tibuok katilingban sa Israel, “Kung maayo kini alang kaninyo, ug kung gikan kini kang Yahweh nga atong Dios, magpadala kita ug mga mensahero sa bisan asa ngadto sa atong mga kaigsoonan nga nagpabilin sa tibuok rehiyon sa Israel, ug ngadto sa mga pari ug mga Levita nga anaa sa ilang mga siyudad. Kinahanglan masultihan sila aron makighiusa kanato.
 Dad-on nato ang sudlanan sa kasabotan sa atong Dios balik ngadto sa atong dapit, kay wala nato gisusi ang iyang kabubot-on sa mga panahon sa paghari ni Saul.”
@@ -11214,7 +11214,6 @@ Gitigom ni Solomon ang mga karwahe ug ang mga tigkabayo, ug aduna siyay 1, 400 k
 Gipakasama sa hari ang plata ug bulawan ngadto sa mga kasagarang mga bato sa Jerusalem, ug gipakasama niya ang sedro nga kahoy sa mga sikomoro nga kahoy nga kasagarang anaa sa kapatagan.
 Alang usab sa mga kabayo nga ipadala ngadto kang Solomon gikan sa Ehipto ug sa Kue, gipalit kini sa iyang mga tigpatigayon sa usa ka kantidad.
 Nagkuha sila ug karwahe gikan sa Ehipto sa kantidad nga 600 ka shekel nga plata, ug ang kabayo sa kantidad nga 150 ka shekel. Gidala usab nila kini ngadto sa mga hari sa mga Hitihanon ug sa mga Arameanhon.
-
 Karon nagmando si Solomon sa pagtukod ug balay alang sa ngalan ni Yahweh ug sa pagtukod ug palasyo alang sa iyang gingharian.
 Gigahin ni Solomon ang 70, 000 nga kalalakin-an aron pagdala sa mga dad-onon, ug 80, 000 nga kalalakin-an ingon nga tigpanggabas didto sa kabukiran, ug 3, 600 nga kalalakin-an nga magdumala kanila.
 Nagpadala si Solomon ug mensahe ngadto kang Hiram, nga hari sa Tiro, nga nag-ingon, “Sama sa gibuhat nimo sa akong amahan nga si David, sa pagpadala kaniya ug mga troso nga sedro aron sa pagtukod ug balay nga pagapuy-an, buhata usab kini kanako.
@@ -11232,6 +11231,7 @@ Anak siya nga lalaki sa usa sa mga anak nga babaye ni Dan. Taga-Tiro ang iyang a
 Busa karon, ang trigo ug ang sebada, ang lana ug ang bino, nga gisulti sa akong agalon, ipadala kaniya kining mga butang sa iyang mga sulugoon.
 Magputol kami ug mga kahoy gikan sa Lebanon, sumala sa imong gikinahanglan nga mga kahoy. Dad-on namo kini diha kanimo pinaagi sa gakit agi sa dagat ngadto sa Jopa, ug dad-on nimo kini ngadto sa Jerusalem.”
 Giihap ni Solomon ang tanang mga langyaw nga anaa sa yuta sa Israel, sama sa pag-ihap ni David kanila, nga iyang amahan. Nakaplagan nga 153, 600 sila kabuok.
+Gigahin niya ang 70, 000 kanila nga tigdala ug mga dad-onon, 80, 000 ang mga tigputol ngadto sa kabukiran, ug 3, 600 ang mga tigdumala nga magsugo sa katawhan sa pagtrabaho.
 Unya gisugdan ni Solomon ang pagtukod sa balay ni Yahweh didto sa Jerusalem sa Bukid sa Moria, diin nagpakita si Yahweh ngadto kang David nga iyang amahan. Giandam niya ang dapit nga giplano ni David alang niini, didto sa giokanan ni Arauna nga Jebusihanon.
 Nagsugod siya sa pagtukod sa ikaduha nga adlaw sa ikaduhang bulan, sa ika-upat nga tuig sa iyang paghari.
 Karon mao kini ang mga sukod sa patukoranan nga gipahimutang ni Solomon alang sa balay ni Yahweh. Ginamit ang karaang pamaagi nga cubit, 60 ka cubit ang gitas-on, ug 20 ka cubit ang gilapdon.
@@ -11478,7 +11478,6 @@ Gigukod ni Abija si Jeroboam; giilog niya ang mga siyudad gikan kaniya; ang Bete
 Wala na gayod nahiuli pagbalik ang iyang kagahom sa mga adlaw ni Abija; gihampak siya ni Yahweh, ug namatay siya.
 Apan nahimong gamhanan si Abija; nangasawa siya ug napulog upat ka mga babaye ug nahimong amahan sa 22 ka mga anak nga lalaki ug 16 ka mga anak nga babaye.
 Ang ubang mga buhat ni Abija, iyang pamatasan ug mga pulong nahisulat sa basahon ni propeta Ido.
-
 Mipahulay si Abija uban sa iyang mga katigulangan, ug gilubong nila siya sa siyudad ni David. Si Asa, ang iyang anak nga lalaki, ang nahimong hari puli kaniya. Nagmalinawon ang yuta sa iyang mga adlaw sulod sa napulo ka tuig.
 Gibuhat ni Asa kung unsa ang maayo ug matarong sa mga mata ni Yahweh nga iyang Dios,
 kay gipangkuha niya ang langyaw nga mga halaran ug ang anaa sa hataas nga mga dapit. Giguba niya ang mga haliging bato ug gipangputol ang mga poste ni Ashera.
@@ -11493,6 +11492,7 @@ Nangamuyo si Asa ngadto kang Yahweh, ang iyang Dios, ug miingon, “Yahweh, wala
 Busa gilaglag ni Yahweh ang mga taga-Etiopia sa atubangan ni Asa ug sa Juda, ug mikalagiw ang mga taga-Etiopia.
 Gigukod sila ni Asa uban sa iyang mga sundalo hangtod sa Gerar. Busa daghan kaayo ang nangapukan nga mga taga-Etiopia hinungdan nga wala na sila maulii, kay nalaglag sila sa hingpit sa atubangan ni Yahweh ug sa iyang kasundalohan. Nagdala ang kasundalohan ug daghan kaayo nga mga inilog.
 Gilaglag sa kasundalohan ang tanang baryo palibot sa Gerar, kay ang kahadlok kang Yahweh miabot sa mga lumolupyo. Gipang-ilog sa kasundalohan ang mga kabtangan sa tanang baryo, ug adunay daghang bahandi niini.
+Gipangguba usab sa kasundalohan ang mga tolda sa mga magbalantay ug karnero; gipanguha nila ang hilabihan kadaghan nga mga karnero, ingon usab ang mga kamelyo, ug unya namalik sila sa Jerusalem.
 Mikunsad ang espiritu sa Dios kang Azaria ang anak nga lalaki ni Oded.
 Miadto siya aron makigkita kang Asa ug miingon kaniya, “Paminaw kanako, Asa, ug ang tibuok Juda ug Benjamin: mag-uban si Yahweh kaninyo, samtang anaa kamo kaniya. Kung pangitaon ninyo siya, makaplagan ninyo siya; apan kung isalikway ninyo siya, isalikway usab kamo niya.
 Karon sa hataas nga higayon, walay tinuod nga Dios ang Israel, walay magtutudlo nga pari, ug walay balaod.
@@ -12362,12 +12362,6 @@ Sunod kanila mao si Zadok ang anak nga lalaki ni Imer ang nag-ayo sa atbang nga 
 Human kaniya mao si Hanania ang anak nga lalaki ni Shelemia, ug si Hanun ang ika-unom nga anak nga lalaki ni Zalaf, ang nag-ayo sa laing bahin. Sunod kaniya mao si Meshulam ang anak nga lalaki ni Berekia ang nag-ayo sa atbang sa iyang gipuy-an nga mga lawak.
 Sunod kaniya mao si Malkia, usa sa mga platero, ang nag-ayo sa balay sa mga sulugoon sa templo ug sa mga negosyante nga mao ang atbang sa Ganghaan nga Tigomanan ug sa mga puy-anan nga lawak sa eskina.
 Ang mga platero ug mga negosyante mao ang nag-ayo sa tungatunga sa mga lawak sa taas sa eskina ug Ganghaan sa mga Karnero.
-
-
-
-
-
-
 Karon sa pagkadungog ni Sanbalat nga gitukod namo ang paril, nakapasilaob kini kaniya, ug hilabihan ang iyang kasuko, ug iyang gibugalbugalan ang mga Judio.
 Sa atubangan sa iyang mga igsoong lalaki ug sa kasundalohan sa Samaria, miingon siya, “Unsay gibuhat niining mga huyang nga mga Judio? Tukoron ba nila pag-usab ang siyudad alang sa ilang mga kaugalingon? Maghimo ba sila ug mga paghalad? Mahuman ba nila kini pagtrabaho sa usa lamang ka adlaw? Buhion ba nila pag-usab ang nangadugmok nga mga bato human kini masunog?
 Uban kaniya si Tobia nga Amonihanon, ug miingon siya, “Bisan gani mosaka lamang ang milo sa ilang gitukod, malumpag niini ang ilang paril nga bato!”
@@ -12385,6 +12379,12 @@ Unya mitan-aw ako, ug mitindog, ug gisultihan ko ang mga halangdon, ug ang mga t
 Niabot ang higayon nga ang among mga kaaway nakadungog nga nasayran namo ang ilang mga laraw, ug gipakyas sa Dios ang ilang mga laraw, busa mibalik kaming tanan sa paril, ug ngadto sa tagsatagsa namo nga buluhaton.
 Busa niadtong higayona nagtrabaho ang katunga sa akong mga sulugoon sa pagtukod sa paril, ug ang katunga kanila nagkupot ug mga bangkaw, mga taming, mga pana ug nagsul-ob ug armadora, samtang nagtindog ang mga pangulo luyo sa tanang tawo sa Juda.
 Ang maong mga trabahante nga nagtukod sa paril ug ang nag-alsa sa mga karga nagmabinantayon sa ilang nahimutangan. Nagtrabaho sila sa usa lamang ka kamot ug ang laing kamot nagkupot sa iyang hinagiban.
+Nagtakin sa iyang espada ang matag magtutukod ug mao kini ang paagi sa iyang pagtrabaho. Ang tigpatingog sa budyong anaa sa akong tapad.
+Akong gisultihan ang mga halangdon, mga opisyal ug ang ubang katawhan, “Dako ug malisod ang buluhaton, ug nagkabulag kita sa paril, halayo sa usag-usa.
+Kinahanglan magdali ka paingon sa dapit kung diin madungog mo ang tingog sa budyong ug pagtigom didto. Ang atong Dios makig-away alang kanato.”
+Busa buhaton namo ang buluhaton. Naggunit ug mga bangkaw ang katunga kanila gikan sa pagsubang sa sayo sa kabuntagon hangtod sa paggawas sa mga bituon.
+Miingon usab ako ngadto sa mga tawo nianang higayona, “Tugoti ang matag tawo ug ang iyang sulugoon nga magpabilin pagkagabii diha sa tunga sa Jerusalem, aron mobantay kanato panahon sa gabii ug motrabaho inig ka adlaw.”
+Bisan ug ako, ni akong mga igsoon nga lalaki, bisan akong mga sulugoon, bisan pa ang mga tawo sa tigbantay musunod kanako, walay usa kanamo ang mag-ilis sa among mga bisti, ug ang matag usa kanamo nagdala sa kaugalingon nga hinagiban, bisan molakaw siya aron sa pagsag-ob ug tubig.
 Unya mipatugbaw sa hilabihan nga pagtuaw ang mga kalalakin-an ug ang ilang mga asawa batok sa ilang isigka mga Judio.
 Tungod kay adunay pipila nga nag-ingon, “Daghan kami uban sa among mga anak nga lalaki ug mga anak nga babaye. Busa tugoti kami nga makakuha ug trigo aron makakaon kami ug magpabilin nga buhi.”
 Miingon usab ang pipila, “Giprenda namo ang among kaumahan, ang among mga kaparasan, ug ang among mga balay aron makabaton ug trigo panahon sa tinggutom.”
@@ -12490,11 +12490,11 @@ Gipangita nila ang ilang mga listahan sumala niadtong mga nalista subay sa ilang
 Unya miingon ang gobernador kanila nga kinahanglan nga dili sila tugotan sa pagkaon sa bahin sa pari nga gikan sa mga halad hangtod nga mouyon ang pari sa Urim ug Tumim.
 Ang tibuok panagtigom miabot ug 42, 360,
 gawas sa ilang mga lalaki ug mga babaye nga sulugoon, nga mga 7, 337. Aduna silay 245 ka mag-aawit nga mga lalaki ug babaye.
-Ang ilang mga kabayo miabot ug 736 ang kadaghanon, ang ilang mga mula, 245,
-ang ilang mga kamelyo, 435, ug ang ilang mga asno, 6, 720.
+Ang ilang mga kabayo miabot ug 736 ang kadaghanon, ang ilang mga mula, 245, ang ilang mga kamelyo, 435, ug ang ilang mga asno, 6, 720.
 Ang pipila gikan sa mga pangulo sa pamilya sa mga katigulangan naghatag ug mga gasa alang sa buluhaton. Ang gobernador mihatag ngadto sa panudlanan ug usa ka libo nga darics nga bulawan, 50 ka mga palanggana, ug 530 ka parianong mga bisti.
 Ang pipila sa mga pangulo sa pamilya sa mga katigulangan mihatag ngadto sa panudlanan alang sa pagtrabaho ug 20, 000 ka darics nga bulawan ug 2, 200 ka mina nga plata.
 Ang nahibiling katawhan mihatag ug 20, 000 ka darics nga bulawan, ug 2, 000 ka mga mina nga plata, ug 67 ka parianong mga bisti.
+Busa ang mga pari, mga Levita, ang mga magbalantay sa ganghaan, ang mga mag-aawit, ang pipila sa mga tawo, ang sulugoon sa templo, ug ang tanang mga Israel nagpuyo sa ilang mga siyudad. Sa ika-pitong bulan ang katawhan sa Israel napahiluna na sa ilang mga siyudad.”
 Nagtapok ang tanang katawhan ingon nga usa ka tawo didto sa hawan nga dapit atubangan sa Ganghaan sa Tubig. Gihangyo nila si Ezra nga escriba nga dad-on ang libro sa balaod ni Moises, nga maoy gimando ni Yahweh ngadto sa Israel.
 Sa unang adlaw sa ikapito nga bulan, gidala ni Ezra nga pari ang balaod atubangan sa panagtigom, taliwala sa mga kababayen-an ug mga kalalakin-an, ug sa tanan nga makadungog ug makasabot.
 Miatubang siya sa hawan nga dapit atubangan sa Ganghaan sa Tubig, ug gibasa niya kini sugod sa sayo sa kabuntagon hangtod sa udtong tutok, atubangan sa mga kalalakin-an ug mga kababayen-an, ug ni bisan kinsa nga makasabot, ug naminaw gayod pag-ayo ang tanang katawhan sa libro sa balaod.
@@ -12550,6 +12550,7 @@ Wala gayod nagtuman sa imong balaod ug naminaw sa imong mga mando o bisan paman 
 Bisan paman sa ilang kaugalingong gingharian, samtang naglipay sila sa imong hilabihan nga kaayo ngadto kanila, sa halapad ug tabunok nga yuta nga imong gitagana ngadto kanila, wala sila mag-alagad kanimo o bisan mibiya sa ilang mga daotang binuhatan.
 Karon mga ulipon kami niining maong yuta nga imong gihatag sa among mga katigulangan aron nga mapahimuslan ang mga bunga ug ang mga maayong gasa, ug tan-awa, mga ulipon kami niini!
 Ang kaadunahan sa among yuta moadto gayod sa mga hari nga imong gitagana kanamo tungod sa among mga sala. Nagdumala sila ubos sa among mga lawas ug ubos sa among mga kahayopan sumala sa ilang nahimut-an. Anaa kami sa dakong kalisang.
+Tungod niining tanan, magbuhat kami ug lig-on nga panaad nga sinulat. Sa nasilyohan nga sinulat anaa ang mga ngalan sa among mga prinsipe, mga Levita, ug mga pari.”
 Sulod sa nasilyohan nga mga dokumento, anaa ang ngalan ni Nehemias, nga gobernador, ang anak nga lalaki ni Hacalia ug ni Zedekia,
 si Seraya, si Azaria, si Jeremias,
 si Pashur, si Amaria, si Malkia,
@@ -12589,7 +12590,6 @@ Sumala sa nahisulat sa balaod, misaad kami nga dad-on namo sa balay sa Dios ug n
 Dad-on namo ang unang abot sa among mga harina ug ang among mga halad nga trigo, ug ang bunga sa matag kahoy, ug ang bag-ong bino ug ang lana pagadad-on ngadto sa mga pari, ngadto sa lawak nga tipiganan sa balay sa among Dios. Dad-on namo ngadto sa mga Levita ang ikanapulo gikan sa among yuta tungod kay ang mga Levita ang magkuha sa mga ikanapulo sa tanang lungsod kung diin kami magtrabaho.
 Ang pari, nga kaliwat ni Aaron, kinahanglan nga mouban sa mga Levita sa dihang modawat sila sa mga ikanapulo. Kinahanglan nga dad-on sa mga Levita ang ikanapulo nga bahin sa mga ikanapulo ngadto sa balay sa among Dios ngadto sa lawak nga tipiganan sa mga bahandi.
 Tungod kay magdala ang katawhan sa Israel ug ang mga kaliwat ni Levi sa mga giamot nga mga trigo, bag-ong bino, ug lana ngadto sa lawak nga tipiganan diin ang mga kahimanan sa sagradong dapit gitipigan ug diin nagpuyo ang mga pari nga nag-alagad, ug ang mga magbalantay sa ganghaan, ug ang mga mag-aawit. Dili namo isalikway ang balay sa among Dios.
-
 Nagpuyo ang mga pangulo sa katawhan didto sa Jerusalem, ug ang nahibilin nga mga katawhan nagripa aron mopili ug usa gikan sa napulo ka tribo aron maoy mopuyo sa Jerusalem, ang balaan nga siyudad, ug ang laing siyam nagpabilin sa ubang mga lungsod.
 Unya gipanalanginan sa tanang katawhan kadtong nagtanyag ug miuyon nga mopuyo sa Jerusalem.
 Mao kini ang mga opisyal sa probinsiya nga nagpuyo sa Jerusalem. Apan ang uban nga anaa sa lungsod sa Juda nagpuyo sa ilang kaugalingon nga yuta, lakip ang pipila sa mga Israelita, mga pari, mga Levita, mga sulugoon sa templo, ug ang mga kaliwat sa mga sulugoon ni Solomon.
@@ -13890,14 +13890,6 @@ Naghigda siya ilalom sa bulak nga lirio diha sa landong sa kasagbotan ug diha sa
 Nagtabon kaniya ang landong sa bulak nga lirio; ang kahoy nga tambo diha sa gamay nga sapa naglibot kaniya.
 Tan-awa, kung magbaha ang kilid sa sapa, dili siya mangurog; masaligon siya, bisan kung ang Suba sa Jordan moabot hangtod sa iyang ilong.
 Aduna bay makadakop kaniya gamit ang taga, o makatusok sa iyang ilong pinaagi sa lit-ag?
-
-
-
-
-
-
-
-
 Madakpan ba nimo ang Leviathan pinaagi sa taga sa isda? O mahiktan ang iyang panga pinaagi sa pisi?
 Makabutang ka ba ug pisi sa iyang ilong, o makatusok sa iyang panga pinaagi sa taga?
 Magpakiluoy ba siya sa makadaghan kanimo? Magsulti ba siya ug mga malumo nga mga pulong kanimo?
@@ -13924,6 +13916,14 @@ Ang mga bahin sa iyang unod nagtapot; lig-on kini ngadto kaniya; dili kini matar
 Ang iyang kasingkasing sama kagahi sa bato— sa pagkatinuod, sama kagahi sa bato nga anaa sa ubos nga bahin sa galingan.
 Sa dihang motindog siya, bisan ang mga diosdios mangahadlok; tungod sa kahadlok, moatras sila.
 Kung tigbason siya pinaagi sa espada, wala kini mahimo— ug bisan pa ang bangkaw, ang pana, o bisan unsang talinis nga hinagiban.
+Alang kaniya ang puthaw daw usa lamang ka uhay, ug ang tumbaga daw usa lamang ka gabok nga kahoy.
+Dili makapadagan kaniya ang pana; alang kaniya ang mga lambuyog mahimong tipasi.
+Ang mga bunal giisip ingon nga uhay; nagkatawa siya sa hinadyong sa mga bangkaw.
+Ang ilalom niyang bahin sama sa hait nga mga tipik sa buak nga mga kolon; nagabilin siya ug agi diha sa lapok ingon nga kini usa ka balsa nga panggiok.
+Gipabula niya ang kahiladman sama sa nagbukal nga tubig diha sa kolon; gihimo niya ang dagat nga sama sa kolon sa lana.
+Gipadan-ag niya ang iyang maagian; makahunahuna ang tawo nga puti ang kahiladman.
+Walay makatupong kaniya dinhi sa kalibotan, nga gimugna aron magpuyo nga walay kahadlok.
+Nagtan-aw siya sa tanang butang nga adunay garbo; hari siya sa tanang mga anak sa garbo.”
 Unya mitubag si Job kang Yahweh ug miingon,
 “Nasayod ako nga mabuhat mo ang tanang butang, ug walay makapugong sa imong katuyoan.
 'Kinsa man kining walay alamag nga nagtago sa mga plano?' Sa pagkatinuod, nagsulti ako ug mga butang nga wala ko masabti, mga butang nga lisod kaayo alang kanako nga sabton, diin wala nako nasayran.
@@ -13959,6 +13959,7 @@ Pagadukmokon mo sila sa sungkod nga puthaw; sama sa banga sa magkukolon, pulpugo
 Busa karon, pagmabinantayon kamong mga hari; pagpatudlo kamong magmamando sa kalibotan.
 Simbaha si Yahweh sa kahadlok ug pagmaya uban ang pagkurog.
 Haloki ang anak nga lalaki kay kondili masuko siya kaninyo, ug mamatay kamo sa dihang mosilaob ang iyang kasuko sa makadiyot nga higayon. Pagkabulahan niadtong tanan nga modangop diha kaniya.
+
 Ang salmo ni David, sa pag-ikyas niya gikan ni Absalom ang iyang anak nga lalaki. O Yahweh, pagkadaghan sa akong mga kaaway! Daghan ang nakigbatok na kanako.
 Daghan ang nagsulti mahitungod kanako, “Walay tabang alang kaniya gikan sa Dios.” Sela
 Apan ikaw, O Yahweh, mao ang taming nga naglibot kanako, ang akong himaya, ug ang nagpahangad sa akong ulo.
@@ -14049,7 +14050,6 @@ Ang mga daotan mibalik ug gipadala sa Sheol, ang dangatan sa tanang kanasoran ng
 Kay ang nagkinahanglan dili mahikalimtan, ni mahanaw sa kahangtoran ang mga paglaom sa mga dinaogdaog.
 Barog, O Yahweh; ayaw tugoti nga ang tawo modaog batok kanimo; hinaot nga ang kanasoran mahukman diha sa imong panan-aw.
 Lisanga sila, O Yahweh; hinaot nga ang kanasoran masayod nga tawo lamang sila. Sela
-
 O Yahweh, nganong nagpalayo ka man kanako? Nganong gitagoan mo man ang imong kaugalingon sa panahon sa kalisdanan?
 Tungod sa ilang pagkamapahitas-on, gilutos sa mga tawong daotan ang mga dinaogdaog; apan palihog tugoti nga malit-ag ang mga daotan pinaagi sa ilang kaugalingong gipanglaraw.
 Kay gipasigarbo sa tawong daotan sa iyang labing lalom nga mga tinguha; gipanalanginan niya ang mga hakog ug gibiaybiay si Yahweh.
@@ -14075,6 +14075,7 @@ Si Yahweh anaa sulod sa iyang balaang templo; nagtan-aw ug nagsusi ang iyang mga
 Nagsusi si Yahweh sa mga matarong ug sa mga daotan, apan nagdumot siya niadtong nahigugma sa pagbuhat sa pagpanlupig.
 Paulanan niya sa kalayo ug asupre ang mga daotan; ang makapaso nga hangin mao ang ilang bahin gikan sa iyang kupa!
 Kay si Yahweh matarong, ug nahigugma siya sa pagkamatarong; ang mga matarong makakita sa iyang panagway.
+
 Alang sa pangulong musikero; nga gikan sa Sheminith. Ang salmo ni David. Tabangi, O Yahweh, kay nahanaw na ang mga diosnon; nawagtang na ang mga matinumanon.
 Ang tanan nagsulti sa walay pulos nga mga pulong batok sa ilang silingan; ang tanan nagsulti uban sa ngabil nga maulog-ulogon ug palingpaling nga kasingkasing.
 O Yahweh, putla ang tanang ngabil nga maulog-ulogon, ang matag dila nga nagmantala sa dakong mga butang.
@@ -14088,8 +14089,7 @@ Alang sa pangulong musikero. Ang salmo ni David. Hangtod kanus-a, O Yahweh, nga 
 Hangtod kanus-a man ako mabalaka ug masubo sulod sa akong kasingkasing sa tibuok adlaw? Hangtod kanus-a man padayon nga magmadaogon ang akong kaaway batok kanako?
 Tan-awa ug tubaga ako, O Yahweh nga akong Dios! Hayagi ang akong panan-aw, kay kondili mahikatulog ako sa kamatayon.
 Ayaw tugoti ang akong kaaway nga moingon, “Gibuntog ko siya,” aron nga ang akong kaaway dili makaingon, “Nagmadaugon ako batok sa akong kaaway”; kay kondili, magmaya gayod ang akong mga kaaway sa dihang mapukan ako.
-Apan nagsalig ako sa imong matinud-anong kasabotan; nagmaya ang akong kasingkasing diha sa imong kaluwasan.
-Mag-awit ako kang Yahweh tungod kay hilabihan gayod ang iyang pagtagad kanako.
+<range>
 Alang sa pangulong musikero. Ang salmo ni David. Ang buangbuang moingon sa iyang kasingkasing, “Wala gayoy Dios,” Malimbongon sila ug nagbuhat sa makauulaw nga pagpakasala; walay bisan usa nga nagbuhat ug maayo.
 Si Yahweh nagatan-aw gikan sa langit ngadto sa mga anak sa tawo aron sa pagpangita kung aduna bay nakasabot, nga nangita kaniya.
 Nahisalaag silang tanan. Ug nadunot silang tanan. Walay bisan usa nga nagbuhat ug maayo, wala gayod bisan usa.
@@ -14128,6 +14128,7 @@ Sama sila sa liyon nga naghinamhinam na nga motukob sa iyang tukbonon, sama sa b
 Barog, O Yahweh! Sulonga sila! Ipalukapa sila! Luwasa ang akong kinabuhi gikan sa mga daotan pinaagi sa imong espada!
 Luwasa ako gikan sa mga tawo pinaagi sa imong kamot, O Yahweh, gikan sa mga tawo niining kalibotana kansang kauswagan anaa lamang niining kinabuhia! Pagabusgon mo ang tiyan niadtong mga bililhon kanimo uban ang mga bahandi; makabaton sila ug daghang kaanakan ug igabilin ang ilang katigoyanan sa ilang kaanakan.
 Alang kanako, tan-awon ko ang imong panagway sa pagkamatarong; matagbaw ako, sa akong pagmata, sa pagkakita kanimo.
+
 Alang sa pangulong musikero. Ang salmo ni David, nga sulugoon ni Yahweh, sa dihang giawit niya kang Yahweh ang mga pulong niini nga awit sa adlaw nga giluwas siya ni Yahweh gikan sa kamot sa tanan niyang mga kaaway ug gikan sa kamot ni Saul. Nag-awit siya: Gihigugma ko ikaw, O Yahweh, ang akong kusog.
 Si Yahweh mao ang akong bato, ang akong lig-on nga kuta, siya nga nagluwas kanako; siya mao ang akong Dios, ang akong bato; midangop ako kaniya. Siya mao ang akong taming, ang budyong sa akong kaluwasan, ug ang akong dalangpanan.
 Magtawag ako kang Yahweh nga takos nga pagadaygon, ug maluwas ako gikan sa akong mga kaaway.
@@ -14249,7 +14250,6 @@ Kay iya ni Yahweh ang gingharian; siya mao ang magmamando labaw sa tanang kanaso
 Ang tanang malampusong katawhan sa kalibotan magakombira ug magasimba; kadtong tanan nga mikanaog ngadto sa abog magayukbo sa iyang atubangan, kadtong dili arang makatipig sa ilang kaugalingong kinabuhi.
 Ang moabot nga kaliwatan magaalagad kaniya; magasugilon sila sa mosunod nga kaliwatan sa Ginoo.
 Moabot sila ug magasulti sa iyang pagkamatarong; magasugilon sila ngadto sa katawhan nga wala pa matawo kung unsa ang iyang nabuhat!
-
 Ang salmo ni David. Si Yahweh mao ang akong magbalantay; walay makulang kanako.
 Gipahigda niya ako sa lunhaw nga mga sibsibanan; gitultolan niya ako sa linaw nga tubig.
 Gilig-on niya ang akong kinabuhi; gigiyahan niya ako sa hustong dalan tungod sa iyang ngalan.
@@ -14334,6 +14334,7 @@ Ang tingog ni Yahweh nagauyog sa kamingawan; si Yahweh nagauyog sa kamingawan sa
 Ang tingog ni Yahweh naglubag sa kahoy nga tugas ug gihukasan ang kalasangan. Ang tanan nga anaa sa sulod sa iyang templo nanag-ingon “Himaya!”
 Milingkod si Yahweh ingon nga hari ibabaw sa lunop; naglingkod si Yahweh ingon nga hari hangtod sa kahangtoran.
 Maghatag si Yahweh ug kusog sa iyang katawhan; magpanalangin si Yahweh sa iyang katawhan diha sa pakigdait.
+
 Ang salmo; awit alang sa paghalad sa templo. Ang salmo ni David. Pagabayawon ko ikaw, O Yahweh, kay gituboy mo ako ug wala mitugot nga ang akong mga kaaway magmaya batok kanako.
 O Yahweh nga akong Dios, naghilak ako kanimo aron tabangan, ug giayo mo ako.
 O Yahweh, gikuha mo ang akong kalag gikan sa Sheol, gipakabuhi mo ako gikan sa pagkanaog sa akong lubnganan.
@@ -14371,7 +14372,6 @@ Bulahan si Yahweh, kay gipakita niya kanako ang iyang kahibulongang matinud-anon
 Sa akong pagdalidali miingon ako, “Giwala mo na ako sa imong panan-aw,” apan gidungog mo ang akong paghangyo sa dihang nagpakitabang ako kanimo.
 O, higugmaa si Yahweh, kamong tanan nga matinud-anon nga mga sumusunod. Panalipdan ni Yahweh ang matinud-anon, apan panimaslan niya ang mga mapahitas-on sa angay kanila.
 Pagmalig-on ug pagmasaligon, kamong tanan nga nagsalig sa pagtabang ni Yahweh.
-
 Bulahan ang tawo nga gipasaylo na ang kalapasan, ang sala gitabonan na.
 Bulahan ang tawo nga wala na isipa ni Yahweh nga sad-an ug wala nay paglimbong sa espiritu.
 Sa dihang nagpakahilom ako, nagkagabok ang akong kabukogan samtang nag-agulo sa ako tibuok adlaw.
@@ -14405,6 +14405,7 @@ aron ilikay nila ang ilang kinabuhi gikan sa kamatayon ug giatiman sila panahon 
 Maghulat kita kang Yahweh; siya ang atong magtatabang ug tigpanalipod.
 Maglipay ang atong kasingkasing diha kaniya, kay misalig man kita sa iyang balaang ngalan.
 Yahweh, mag-uban unta kanamo ang imong matinud-anong kasabotan samtang nagalaom kami kanimo.
+
 Daygon ko si Yahweh sa tanang panahon, daygon ko siya kanunay sa akong baba.
 Daygon ko si Yahweh! Makadungog unta ang mga dinaugdaog ug maglipay.
 Dayga si Yahweh duyog kanako, ug atong ipataas ang iyang ngalan.
@@ -14427,7 +14428,6 @@ Daghan ang kalisdanan sa mga matarong, apan luwason sila ni Yahweh gikan niining
 Ampingan niya ang tanan niyang kabukogan, nga walay mabali bisan usa niini.
 Ang daotan maoy mopatay sa daotang tawo. Kadtong nagdumot sa matarong pagasilotan.
 Luwason ni Yahweh ang kinabuhi sa iyang mga sulugoon. Dili niya silotan kadtong midangop kaniya.
-
 Yahweh, pakigbatok niadtong nakigbatok kanako; pakig-away niadtong nakig-away kanako.
 Kupti ang imong gamay ug dako nga taming, tindog ug tabangi ako.
 Gamita ang imong bangkaw ug atsa alang niadtong naggukod kanako; sultihi ang akong kalag, “Ako ang imong kaluwasan.”
@@ -14456,6 +14456,7 @@ Ayaw itugot nga moingon sila sa ilang kasingkasing, “Aha, natuman na ang among
 Pakaulawi sila ug liboga kadtong buot magpasakit kanako. Masul-oban unta sa kaulawan ug mapakyas kadtong nagdaugdaog kanako.
 Hinaot nga kadtong nagtinguha sa akong katubsanan magsinggit sa kalipay ug magmaya; hinaot nga magpadayon sila sa pag-ingon, “Dalaygon si Yahweh, siya nga malipay sa kadaogan sa iyang sulugoon.”
 Unya isugilon ko ang imong hustisya ug daygon ka sa tibuok adlaw.
+
 Ang sala magsulti sama sa mananagna nga anaa sa kasingkasing sa daotang tawo; walay kahadlok sa Dios diha sa iyang mga mata.
 Kay gihupay na niya ang iyang kaugalingon, naghunahuna nga dili makita ang iyang sala ug dili pagadumtan.
 Makasasala ug malimbongon ang iyang mga pulong; dili niya buot nga mahimong maalamon ug magbuhat og maayo.
@@ -14468,7 +14469,6 @@ Kay ikaw man ang tinubdan sa kinabuhi; sa imong kahayag makita namo ang kahayag.
 Ipadayon gayod ang imong matinud-anong kasabotan niadtong nakaila kanimo, ug ang imong pagpanalipod niadtong mga matarong ang kasingkasing.
 Ayaw itugot ang tiil sa mapahitas-on nga moduol kanako. Ayaw itugot ang kamot sa mga daotan nga moabog kanako.
 Didto mapukan ang mga daotan; matumba sila ug dili na makabangon.
-
 Ayaw kalagot tungod sa mga nagbuhat og daotan; ayaw kasina niadtong dili matarong ang binuhatan,
 Kay sa dili madugay mangalaya sila sama sa mga sagbot ug mangalarag sama sa lunhaw nga mga tanom.
 Salig kang Yahweh ug buhata ang maayo; puyo sa yuta ug sibsib sa pagkamatinud-anon.
@@ -14509,6 +14509,7 @@ Panid-i ang tawong may baruganan, ug timan-i ang matarong; adunay maayong kaugma
 Mangalaglag gayod sa hingpit ang mga makasasala; ug putlon ang kaugmaon sa tawong daotan.
 Ang kaluwasan sa mga matarong naggikan kang Yahweh; panalipdan niya sila panahon sa kagubot.
 Tabangan ug luwason sila ni Yahweh. Luwason sila gikan sa daotang mga tawo ug luwason sila tungod kay nagdangop man sila kaniya.
+
 Yahweh, ayaw ako badlonga sa imong kasuko; ayaw ako siloti sa imong kapungot.
 Kay ang imong mga pana mitusok kanako, ug ang imong mga kamot miduot pag-ayo kanako.
 Ang tibuok kung lawas nagsakit tungod sa imong kasuko; walay kaayohan sa akong mga bukog tungod sa akong sala.
@@ -14589,12 +14590,12 @@ Apan sugoon ni Yahweh ang iyang matinud-anong kasabotan panahon sa adlaw; sa pag
 Moingon ako sa Dios, ang akong bato, “Nganong gikalimtan mo man ako? Nganong magbangotan man ako tungod sa pagdaugdaog sa akong kaaway?”
 Sama sa espada nga ania sa akong mga bukog, ang akong mga kaaway nagbadlong kanako, sa dihang kanunay silang nag-ingon, “Asa naman ang imong Dios?”
 Nganong nagyukbo ka man akong kalag? Nganong nasuko ka man kanako? Laom sa Dios, kay daygon ko na usab siya nga mao ang akong Dios ug ang akong kaluwasan.
-
 Ihatag kanako ang hustisya, Dios, ug naghangyo nga panalipdan mo ako batok sa mga nasod nga dili diosnon.
 kay ikaw ang Dios sa akong kusog. Nganong gisalikway mo man ako? Nganong nagbakho man ako tungod sa pagdaugdaog sa kaaway?
 O, ipadala ang imong kahayag ug ang imong kamatuoran, tugoti sila sa paggiya kanako. Tugoti sila sa pagdala kanako sa imong balaang bungtod ug sa imong puloy-anan.
 Unya moadto ako sa altar sa Dios, kay sa Dios labihan ang akong kalipay. Daygon ko ikaw dinuyogan sa alpa, Dios, akong Dios.
 Nganong nagyukbo ka man, akong kalag? Nganong nahiubos ka man kanako? Pagmalaomon diha sa Dios, kay makadayeg ako pag-usab kaniya nga akong manluluwas ug akong Dios.
+
 Nadungog namo sa among mga igdulongog, Dios, ang among katigulangan nag-sulti kanamo sa mga butang nga imong nabuhat sa ilang mga panahon, sa karaang mga panahon.
 Gipapahawa mo ang mga nasod pinaagi sa imong mga kamot, apan gitanom mo ang among mga katawhan; gipasakitan mo ang imong mga katawhan, apan gipakatag mo ang among katawhan sa kayutaan.
 Kay wala nila naangkon ang yuta nga ilang gipanag-iya pinaagi sa ilang espada, ni ang ilang mga bukton nagluwas kanila; apan pinaagi sa imong tuong kamot, sa imong bukton, ug sa kahayag sa imong panagway, tungod kay midapig kaman kanila.
@@ -14697,7 +14698,6 @@ Tungod kay kung mamatay siya wala siyay madala; ang iyang himaya dili ilubong ub
 Gipanalanginan niya ang iyang kalag samtang buhi pa siya— ug ang mga tawo magdayeg kanimo kung ikaw nagkinabuhi alang sa imong kaugalingon—
 moadto siya sa kaliwatan sa iyang mga amahan ug dili na sila makakita pag-usab sa kahayag.
 Ang usa nga adunay bahandi apan walay panabot sama sa mapintas nga mananap, nga mamatay.
-
 Siya nga Gamhanan, Dios, Yahweh, nagsulti ug nagtawag sa yuta gikan sa pagsubang sa adlaw hangtod sa pagsalop niini.
 Gikan sa Zion ang hingpit nga katahom, gipadan-ag sa Dios.
 Ang atong Dios moabot ug dili magpakahilom; ang kalayo naglamoy diha kaniya, ug nagbagyo gayod pag-ayo ang iyang palibot.
@@ -14721,6 +14721,8 @@ Naglingkod kamo ug nagsulti batok sa inyong igsoong lalaki; nanghimaraot kamo sa
 Gibuhat ninyo kining tanan nga mga butang apan naghilom lamang ako, busa naghunahuna kamo nga sama lamang ako kaninyo. Apan badlongon ko kamo ug ipagawas sa inyong atubangan ang tanan nga mga butang nga inyong gibuhat.
 Pamalandongi kini pag-ayo, kamo nga nakalimot sa Dios, kondili pagakuniskunison ko kamo, ug wala na gayoy moabot aron motabang kaninyo!
 Ang magahalad kanako sa halad sa pagpasalamat nagdayeg kanako, ug si bisan kinsa nga nagplano sa iyang dalan ngadto sa husto nga dalan pakit-on ko sa kaluwasan sa Dios.”
+
+
 Kaloy-i ako, O Dios, tungod sa imong matinud-anong kasabotan; tungod sa imong daghang manggiluluy-on nga mga buhat, papasa ang akong kalapasan.
 Hugasi ako pag-ayo sa akong kasal-anan ug hinloi ako gikan sa akong sala.
 Tungod kay nasayod ako sa akong mga kalapasan, ug anaa kanako kanunay ang akong sala.
@@ -14752,13 +14754,13 @@ Ang mga matarong makakita usab niini ug mangahadlok; kataw-an nila siya ug moing
 Apan alang kanako, sama ako sa lunhaw nga kahoy nga olibo sa balay sa Dios; magsalig ako sa matinud-anong kasabotan sa Dios sa walay kataposan.
 Magpasalamat ako kanimo sa walay kataposan tungod sa imong nabuhat. Magahulat ako sa imong ngalan, kay maayo kini, sa atubangan sa imong diosnon nga mga katawhan.
 
-
 Ang buangbuang nagsulti sa iyang kasingkasing, “Walay Dios.” Hugaw sila ug nakabuhat ug malaw-ay nga kasal-anan; walay bisan usa nga nagbuhat ug maayo.
 Midungaw ang Dios gikan sa langit ngadto sa mga anak sa katawhan aron makita kung aduna bay nakasabot, nga nangita kaniya.
 Mibiya na silang tanan. Silang tanan nahimong daotan. Walay nagbuhat ug maayo kanilang tanan, wala gayod bisan usa.
 Kadto bang nagbuhat ug kasal-anan wala bay alamag— kadtong naglamoy sa akong katawhan nga daw sila nagkaon lamang ug tinapay ug sila wala ba nagtawag sa Dios?
 Anaa sila sa dakong kahadlok, bisan tuod walay angay kahadlokan didto; tungod kay ang Dios maoy mokatag sa bukog ni bisan kinsa nga magkampo batok kaninyo; kana nga mga tawo mapaulawan kay gisalikway man sila sa Dios.
 O, nga ang kaluwasan sa Jerusalem moabot gikan sa Sion! Sa dihang dad-on pagbalik sa Dios ang iyang katawhan gikan sa pagkabihag, unya magmaya si Jacob ug maglipay ang Israel!
+
 
 Luwasa ako, O Dios, pinaagi sa imong ngalan, ug hukmi ako sa imong kusog.
 Dungga ang akong pag-ampo, Dios; paminawa ang mga pulong sa akong baba.
@@ -14767,7 +14769,6 @@ Tan-awa, ang Dios maoy akong magtatabang, ang Ginoo maoy naglaban kanako.
 Panimaslan niya ug daotan ang akong mga kaaway; sa imong pagkamatinud-anon, laglaga sila!
 Magahalad ako kanimo ug kinabubut-ong halad; magpasalamat ako sa imong ngalan, Yahweh, tungod kay maayo kini.
 Kay giluwas niya ako sa tanang pagsulay; ang akong mata nagtan-aw sa kadaogan ngadto sa akong mga kaaway.
-
 
 Patalinghogi ang akong mga pag-ampo, O Dios; ug ayaw itago ang imong kaugalingon sa akong paghangyo.
 Patalinghogi ako ug tubaga ako; wala akoy kapahulayan sa akong mga kalisdanan,
@@ -14849,6 +14850,7 @@ Nanagsuroy sila sa pagpangita ug mga pagkaon ug nagngulob sila sama sa iro kung 
 Apan moawit ako mahitungod sa imong kusog, ug sa kabuntagon moawit ako sa imong gugma nga dili matarog! Kay ikaw man ang akong taas nga tore ug dalangpanan sa adlaw sa akong kasubo.
 Nganha kanimo ang akong kusog, moawit ako og mga pagdayeg; kay ang Dios man ang akong taas nga tore, ang Dios sa matinud-anon nga kasabotan.
 
+
 Dios imo kaming gipahilayo; imong giguba ang among mga panalipod; nasuko ka; ipasig-uli kami pag-usab.
 Giuyog nimo ang yuta; gipaliki mo kini; ayoha ang mga liki niini, kay kini nauyog.
 Gihimo nimo ang imong katawhan nga makakita ug lisod nga mga butang; gipainom mo kami ug bino aron magsumparay.
@@ -14861,7 +14863,6 @@ Kinsa ang magdala kanako ngadto sa lig-on nga siyudad? Kinsa ang maggiya kanako 
 Apan ikaw, O Dios, wala mo ba kami gisalikway? Wala ka moadto sa gira uban ang among mga kasundalohan.
 Hatagi kami ug tabang batok sa kaaway, kay ang tabang sa tawo walay pulos.
 Magmalampuson kami pinaagi sa tabang sa Dios; iyang pagayatakan ang among mga kaaway.
-
 
 Alang sa pangulong musikero; dinuyogan sa tulunggon nga adunay kuwerdas. Ang salmo ni David. Pamatia ang akong pagtuaw, O Dios; paminawa ang akong mga pag-ampo.
 Gikan sa kinalayoang bahin sa kalibotan mosangpit ako kanimo sa dihang naghuot ang akong kasingkasing; dad-a ako sa bato nga mas habog pa kay kanako.
@@ -14921,7 +14922,6 @@ Gipatubigan nimo pag-ayo ang mga tudling; gipahiluna nimo ang dinarong yuta; gip
 Gikoronahan nimo ang tuig sa imong pagkamaayo; ang maagian sa imong karwahe adunay nangahulog nga patambok sa yuta.
 Ang sibsibanan sa kamingawan napuno sa yamog, ug ang kabungtoran nagsul-ob sa kalipay.
 Nagsul-ob ang sibsibanan sa mga panon sa mananap; napuno usab ang mga walog sa mga trigo; nagsinggit sila sa kalipay, ug nag-awit sila.
-
 Alang sa pangulong musikero. Usa ka awit, ang salmo. Paghimo ug malipayong kasaba ngadto sa Dios, tibuok kalibotan;
 Awita ang himaya sa iyang ngalan; himoa nga mahimayaon ang iyang pagdayeg.
 Isulti sa Dios, “Pagkamakalilisang sa imong mga buhat! Tungod sa kadako sa imong gahom moyukbo kanimo ang imong mga kaaway.
@@ -14942,6 +14942,7 @@ Mituaw ako kaniya pinaagi sa akong baba, ug gidayeg siya sa akong dila.
 Kung aduna akoy makita nga sala sa akong kasingkasing, ang Ginoo dili maminaw kanako.
 Apan ang Dios naminaw gayod; gitagad niya ang tingog sa akong pag-ampo.
 Dalayegon ang Dios, nga wala niya pasagdi ang akong pag-ampo o ang iyang pagkamatinud-anon sa kasabotan nganhi kanako.
+
 Alang sa pangulong musikero; dinuyogan sa tulunggon nga adunay kuwerdas. Ang salmo, nga usa ka awit. Magmaluluy-on unta ang Dios kanato ug magpanalangin kanato ug iyang ipadan-ag ang iyang panagway nganhi kanato Selah
 aron masayod ang kalibotan sa imong paagi, nga ang imong kaluwasan alang sa tanang kanasoran.
 Tugoti nga dayegon ka sa katawhan, Dios; tugoti nga dayegon ka sa tanang katawhan.
@@ -15028,7 +15029,6 @@ Tugoti nga kadtong mosulay sa pagkuha sa akong kinabuhi mapaulawan ug pagatamast
 Motalikod unta sila tungod sa ilang kaulaw, kadtong mga nagkatawa.
 Ang tanan nga nagapangita kanimo maglipay unta ug magmaya diha kanimo; kadtong nahigugma sa imong kaluwasan kanunay unta nga magasulti, “Dalayegon ang Dios.”
 Apan kabos ako ug timawa; pagdali nganhi kanako, Dios; ikaw ang akong magtatabang ug luwasa ako. Yahweh, ayaw paglangan.
-
 Diha kanimo, Yahweh, magdangop ako; ayaw gayod itugot nga mabutang ako sa kaulawan.
 Luwasa ako ug himoa akong luwas sa imong pagkamatarong; ikiling ang imong igdulungog nganhi kanako ug luwasa ako.
 Mahimo kang bato nga akong kadangpan diin kanunay kong adtoan; gihatag mo ang pagmando sa pagluwas kanako, kay ikaw ang akong bato ug akong salipdanan.
@@ -15124,6 +15124,7 @@ Hinumdomi ang imong kasabotan, kay ang mangitngit nga mga rehiyon sa yuta napuno
 Ayaw itugot nga ang dinaugdaog mahibalik uban sa kaulaw; itugot nga ang kabos ug ang dinaugdaog modayeg sa imong ngalan.
 Bangon, O Dios; panalipdi ang imong kadungganan; hinumdomi kung giunsa ka pagtamay sa mga buangbuang sa tibuok adlaw.
 Ayaw kalimti ang tingog sa imong mga kaaway o ang kabanha niadtong padayon nga nagsupak kanimo.
+
 Alang sa pangulong musikero; sumala sa Al Tasyet. Ang salmo ni Asaf, usa ka awit. Magapasalamat kami kanimo, O Dios; magapasalamat kami, kay gipadayag mo ang imong presensiya; ang mga tawo magasulti sa imong kahibulongang mga buhat.
 Sa gitakda nga panahon ako magahukom sa walay pinalabi.
 Bisan ang kalibotan ug ang tanang lumulupyo niini mangurog sa kahadlok, akong lig-onon ang mga haligi sa kalibotan. Selah
@@ -15168,7 +15169,6 @@ Ang mga panganod nagbubo ug tubig; ang mapanganorong kawanangan naghatag ug ting
 Ang imong gadalugdog nga tingog madungog diha sa hangin; ang kilat midan-ag sa kalibotan, ang yuta mikurog ug nauyog.
 Ang imong dalan diha sa dagat ug ang imong agianan diha sa dagkong mga tubig, apan ang imong mga tunob dili makita.
 Gigiyahan mo ang imong katawhan sama sa panon pinaagi sa kamot ni Moises ug ni Aaron.
-
 Usa ka maskil ni Asaf. Pamatia ang akong pagpanudlo, O akong katawhan, patalinghogi ang mga pulong sa akong baba.
 Akong pagaablihan ang akong baba sa mga sambingay; ako magaawit mahitungod sa tinagong mga butang mahitungod kaniadto.
 Mao kini ang mga butang nga atong nadungog ug nakat-onan, mga butang nga gitudlo kanato sa atong mga katigulangan.
@@ -15254,6 +15254,7 @@ Nganong miingon man ang mga kanasoran, “Asa man ang ilang Dios?” Mapanimasla
 Makaabot unta kanimo ang mga pag-agulo sa mga binilanggo; uban sa kadako sa imong gahom tipigi ang mga anak gikan sa kamatayon.
 Balosi sa mas labaw pa sa makapito ka pilo ang mga sabakan sa among kasilinganang mga nasod ang mga pagpasipala nga ilang gipakaulaw kanimo, O Ginoo.
 Aron kami nga imong mga katawhan ug karnero sa imong sibsibanan maghatag ug pagpasalamat diha kanimo hangtod sa kahangtoran. Among isulti ang imong mga pagdayeg ngadto sa tanang kaliwatan.
+
 Alang sa pangulong musikero, sumala sa Shoshanim Edut nga istilo. Ang salmo ni Asaf. Paminaw, Magbalantay sa Israel, ikaw nga naggiya kang Jose sama sa panon sa karnero; ikaw nga naglingkod ibabaw sa kerubin, dan-ag kanamo!
 Sa atubangan ni Efraim ug Benjamin ug Manases, palihoka ang imong gahom; anhi ug luwasa kami.
 O Dios, ipahiuli kami; padan-aga ang imong nawong nganhi kanamo, ug maluwas kami.
@@ -15290,7 +15291,6 @@ O, nga ang akong katawhan maminaw kanako; O, nga ang akong katawhan maglakaw sa 
 Unya buntugon ko dayon ang ilang mga kaaway ug itumong ko ang akong kamot batok sa ilang mga manglulutos.
 Kadtong nasilag kang Yahweh unta mangurog sa kahadlok diha sa iyang atubangan! Mapakaulawan unta sila hangtod sa kahangtoran.
 Akong pakan-on ang Israel ug pino nga trigo; tagbawon ko kamo ug dugos nga gikan sa bato.”
-
 Ang salmo ni Asaf. Nagbarog ang Dios sa balaang panagtigom; sa taliwala sa mga dios naghatag siya ug paghukom.
 Hangtod kanus-a ka mohukom nga dili makataronganon ug magpakita ug pagdapig sa mga daotan? Selah
 Panalipdi ang mga kabos ug ang mga walay amahan; atimana ang katungod sa mga gisakit ug sa mga nagkalisod.
@@ -15299,6 +15299,7 @@ Wala sila mahibalo ni makasabot; naglatagaw sila diha sa kangitngit; ang tanan n
 Miingon ako, “Mga dios kamo, ug kamong tanan mga anak sa Labing Halangdon.
 Apan mamatay kamo sama sa mga kalalakin-an ug mangahulog sama niadtong mga prinsipe.”
 Tindog, O Dios, hukmi ang kalibotan, tungod kay aduna kay panulundon sa tanang kanasoran.
+
 Usa ka awit. Ang salmo ni Asaf. O Dios, ayaw pagpakahilom! Ayaw kami pasagdi ug magpabilin nga dili mairog, O Dios.
 Tan-awa, ang imong mga kaaway nagbuhat ug kasamok, ug kadtong nasilag kanimo mipataas sa ilang mga ulo.
 Nag-abin sila batok sa imong mga katawhan ug nagsabot batok sa imong mga gipanalipdan.
@@ -15344,7 +15345,6 @@ Pagkamatinud-anon sa kasabotan ug pagkamasaligan, nagtagbo; ang pagkamatarong ug
 Ang pagkamasaligan mibuswak gikan sa yuta, ug ang pagkamatarong midungaw gikan sa langit.
 Oo, si Yahweh maghatag sa iyang maayong mga panalangin, ug ang atong yuta maghatag sa iyang abot.
 Ang pagkamatarong mag-una kaniya ug magbuhat ug dalan alang sa iyang mga lakang.
-
 Ang pag-ampo ni David. Paminaw, O Yahweh, ug tubaga ako, tungod kay ako kabos ug dinaugdaog.
 Panalipdi ako, tungod kay ako maunongon; akong Dios, luwasa ang imong alagad nga nagsalig kanimo.
 Pagmaluluy-on kanako, O Ginoo, tungod kay nagtuaw ako kanimo sa tibuok adlaw.
@@ -15369,6 +15369,7 @@ Mahimayaong mga butang ang gisulti mahitungod kanimo, siyudad sa Dios. Selah
 Isulti kini ngadto sa Zion, “Ang matag usa niini nahimugso diha kaniya; ug ang Labing Halangdon mismo maoy molig-on kaniya.”
 Gisulat ni Yahweh sa libro sa mga nasod, “Kini natawo didto.” Selah
 Busa ang mga mang-aawit ug ang magsasayaw nag-ingon, “Ang tanan kong tuboran anaa kanimo.”
+
 Usa ka awit, salmo sa mga anak ni Kora, alang sa pangulong musikero, sumala sa Mahalat Lenot nga istilo. Usa ka maskil ni Heman ang Ezrahanon. O Yahweh, Dios sa akong kaluwasan, adlaw ug gabii nagtuaw ako kanimo.
 Paminawa ang akong pag-ampo; patalinghogi ang akong pagpangamuyo.
 Kay napuno ako sa mga kalisdanan, ug ang akong kinabuhi nahiabot sa Seol.
@@ -15440,7 +15441,6 @@ O Ginoo, asa ang imong mga buhat kaniadto sa pagkamatinud-anon sa kasabotan nga 
 Hinumdomi, O Ginoo, ang pagbiaybiay batok sa imong mga sulugoon ug giunsa nako pagdala sa akong kasingkasing ang daghang mga pagtamay gikan sa mga nasod.
 Nagtamay ang imong mga kaaway, Yahweh; ilang gibiaybiayan ang mga lakang sa imong dinihogan.
 Pagadayegon si Yahweh sa kahangtoran. Amen ug Amen. Ikaupat nga Libro
-
 Pag-ampo ni Moises ang tawo sa Dios. O Ginoo, ikaw ang among dalangpanan sa tanang kaliwatan.
 Sa wala pa namugna ang kabukiran, o sa imong pagmugna sa yuta ug sa kalibotan, gikan sa kahangtoran hangtod sa walay kataposan, ikaw ang Dios.
 Gibalik mo ang tawo sa abog, ug miingon ka, “Balik kamo nga mga kaliwat sa katawhan.”
@@ -15474,6 +15474,7 @@ Imong pagadugmokon ang mga liyon ug ang mga malalang bitin ilalom sa imong mga t
 Tungod kay matinud-anon siya kanako, luwason ko siya. Panalipdan ko siya tungod kay maunongon siya kanako.
 Sa dihang magatawag siya kanako, pagatubagon ko siya. Ubanan ko siya diha sa kalisdanan; hatagan ko siya ug kadaogan ug pasidunggan siya.
 Tagbawon ko siya pinaagi sa taas nga kinabuhi ug ipakita ko kaniya ang akong kaluwasan.
+
 Maayo ang magpasalamat ngadto kang Yahweh ug mag-awit sa mga alawiton alang sa imong ngalan, o Labing Halangdon,
 aron imantala ang imong matinud-anong kasabotan sa kabuntagon ug ang imong pagkamatinud-anon sa matag kagabhion,
 inubanan sa alpa nga may napulo ka mga kuwerdas ug inubanan sa tono sa mga lira.
@@ -15489,7 +15490,6 @@ Ang mga matarong molambo sama sa kahoy nga palmera; motubo sila sama sa sedro sa
 Gitanom sila sa balay ni Yahweh; molambo sila sa templo sa atong Dios.
 Mamunga gihapon sila bisan mga tigulang na sila; magpabilin gihapon sila nga bag-o ug lunhaw,
 aron sa pagmantala nga si Yahweh makataronganon. Siya ang akong bato, ug walay dili pagkamatarong kaniya.
-
 Naghari si Yahweh; nagbisti siya sa pagkahalangdon; gibistihan ug gibakosan ni Yahweh ang iyang kaugalingon uban sa kusog. Ang kalibotan natukod nga lig-on; dili kini matarog.
 Ang imong trono natukod sukad pa kaniadto; gikan ka sa walay kataposan.
 Motaas ang kadagatan; Yahweh; gipataas nila ang ilang mga tingog; ang mga balod sa kadagatan nagbanggaay ug nagngulob.
@@ -15585,6 +15585,7 @@ Laglagon ko kadtong nanglibak sa iyang silingan sa tago. Dili nako pasagdan nga 
 Tugotan ko nga ang matinud-anon sa yuta maglingkod sa akong kiliran. Kadtong naglakaw sa dalan sa pagkamatinud-anon mahimong mag-alagad kanako.
 Ang malimbongon nga mga tawo dili magpabilin sa akong balay; ang mga bakakon dili madawat sa akong panan-aw.
 Matag buntag akong laglagon ang daotan gikan sa yuta. Wagtangon ko ang tanan nga nagabuhat ug daotan gikan sa siyudad ni Yahweh.
+
 Dungga ang akong pag-ampo, Yahweh; dungga ang akong paghilak kanimo.
 Ayaw tagoi ang imong panagway gikan kanako sa panahon sa akong kalisdanan. Pamatia ako. Sa dihang motawag ako kanimo, tubaga dayon ako.
 Kay ang akong adlaw lumalabay lamang sama sa aso, ug ang akong mga bukog daw nasunog sa kalayo.
@@ -15613,7 +15614,6 @@ Kaniadto pa imo nang gipahimutang ang kalibotan; ang kalangitan mao ang buhat sa
 Mangahanaw sila, apan ikaw magapabilin; mangadaan silang tanan sama sa panapton; sama sa bisti, pahawa-on mo sila, ug mangahanaw sila.
 Apan ikaw mao lamang gihapon, ug walay kataposan ang imong katuigan.
 Ang mga anak sa imong mga sulugoon managpadayon, ug ang ilang mga kaliwatan magkinabuhi diha sa imong presensya.”
-
 Gidayeg ko si Yahweh sa tibuok kong kinabuhi; ug sa tanan nga ania kanako, gidayeg ko ang iyang balaang ngalan.
 Gidayeg ko si Yahweh sa tibuok kong kinabuhi, ug gihinumdoman ko ang tanan niyang mga maayong buhat.
 Iyang gipasaylo ang tanan ninyong mga sala; iyang giayo ang tanan ninyong mga balatian.
@@ -15807,6 +15807,7 @@ Gibuboan niya ug pagtamay ang mga pangulo ug gitibulaag sila ngadto sa kamingawa
 Apan iyang gipanalipdan ang nanginahanglan gikan sa kasakit ug nag-amping sa iyang mga banay sama sa panon.
 Ang matarong nga mga tawo makakita niini ug maglipay, ug ang tanan nga mga daotan magtak-om sa ilang baba.
 Si bisan kinsa nga maalamon kinahanglan maghunahuna niining mga butanga ug mamalandong sa buhat ni Yahweh sa matinud-anon nga kasabotan.
+
 Ang akong kasingkasing nahimutang, O Dios; magaawit ako, oo, magaawit usab ako sa mga pagdayeg uban sa akong matinahuron nga kasingkasing.
 Pagmata na, lira ug alpa; pagapukawon ko ang kaadlawon.
 Magapasalamat ako kanimo, Yahweh, taliwala sa katawhan; magaawit ako ug mga pagdayeg kanimo taliwala sa kanasoran.
@@ -15820,7 +15821,6 @@ Kinsa may modala kanako ngadto sa lig-on nga siyudad? Kinsa man ang moggiya kana
 O Dios, wala mo ba kami gisalikway? Wala ka makig-uban sa among kasundalohan sa gubat.
 Tabangi kami batok sa kaaway, kay ang tabang sa tawo walay pulos.
 Magmadaogon kami uban sa tabang sa Dios; iyang buntogon ang among mga kaaway.
-
 Dios nga akong gidayeg, ayaw intawon pagpakahilom.
 Kay ang daotan ug limbongan mihasmag kanako; nagsulti sila ug bakak batok kanako.
 Gilibotan nila ako ug nagsulti ug dulumtanong mga butang, ug mihasmag sila kanako nga walay hinungdan.
@@ -16329,6 +16329,7 @@ Dili ko ba kasilagan, kadtong nasilag kanimo, Yahweh? Dili ko ba tamayon kadtong
 Gikasilagan ko sila pag-ayo; nahimo ko na silang mga kaaway.
 Susiha ako, Dios, ug hibaloi ang akong kasingkasing; sulayi ako ug hibaloi ang akong mga panghunahuna.
 Tan-awa kung aduna ba akoy daotang mga pamaagi, ug giyahi ako sa dalan ngadto sa walay kataposan.
+
 Yahweh, luwasa ako gikan sa mga daotan; ipahilayo ako sa mga tawong bangis.
 Naglaraw sila ug daotan sulod sa ilang mga kasingkasing; sila ang hinungdan sa mga panag-away sa matag-adlaw.
 Makasamad ang ilang mga dila susama sa mga serpente; ug ang lala sa bitin anaa sa ilang mga ngabil. Selah
@@ -16342,7 +16343,6 @@ Tugoti nga mahulogan sila ug nagdilaab nga mga uling; itambog sila ngadto sa kal
 Hinaot nga ang mga tawong mabutangbutangon dili maluwas sa kalibotan; hinaot nga gukdon sa daotan ang bangis nga tawo aron patyon siya.
 Nasayod ako nga ang hukom ni Yahweh dapig didto sa mga nag-antos, ug hatagan niya ug hustisya ang mga nanginahanglan.
 Pasalamatan gayod sa mga tawong matarong ang imong ngalan; magpuyo sa imong presensiya ang mga tawong matarong.
-
 Yahweh, nagpakitabang ako kanimo; anhi dayon kanako. Paminawa ako sa dihang mosangpit ako kanimo.
 Hinaot nga ang akong pag-ampo mahisama sa insenso diha sa imong atubangan; hinaot nga ang binayaw kong mga kamot mahisama sa halad sa kagabhion.
 Yahweh, butangi ug magbalantay ang akong baba; bantayi ang pultahan sa akong mga ngabil.
@@ -16353,6 +16353,7 @@ Magsulti sila, “Sama sa pagdaro ug pagbungkal sa yuta, ingon man nga mikatag a
 Ang akong mga mata anaa lamang gayod kanimo, Yahweh, Ginoo; modangop ako kanimo, ayaw biyai nga huyang ang akong kalag.
 Panalipdi ako gikan sa mga bitik nga ilang giandam alang kanako, gikan sa mga lit-ag sa mga nagbuhat ug daotan.
 Tugoti nga maunay sa ilang kaugalingong mga pukot ang mga daotan samtang ako magaikyas.
+
 Pinaagi sa akong tingog nagpakitabang ako kang Yahweh; pinaagi sa akong tingog nagpakiluoy ako sa pagdapig ni Yahweh.
 Gibubo nako ang akong pagbangotan sa iyang atubangan; gisultihan nako siya sa akong mga kalisdanan.
 Sa dihang naluya ang akong espiritu, nasayod ka sa akong agianan. Nagtago sila ug lit-ag sa dalan nga akong ginalakwan.
@@ -16360,7 +16361,6 @@ Nilingi ako sa akong tuo ug akong nasayran nga walay nagpakabana kanako. Wala ko
 Misangpit ako kanimo, Yahweh; miingon ako, “Ikaw ang akong dalangpanan, ang akong gikinahanglan dinhi sa yuta sa mga buhi.
 Paminawa ang akong pagtawag, kay gipaubos gayod ako pag-ayo. Luwasa ako gikan sa mga naglutos kanako, kay mas kusgan man sila kay kanako.
 Pagawsa ang akong kalag sa bilanggoan aron makapasalamat ako sa imong ngalan. Moalirong kanako ang mga matarong tungod kay maayo ka man kanako.”
-
 Paminawa ang akong pag-ampo, Yahweh; dungga ang akong mga paghangyo. Tungod sa imong pagkamatinumanon ug pagkamatarong, tubaga ako!
 Ayaw hukmi ang imong sulugoon, kay wala man gayoy matarong diha sa imong panan-aw.
 Gigukod gayod sa kaaway ang akong kalag; giumod niya ako sa yuta; gipapuyo niya ako sa kangitngit sama niadtong mga minatay sa dugay na nga panahon.
@@ -17465,7 +17465,6 @@ Labi pang maayo nga mahimong kabos apan maalamon nga batan-on kaysa usa ka tigul
 Tinuod kini bisan kung ang batan-on nga lalaki mahimong hari gikan sa bilanggoan, o bisan kung natawo siya nga kabos sa iyang gingharian.
 Apan, nakita ko ang tanan nga buhi ug nagalakawlakaw ilalom sa adlaw nga nagtugyan sa ilang mga kaugalingon sa laing batan-on nga lalaki nga mibarog isip hari.
 Walay kinutoban alang sa tanang tawo nga buot motuman sa bag-ong hari, apan sa dili madugay daghan kanila ang dili na magadayeg kaniya. Sa pagkatinuod kini nga kahimtang sama sa aso ug usa ka pagsulay sa pagbantay sa hangin.
-
 Bantayi ang imong lihok sa dihang moadto ka sa balay sa Dios. Adto didto aron sa pagpaminaw. Mas maayo pa ang pagpaminaw kaysa maghalad ug sakripisyo ang mga buangbuang nga wala masayod nga daotan ang ilang ginabuhat sa kinabuhi.
 Ayaw pagdali ug sulti sa imong baba, ug ayaw tugoti ang imong kasingkasing nga dali maghisgot ug butang atubangan sa Dios. Ang Dios atua sa langit, apan ikaw anaa sa yuta, busa himoa nga pipila lamang ang imong mga pulong.
 Kung aduna kay daghang mga butang nga buhaton ug gikabalak-an, mahimong makabaton ka ug daotang mga damgo. Ug kung mas daghan ang imong gisulti nga mga pulong, mahimong mas daghan ang walay pulos nga mga butang nga imong masulti.
@@ -17485,6 +17484,7 @@ Usa pa ka hilabihan ka daotan mao nga sa paagi nga miabot ang tawo, sama usab ni
 Sa panahon sa iyang mga adlaw nagakaon siya uban ang kangitngit ug hilabihan nga nag-antos sa sakit ug kaligutgot.
 Tan-awa, ang nakita nako nga maayo ug haom mao ang pagkaon ug pag-inom ug paglipay sa abot gikan sa tanan natong buhat, samtang nagbuhat kita ilalom sa adlaw panahon sa mga adlaw niini nga kinabuhi nga gihatag sa Dios kanato. Kay mao kini ang bulohaton nga gibilin ngadto sa tawo.
 Si bisan kinsa nga gihatagan sa Dios sa bahandi ug katigayonan ug katakos sa pagdawat sa iyang bahin ug paglipay sa iyang buhat—usa kini ka gasa gikan sa Dios.
+Kay dili niya kanunay hinumdoman ang mga adlaw sa iyang kinabuhi, tungod kay ang Dios maghatag kaniya ug daghang bulohaton nga makalipay kaniya sa pagbuhat.
 Adunay daotan nga akong nakita ilalom sa adlaw, ug hilabihan ka daotan kini alang sa mga tawo.
 Mahimong maghatag ang Dios ug mga bahandi, katigayonan, ug kadungganan sa usa ka tawo aron walay makulang sa iyang gitinguha alang sa iyang kaugalingon, apan ang Dios wala maghatag kaniya ug katakos sa paglipay niini. Hinuon, ang ubang tawo ang migamit sa iyang mga kabtangan. Kini sama sa aso, usa ka daotan nga kasakit.
 Kung ang tawo gihatagan ug gatosan ka mga anak ug magapuyo sa daghang katuigan, aron daghan ang mga adlaw sa iyang katuigan, apan kung wala natagbaw ang iyang kasingkasing sa maayo ug wala siya gilubong uban ang dungog, busa makasulti ako nga mas maayo pa ang bata nga patay na nga nahimugso kaysa kaniya.
@@ -17694,6 +17694,7 @@ Ang akong salampati, akoa nga walay buling, nag-inusara; pinasahi siya nga anak 
 “Si kinsa ba kini nga mipakita sama sa kaadlawon, matahom ingon sa bulan, masilaw ingon sa adlaw, makalilisang ingon sa panon sa kasundalohan uban sa mga bandera niini?” Ang hinigugma sa babaye miingon sa iyang kaugalingon
 Milugsong ako ngadto sa mga gagmayng kakahoyan nga almendras aron sa paglantaw sa bag-ong tubo nga anaa sa walog, aron makita kung nanalingsing na ba ang kaparasan, ug kung namulak na ba ang kahoy nga granada.
 Hilabihan ang akong kalipay nga gibati ko nga daw nagsakay ako sa karwahe sa prinsipe. Ang hinigugma sa babaye miingon kaniya
+Pauli, pauli, ikaw nga babayeng hingpit; pauli, pauli aron nga makasud-ong ako kanimo. Ang batan-on nga babaye miingon sa iyang hinigugma, Nganong sud-ongon mo man ako, ang hingpit nga babaye, ingon nga nagsayaw ako taliwala sa duha ka panon sa mga mananayaw?
 Pagkaanindot sa imong mga tiil diha sa imong mga sandalyas, anak nga babaye sa prinsipe! Ang porma sa imong mga paa sama sa mga mutya, ang buhat sa mga kamot sa usa ka hanas nga mangkukulit.
 Ang imong pusod sama sa lingin nga yahong; ug dili unta kini makulangan sa gisagol nga bino. Ang imong tiyan sama sa pundok sa trigo nga gipalibotan ug mga lirio.
 Ang imong duha ka suso sama sa duha ka nating binaw, kaluha sa lagsaw.
@@ -17707,7 +17708,6 @@ Ako iya man sa akong gihigugma, ug nagtinguha siya kanako.
 Dali, akong hinigugma, mangadto kita sa bukid; didto kita mangatulog sa mga baryo.
 Mobangon kita ug sayo ug moadto sa parasan; tan-awon nato kung nangudlot ang mga paras, kung namukhad ang ilang bulak, ug kung namulak na ang mga granada. Didto akong ihatag kanimo ang akong gugma.
 Ang mga mandragora nagahatag sa ilang kahumot; didto sa pultahan diin kita nagpuyo anaa ang tanan nga nagkalainlaing matang sa pinili nga mga prutas, bag-o ug daan, nga akong gitipigan alang kanimo, akong hinigugma.
-
 Nangandoy ako nga ikaw sama sa akong igsoon nga lalaki, nga nagsuso sa akong inahan. Aron kung bisan asa ko ikaw matagboan sa gawas, makahimo ako sa paghalok kanimo, ug walay bisan usa nga motamay kanako.
 Giyahan ko ikaw ug dad-on ko ikaw ngadto sa panimalay sa akong inahan, ug tudloan mo ako. Hatagan ko ikaw sa gipahumot nga bino ug duga sa akong mga granada aron imnon. Nagsulti ang batan-ong babaye sa iyang kaugalingon.
 Ang iyang wala nga kamot anaa sa ilalom sa akong ulo ug ang iyang tuong kamot naggakos kanako. Nakigsulti ang babaye ngadto sa laing babaye.
@@ -17897,7 +17897,6 @@ Moingon sila kaninyo, “Pagpakigsayod sa mga espiritista ug mga salamangkero,�
 Sa balaod ug sa pagpamatuod! Kung dili sila mosulti niana nga mga butang, tungod kini kay wala silay kahayag sa banagbanag.
 Moagi sila latas sa yuta uban ang hilabihang kaguol ug kagutom. Sa dihang gutomon sila, masuko sila ug tunglohon ang ilang hari ug ang ilang Dios, ug mohangad sila sa taas.
 Motan-aw sila sa yuta ug makita ang kagul-anan, kangitngit, ug kadulom sa pagpanghupaw. Pagaabogon sila ngadto sa yuta sa kangitngit.
-
 Mahanaw ang kangitngit gikan kaniya nga anaa sa hilabihang kasakit. Kaniadto gipakaulawan niya ang yuta sa Zebulun ug ang yuta sa Neftali, apan sa umaabot nga panahon himoon niya kining mahimayaon, sa dalan paingon sa dagat, tabok sa Jordan, ang Galilea sa mga nasod.
 Makakita ug dakong kahayag ang katawhan nga naglakaw sa kangitngit; midan-ag ang kahayag kanila, niadtong namuyo sa yuta sa landong sa kamatayon.
 Gipadaghan mo ang mga nasod; gidugangan mo ang ilang kalipay. Nagsadya sila sa imong atubangan sama sa kalipay sa panahon sa ting-ani, sama sa kalalakin-an nga nagsadya sa dihang gibahinbahin nila ang inilog.
@@ -17918,6 +17917,7 @@ Busa dili malipay ang Ginoo sa ilang mga batan-ong kalalakin-an ni maluoy sa ila
 Masunog ang pagkadaotan sama sa kalayo; lamoyon niini ang mga sampinit ug mga tunok; sunogon niini bisan pa ang kalibonan sa lasang, moulbo kini sama sa usa ka haligi nga aso.
 Nagdilaab ang yuta tungod sa kasuko ni Yahweh nga labawng makagagahom, ug ang katawhan sama sa sugnod alang sa kalayo. Walay tawo nga makaluwas sa iyang igsoon.
 Mokuha sila ug pagkaon gamit ang ilang tuong kamot apan gutomon gihapon sila; mokaon sila gamit ang ilang walang kamot apan dili gihapon sila matagbaw. Kaonon man gani sa matag usa ang unod sa iyang kaugalingong bukton.
+Lamoyon ni Manases si Efraim, ug si Efraim, ni Manases; ug sulongon nilang duha ang Juda. Wala gayod nahuwasi ang iyang kasuko bisan pa niining tanan nga mga butang; hinuon, nagtuy-od gihapon ang iyang kamot.
 Alaot kadtong mga nagbuhat ug dili makataronganon nga mga balaod ug nagsulat sa mga dili makiangayon nga mga kasugoan.
 Gihikawan nila ang mga nanginahanglan sa hustisya, gikawatan sa ilang mga katungod ang mga kabos nakong katawhan, giilogan ang mga balo, ug gihimo nilang tukbonon ang mga ilo!
 Unsa man ang inyong buhaton sa adlaw sa paghukom kung ang kalaglagan maggikan sa layong dapit? Kang kinsa man kamo modangop aron mangayo ug tabang, ug asa man ninyo ibilin ang inyong kabtangan?
@@ -18953,8 +18953,7 @@ Kay ikaw man ang among amahan, bisan pa ug wala kami mailhi ni Abraham, ug wala 
 O Yahweh, nganong gipahisalaag mo man kami gikan sa imong mga dalan ug gipatig-a ang among mga kasingkasing, aron dili kami motuman kanimo? Balik alang sa kaayohan sa imong mga sulugoon, ang mga tribo sa imong mga kabilin.
 Gipanag-iya sa imong katawhan ang imong balaang dapit sulod sa mubong panahon, apan giyatakyatakan kini sa among mga kaaway.
 Nahisama kami niadtong mga wala mo gayod mandoi, sama niadtong wala gayod gitawag sa imong ngalan.”
-“O, kung imong gision ang kalangitan ug mokanaog ka! Mangurog ang kabukiran diha sa imong presensya,
-ingon nga ang kalayo magsunog sa kasagbotan, o ang kalayo nga makapabukal sa tubig, O, nga masayran sa imong mga kaaway ang imong ngalan, aron mangurog ang kanasoran diha sa imong presensya!
+“O, kung imong gision ang kalangitan ug mokanaog ka! Mangurog ang kabukiran diha sa imong presensya, ingon nga ang kalayo magsunog sa kasagbotan, o ang kalayo nga makapabukal sa tubig, O, nga masayran sa imong mga kaaway ang imong ngalan, aron mangurog ang kanasoran diha sa imong presensya!
 Kaniadto, sa dihang gihimo mo ang kahibulongang mga butang nga wala namo gidahom, mikanaog ka, ug nangurog ang kabukiran sa imong presensya.
 Sukad kaniadto wala gayoy usa nga nakadungog o nakasabot, ni nakakita sa Dios gawas kanimo, nga naghimo sa mga butang nga nagpaabot alang kaniya.
 Mianhi ka aron sa pagtabang sa mga nagmaya sa pagbuhat ug matarong, kadtong naghinumdom sa imong mga pamaagi ug nagtuman niini. Nasuko ka sa dihang nakasala kami. Kanunay sa imong mga pamaagi kami naluwas.
@@ -18964,6 +18963,7 @@ Apan, O Yahweh, ikaw ang among amahan; kami ang lapok. Ikaw ang among magkukolon
 Busa ayaw intawon palabi ug kasuko, O Yahweh, ni hinumdomi ang among mga sala. Palihog tan-awa kaming tanan, nga imong katawhan.
 Nahimong kamingawan ang balaan mong mga siyudad; ang Zion nahimong kamingawan, naawaaw na ang Jerusalem.
 Gisunog ang among balaan ug matahom nga templo kung diin gisimba ka sa among mga katigulangan, ug nagun-ob ang tanang matahom didto.
+Giunsa mo man sa pagpugong O Yahweh? Magpakahilom ka ba lamang ug padayon mo ba kaming pakaulawan?”
 “Andam ako sa pagtubag niadtong wala maghangyo; ug andam ako sa pagpakita alang niadtong wala mangita. Miingon ako, 'Ania ako! Ania ako! ngadto sa nasod nga wala mitawag sa akong ngalan.
 Gibukhad ko ang akong mga kamot tibuok adlaw alang niadtong mga tawong masupilon, nga naglakaw sa dalan nga dili maayo, nga nagsubay sa ilang kaugalingong hunahuna ug mga laraw!
 Sila mao ang katawhan nga padayon sa paghagit kanako, naghalad diha sa mga tanaman, ug nagasunog sa insenso ibabaw sa mga tisa.
@@ -19242,7 +19242,6 @@ Tan-awa! Ang pagtuaw sa anak nga babaye sa akong katawhan gikan sa layong yuta! 
 Milabay na ang ting-ani ug nahuman na ang ting-init. Apan wala pa kita naluwas.
 Nasakitan ako tungod kay nasakitan ang anak nga babaye sa akong katawhan. Nasubo ako sa makalilisang nga mga butang nga nahitabo kaniya; nadismaya ako.
 Wala bay tambal sa Gilead? Wala bay mananambal didto? Nganong wala man naayo ang anak nga babaye sa akong katawhan?
-
 Kung makahatag pa lamang unta ug tubig ang akong ulo ug mahimong tuboran sa mga luha ang akong mga mata! Kay gitinguha ko ang paghilak adlaw ug gabii alang niadtong gipamatay nga anak nga babaye sa akong katawhan.
 Kung aduna pa untay tawo nga makahatag kanako ug usa ka dapit aron kapuy-an alang sa mga magpapanaw sa kamingawan, diin moadto ako aron biyaan ang akong katawhan. Kung mabiyaan ko lamang sila, tungod kay mga mananapaw silang tanan, usa ka pundok sa mga mabudhion!
 Mipahayag si Yahweh, “Gibawog nila ang mga pana nga mga bakak nga anaa sa ilang mga dila, apan dili kini tungod sa bisan unsa nga pagkamatinud-anon nga anaa kanila nga nakahimo kanilang kusgan ibabaw sa kalibotan. Nagpadayon sila sa pagkadaotan. Wala sila makaila kanako.”
@@ -19268,6 +19267,7 @@ Gipahayag kini, 'Kini ang gipahayag ni Yahweh—ang mga patayng lawas sa mga taw
 Miingon si Yahweh niini, “Ayaw tugoti nga magpasigarbo ang maalamong tawo sa iyang kaalam, o ang maggugubat sa iyang kusog. Ayaw tugoti nga magpasigarbo ang adunahan sa iyang mga bahandi.
 Kay kung magpasigarbo ang tawo sa bisan unsa, tugoti nga anaa kini, nga aduna siyay pagsabot ug nakaila kanako. Kay ako si Yahweh, nga nagbuhat uban sa maunongong kasabotan, pagkamaangayon ug pagkamatarong ibabaw sa kalibotan. Kay mao kini ang makapahimuot kanako—kini ang gipahayag ni Yahweh.”
 Tan-awa, moabot ang mga adlaw—kini ang gipahayag ni Yahweh—sa dihang silotan ko ang tanan nga tinuli sa ilang lawas lamang.
+Silotan ko ang Ehipto ug Juda, ang Edom, ang katawhan sa Amon, ang Moab, ug ang tanang katawhan nga nagpagupit ug mubo kaayo. Kay dili mga tinuli kining mga nasora, ug ang tanang balay sa Israel adunay dili tinuli nga kasingkasing.”
 “Paminawa ang pulong ni Yahweh nga gipahibalo kaninyo, balay sa Israel.
 Miingon si Yahweh niini, 'Ayaw pagtuon sa mga pamaagi sa mga nasod, ug ayaw kadismaya pinaagi sa mga timailhan nga anaa sa kalangitan, kay nakuyawan ang kanasoran pinaagi niini.
 Kay walay pulos ang relihiyoso nga tulomanon niining mga tawhana. Namutol sila ug kahoy diha sa lasang, ug ang magkukulit nagkulit sa kahoy.
@@ -21006,6 +21006,11 @@ Dawaton ko kamo sama sa humot nga insenso sa dihang pagawson ko kamo gikan sa mg
 Unya, makaila kamo nga ako si Yahweh sa dihang dad-on ko na kamo sa yuta sa Israel, ngadto sa yuta diin giisa ko ang akong kamot aron sa pagpanumpa nga ihatag sa inyong mga amahan.
 Unya mahinumdoman ninyo didto ang daotan ninyong mga binuhatan, ug ang tanan ninyong mga binuhatan nga nakapahugaw kaninyo, ug kasilagan ninyo ang inyong mga kaugalingon diha sa inyong panan-aw alang sa tanan ninyong daotang mga butang nga inyong gibuhat.
 Busa mahibaloan ninyo nga ako si Yahweh sa dihang himoon ko kini kaninyo alang sa akong ngalan, dili alang sa inyong daotang mga pamaagi o sa inyong malaw-ay nga binuhatan, panimalay sa Israel—mao kini ang gipahayag ni Yahweh nga Ginoo.'”
+Unya miabot ang pulong ni Yahweh kanako, nga nag-ingon,
+“Anak sa tawo, atubang sa habagatang bahin sa kayutaan, ug pagpakigsulti batok sa habagatan; pagpanagna batok sa kalasangan sa Negev.
+Isulti ngadto sa kalasangan sa Negev, 'Mao kini ang gipahayag ni Yahweh—miingon si Yahweh nga Ginoo niini: Tan-awa, maghaling ako ug kalayo diha kaninyo. Sunogon niini ang matag lunhaw nga kahoy ug ang matag laya nga kahoy diha kaninyo. Dili mapalong ang nagdilaab nga kalayo; pagasunogon ang tanang tawo nga gikan sa habagatan paingon sa amihanan.
+Unya makakita ang tanang tawo nga ako si Yahweh sa dihang dagkotan ko ang kalayo, ug dili kini mapalong.'”
+Unya miingon ako, “Pagkaalaot! Yahweh nga Ginoo, moingon sila kanako, 'Dili ba tigsulti lamang siya ug mga sambingay?”'
 Unya miabot kanako ang pulong ni Yahweh, nga nag-ingon,
 “Anak sa tawo, atubang ngadto sa Jerusalem, ug pagsulti batok sa mga balaang dapit; panagna batok sa yuta sa Israel.
 Sultihi ang yuta sa Israel, 'Misulti niini si Yahweh: Pamati! Nasuko ako batok kaninyo! Hulboton ko ang akong espada gikan sa sakoban niini ug pangpuohon ang mga matarong ug ang daotang tawo gikan kanimo!
@@ -21038,11 +21043,6 @@ Samtang makakita ug bakak nga mga panan-awon ang mga propeta alang kaninyo, samt
 Ibalik ang espada sa inyong sakoban. Sa dapit sa inyong binuhat, sa yuta nga inyong gigikanan, hukman ko kamo!
 Ibubo ko ang akong kasuko nganha kaninyo! Ipasilaob ko ang kalayo sa akong kasuko batok kaninyo ug ibutang kamo ngadto sa kamot sa bangis nga tawo, mga hanas nga mga kalalakin-an sa pakiggubat!
 Mahimo kamong panghaling sa kalayo! Ang inyong dugo mobanaw diha sa inyong yuta. Dili kamo mahinumdoman, tungod kay Ako, si Yahweh ang namulong niini!'''
-
-
-
-
-
 Unya miabot kanako ang pulong ni Yahweh nga nag-ingon,
 “Busa karon ikaw, anak sa tawo, mohukom ka ba? Hukman ba nimo ang siyudad sa dugo? Pahibaloa siya sa tanan niyang dulumtanan.
 Kinahanglan mosulti ka, 'Miingon si Yahweh nga Ginoo niini: Mao kini ang siyudad nga nagbubo sa dugo diha sa iyang taliwala aron nga moabot na ang iyang takna; ang siyudad nga nagbuhat ug mga diosdios aron hugawan ang iyang kaugalingon.
@@ -21904,9 +21904,6 @@ Ang mga gobernador sa probinsya, mga gobernador sa rehiyon, ug uban pang mga gob
 Miingon si Nebucadnezar, “Daygon nato ang Dios ni Sadrac, ni Mesac, ug ni Abednego, nga nagpadala sa iyang mensahero ug naghatag sa iyang mensahe ngadto sa iyang mga alagad. Nagsalig sila kaniya sa dihang wala nila tumana ang akong mando, ug gitugyan nila ang ilang mga lawas kay sa pagsimba o paghapa sa bisan unsang dios gawas sa ilang Dios.
 Busa nagpakanaog ako ug kasugoan nga si bisan kinsa nga mga tawo, mga nasod, o mga pinulongan ang magpasipala sa Dios ni Sadrac, ni Mesac, ug ni Abednego tagodtagoron gayod, ug kinahanglan panggun-obon ang ilang mga pinuy-anan tungod kay walay laing dios nga makaluwas sama niini.”
 Unya gipatas-an sa hari ang katungdanan ni Sadrac, ni Mesac, ug ni Abednego sa probinsya sa Babilonia.
-
-
-
 Si Haring Nebucadnezar nagpadala niini nga kasugoan ngadto sa tanang katawhan, mga kanasoran, ug mga pinulongan nga nagpuyo sa kalibotan: “Magmalinawon pa unta kamo.
 Ikalipay ko ang pagsugilon kaninyo ang mahitungod sa mga ilhanan ug mga katingalahan nga gibuhat kanako sa Dios nga Labing Halangdon.
 Pagkagamhanan sa iyang mga timailhan ug iyang mga katingalahan! Ang iyang gingharian mao ang walay kataposang gingharian, ug ang iyang pagbuot molungtad hangtod sa tanang kaliwatan.”
@@ -21941,6 +21938,9 @@ Sa dihang wala pa natapos ang hari sa pagsulti, adunay tingog nga gikan sa langi
 Papahawaon ka gikan sa katawhan, ug magpuyo ka uban sa ihalas nga mga mananap diha sa kaumahan. Magakaon ka ug sagbot sama sa usa ka torong baka. Molabay ang pito ka tuig hangtod nga ilhon mo nga ang Labing Halangdon mao ang nagmando sa mga gingharian sa katawhan ug ihatag niya kini kang bisan kinsa nga buot niyang hatagan.”
 Dihadiha nahitabo gayod kini nga kasugoan batok kang Nebucadnezar. Gipapahawa siya gikan sa katawhan. Mikaon siyag sagbot sama sa torong baka, ug nabasa ang iyang lawas sa yamog nga gikan sa kalangitan. Mitaas ang iyang buhok sama sa balahibo sa agila, ug ang iyang mga kuko sama sa kuko sa mga langgam.
 Sa kataposang mga adlaw, ako si Nebucadnezar, mihangad sa langit, ug nahibalik kanako ang akong maayong panimuot. “Gidayeg ko ang Labing Halangdon, ug gipasidunggan ug gihimaya ko siya nga buhi sa walay kataposan. Kay ang iyang paghari walay kataposan, ug ang iyang gingharian molungtad hangtod sa tanang kaliwatan.
+Ang tanang lumolupyo sa kalibotan giila nga ubos kaniya; buhaton niya ngadto sa kasundalohan sa langit ug sa mga tawo sa kalibotan ang uyon sa iyang kabubut-on. Walay bisan usa ang makapugong kaniya o makahagit kaniya. Walay bisan usa ang makasulti kaniya, 'Nganong gibuhat mo man kini?'”
+Sa samang higayon nga nahibalik ang akong maayong panghunahuna, nahibalik usab kanako ang akong dungog ug katahom alang sa kahimayaan sa akong gingharian. Nalooy kanako ang akong mga magtatambag ug ang akong mga pangulo. Nahibalik kanako ang akong trono, ug nahimo pa akong mas bantogan.
+Karon, ako si Nebucadnezar, magdayeg, magpasidungog, ug maghimaya sa Hari sa langit, kay ang tanan nga iyang gihimo maayo, ug ang iyang pamaagi makataronganon. Ginapaubos niya kadtong magarbohon.
 Ang hari nga si Belshazar nagpahigayon ug dakong bangkite alang sa liboan niya ka inilang mga tawo, ug nakig-inom siya ug bino atubangan sa liboan ka mga tawo.
 Samtang nag-inom si Belshazar ug bino, nagmando siya nga kuhaon ang mga sudlanan nga hinimo sa bulawan o sa plata nga gikuha sa iyang amahan nga si Nebucadnezar gikan sa templo sa Jerusalem, aron maimnan niya, sa iyang inilang mga tawo, sa iyang mga asawa ug mga puyopuyo.
 Gidala sa mga sulugoon ang mga sudlanan nga bulawan nga gikuha gikan sa templo, ang balay sa Dios, didto sa Jerusalem. Gigamit kini nga imnanan sa hari, sa inilang mga tawo, sa iyang mga asawa ug sa iyang mga puyopuyo.
@@ -21971,6 +21971,7 @@ Ang 'Tekel', 'nagpasabot nga gitimbang ka sa timbangan ug nahibaloan nga kulang 
 Ang 'Peres', 'kini nagpasabot nga nabahin ang imong gingharian ug gihatag ngadto sa mga taga-Media ug sa mga taga-Persia.”'
 Unya nagmando si Belshazar, ug gibistihan nila ug tapul si Daniel. Gikwentasan siyag bulawang kwentas, ug gipahibalo sa hari ang mahitungod kaniya nga aduna siyay katungod sa ikatulo nga labing taas nga magmamando sa gingharian.
 Niadtong gabhiona, gipatay si Belshazar, ang hari sa Babilonia,
+ug si Darius nga taga-Media maoy mipuli sa gingharian sa dihang 62 na ang iyang pangidaron.
 Nakapahimuot kang Darius ang pagpili sa gingharian ug 120 ka mga gobernador sa mga probinsya nga maoy magdumala sa tibuok gingharian.
 Labaw kanila ang tulo ka pangulo nga tigdumala, ug ang usa kanila mao si Daniel. Gipili kining mga pangulo nga tigdumala aron nga magdumala sa mga gobernador sa probinsya, aron dili na mawad-an ang hari.
 Labing inila si Daniel sa ubang mga pangulo nga tigdumala ug sa mga gobernador sa probinsya tungod kay aduna siyay talagsaong espiritu. Naglaraw ang hari nga himoon siya nga labaw sa tibuok gingharian.
@@ -21999,7 +22000,6 @@ Unya nagsulat si Haring Darius ngadto sa tanang katawhan, sa kanasoran, ug sa mg
 Ipakanaog ko ang usa ka kasugoan sa tanan nga gingsakpan sa akong gingharian kinahanglan nga ang mga tawo magapangurog ug mahadlok sa Dios ni Daniel, tungod kay siya mao ang buhi nga Dios ug magpuyo sa walay kataposan, ang iyang gingharian dili gayod mapukan; ang iyang gahom walay kinutoban.
 Giluwas niya kita ug gitabangan, ug nagahimo siya ug mga katingalahan ug mga kahibulongan sa langit ug sa yuta; giluwas niya si Daniel gikan sa kapintas sa mga liyon.”
 Busa nagmauswagon si Daniel sa panahon sa paghari ni Darius ug sa panahon sa paghari ni Cyrus nga usa ka Persianhon.
-
 Sa unang tuig sa paghari ni Belshazar sa Babilonia, adunay damgo si Daniel ug mga panan-awon samtang naghigda siya sa iyang higdaanan. Unya gisulat niya kung unsa ang iyang nakita sa damgo. Gisulat niya ang labing mahinungdanong mga panghitabo:
 Gisaysay kini ni Daniel, “Sa akong panan-awon sa kagabhion nakita ko ang upat ka hangin sa langit nga mikusokuso sa lapad nga dagat.
 Migula sa dagat ang upat ka nagkalainlaing dagkong mananap.
@@ -22170,6 +22170,8 @@ Nagsabak na usab si Gomer ug nanganak ug batang babaye. Unya miingon si Yahweh k
 Apan kaluy-an ko ang balay ni Juda, ug ako mismo ang moluwas kanila, Yahweh nga ilang Dios. Dili ko sila luwason pinaagi sa pana, espada, gubat, mga kabayo, o sa mga lalaki nga nagkabayo.”
 Karon human malutas ni Gomer si Lo Ruhama, nagsabak na usab siya ug nanganak ug batang lalaki.
 Unya miingon si Yahweh, “Nganli siya ug Lo Ammi, tungod kay dili ko kamo katawhan, ug dili ako ang inyong Dios.
+Sanglit ang gidaghanon sa mga katawhan sa Israel mahimong sama sa balas sa baybayon, nga dili masukod o maihap. Mao kini ang gisulti kanila, 'Dili ko kamo katawhan,' Ug pagasultihan sila, 'Kamo ang katawhan sa buhing Dios.'
+Pagatigomon ang katawhan sa Juda ug ang katawhan sa Israel. Ug magpili sila ug usa ka pangulo alang sa ilang kaugalingon, ug motungas sila gikan sa yuta, tungod kay maayo kining adlawa sa Jezreel.
 Ingna ang imong mga igsoong lalaki, 'Akong katawhan!' ug ngadto sa imong mga igsoong babaye, 'Gikaluy-an kamo.'”
 Pasakahi ug kaso ang imong inahan, tungod kay dili ko siya asawa, ug dili pud ko niya bana. Ipasalikway kaniya ang iyang pagbaligyag dungog ug ang iyang pagpanapaw taliwala sa iyang dughan.
 Kay kung dili, pagahuboan ko siya ug ipakita ko ang iyang kahubo sama sa adlaw sa iyang pagkahimugso. Himuon ko siya nga sama sa kamingawan, sama sa nauga nga yuta, ug himuon ko siyang mamatay tungod sa kauhaw.
@@ -22193,8 +22195,6 @@ Ihatag ko nga matinud-anon ang akong kaugalingon kanimo, ug mailhan mo si Yahweh
 Niadtong adlawa, motubag ako—mao kini ang giingon ni Yahweh—tubagon ko ang mga langit, ug tubagon nila ang kalibotan.
 Ang yuta motubag sa mga trigo, ang bag-ong bino ug ang lana, ug ilang tubagon si Jezreel.
 Itanom ko siya sa yuta alang sa akong kaugalingon, ug kaloy-an ko si Lo Ruhama. Moingon ako kang Lo Ami, 'Kamo si Ami Atah,' ug moingon sila kanako, 'Ikaw ang among Dios.'”
-
-
 Miingon si Yahweh nganhi kanako, “Lakaw pag-usab, higugmaa ang babaye, nga gihigugma sa laing lalaki, apan usa ka mananapaw. Higugmaa siya sama nga ako, si Yahweh, nga nahigugma ang katawhan sa Israel, bisan ug misimba sila sa mga diosdios ug gihigugma ang mga torta nga adunay mga pasas.”
 Busa gipalit ko siya sa napulo ug lima ka plata ug usa ka homer ug lethek nga sukod sa sibada.
 Gisultihan ko siya, “Kinahanglan mopuyo ka na uban kanako sa taas nga panahon. Dili kana usa ka babaye nga gabaligya ug dungog o gipanag-iya sa ubang lalaki. Sa samang paagi, mag-uban ako kanimo.”
@@ -22318,6 +22318,7 @@ Unsaon man nako pagbiya kanimo, Efraim? Unsaon man nako pagtugyan kanimo, Israel
 Dili ko ipahamtang ang hilabihan ko nga kasuko; dili ko na usab gub-on si Efraim. Tungod kay Dios ako ug dili tawo; ako mao ang Balaan taliwala kaninyo, ug dili ako moanha uban ang kasuko.
 Mosunod sila kang Yahweh; ug mongulob siya sama sa liyon. Sa dihang mongulob siya, mangabot nga magkurog ang iyang mga anak gikan sa kasadpan.
 Moabot sila nga magkurog sama sa mga langgam sa Ehipto, sama sa salampati nga gikan sa yuta sa Asiria. Papuy-on ko sila sa ilang mga balay- mao kini ang giingon ni Yahweh.
+Gipalibotan ako ni Efraim uban sa mga bakak, ug ang panimalay ni Israel uban ang pagpanglimbong. Apan si Juda padayon nga nag-uban kanako, ang Dios, ug nagmatinud-anon kanako, ang Balaan.”
 Nagahanggap ang Efraim ug hangin ug nagasunod sa hangin sa sidlakan. Nagpadayon siya sa pagpakaylap sa mga bakak ug kabangis. Naghimo sila ug kasabotan uban sa Asiria ug nagdalag lana sa olibo ngadto sa Ehipto.
 Adunay sumbong si Yahweh batok sa Juda ug silotan niya si Jacob sa iyang gibuhat; pagabalsan niya siya sa iyang mga nabuhat.
 Gikuptan ni Jacob ang tikod sa iyang igsoon didto sa tagoangkan, nakiglayog siya sa Dios sa iyang pagkahamtong.
@@ -22332,7 +22333,6 @@ Kung adunay pagkadaotan sa Gilead, sigurado gayod nga walay pulos ang mga tawo. 
 Mikagiw si Jacob didto sa yuta sa Aram; mitrabaho si Israel; ug nagbantay siyag pundok sa mga karnero aron makabaton ug asawa.
 Gidala ni Yahweh pagawas sa Ehipto ang Israel, ug giatiman sila pinaagi sa propeta.
 Gipasuko ni Efraim sa mapait si Yahweh. Busa biyaan sa Ginoo ang iyang dugo ug ibalik ang kaulawan ngadto kaniya.
-
 “Sa dihang miistorya si Efraim, adunay pag-uyog. Gituboy niya ang iyang kaugalingon ngadto sa Israel, apan nahimo siyang sad-an tungod sa pagsimba kang Baal, ug namatay siya.
 Karon nagpakasala pa gayod sila ug dugang. Nagbuhat sila ug puthaw nga mga larawan gikan sa ilang plata, mga diosdios nga hinimo pag-ayo gikan sa mga banggiitan nga magkukulit. Miingon ang katawhan kanila, 'Mao kini ang mga kalalakin-an nga mohalad ug halok sa larawan nga baka.'
 Busa mahisama sila sa mga panganod sa kabuntagon, sama sa yamog nga mahanaw sa sayo, sama sa tahop nga gipadpad palayo sa hangin gikan sa giokanan nga salog, ug sama sa aso gikan sa panghaw.
@@ -22348,6 +22348,7 @@ Nagtapun-og na gayod ang kalapasan ug ang pagkasad-an ni Efraim.
 Moabot kaniya ang kasakit sa pagpanganak, apan dili siya maalamon nga anak nga lalaki, kay sa panahon nga ipakatawo na siya, wala siya migawas sa tagoangkan.
 Luwason ko ba sila gikan sa kamot sa Seol? Luwason ko ba sila gikan sa kamatayon? Asa na man, O kamatayon, ang imong mga hampak? Asa na man, O Seol, ang imong kalaglagan? Nalilong ang kaluoy gikan sa akong mga mata.”
 Bisan paman ug madagayaon na si Efraim labaw sa iyang mga igsoon nga lalaki; moabot gayod ang sidlakan nga hangin; mohuros ang hangin ni Yahweh gikan sa kamingawan. Mahubas gayod ang tubod ni Efraim, ug mahubas ang iyang balon. Ilogon sa kaaway ang iyang mga balay nga adunay mga bililhong butang.
+Mahimong sad-an ang Samaria, kay misupak man siya batok sa iyang Dios. Mangalaglag sila pinaagi sa espada; wataswatason ang ilang mga gagmayng anak, ug laslasan ang tiyan sa ilang mga mabdos nga babaye.
 Israel, balik ngadto kang Yahweh nga imong Dios, kay napukan ka tungod sa imong pagkadaotan.
 Dad-a ang imong mga pulong ug balik ngadto kang Yahweh. Ingna siya, “Isalikway ang tanan namong pagkadaotan ug dawata kung unsa ang maayo, aron mahalad namo kanimo ang bunga sa among mga ngabil.
 Dili kita luwason sa Asiria; dili usab kita mosakay sa mga kabayo aron sa pagpakiggubat. Ni moingon pa kami sa mga buhat sa among mga kamot, 'Ikaw ang among mga dios,' kay makakaplag ug kaluoy diha kanimo ang tawo nga walay amahan.”
@@ -22357,7 +22358,6 @@ Mosalingsing ang iyang mga sanga; mahisama ang iyang kaanyag sa mga kahoy sa oli
 Mobalik ang mga tawo nga nagpuyo diha sa iyang landong; mabuhi sila sama sa trigo ug mamulak sama sa mga paras. Mahisama ang iyang pagkainila sa bino sa Lebanon.
 Efraim, unsa pa may labot ko sa mga diosdios? Tubagon ko siya ug moatiman kaniya. Sama ako sa sipres nga kanunay lunhaw ang mga dahon; naggikan kanako ang imong bunga.”
 Kinsa man ang maalamon aron nga masabtan niya kining mga butanga? Kinsa man ang makasabot niining mga butanga aron masayran niya kini? Kay matarong ang mga dalan ni Yahweh, ug maglakaw niini ang mga matarong, apan mapandol niini ang mga masinupakon.
-
 Mao kini ang pulong ni Yahweh nga miabot kang Joel nga anak nga lalaki ni Petuel.
 Paminawa kini, kamong mga kadagkoan, ug paminaw kamong tanan nga mga lumolupyo sa yuta. Nahitabo na ba kini sa inyong mga adlaw o sa mga adlaw sa inyong mga katigulangan kaniadto?
 Sultihi ang inyong mga anak mahitungod niini, ug ipasulti sa inyong mga anak ngadto sa ilang mga anak, ug sa ilang mga anak sa sunod nga kaliwatan.
@@ -22405,32 +22405,32 @@ Mapuno ug trigo ang mga giokanan, ug mag-awas ang bag-ong bino ug lana sa dagkon
 “Ibalik ko kaninyo ang katuigan nga daghan ug abot diin gikaon sa panon sa mga dulon—ang labihan kadaghang dulon, ang modaot ug nagalaglag nga dulon— ang akong kusgan nga kasundalohan nga gipadala nako diha kaninyo.
 Mokaon kamo ug daghan ug mangabusog, ug modayeg sa ngalan ni Yahweh nga inyong Dios, nga nagbuhat ug kahibulongan diha kaninyo, ug dili ko na gayod pakaulawan ang akong katawhan.
 Masayod kamo nga anaa ako sa Israel, ug ako si Yahweh nga inyong Dios, ug wala nay lain pa, ug dili ko na gayod pakaulawan ang akong katawhan.
+Ug unya mahitabo nga ibubo ko ang akong Espiritu sa tanang katawhan, ug managna ang inyong mga anak nga lalaki ug babaye. Magdamgo ang inyong hamtong nga kalalakin-an, ug makakita ug mga panan-awon ang inyong batan-ong kalalakin-an.
+Sa mga sulugoon nga mga lalaki ug babaye usab, ibubo ko ang akong Espiritu niadtong mga adlawa.
+Ipakita ko ang mga katingalahang butang diha sa kalangitan ug sa kalibotan, dugo, kalayo, ug mga haligi nga aso.
+Mongitngit ang adlaw ug daw mahimong dugo ang bulan, sa dili pa moabot ang bantogan ug makalilisang nga adlaw ni Yahweh.
+Unya maluwas ang tanan nga motawag sa ngalan ni Yahweh. Kay maanaa didto sa Bukid sa Zion ug sa Jerusalem kadtong nakaikyas, sumala sa gisulti ni Yahweh, ug uban sa mga naluwas, kadtong gitawag ni Yahweh.
 Tan-awa, niadtong mga adlawa ug nianang taknaa, sa dihang ibalik ko ang mga binihag sa Juda ug sa Jerusalem,
 tigomon ko ang tanang kanasoran, ug dad-on sila ngadto sa Walog ni Jehoshafat. Hukman ko sila didto, tungod sa akong katawhan ug sa akong panulondon nga Israel, nga ilang gitibulaag sa kanasoran, ug tungod kay gibahinbahin nila ang akong yuta.
 Nagripa sila alang sa akong katawhan, gibaylo nila ang batan-ong lalaki sa babayeng nagbaligya ug dungog, ug nagbaligya sila ug batan-ong babaye aron nga makainom sila ug bino.
 Karon, nganong nasuko man kamo kanako, Tyre, Sidon ug sa tanang rehiyon sa Filistia? Panimaslan ba ninyo ako? Bisan ug manimalos kamo kanako, ibalik ko diha dayon sa inyong kaugalingong ulo ang panimalos.
 Tungod kay gikuha ninyo ang akong plata ug bulawan, ug gidala ninyo sa inyong mga templo ang akong bililhong mga bahandi.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Gibaligya ninyo ang katawhan sa Juda ug sa Jerusalem ngadto sa mga Griyego, aron nga ipahilayo sila gikan sa ilang teritoryo.
+Tan-awa! Ipalingkawas ko sila, gikan sa dapit kung asa mo sila gibaligya, ug pabayron ko ikaw.
+Ibaligya ko ang imong anak nga mga lalaki ug anak nga mga babaye, pinaagi sa kamot sa katawhan sa Juda. Ibaligya nila sila ngadto sa Sabeans, ngadto sa halayo nga nasod. Tungod kay mao man kini ang gipamulong ni Yahweh.
+Imantala kini sa tibuok kanasoran, 'Andama ang inyong kaugalingon alang sa gubat, pukawa ang kusgan nga kalalakin-an, paduola sila, paandama ang tanang kalalakin-an aron sa pakiggubat.
+Himoa ninyo nga mga espada ang inyong mga pangdaro ug ang mga galab ngadto sa mga bangkaw. Pasultiha ang huyang nga, “Kusgan ako.”
+Pagdali ug pag-anhi, kamong tanang haduol nga kanasoran, pagtigom kamo didto. O Yahweh, ipakanaog ang imong kusgan nga mga manggugubat.'
+Paandama ang kanasoran ug paadtoa ngadto sa Walog ni Jehoshafat. Tungod kay maglingkod ako didto aron sa paghukom sa tibuok kanasoran.
+Dad-a ang galab, kay hinog na ang alanihon. Dali, pug-a ang mga ubas, kay napuno na ang pug-anan sa bino. Nag-awas na ang mga banga, tungod kay hilabihan na ang ilang pagkadaotan.”
+Adunay kagubot, kagubot diha sa Walog sa Paghukom. Tungod kay haduol na ang adlaw ni Yahweh didto sa Walog sa Paghukom.
+Mingitngit ang adlaw ug bulan, ug dili ipasidlak sa mga bituon ang ilang kahayag.
+Mongulob si Yahweh gikan sa Zion, ug ipatugbaw ang iyang tingog gikan sa Jerusalem. Matay-og ang mga kalangitan ug kalibotan, apan mahimong silonganan si Yahweh alang sa iyang katawhan, ug kota alang sa katawhan sa Israel.
+“Busa masayran ninyo nga Ako si Yahweh ang inyong Dios nga nagpuyo sa Zion, ang akong balaang bukid. Unya mahimong balaan ang Jerusalem, ug wala nay kasundalohan ang magmartsa pag-usab batok kaniya.
+Modagayday ang tam-is nga bino sa kabukiran nianang taknaa, modagayday sa kabungtoran ang gatas, ug modagayday ang tubig sa tanang kasapaan sa Juda, ug motungha ang tuboran gikan sa balay ni Yahweh ug tubigan ang Walog sa Shitim.
+Mahimong biniyaan nga linumpag ang Ehipto, ug mahimong kamingawan ang Edom, tungod sa pagpanglupig nga gibuhat ngadto sa katawhan sa Juda, tungod kay nagpaagas sila ug mga dugo sa dili sad-an nga tawo diha sa ilang yuta.
+Apan pagapuy-an ang Juda hangtod sa hangtod, ug pagapuy-an ang Jerusalem sa tanang kaliwatan.
+Manimalos ako alang sa ilang dugo nga wala ko pa ikapanimalos,” tungod kay nagpuyo si Yahweh sa Zion.
 Mao kini ang mga butang mahitungod sa Israel nga nadawat ni Amos, nga usa sa mga magbalantay sa karnero sa Tekoa, diha sa panan-awon. Nadawat niya kining mga panan-awon sa mga adlaw ni Uzia nga hari sa Juda, ug sa mga adlaw ni Jeroboam nga anak nga lalaki ni Joas nga hari sa Israel, duha ka tuig sa wala pa ang linog.
 Miingon siya, “Modahunog ang tingog ni Yahweh gikan sa Zion; mosinggit siya gikan sa Jerusalem. Mauga ang mga pasibsibanan sa mga magbalantay ug karnero, ug mangalaya ang mga sagbot sa tumoy sa Carmel.”
 Mao kini ang giingon ni Yahweh: “Pagasilotan ko ang Damascus, sa tulo, bisan sa upat ka mga sala niini, tungod sa pagpasipala nila sa Gilead pinaagi sa mga hinagiban nga puthaw.
@@ -22614,6 +22614,7 @@ Apan ang mga tawo mibugsay pa gayod aron mobalik ang barko sa baybay, apan dili 
 Busa misinggit sila kang Yahweh ug miingon, “Nagpakiluoy kami kanimo, Yahweh, nagpakiluoy kami, ayaw kami paantosa tungod sa kinabuhi aning tawhana, ug ayaw kami himoang sad-an sa iyang kamatayon, tungod ikaw, Yahweh, nagbuhat kung unsa ang makapahimuot kanimo.”
 Busa ilang gialsa si Jonas ug gitambog sa dagat ug ang dagat miundang sa kabangis. Unya nahadlok pag-ayo ang mga tawo kang Yahweh.
 Naghatag sila ug mga halad kang Yahweh ug naghimo ug mga pagpakigsaad.
+Karon si Yahweh nag-andam ug dako kaayo nga isda aron lamyon si Jonas, ug si Jonas anaa sa tiyan sa isda sulod sa tulo ka adlaw ug tulo ka gabii.
 Unya nag-ampo si Jonas kang Yahweh nga iyang Dios sulod sa tiyan sa isda.
 Miingon siya, “Nagtawag ako kang Yahweh sa panahon sa akong kalisdanan ug gitubag niya ako; sulod sa tiyan sa seol misinggit ako sa pakitabang! Nadungog mo ang akong tingog.
 Gitambog mo ako ngadto sa kinahiladman, ngadto sa kasingkasing sa dagat, ug ang mga balod nagpalibot kanako; tanang gagmay ug dagkong mga balod miagi kanako.
@@ -22624,7 +22625,6 @@ Sa dihang hapit na mawad-an sa panimuot ang akong kalag, nahinumdoman ko si Yahw
 Kadtong naminaw sa walay pulos nga mga dios nagsalikway sa imong pagkamatarong ngadto sa ilang mga kaugalingon.
 Apan alang kanako, akong ihalad kanimo uban ang tingog sa pagpasalamat; akong tumanon kung unsa ang akong gisaad. Ang kaluwasan moabot gikan kang Yahweh!”
 Unya gisultian ni Yahweh ang isda, ug giluwa niini si Jonas didto sa yuta.
-
 Ang pulong ni Yahweh gipadayag kang Jonas sa ikaduha nga higayon, nga nag-ingon,
 “Tindog, adto sa Ninebe, kadtong bantogan nga siyudad, ug imantala ang mensahe nga akong gisugo kanimo nga ihatag.”
 Busa mitindog si Jonas ug miadto sa Ninebe sa pagtuman sa pulong ni Yahweh. Karon ang Ninebe usa ka dako kaayo nga siyudad, tulo ka adlaw nga panaw.
@@ -22700,7 +22700,6 @@ Pabilin sa kasakit ug pagbati aron sa pagpanganak, anak nga babaye sa Zion, sama
 Karon daghang kanasoran ang nagkatigom aron makigbatok kaninyo; nag-ingon sila, 'Pasagdi siya nga mahugawan; pasagdi nga ang atong mga mata makakita sa Zion.”'
 Miingon ang propeta, “Wala sila masayod sa gihunahuna ni Yahweh, ni makasabot sa iyang mga laraw, kay gitigom niya sila sama sa mga uhay nga giokonon.
 Nag-ingon si Yahweh, “Barog ug paggiok, anak nga babaye sa Zion, kay himoon kong puthaw ang imong sungay, ug himoon kong bronse ang imong mga kuko. Laglagon ninyo ang daghang katawhan. Ako si Yahweh, maako ang ilang mga inilog nga bahandi, ang ilang mga gipanag-iyahan alang kanako, ang Ginoo sa tibuok kalibotan.
-
 Karon pagtigom sa pagpakig-away, anak nga babaye sa mga sundalo, nagpalibot na ang mga sundalo sa siyudad, bunalan nila gamit ang sungkod ang aping sa maghuhukom sa Israel.
 Apan kamo, Bethlehem Efrata, bisan gamay lamang kamo nga banay ni Juda, gikan kaninyo ang usa nga moanhi kanako aron sa pagdumala sa Israel, nga nagsugod gikan pa kaniadto nga panahon, gikan sa walay kataposan.
 Busa biyaan sila sa Dios, hangtod sa panahon nga kadtong manamkon manganak, ug ang uban sa iyang igsoong mga lalaki mobalik ngadto sa katawhan sa Israel.
@@ -22715,6 +22714,7 @@ Pagagun-obon ko ang mga siyudad sa inyong yuta ug laglagon ko ang tanan ninyong 
 Laglagon ko ang salamangka sa inyong kamot, ug wala na gayod kamoy mga mananagna.
 Laglagon ko ang mga kinulit nga larawan ug ang inyong bato nga mga haligi nga anaa kaninyo. Dili na kamo mosimba sa binuhat sa inyong mga kamot.
 Paga-ibton ko ang inyong mga haligi nga si Ashera taliwala kaninyo, ug pagalaglagon ko ang inyong mga siyudad.
+Pagasilotan ko sa pagpanimalos sa kasuko ug kapungot ngadto sa kanasoran nga wala naminaw.”
 Karon paminawa kung unsa ang isulti ni Yahweh, “Tindog ug ipahayag ang imong sumbong atubangan sa mga kabukiran; padungga ang kabungtoran sa inyong tingog.
 Paminawa ang sumbong ni Yahweh, kamo nga mga kabukiran, ug kamo nga nagpabilin nga mga patukoranan sa kalibotan. Kay adunay sumbong si Yahweh sa iyang katawhan, ug makighusay siya diha sa hukmanan batok sa Israel.”
 “Akong katawhan, unsa man ang nabuhat ko kaninyo? Giunsa ko man kamo paglisodlisod? Pagpamatuod batok kanako!
@@ -22765,6 +22765,7 @@ Adunay usa nga mibarog taliwa kaninyo, Ninibe, nga naglaraw ug daotan batok kang
 Mao kini ang gisulti ni Yahweh: “Bisan pa ug kusgan sila ug kumpleto, mapungil gihapon sila; ang ilang mga katawhan mawala. Apan ikaw, Judah: Bisan tuod gisakit ko ikaw, dili ko na ikaw sakiton.
 Karon ako nang putlon kanang yugo sa mga tawo gikan kanimo; ako nang putlon ang imong mga kadina.”
 Ug naghatag si Yahweh ug mando mahitungod kanimo, Ninibe: “Wala nay kaliwat nga modala sa imong ngalan. Wagtangon nako ang kinulit nga mga hulagway ug ang mga hulagway nga hinimo sa puthaw gikan sa mga balay sa inyong dios-dios. Ako magakalot sa imong mga lubnganan, kay ikaw makauulaw.”
+Tan-awa, sa kabukiran adunay tiil sa usa ka tawo nga magdala sa maayong balita, nga magpasayod sa kalinaw! Sauloga ang imong Kapistahan, Judah, ug ampingi ang imong panaad, kay ang daotan dili na makasulong kanimo; hingpit na ang iyang pagkawagtang.
 Ang usa nga modugmok kanimo padulong na aron makig-batok kanimo. Butangi ug tawo ang mga pader sa siyudad, bantayi ang mga kadalanan, himoa ang imong kaugalingon nga lig-on, tigoma ang imong mga kasundalohan.
 Kay si Yahweh ang magpasig-uli sa pagkahalangdon ni Jacob, sama sa pagkahalangdon sa Israel, bisan pa ug giguba ug gilaglag sa mga kawatan ang mga sanga sa ilang kaparasan.
 Pula ang mga taming sa iyang makusganong kalalakin-an, ug ang maisogong kalalakin-an gibistihan ug pula; ang mga karwahe nanagpangidlap uban ang ilang puthaw sa adlaw nga nahimo silang andam, ug ang cipris nga bangkaw ila nang gikaway.
@@ -22778,7 +22779,6 @@ Ang Ninibe haw-ang ug naguba na. Naluya ang kasingkasing sa matag-usa, nangurog 
 Asa naman ang langob sa mga liyon, ang dapit kung asa ginapakaon ang gagmay nga mga liyon, ang dapit diin nagalakaw-lakaw ang laki ug baye nga liyon, uban ang gagmay nga mga liyon, diin wala silay gikahadlokan?
 Ang liyon mowatas-watas sa iyang mga tinukob alang sa iyang gagmay nga mga liyon; siya moluok sa iyang mga tinukob alang sa mga bayeng liyon, ug pun-on niya sa iyang mga tinukob ang langob, ug mapuno ang iyang tagoanan sa giwatas-watas nga mga lawas.
 “Tan-awa, makigbatok ako kanimo”—mao kini ang gipamulong ni Yahweh sa katawhan. “Sunogon ko ang inyong mga karwahe ug mag-aso kini, ug ang espada magalamoy sa imong batan-ong mga liyon. Pagaputlon ko ang imong pagkakawatan gikan sa imong kayutaan, ug dili na gayod madunggan ang mga tingog sa imong mga mensahero.”
-
 Pagkaalaot sa siyudad nga napuno sa dugo! Napuno kini sa pagpamakak ug pagpangawat sa kabtangan; ang mga biktima anaa kanunay kaniya.
 Apan karon adunay kasaba sa mga paglatigo ug ang tingog sa mga ligid nga nagtuyok, nagdagan nga mga kabayo, ug nag-untol untol nga mga karwahe.
 Adunay mga tawong nagkabayo nga misulong, nagpangidlap nga mga espada, nagsinawsinaw nga mga bangkaw, daghan ang mga minatay, nagtipun-og ang mga lawas. Dili maihap ang mga patay nga lawas; ang ilang mga kaaway nangapandol diha kanila.
@@ -22962,6 +22962,10 @@ Busa ang anghel nga nakigsulti kanako miingon kanako, “Tawag ug isulti, “Mao
 Nasuko ako pag-ayo sa mga nasod nga anaa sa kalinaw. Imbis nga diyutay lamang ang akong kasuko diha kanila, gipasamot hinuon nila ang katalagman.
 Busa miingon si Yahweh nga makagagahom niini: Mibalik ako sa Jerusalem uban ang kaluoy. Pagatukoron ko diha kaniya ang akong balay —mao kini ang gisulti ni Yahweh nga labawng makagagahom— ug mainat gayod ang pangsukod nga linya ngadto sa Jerusalem!'
 Sa pag-usab tawag ug isulti, 'Miingon niini si Yahweh nga labawng makagagahom: Modagaya gayod pag-usab ang pagkamaayo sa akong mga siyudad, ug pagahupayon pag-usab ni Yahweh ang Zion, ug pilion niya pag-usab ang Jerusalem.”'
+Unya mihangad ako ug nakita ko ang upat ka mga budyong!
+Nakig-istorya ako sa anghel nga nakigsulti kanako, “Unsa man kini?” Mitubag siya kanako, “Mao kini ang mga budyong nga nagpatibulaag sa Juda, sa Israel, ug sa Jerusalem.”
+Unya gipakita kanako ni Yahweh ang upat ka mga manggagama.
+Miingon ako, “Unsa man ang gipangbuhat niining mga tawhana?” Mitubag siya, ug miingon, “Mao kini ang mga budyong nga nagpatibulaag sa Juda aron nga walay bisan usa nga tawo ang mohangad sa iyang ulo. Apan mianhi kining mga katawhan aron sa pagpahawa kanila, aron walaon ang mga budyong sa mga nasod nga mituboy sa bisan unsang budyong batok sa yuta sa Juda aron sa pagpatibulaag kaniya.”
 Pagkahuman mihangad ako ug nakita ko ang usa ka tawo nga nagdala ug igsusukod.
 Miingon ako, “Asa ka man moadto?” Busa miingon siya kanako, “Alang sa pagsukod sa Jerusalem, aron mahibaloan ang gilapdon ug kataas niini.”
 Unya milakaw ang anghel nga nakigsulti kanako ug migawas ang laing anghel aron sa pagsugat kaniya.
@@ -22975,10 +22979,6 @@ Tungod kay pagkahuman sa pagpasidungog ug pagpadala kanako ni Yahweh nga labawng
 Unya ang inila nga mga nasod maghiusa ngadto kang Yahweh nianang adlawa. Miingon siya, “Unya mahimo kamong akong katawhan; tungod kay mopuyo ako taliwala kaninyo,” ug masayran ninyo nga si Yahweh nga labawng makagagahom ang nagpadala kanako nganha kaninyo.
 Tungod kay maangkon ni Yahweh ang Juda ingon nga iyang katungod sa pagpanag-iya diha sa balaang yuta ug pilion pag-usab ang Jerusalem alang sa iyang kaugalingon.
 Paghilom, kamong tanang binuhat, diha sa atubangan ni Yahweh, tungod kay mokanaog siya gikan sa iyang balaang dapit!
-
-
-
-
 Unya gipakita ni Yahweh kanako si Josue nga pangulong pari nga nagtindog atubangan sa anghel ni Yahweh ug nagtindog si Satanas sa iyang tuo aron pakasad-on siya.
 Miingon ang anghel ni Yahweh kang Satanas, “Hinaot nga badlongon ka ni Yahweh, Satanas; Hinaot nga si Yahweh, nga nagpili sa Jerusalem, magbadlong kanimo! Dili ba kini agipo nga gikuha gikan sa kalayo?”
 Nagsul-ob si Josue ug hugaw nga bisti sa dihang nagtindog siya atubangan sa anghel.
@@ -23205,12 +23205,12 @@ Busa karon gitawag namo nga bulahan ang mapahitas-on. Wala lamang milampos ang m
 Unya kadtong nahadlok kang Yahweh nagsultihanay sa usag-usa. Nagpatalinghog ug naminaw si Yahweh, ug ang usa ka basahon sa handomanan gisulat sa iyang atubangan mahitungod niadtong adunay kahadlok kang Yahweh ug nagpasidungog sa iyang ngalan.
 “Ma ako sila,” nag-ingon si Yahweh nga gamhanan, “akong kaugalingong bahandi, sa adlaw nga buhaton ko kini. Malooy ako kanila, sama sa kalooy sa tawo sa iyang kaugalingong anak nga nag-alagad kaniya.
 Unya sa makausa mailhan ninyo ang kalainan diha sa matarong ug sa daotan, diha sa nagasimba sa Dios ug sa wala nagasimba kaniya.
-
-
-
-
-
-
+Kay tan-awa, ang adlaw moabot, nga nagdilaab sama sa kalayo, sa dihang ang tanang mapahitas-on ug ang mga daotan mahimong dagami. Ang adlaw nga moabot mosunog kanila,” nag-ingon si Yahweh nga gamhanan, “aron nga walay mabilin niini bisan gamot ni sanga.
+Apan alang kaninyo nga adunay kahadlok sa akong ngalan, mosubang ang adlaw sa pagkamatarong uban sa kaayohan sa mga bidlisiw niini. Manggawas kamo, ug manglukso sama sa mga nati nga baka gikan sa puy-anan sa mananap.
+Nianang adlawa tamaktamakan ninyo ang mga daotan, kay mahisama sila sa abo ilalom sa inyong mga tiil sa adlaw nga mamuhat na ako,” nag-ingon si Yahweh nga gamhanan.
+“Hinumdomi ang gitudlo sa akong sulugoon nga si Moises nga akong gihatag kaniya didto sa Horeb alang sa tibuok Israel, ang mga kasugoan ug ang mga balaod.
+Tan-awa, ipadala ko kaninyo si propeta Elias sa dili pa moabot ang dako ug makalilisang nga adlaw ni Yahweh.
+Tandogon niya ang kasingkasing sa mga amahan ngadto sa mga anak, ug ang kasingkasing sa mga anak ngadto sa ilang mga amahan, aron nga dili ako moanha ug laglagon sa hingpit ang yuta.”
 Ang basahon sa talaan sa kaliwatan ni Jesu-Cristo nga anak ni David nga anak ni Abraham.
 Si Abraham ang amahan ni Isaac, ug si Isaac ang amahan ni Jacob, ug si Jacob ang amahan ni Juda ug sa iyang mga igsoon.
 Si Juda ang amahan ni Perez ug ni Zerah pinaagi kang Tamar, si Perez ang amahan ni Hezron, ug si Hezron ang amahan ni Ram.
@@ -27691,7 +27691,7 @@ Sa pagkakita nga kining mga butanga dili ikalimod, kamo kinahanglan nga maghilom
 Kay inyong gidala kining mga tawhana dinhi sa korte nga dili man gani mga kawatan sa templo ni tigpasipala sa atong diosa.
 Busa, kung si Demetrius ug ang mga mananalsal uban kaniya adunay mga sumbong batok ni bisan kinsa, abre ang mga hukmanan ug adunay mga gobernador. Tugoti sila nga magpasangil sa usag-usa.
 Apan kung mangita kamo sa bisan unsang mga butang mahitungod sa laing mga butang, kinahanglan kini mahusay sa kasagaran nga panagtigom.
-Kay sa pagkatinuod kita anaa sa kakuyaw mahitungod sa kagubot niining adlawa. Walay hinungdan alang niining kagubot, ug dili kita makahimo sa pagpahayag niini.”
+Kay sa pagkatinuod kita anaa sa kakuyaw mahitungod sa kagubot niining adlawa. Walay hinungdan alang niining kagubot, ug dili kita makahimo sa pagpahayag niini.” Sa dihang nasulti na niya kini, gitapos niya ang panagtigom.
 Human sa kaguliyang, si Pablo gipadala alang sa mga disipulo ug giawhag sila. Unya siya nagsulti ug panamilit kanila ug mibiya padulong didto sa Macedonia.
 Sa pag-adto niya niadtong mga rehiyona ug nag-awhag pag-ayo sa mga magtutuo, miadto siya Greece.
 Human siya nagpabilin didto sulod sa tulo ka bulan, ang tinagong laraw nga gihimo batok kaniya pinaagi sa mga Judio sa hapit na siya maglayag padulong sa Siria, busa nakahukom siya sa pagbalik agi sa Macedonia.

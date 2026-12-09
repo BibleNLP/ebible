@@ -926,6 +926,7 @@ Lavan yenə Yaquba dedi: «Bax bu da öz aramızda düzəltdiyim qalaq və sütu
 Bu qalaq və sütun şahid olsunlar ki, nə mən sənin tərəfinə – qalağın o tayına gedəcəyəm, nə də sən pislik etmək üçün mənim tərəfimə – qalağın və sütunun bu tayına gələcəksən.
 Qoy İbrahimin, Naxorun və onların atalarının Allahı aramızda hökm etsin!» Yaqub atası İshaqın sitayiş etdiyi Allaha and içdi.
 Sonra Yaqub o dağda qurban kəsdi və qohumlarını çörək yeməyə çağırdı. Onlar çörək yedilər və dağda gecələdilər.
+Lavan səhər tezdən qalxıb nəvələrini və qızlarını öpdü, onlara xeyir-dua verdi. Sonra öz yerinə qayıtdı.
 Yaqub yoluna davam etdi. Allahın mələkləri ona rast gəldi.
 Yaqub onları görəndə dedi: «Bu, Allahın ordugahıdır». O yerin adını Maxanayim qoydu.
 Yaqub özündən qabaq Edom çölünə, Seir torpağına, qardaşı Esavın yanına qasidlər göndərdi.
@@ -958,7 +959,6 @@ Yaqub soruşdu: «Xahiş edirəm, adını söylə». O dedi: «Adımı niyə sor
 Yaqub o yerin adını Peniel qoydu, çünki demişdi: «Allahı üz-üzə gördüm və salamat qaldım».
 Yaqub Penieldən keçəndə günəş doğdu. O, bir budundan axsayırdı.
 Ona görə bu günə qədər də İsraillilər bud oynağının üzərindəki vətərləri yeməzlər. Çünki güləşən Şəxs Yaqubun bud oynağının vətərinə toxunmuşdu.
-
 Yaqub başını qaldırıb gördü ki, Esav dörd yüz adamla birlikdə gəlir. O, Leanın, Rəhilənin və iki cariyəsinin uşaqlarını ayırdı:
 cariyələrlə onların uşaqlarını qabağa, Lea ilə onun uşaqlarını ortaya, Rəhilə ilə Yusifi isə arxaya qoydu.
 Özü isə onların qabağına keçdi və qardaşına yaxınlaşanda yeddi dəfə yerə əyildi.
@@ -1709,10 +1709,6 @@ Amma Misir sehrbazları da öz sehrləri ilə belə etdilər. Rəbbin söylədiy
 Firon qayıdıb öz sarayına gəldi; bu işi də ürəyinə salmadı.
 Bütün Misirlilər Nil çayı sahilində yer qazmağa başladılar ki, içməli su tapsınlar. Çünki çayın suyundan içə bilmirdilər.
 Rəbb çaya bəla göndərəndən sonra yeddi gün keçdi.
-
-
-
-
 Rəbb Musaya dedi: «Fironun yanına gedib ona söylə: “Rəbb belə deyir: xalqımı burax ki, Mənə ibadət etsin!
 Əgər sən xalqımı buraxmaq istəməsən, mən sənin bütün torpağını qurbağalarla doldurub bəlaya salacağam.
 Çay qurbağalarla qaynaşacaq və oradan çıxıb sənin sarayında, yataq otağında, yatağının üstündə gəzəcəklər, əyanlarının, xalqının evlərinə, təndirlərinə və xəmir tabaqlarına girəcəklər.
@@ -1741,6 +1737,10 @@ Firon Musanı və Harunu çağırıb dedi: «Gedin, bu ölkədə öz Allahınız
 Ancaq Musa dedi: «Belə etmək olmaz, çünki bizim Allahımız Rəbbə qurban kəsməyimiz Misirlilərdə ikrah hissi oyadacaq. Misirlilərin qabağında ikrah oyadan qurbanlar kəssək, onlar bizi daşqalaq etməzlərmi?
 Biz istəyirik ki, səhrada üç gün yol gedək və Allahımız Rəbbin bizə əmr etdiyi kimi qurban gətirək».
 Firon dedi: «Mən sizi buraxıram ki, səhrada Allahınız Rəbbə qurban gətirəsiniz, ancaq çox uzağa getməyin. Mənim üçün də yalvarın».
+Musa dedi: «Mən sənin yanından gedirəm. Rəbbə dua edəcəyəm ki, sabah fironu, əyanlarını və xalqını mozalanlardan qurtarsın. Ancaq qoy firon xalqı Rəbbə qurban gətirməyə buraxmamaqla yenə də bizi aldatmasın».
+Musa fironun yanından gedib Rəbbə yalvardı.
+Rəbb Musanın sözünə əməl etdi. Fironu, əyanlarını və xalqını mozalanlardan qurtardı. Daha mozalan qalmadı.
+Ancaq bu dəfə də firon ürəyində inadkarlıq etdi və xalqı buraxmadı.
 Rəbb Musaya dedi: «Fironun yanına gedib ona söylə: “İbranilərin Allahı Rəbb belə deyir: xalqımı burax ki, Mənə ibadət etsin!
 Əgər sən onları buraxmaqdan boyun qaçırıb saxlamağı davam etsən,
 budur, Rəbb tarlanda olan heyvanların – at, eşşək, dəvə, mal-qara və qoyun-keçinin üzərinə əlini qaldıracaq; çox ağır qırğın olacaq.
@@ -2112,7 +2112,6 @@ Bir adam quyunu açıb ya da qazdığı quyunun üstünü örtməsə və ora mal
 quyunun sahibi zərəri ödəsin; heyvanın dəyərini sahibinə versin, ölən heyvan isə o adama qalsın.
 Bir adamın mal-qarası başqasının mal-qarasını vurub öldürsə, sahiblər həm sağ qalan heyvanı satıb dəyərini yarı bölməli, həm də ölü heyvanı yarı bölməlidirlər.
 Amma heyvanın o vaxta qədər vurağan olduğu məlum olanda onun qarşısını almayan sahibi heyvanın əvəzinə heyvan verib zərəri ödəsin; ölən heyvan isə ona qalmalıdır.
-
 Bir adam mal-qara yaxud qoyun-keçidən oğurlayıb kəsər yaxud satarsa, qoy o adam mal-qara əvəzinə beş heyvan, qoyun-keçi əvəzinə dörd heyvan verib zərəri ödəsin.
 Əgər gecə oğru birinin evinə girərkən yaxalanıb öldürülsə, qoy qanı batsın.
 Əgər hadisə gün doğandan sonra baş versə, qan tökən müqəssir sayılsın. Oğru zərəri ev yiyəsinə ödəməlidir. Əgər oğrunun zərəri ödəməyə gücü çatmırsa, qoy oğurluğuna görə özü satılsın.
@@ -2143,6 +2142,7 @@ Xalqıma, yanında yaşayan kasıba pul borc versəniz, onunla sələmçi kimi r
 Allaha küfr etmə və xalqın başçısına lənət etmə.
 Öz məhsulunu və şirə təqdimlərini Mənə gətirməyini gecikdirmə. İlk oğullarını Mənə həsr et.
 Mal-qaranın və qoyun-keçinin ilk balaları ilə də belə et: yeddi gün onları anaları ilə qoyub, səkkizinci gün Mənə həsr et.
+Mənim üçün müqəddəs xalq olun. Məhz buna görə də vəhşi heyvanın çöldə parçaladığı heyvanın ətini yeməyin, onu itlərə atın.
 Boş xəbər gəzdirməyin. Yalançı şahid olmaq üçün haqsız adamla əlbir olmayın.
 Şər iş görən izdihama qoşulmayın. Məhkəmədə çoxları ilə birləşərək ədaləti təhrif edib yalançı şahid olmayın.
 Kasıba da məhkəmədə meylini salma.
@@ -2848,13 +2848,6 @@ Müqəddəs şeylərə vurduğu ziyanı da qoy o adam ödəsin və üstünə be�
 Əgər bir nəfər günah işlədib etməməli olduğu halda Rəbbin bütün əmrlərindən birini pozarsa və bunu bilmədən edərsə, təqsirkar sayılıb cəzasını çəkməlidir.
 Qoy o, kahinin yanına təqsir qurbanı olaraq sürüdən qüsursuz və dəyərli bir qoç gətirsin. Bununla kahin onun bilmədən törətdiyi günahı kəffarə etsin ki, o bağışlansın.
 Bu, təqsir qurbanıdır. Həmin adam Rəbbin qarşısında təqsirkar olmuşdur».
-
-
-
-
-
-
-
 Rəbb Musaya dedi:
 «Əgər bir şəxs günah edib Rəbbə xəyanət edərsə, özünə əmanət edilən, girov qoyulan yaxud oğurluq bir şey barəsində başqa bir adamı aldadarsa ya da ona haqsızlıq edərsə,
 itmiş bir əşyanı tapıb yalan söylərsə, yalandan and içərsə, yəni insanların edə biləcəyi bu günahlardan birini edərsə,
@@ -2878,6 +2871,13 @@ Rəbb Musaya dedi:
 zeytun yağı ilə qarışdırılmış, sacda bişmiş halda gətirsin və bu taxıl təqdimini parça-parça qırıb təqdim etsin. Bu, Rəbbin xoşuna gələn ətirdir.
 Harun nəslindən yerinə keçən məsh edilmiş kahin onu belə də hazırlasın; bunu Rəbbə əbədi pay olaraq bütünlüklə tüstülədib yandırsın.
 Kahinin gətirdiyi hər taxıl təqdimi bütünlüklə yandırılsın, o yeyilməməlidir».
+Rəbb Musaya dedi:
+«Harunla oğullarına belə de: “Günah qurbanına aid olan təlimat budur. Günah qurbanı yandırma qurbanı kəsilən yerdə – Rəbbin önündə kəsilsin. Bu qurban ən müqəddəsdir.
+Günah qurbanını təqdim edən kahin onu müqəddəs bir yerdə – Hüzur çadırının həyətində yesin.
+Onun ətinə toxunan hər bir şey müqəddəs sayılar; o qurbandan bir damla qan geyimlərə sıçrasa, o geyim müqəddəs bir yerdə yuyulsun.
+Ətin bişirildiyi saxsı qab sındırılsın; əgər o, tunc qabda bişirilibsə, həmin qab təmizlənib su ilə yaxalansın.
+Kahin nəslindən hər kişi onu yesin; o ən müqəddəsdir.
+Lakin Müqəddəs yerdə günahı kəffarə etmək üçün qanından Hüzur çadırına gətirilən günah qurbanının hamısı yeyilməməlidir, qoy yandırılsın.
 Təqsir qurbanına aid olan təlimat budur. O ən müqəddəsdir.
 Təqsir qurbanı yandırma qurbanları kəsilən yerdə kəsilsin. Kahin onun qanını qurbangahın hər tərəfinə səpsin.
 Onun bütün piyini təqdim etsin: quyruğunu, içalatı örtən piyi,
@@ -4228,6 +4228,21 @@ Yer ağzını açdı, onları, ailələrini, Qoraha aid olan bütün adamları v
 Onlar və onlara aid olanların hamısı diri-diri ölülər diyarına endilər. Yer üzərlərinə qapandı və camaat arasından yox oldular.
 Onların ətrafında olan bütün İsrail övladları onların fəryadını eşidib «Yer bizi də udmasın!» deyərək qaçışdılar.
 Rəbbin hüzurundan od çıxdı və buxur təqdim edən iki yüz əlli nəfəri məhv etdi.
+Rəbb Musaya dedi:
+«Kahin Harun oğlu Eleazara de, buxurdanları yanmış adamların üstündən götürsün, sən isə közləri kənara dağıt, çünki buxurdanlar müqəddəsdir.
+Öz həyatı bahasına günah edən bu adamların buxurdanlarından qurbangah üçün örtük olaraq lövhələr düzəltsinlər. Çünki buxurdanlar Rəbbə təqdim edildiyi üçün müqəddəsdir. Qoy bu, İsrail övladlarına əlamət olsun».
+Yandırılan adamların təqdim etmiş olduqları mis buxurdanları, kahin Eleazar Rəbbin Musa vasitəsilə ona dediyi kimi götürüb döydü və onlardan qurbangahı örtmək üçün lövhələr düzəltdi.
+Bu, İsrail övladlarına bir xatirədir ki, Harunun nəslindən olmayan bir kənar şəxs Rəbbin hüzuruna gəlib buxur yandırmasın, yoxsa Qorah və yoldaşları kimi məhv olar.
+Ancaq ertəsi gün bütün İsrail övladlarının icması Musaya və Haruna qarşı deyinərək dedilər: «Rəbbin xalqını siz öldürdünüz».
+İcma Musaya və Haruna qarşı çıxmaq üçün toplanıb Hüzur çadırına yönələndə qəflətən bulud çadırı bürüdü və Rəbbin izzəti göründü.
+Musa ilə Harun Hüzur çadırının önünə gəldilər.
+Rəbb Musaya dedi:
+«Bu icmanın arasından çıxın ki, onları bir anda məhv edim». Musa ilə Harun üzüstə yerə sərildilər.
+Sonra Musa Haruna dedi: «Öz buxurdanını götür, içinə qurbangahdan közərmiş kömür və buxur qoy. Tez icmaya apar, onlar üçün kəffarə et, çünki Rəbb qəzəbini tökdü. Vəba başladı».
+Musanın dediyi kimi Harun buxurdanı götürdü və camaatın arasına qaçdı. Gördü ki, xalq arasında vəba başlamışdır. Buna görə buxuru təqdim edərək xalq üçün kəffarə etdi.
+Harun ölülərlə dirilər arasında duranda vəba dayandı.
+Qorah əhvalatında ölənlərdən başqa vəbadan ölənlər on dörd min yeddi yüz nəfər idi.
+Vəba dayandığına görə Harun Musanın yanına Hüzur çadırının girişinə qayıtdı.
 Rəbb Musaya belə dedi:
 «İsrail övladlarına de və hər qəbilə üçün bir əsa götür. Qəbilə rəhbərlərinin hər birindən alınan on iki əsa olacaq. Hər birinin adını öz əsasının üzərinə yaz.
 Harunun adını Levi əsasının üzərinə yaz ki, hər qəbilə başçısı üçün bir əsa olsun.
@@ -4241,21 +4256,6 @@ Rəbb Musaya dedi: «Üsyan edənlərə qarşı əlamət olaraq saxlamaq üçün
 Musa Rəbbin əmr etdiyinə əməl etdi.
 İsrail övladları Musaya dedilər: «Yox olacağımız bəllidir! Məhv olacağıq! Hamımız həlak olacağıq!
 Rəbbin məskəninə yaxınlaşan hər kəs ölür. Doğrudanmı hamımız öləcəyik?»
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Rəbb Haruna dedi: «Sən, övladların və atanın nəsli Müqəddəs məkanla əlaqədar hər hansı bir günah üçün məsuliyyət daşıyacaqsınız. Kahinliklə əlaqədar günahlar üçün məsuliyyəti yalnız sən və oğulların daşıyacaqsınız.
 Atanın qəbiləsi olan Levi qəbiləsinə mənsub olan soydaşlarınızı da özünlə götür ki, sən və övladların Şəhadət çadırının önündə ikən sənə qoşulub kömək etsinlər.
 Sənin qarşında cavabdehlik daşıyaraq çadırın bütün işlərinə baxsınlar. Ancaq müqəddəs yerin əşyalarına və qurbangaha yaxınlaşmasınlar ki, həm onlar, həm də siz ölməyəsiniz.
@@ -4647,6 +4647,7 @@ Yandırma qurbanı, Rəbbin xoşuna gələn ətir – yandırma təqdimi olaraq 
 Buğa, qoç və toğluların sayına görə onların lazımi taxıl və içmə təqdimlərini gətirin.
 Günah qurbanı olaraq bir təkə də təqdim edin. Daimi yandırma qurbanı ilə taxıl və içmə təqdimlərinə əlavə olaraq bunları gətirin.
 Əhdə görə və könüllü təqdimlərinizdən əlavə təyin olunan bayramlarınızda Rəbbə bu yandırma qurbanlarınızı, taxıl təqdimlərinizi, içmə təqdimlərinizi və ünsiyyət qurbanlarınızı təqdim edin”».
+Musa Rəbbin ona əmr etdiyi hər şeyi İsrail övladlarına bildirdi.
 Musa İsrail övladlarının qəbilə başçılarına dedi: «Rəbb belə əmr etmişdir:
 bir kişi Rəbbə əhd edərək yaxud and içərək öhdəsinə nə isə götürərsə, verdiyi sözü pozmasın, ağzından çıxan hər şeyi yerinə yetirsin.
 Əgər atasının evində yaşayan gənc qız Rəbbə əhd edib öhdəsinə nə isə götürərsə,
@@ -4663,7 +4664,6 @@ Amma əri bunları eşidən gün ona mane olarsa, qadının bütün əhdləri v�
 Əgər əri bir gün içində bu barədə ona qarşı çıxmazsa, bütün əhdləri yaxud öhdəliklərini təsdiqləmiş olur. Onları eşidən gün qadına qarşı çıxmamaqla təsdiqləmiş sayılar.
 Əgər onları eşitdikdən bir müddət sonra mane olursa, qadının cəzasını əri çəkər».
 Kişi ilə arvadı, atası ilə onun evində yaşayan gənc qızı arasında münasibət barədə Rəbbin Musaya əmr etdiyi qaydalar bunlardır.
-
 Rəbb Musaya belə dedi:
 «İsrail övladlarının qisasını Midyanlılardan al. Sonra isə ölüb öz xalqına qovuşacaqsan».
 Buna görə Musa xalqa belə dedi: «Aranızdan bəzi adamları silahlandırın ki, Midyanlılarla döyüşə çıxıb Rəbbin qisasını onlardan alsınlar.
@@ -5271,6 +5271,7 @@ Sizə çatdırdığım bütün bu əmrlərə düzgün əməl edin. Allahınız R
 Allahınız Rəbb torpaqlarını almağa gedəcəyiniz millətləri qarşınızdan yox edəcək. Torpaqlarını irs olaraq alıb orada yaşayanda,
 onları yox edəndə ehtiyatlı olun ki, onların felinə düşməyəsiniz. “Bu millətlər allahlarına necə sitayiş edirdilərsə, biz də elə edək” deyərək onların allahlarına müraciət etməyin.
 Allahınız Rəbbə bu cür pərəstiş etməyin. Onlar öz allahları üçün Rəbbin nifrət etdiyi iyrənc işləri görürlər. Belə ki oğullarını, qızlarını odda yandıraraq allahlarına qurban verirlər.
+Sizə buyurduğum bütün əmrlərə diqqətlə əməl edin. Onlardan nəyisə əskildib, onlara nəyisə artırmayın.
 Əgər aranızdan bir peyğəmbər yaxud bir röya görən çıxıb sizə bir əlamət ya da möcüzə olacağını söyləyərsə,
 sonra “tanımadığınız yad allahların ardınca gedək və onlara sitayiş edək” deyərsə, bəhs etdiyi əlamət və ya möcüzə həyata keçsə də,
 belə peyğəmbərin yaxud röya görənin sözlərinə qulaq asmayın. Bilin ki, Allahınız Rəbb sizi sınayır, görmək istəyir, siz Allahınız Rəbbi bütün qəlbinizlə, bütün varlığınızla sevirsinizmi?
@@ -5289,7 +5290,6 @@ mütləq o şəhərdə yaşayanları qılıncdan keçirin. Şəhəri tamamilə m
 Talan mallarının hamısını toplayıb meydanın ortasına yığın. Şəhəri və malların hamısını Allahınız Rəbb üçün tamamilə yandırın. Qoy bu şəhər əbədi olaraq viranəliyə çevrilsin və yenidən bərpa edilməsin.
 Məhv edilməyə həsr edilən mallardan heç nəyi özünüz üçün götürməyin. Onda Rəbbin qızğın qəzəbi yatar və atalarınıza and edib söz verdiyi kimi sizə rəhm edər və mərhəmət göstərərək sizi çoxaldar.
 Ona görə ki siz Allahınız Rəbbin sözünü dinləyirsiniz. Beləliklə, bu gün sizə buyurduğum əmrlərə əməl edib Rəbbin gözündə doğru olanı etmiş olacaqsınız.
-
 Siz Allahınız Rəbbin övladlarısınız. Ölən üçün bədəninizi yaralamayın və saçınızın ön tərəfini qırxmayın.
 Axı siz Allahınız Rəbbin müqəddəs xalqısınız. Rəbb yer üzərində olan bütün xalqlar arasından sizi Özünə məxsus xalq olaraq seçdi.
 Murdar şeylər yeməyin.
@@ -5499,6 +5499,7 @@ Gənc qadına heç nə etməyin, çünki onda ölümə layiq günah yoxdur. Ona 
 Çünki kişi qıza çöldə rast gəlib. Nişanlı qız nə qədər qışqırsa da, köməyinə çatan olmayıb.
 Əgər kimsə nişanlanmamış bakirə bir qıza rast gəlib onu zorlayarsa və onlar tapılarsa,
 o zaman onunla cinsi yaxınlıq edən adam qızın atasına əlli şekel gümüş versin və həmin qız onun arvadı olsun, çünki onu zəlil etmişdir. O, qadını ömrü boyu boşaya bilməz.
+Kimsə atasının arvadını almasın və atasının nikahını ləkələməsin.
 Cinsiyyət üzvü əzilmiş ya da kəsilmiş şəxs Rəbbin camaatı arasına daxil ola bilməz.
 Qeyri-qanuni doğulan şəxs Rəbbin camaatı arasına daxil ola bilməz. Onun övladları, hətta onuncu nəslə qədər olanı Rəbbin camaatı arasına daxil ola bilməz.
 Heç bir Ammonlu və yaxud Moavlı Rəbbin camaatı arasına daxil ola bilməz. Onların heç bir övladı, hətta onuncu nəslə qədər olanlar da Rəbbin camaatı arasına əsla daxil ola bilməz,
@@ -5524,7 +5525,6 @@ Amma əhd etməkdən çəkinirsinizsə, bu, günah deyil.
 Ağzınızdan çıxanı yerinə yetirməyə diqqət edin, çünki Allahınız Rəbbə əhd edərək ürəkdən təqdim etməlisiniz.
 Qonşunuzun bağına girəndə doyunca üzüm yeyə bilərsiniz, amma səbətinizə yığmayın.
 Qonşunuzun zəmisinə girəndə əlinizlə başaq yığa bilərsiniz, amma zəmiyə oraq vurmayın.
-
 Kimsə bir qadını alıb, evlilik zamanı onda ləyaqətsiz bir şey tapdığı üçün qadını bəyənməzsə, talaq kağızı yazıb əlinə verərək evindən çıxararsa,
 evdən çıxmış qadın sonra başqa kişiyə ərə gedə bilər.
 O biri kişi də onu bəyənməzsə, ona talaq kağızı yazıb əlinə verərək evdən çıxararsa və yaxud onu alan kişi ölərsə,
@@ -5679,7 +5679,6 @@ Bu millətlər arasında nə sülhünüz, nə də rahatlığınız olacaq. Rəbb
 Daim canınızın qayğısını çəkəcək, gecə-gündüz vahimə içərisində yaşayacaqsınız. Həyatınızın asayişi olmayacaq.
 Ürəyinizə dolan vahimədən və gözünüzlə gördüyünüz hadisələr üzündən səhər olanda “kaş axşam olaydı”, axşam olanda “kaş səhər olaydı” deyəcəksiniz.
 Mən sizə demişdim ki, gəldiyiniz yolla geri dönməyəcəksiniz, amma Rəbb sizi gəmilərlə Misirə geri qaytaracaq. Orada qul və qarabaş kimi düşmən bazarında satılacaqsınız, amma sizi pulla alan olmayacaq».
-
 Rəbb İsrail övladları ilə Xorev dağında əhd etmişdir. Moavda isə Musaya əmr etdi ki, yenidən əhd kəssin. Əhdin şərtləri bunlardır:
 Musa bütün İsrailliləri bir yerə yığıb belə dedi: «Rəbbin Misirdə gözləriniz önündə firona, əyanlarına və ölkəsinə etdiyi hər şeyi gördünüz.
 Böyük sınaqları, bu böyük əlamətləri və möcüzələri öz gözünüzlə gördünüz.
@@ -5708,6 +5707,7 @@ O zaman deyəcəklər: “Çünki onları Misir torpağından çıxararkən atal
 Gedib tanımadıqları allahlara, Rəbbin onlara bəxş etmədiyi yad allahlara sitayiş və səcdə etdilər.
 Ona görə Rəbbin qəzəbi bu ölkəyə qarşı alovlandı, oranı bu kitabda yazılan bütün lənətlərə düçar etdi.
 Rəbb qəzəb, hirs və böyük hiddətlə onları ölkələrindən qopardı. Bu gün olduğu kimi onları başqa bir torpağa atdı”.
+Allahımız Rəbbin sirləri var, lakin bəzi şeyləri bizə və övladlarımıza əbədilik aşkar etdi ki, bu qanunun bütün sözlərinə əməl edək.
 Bütün bu hadisələr – qarşınıza qoyduğum xeyir-dua və lənət başınıza gələndə Allahınız Rəbbin sizi səpələdiyi millətlər arasında bunları xatırlayacaqsınız.
 Siz və övladlarınız Allahınız Rəbbə tərəf dönüb bu gün sizə əmr etdiyim hər işdə Onun sözünü bütün qəlbinizlə və bütün varlığınızla qulağınızda saxlasanız,
 Allahınız Rəbb sizə rəhm edib əsirlikdən geri qaytaracaq, sizi yenidən səpələdiyi bütün xalqların arasından toplayacaq.
@@ -7772,6 +7772,7 @@ Lakin uşağın heç nədən xəbəri yox idi. Bu işi ancaq Yonatanla Davud bil
 Yonatan silahlarını uşağa verib dedi: «Get, bunları şəhərə apar».
 Uşaq gedəndən sonra Davud daşın cənub tərəfindən çıxıb üzüstə yerə sərildi və üç dəfə onun qarşısında əyildi. Onlar öpüşüb ağlaşdılar, Davud daha çox ağladı.
 Yonatan Davuda dedi: «Sağ-salamat get, çünki “səninlə mənim aramda və sənin övladlarınla mənim övladlarım arasında əbədilik Rəbb olacaq” deyərək ikimiz də Rəbbin isminə and içmişik». Bundan sonra Davud qalxıb öz yolu ilə getdi, Yonatan isə şəhərə qayıtdı.
+Yonatan Davuda dedi: «Sağ-salamat get, çünki “səninlə mənim aramda və sənin övladlarınla mənim övladlarım arasında əbədilik Rəbb olacaq” deyərək ikimiz də Rəbbin isminə and içmişik». Bundan sonra Davud qalxıb öz yolu ilə getdi, Yonatan isə şəhərə qayıtdı.
 Davud Nov şəhərinə – kahin Aximelekin yanına gəldi. Aximelek qorxudan əsərək Davudu qarşılayıb dedi: «Niyə tənhasan, məgər yanında heç kim yoxdur?»
 Davud kahin Aximelekə dedi: «Padşah mənə iş buyurub dedi ki, səni nə üçün göndərdiyimi və sənə əmr etdiyim işi heç kim bilməsin. Ona görə də nökərləri müəyyən yerlərə təyin etmişəm.
 İndi yanında yeməyə nə var? Mənə beş kömbə çörək yaxud nə varsa, ver».
@@ -7787,7 +7788,6 @@ Davud bu sözləri ürəyinə salıb Qat padşahı Akişdən çox qorxdu.
 Onların qarşısında görkəmini dəyişdirdi və yanlarında özünü dəli kimi göstərərək darvaza qapısının taylarını cırmaqladı və ağzının suyunu saqqalına axıtdı.
 Akiş əyanlarına dedi: «Bax görürsünüz ki, bu adam dəlidir. Nə üçün onu mənim yanıma gətirmisiniz?
 Mənim dəlilərim əskikdir ki, qarşımda dəlilik etmək üçün bunu da gətirdiniz? Heç belə adam da mənim evimə girərmi?»
-
 Davud oradan yola çıxıb Adullam mağarasında gizləndi. Qardaşları və atasının külfəti bunu eşidəndə onun yanına gəldilər.
 Vəziyyəti ağır olanların, borcu olanların, narazıların hamısı yanına yığıldı və Davud onların başçısı oldu. Onun yanında dörd yüz nəfərə qədər adam var idi.
 Davud oradan Moavın Mispa şəhərinə gəlib Moav padşahına dedi: «Rica edirəm, Allahın mənə nə edəcəyini bilənə qədər qoy atamla anam gəlib yanında qalsın».
@@ -7839,6 +7839,7 @@ Ziflilər qalxıb Şauldan qabaq Zifə qayıtdılar. Davudla adamları Yeşimonu
 Şaul dağın bir tərəfi, Davudla adamları isə dağın o biri tərəfi ilə getməkdə idi. Davud cəld tərpənib Şaulun qabağından qaçdı, çünki Şaulla adamları Davudla adamlarını tutmaq üçün oranı mühasirəyə alırdılar.
 Bu vaxt Şaulun yanına bir qasid gəlib dedi: «Tez ol, geri qayıt, çünki Filiştlilər ölkəyə hücum ediblər».
 Şaul Davudu təqib etməkdən əl çəkərək Filiştlilərə qarşı döyüşə getdi. Ona görə də o yerə Sela-Hammaxleqot adı verildi.
+Davud oradan çıxıb En-Gedi qalalarında qaldı.
 Şaul Filiştliləri təqib edib dönərkən ona belə xəbər verildi: «Davud En-Gedi səhrasındadır».
 O bütün İsraildən üç min seçmə adam götürüb Davudla adamlarını axtarmaq üçün Dağ Keçiləri qayasının yaxınlığına getdi.
 Yol kənarındakı qoyun ağıllarına gəldi. Orada bir mağara vardı. Şaul ayaqyoluna getmək üçün oraya girdi. Davud adamları ilə mağaranın lap içəri tərəfində oturmuşdu.
@@ -7861,7 +7862,6 @@ Bu gün də mənə yaxşı münasibətini bəlli etdin, çünki Rəbb məni sən
 İndi isə bax bilirəm ki, sən mütləq padşah olacaqsan və İsrailin padşahlığı sənin əlinə keçib güclənəcək.
 Məndən sonra nəslimi kəsməyəcəyinə və atamın nəslindən adımı silməyəcəyinə indi burada mənə Rəbbin haqqı naminə and iç».
 Davud Şaula and içdi və Şaul evinə qayıtdı. Davud isə adamları ilə sığınacağa çıxdı.
-
 Şamuel öldü və bütün İsrail yığılıb onun üçün yas qurdu. Onu Ramada – öz evinin yanında dəfn etdilər. Sonra Davud durub Paran səhrasına endi.
 Maonda yaşayan, Karmeldə mülkü olan çox varlı bir adam var idi. Onun üç min baş qoyunu, min baş keçisi vardı. O, qoyunlarını Karmeldə qırxdırırdı.
 Bu adamın adı Naval, arvadının adı isə Aviqail idi. Qadın ağıllı və gözəl idi. Kalev nəslindən olan kişi isə kobud və bədxasiyyət idi.
@@ -8511,6 +8511,7 @@ Padşah dedi: «O cavan – Avşalom salamatdırmı?» Aximaas dedi: «Yoav pad�
 Padşah dedi: «Çəkil, bir yanda dayan». O da çəkilib bir yanda dayandı.
 Budur, Kuşlu gəldi və dedi: «Ağam padşaha müjdə var! Rəbb bu gün sənə qarşı qalxanların hamısının əlindən səni qurtardı».
 Padşah Kuşluya dedi: «O cavan – Avşalom salamatdırmı?» Kuşlu dedi: «Ağam padşahın düşmənləri, pis niyyətlə sənə qarşı qalxanların hamısı qoy o cavan kimi olsun».
+Padşah həyəcandan titrəyərək darvazanın üstündəki otağa qalxdı və ağladı. Gedə-gedə belə deyirdi: «Oğlum Avşalom, oğlum, oğlum Avşalom! Kaş sənin yerinə mən öləydim, oğlum! Oğlum, Avşalom!»
 Yoava «budur, padşah Avşalom üçün ağlayır və yas tutur» deyə bildirildi.
 O gün qələbə xalq üçün yasa çevrildi, çünki bütün xalq eşitdi ki, padşah oğlu üçün kədərlidir.
 Fərari döyüşdən qaçandan sonra utanan oğru kimi necə geri qayıdırsa, o gün ordu da şəhərə o cür oğru kimi qayıtdı.
@@ -8554,7 +8555,6 @@ Padşah Qilqala tərəf yolunu davam etdirdi və Kimham da onunla bir getdi. Bü
 Bütün İsraillilər padşahın yanına gəlib və padşaha dedi: «Nə üçün qardaşımız Yəhudalılar səni oğurladılar? Nə üçün padşah Davudla külfətini və yanındakı bütün adamları İordan çayından keçirtdilər?»
 Bütün Yəhudalılar İsraillilərə cavab verdilər: «Çünki padşah qohumumuzdur. Belə isə nə üçün bundan qəzəblənirsiniz? Biz padşah kasasından bir şey yedikmi? Yaxud padşah bizə bir hədiyyə verdimi?»
 İsraillilər Yəhudalılara cavab verib dedilər: «Padşah bizə sizdən on qat artıq yaxındır. Davudda bizim sizdən də artıq haqqımız var. Axı niyə bizə xor baxırsınız? Padşahı geri qaytarmaqdan ilk bəhs edən biz deyildikmi?» Lakin Yəhudalılar İsraillilərdən daha ötkəm danışırdılar.
-
 Elə bu zamanlar Binyaminli Bikri oğlu Şeva adında yaramaz bir adam təsadüfən Qilqalda idi. O, şeypur çalıb dedi: «Bizim Davudla şərikliyimiz yoxdur. Yesseyin oğlu ilə heç bir irsimiz yoxdur! Ey İsraillilər, hərə öz çadırına!»
 Bütün İsraillilər də Davudu atıb Bikri oğlu Şevanın ardınca getdi. Lakin Yəhudalılar padşahları Davuda sadiq qalaraq İordan çayından Yerusəlimə qədər onu müşayiət etdi.
 Padşah Davud Yerusəlimdəki evinə gedib on qadını – sarayı qorumaq üçün saxladığı cariyələri götürərək öz nəzarəti altında saxladı və onların yaşayışını təmin etdi, lakin yanlarına girmədi. Ölənə qədər bu qadınlar dul kimi qalaraq qapalı saxlandılar.
@@ -8865,6 +8865,20 @@ Aşer torpağında və Alot bölgəsində Xuşay oğlu Baana;
 Binyamin torpağında Ela oğlu Şimey;
 Gilead torpağında, yəni keçmişdə Emorluların padşahı Sixona və Başan padşahı Oqa məxsus olan ölkədə bu bölgənin yeganə valisi olan Uri oğlu Gever.
 Yəhudalılar və İsraillilər dəniz qırağında olan qum qədər çox idi. Onlar yeyib-içir və xoşbəxt yaşayırdılar.
+Süleyman Fərat çayından Filiştlilərin torpağına və Misir sərhədinə qədər bütün padşahlıqlar üzərində hökmranlıq edirdi. Onlar Süleymanın ömrünün axırına qədər xərac verdilər və ona qulluq etdilər.
+Süleymanın evinin gündəlik ərzağı bunlardan ibarət idi: otuz kor narın un və altmış kor iri üyüdülmüş un,
+on baş bəslənmiş mal-qara, iyirmi otlaq öküzü, yüz qoyun, maral, ceyran, cüyür və bəslənmiş ev quşları.
+Tifsahdan Qəzzəyə qədər Fərat çayının bu tayındakı bütün torpaqlar və çayın bu tayındakı bütün padşahlar üzərində Süleyman hökmranlıq edirdi və bütün ətraf ölkələrlə sülh şəraitində yaşayırdı.
+Onun bütün ömrü boyu Dandan Beer-Şevaya qədər Yəhuda və İsraildə hər kəs öz üzüm meynəsinin və əncir ağacının altında dinclik içində yaşayırdı.
+Süleymanın qırx min axurunda döyüş arabaları üçün atları və on iki min atlısı var idi.
+Valilərin hər biri öz ayında padşah Süleymana və onun süfrəsinə gələnlərin hamısına ərzaq göndərirdi və heç bir şeyə ehtiyac qalmırdı.
+Hər vali ona verilmiş əmrə görə döyüş və çapar atlarının olduqları yerə arpa-saman göndərirdi.
+Allah Süleymana dəniz sahilindəki qum qədər bol hikmət, dərrakə və ürək genişliyi verdi.
+Süleymanın hikməti bütün şərq xalqlarının və Misirlilərin hikmətindən üstün idi.
+O bütün adamlardan, Ezrahlı Etandan, Maxolun oğulları Heman, Kalkol və Dardadan hikmətli idi, şöhrəti bütün ətraf millətlər arasında yayılmışdı.
+O, üç min məsəl söyləmişdi və onun min beş nəğməsi var idi.
+Livanda olan sidr ağacından tutmuş divarda bitən züfa otuna qədər bitkilər barədə bəhs etdi, həmçinin heyvanlar, quşlar, həşəratlar və balıqlar haqqında danışdı.
+Süleymanın hikmətli sözlərinə qulaq asmaq üçün bütün xalqlardan və onun hikməti barədə eşitmiş bütün dünya padşahlarından yanına adamlar gəlirdi.
 Sur padşahı Xiram atasının yerinə Süleymanın padşah olmaq üçün məsh edildiyini eşidəndə öz adamlarını onun yanına göndərdi, çünki Xiram Davudla bütün ömrü boyu dost olmuşdu.
 Süleyman Xirama xəbər göndərib dedi:
 «Sən bilirsən ki, atam Davud Allahı Rəbbin adına bir məbəd tikə bilmədi. Çünki Rəbb düşmənlərini onun ayaqları altına atana qədər ətrafında müharibələr gedirdi.
@@ -8883,20 +8897,6 @@ Süleymanın yük daşıyan yetmiş min və dağlarda daş yonan səksən min ad
 Bunlardan başqa, Süleyman işə nəzarət etmək üçün üç min üç yüz nəfər məmur qoymuşdu. Onlar adamlara hökm edir və iş görürdülər.
 Padşahın əmrinə görə işçilər məbədin bünövrəsini yonulmuş daşdan qoymaq üçün böyük və dəyərli daşlar kəsib gətirdilər.
 Süleymanın və Xiramın ustaları Gevallılarla birgə məbədi tikmək üçün taxtalar və daşlar yonub hazırladılar.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 İsrail övladları Misir torpağından çıxdıqdan dörd yüz səksən il sonra – Süleymanın İsrail üzərində padşahlığının dördüncü ilində, ikinci ay olan Ziv ayında o, Rəbbə məbəd tikməyə başladı.
 Padşah Süleymanın Rəbbə tikdiyi məbədin uzunluğu altmış, eni iyirmi və hündürlüyü otuz qulac idi.
 Məbədin böyük otağının önündə olan eyvanın uzunluğu məbədin eninə görə iyirmi qulac və eni məbədin önündə on qulac idi.
@@ -9524,6 +9524,7 @@ Axav ataları ilə uyudu və yerinə oğlu Axazya padşah oldu.
 İsrail padşahı Axavın padşahlığının dördüncü ilində Asa oğlu Yehoşafat Yəhuda üzərində padşah oldu.
 Yehoşafat padşah olduğu vaxt otuz beş yaşında idi. O, Yerusəlimdə iyirmi beş il padşahlıq etdi. Anasının adı Şilxi qızı Azuva idi.
 O, atası Asanın yolu ilə getdi və Rəbbin gözündə doğru olan işlər edərək bunlardan kənara çıxmadı. Ancaq səcdəgahlar aradan qaldırılmadı, xalq hələ səcdəgahlarda qurban gətirir və buxur yandırırdı.
+O, atası Asanın yolu ilə getdi və Rəbbin gözündə doğru olan işlər edərək bunlardan kənara çıxmadı. Ancaq səcdəgahlar aradan qaldırılmadı, xalq hələ səcdəgahlarda qurban gətirir və buxur yandırırdı.
 Yehoşafat İsrail padşahı ilə sülh içində yaşadı.
 Yehoşafatın qalan işləri, onun göstərdiyi hünər və necə döyüşdüyü barədə Yəhuda padşahlarının salnamələr kitabında yazılmışdır.
 O, atası Asanın qovmadığı məbəd fahişəliyi ilə məşğul olan kişiləri ölkədən qovdu.
@@ -9534,7 +9535,6 @@ Yehoşafat ataları ilə uyudu və atası Davudun şəhərində, ataların yanı
 Yəhuda padşahı Yehoşafatın padşahlığının on yeddinci ilində Axav oğlu Axazya Samariyada İsrail üzərində padşah oldu. O, iki il İsrail üzərində padşahlıq etdi.
 Axazya Rəbbin gözündə pis olan işlər etdi, ata-anasının və İsrailə günah etdirmiş Nevat oğlu Yarovamın yolu ilə getdi.
 Axazya atasının etdiyi kimi Baala qulluq və səcdə edərək İsrailin Allahı Rəbbi qəzəbləndirdi.
-
 İsrail padşahı Axavın ölümündən sonra Moav İsrailə qarşı üsyan qaldırdı.
 Padşah Axazya Samariyada olan yuxarı otağındakı barmaqlığı olan pəncərədən yıxılıb yaralandı. O, qasidlərinə «Gedin, Eqron allahı Baal-Zevuvdan soruşun, bu yaram sağalacaqmı?» deyib onları göndərdi.
 Rəbbin mələyi Tişbeli İlyasa dedi: «Qalx Samariya padşahının qasidlərini qarşılamaq üçün çıx və onlara de: “İsraildə Allah yoxdur ki, Eqron allahı Baal-Zevuva müraciət etməyə gedirsiniz?”
@@ -9851,6 +9851,7 @@ Yehoyada Rəbb ilə padşah və xalq arasında əhd kəsdi ki, onlar Rəbbin xal
 Bütün ölkə xalqı Baal məbədinə getdi. Onu dağıdıb qurbangahlarını və bütlərini parça-parça etdilər, Baal kahini Mattanı qurbangahların önündə öldürdülər. Kahin Rəbbin məbədinə gözətçilər qoydu.
 O, yüzbaşıları, Karyalıları, mühafizəçiləri, bütün ölkə xalqını özü ilə götürdü. Onlar padşahı Rəbbin məbədindən düşürtdülər və mühafizəçilər darvazasının yolu ilə saraya gəldilər. Yoaş padşahların taxtında oturdu.
 Bütün ölkə xalqı sevindi və şəhər sakitləşdi. Çünki Atalyanı padşah sarayında qılıncla öldürmüşdülər.
+Yoaş padşah olduğu vaxt yeddi yaşında idi.
 Yehunun padşahlığının yeddinci ilində Yoaş padşah oldu və Yerusəlimdə qırx il padşahlıq etdi. Anası Beer-Şevadan olub adı Sivya idi.
 Kahin Yehoyada Yoaşı öyrətdiyi dövr ərzində Rəbbin gözündə doğru olan işlər etdi.
 Ancaq səcdəgahlar aradan qaldırılmadı, xalq hələ səcdəgahlarda qurban gətirir və buxur yandırırdı.
@@ -9872,7 +9873,6 @@ Yəhuda padşahı Yoaş babaları olan Yəhuda padşahları Yehoşafatın, Yehor
 Yoaşın qalan işləri və etdiyi hər şey barədə Yəhuda padşahlarının salnamələr kitabında yazılmışdır.
 Əyanları qalxıb ona qəsd hazırladılar və Sillaya enən yoldakı Bet-Milloda Yoaşı vurdular.
 Onu vuranlar əyanları Şimeat oğlu Yozakar və Şomer oğlu Yehozavad idi. Yoaş ataları ilə uyudu və onu Davudun şəhərində, atalarının yanında basdırdılar. Onun yerinə oğlu Amasya padşah oldu.
-
 Yəhuda padşahı Axazya oğlu Yoaşın padşahlığının iyirmi üçüncü ilində Yehunun oğlu Yehoaxaz Samariyada İsrail üzərində padşah oldu və on yeddi il padşahlıq etdi.
 O, Rəbbin gözündə pis olan işlər etdi və Nevat oğlu Yarovamın İsrailə etdirdiyi günahların dalınca getdi, onlardan əl çəkmədi.
 İsrailə qarşı Rəbbin qəzəbi alovlandı və Yehoaxazın bütün ömrü boyu onları Aram padşahı Xazaelin və Xazaelin oğlu Ben-Hadadın əlinə verdi.
@@ -10456,21 +10456,6 @@ Menaşşe qəbiləsinin yarısının nəsilləri də həmin torpaqda yaşadı. O
 Onların nəsil başçıları bunlardır: Efer, İşi, Eliel, Azriel, Yeremya, Hodavya və Yaxdiel. Bunlar igid döyüşçülər, adlı-sanlı adamlar və nəsil başçıları idi.
 Amma onlar atalarının Allahına qarşı xainlik etdilər və onların önündə Allahın məhv etdiyi ölkə xalqlarının allahlarına sitayiş edib xəyanət etdilər.
 Onda İsrailin Allahı Aşşur padşahı Pulda, yəni Tiqlat-Pileserdə niyyət oyandırdı, o da Ruvenliləri, Qadlıları və Menaşşe qəbiləsinin yarısını əsir aparıb Xalaha, Xavora, Haraya və Qozan çayının sahilində yerləşdirdi. Onlar bu günə qədər də oradadır.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Levinin oğulları: Gerşon, Qohat və Merari.
 Qohatın oğulları: Amram, İshar, Xevron və Uzziel.
 Amramın övladları: Harun, Musa və Məryəm. Harunun oğulları: Nadav, Avihu, Eleazar və İtamar.
@@ -10537,6 +10522,21 @@ Merari övladlarına nəsillərinə görə Ruven, Qad və Zevulun qəbilələrin
 İsrail övladları Levililərə bu şəhərləri və onların otlaqlarını verdilər.
 Yəhuda, Şimeon və Binyamin qəbilələrinin torpağından adları göstərilən bu şəhərləri püşkə görə verdilər.
 Qohat nəslindən bəzilərinə Efrayim qəbiləsinə aid şəhərləri verdilər.
+Efrayimin dağlıq bölgəsində sığınacaq şəhəri olan Şekemlə otlaqları, Gezerlə otlaqları,
+Yoqmeamla otlaqları, Bet-Xoronla otlaqları,
+Ayyalonla otlaqları, Qat-Rimmonla otlaqları.
+Menaşşe qəbiləsinin yarısının torpağından Anerlə otlaqları, Bileamla otlaqları Qohat nəslinin qalanına verildi.
+Gerşon nəslinə bu yerlər verildi: oğullarına Menaşşe qəbiləsinin yarısının torpağından Başandakı Qolanla otlaqları, Aştarotla otlaqları,
+İssakar qəbiləsinin torpağından Qedeşlə otlaqları, Davratla otlaqları,
+Ramotla otlaqları, Anemlə otlaqları,
+Aşer qəbiləsinin torpağından Maşalla otlaqları, Avdonla otlaqları,
+Xuqoqla otlaqları, Rexovla otlaqları,
+Naftali qəbiləsinin torpağından Qalileyada olan Qedeşlə otlaqları, Xammonla otlaqları, Qiryatayimlə otlaqları.
+Merari nəslinin digər adamlarına bu yerlər verildi: Zevulun qəbiləsinin torpağından Rimmono ilə otlaqları, Tavorla otlaqları,
+Yerixonun qarşısındakı, İordan çayının şərq tərəfində olan Ruven qəbiləsinin torpağından səhradakı Beserlə otlaqları, Yahsa ilə otlaqları,
+Qedemotla otlaqları, Mefaatla otlaqları,
+Qad qəbiləsinin torpağından Gileaddakı Ramotla otlaqları, Maxanayimlə otlaqları,
+Xeşbonla otlaqları, Yazerlə otlaqları.
 İssakarın oğulları: Tola, Pua, Yaşuv və Şimron – cəmisi dörd nəfər.
 Tolanın oğulları: Uzzi, Refaya, Yeriel, Yaxmay, İvsam və Şamuel. Bunlar Tolanın nəsil başçıları idi. Davudun dövründə onların nəslindən olan igid döyüşçülər iyirmi iki min altı yüz nəfər idi.
 Uzzinin nəsli: İzrahya və onun oğulları: Mikael, Avdiya, Yoel, İşşiya – cəmisi beş nəfər. Onların hamısı başçı idi.
@@ -10726,6 +10726,7 @@ Davud, Qiş oğlu Şauldan gizlənən vaxt bir neçə nəfər Ziqlaqa, Davudun y
 Binyamin nəslindən, Şaulun qohumlarından olan bu adamlar ox-kamanla silahlanıb sağ və sol əllə sapanddan daş atmağı və kamanla ox atmağı bacarırdı. Onların adları belədir:
 onların başçısı olan Givealı Şemaanın oğulları, Axiezer və Yoaş, Azmavetin oğulları Yeziel və Pelet, Beraka və Anatotlu Yehu,
 «otuz igid»dən biri olan və onlara başçılıq edən Giveonlu İşmaya, Yeremya, Yaxaziel, Yoxanan, Gederalı Yozavad,
+«otuz igid»dən biri olan və onlara başçılıq edən Giveonlu İşmaya, Yeremya, Yaxaziel, Yoxanan, Gederalı Yozavad,
 Eluzay, Yerimot, Bealya, Şemarya, Xaruflu Şefatya,
 Qorahın nəslindən olan Elqana, İşşiya, Azarel, Yoezer, Yaşoveam,
 Qedorlu Yeroxam oğulları Yoela və Zevadya.
@@ -10762,7 +10763,6 @@ Aşerlilərdən döyüşməyi bacaran və döyüş nizamını qura bilən qırx 
 Döyüşməyi bacaran bu könüllü döyüşçülərin hamısı Davudu bütün İsrail üzərində padşah etmək üçün Xevrona gəldi. İsraillilərin qalan hissəsi də Davudu yekdilliklə padşah etmək niyyətində idi.
 Döyüşçülər orada üç gün Davudla birgə qaldılar və yeyib-içdilər, çünki qohumları onlar üçün hazırlıq görmüşdü.
 İssakara, Zevuluna və Naftaliyə qədər yayılmış yaxınları da onlara eşşəklər, dəvələr, qatırlar və öküzlər üstündə ərzaq – yaxşı un, sıxılmış əncir, kişmiş, şərab, yağ, mal-qara və qoyun-keçi gətirmişdi. O zaman İsraildə şadlıq var idi.
-
 Davud minbaşılar, yüzbaşılar və bütün başçılarla məsləhətləşdi.
 O bütün İsrail camaatına dedi: «Əgər bu iş sizə xoş gəlsə və Allahımız Rəbbin iradəsi ilə olsa, İsrailin hər tərəfində yaşayan soydaşlarımıza, onlarla birgə otlağı olan şəhərlərdə yaşayan kahinlərə və Levililərə xəbər göndərək ki, bizim yanımıza toplansınlar.
 Sonra Allahımızın sandığını yanımıza qaytaraq, axı Şaulun dövründə biz ona məhəl qoymurduq».
@@ -11214,7 +11214,6 @@ Süleyman döyüş arabaları ilə süvarilər topladı. Onun min dörd yüz dö
 Padşah Yerusəlimdə çoxluğuna görə qızıl və gümüşü daşlara, sidr ağacını isə yamaclı-düzənlikli bölgədə bitən firon ənciri ağacına bərabər etdi.
 Süleymanın atları Misirdən və Quvedən gətirilirdi, padşahın tacirləri onları Quvedən satın alırdı.
 Hər bir döyüş arabası altı yüz şekel, hər bir at isə yüz əlli şekel gümüşə başa gəlib Misirdən gətirilirdi. Bütün Xet və Aram padşahları da bunları Süleymanın tacirlərinin vasitəsilə alırdı.
-
 Süleyman Rəbbin adına bir məbəd və özü üçün bir saray tikməyi niyyət etdi.
 Süleyman yük daşıyan yetmiş min nəfər, dağlarda daş yonan səksən min nəfər, onların üzərində nəzarətçi olan üç min altı yüz adam sayıb ayırdı.
 Süleyman Sur padşahı Xirama xəbər göndərib dedi: «Yaşamaq üçün özünə saray tiksin deyə atam Davuda sidr ağacları göndərdiyin kimi mənə də göndər.
@@ -11232,6 +11231,7 @@ O, Danlı bir qadının oğludur, atası isə Surlu idi. Bu adam qızıl, gümü
 Ağamın söylədiyi buğdanı və arpanı, zeytun yağını və şərabı qullarına göndər.
 Biz isə sənə lazım olduğu qədər Livandan ağac kəsərik, onu sallarla dəniz yolu ilə sənin yanına Yafoya gətirərik və sən də onu Yerusəlimə çıxararsan».
 Atası Davud İsrail torpağında olan bütün qəribləri siyahıya aldıqdan sonra Süleyman onları bir də saydı. Qəriblər yüz əlli üç min altı yüz nəfər idi.
+Onlardan yetmiş min nəfəri yük daşımağa, səksən min nəfəri dağlarda daş yonmağa qoydu. Üç min altı yüz adamı da xalqı işlətmək üçün nəzarətçi qoydu.
 Süleyman Yerusəlimdə atası Davuda Rəbbin göründüyü Moriya dağında, Yevuslu Ornanın xırmanında Davudun hazırladığı yerdə Rəbbin məbədini tikməyə başladı.
 Onu padşahlığının dördüncü ilində, ikinci ayın ikinci günündə tikməyə başladı.
 Allahın məbədinin tikilməsi üçün Süleymanın qoyduğu bünövrələr bunlardır: bünövrələrin uzunluğu köhnə ölçüyə görə altmış qulac və eni iyirmi qulac idi.
@@ -11478,7 +11478,6 @@ Aviya Yarovamı təqib etdi və ondan şəhərləri – Bet-Eli və qəsəbələ
 Aviyanın dövründə Yarovam bir daha güclü olmadı. Rəbb onu vurdu və o öldü.
 Ancaq Aviya daha da gücləndi. O, on dörd arvad aldı, iyirmi iki oğul və on altı qız atası oldu.
 Aviyanın qalan işləri, əməlləri və sözləri peyğəmbər İddonun təlimində yazılmışdır.
-
 Aviya ataları ilə uyudu və onu Davudun şəhərində basdırdılar. Yerinə oğlu Asa padşah oldu. Onun dövründə ölkə on il rahat yaşadı.
 Asa Allahı Rəbbin gözündə yaxşı və doğru olan işlər etdi.
 Özgə allahların qurbangahlarını və səcdəgahları aradan qaldırdı və sütunları qırdı, Aşera bütlərini kəsdi.
@@ -11493,6 +11492,7 @@ Asa Allahı Rəbbi çağırıb dedi: «Ya Rəbb, güclülər arasında gücsüz�
 Asanın və Yəhudalıların önündə Rəbb Kuşluları qırdı və Kuşlular qaçdı.
 Asa və onunla birgə olan xalq onları Gerara qədər təqib etdi. Kuşlulardan o qədər ölən oldu ki, heç kəs salamat qalmadı, çünki Rəbbin və onun ordusunun önündə məhv olmuşdular. Yəhudalılar çoxlu qənimət ələ keçirdilər.
 Gerar ətrafındakı bütün şəhərləri dağıtdılar, çünki onların canına Rəbbin qorxusu düşmüşdü. Bütün şəhərləri qarət etdilər, orada çoxlu qənimət vardı.
+Çoban çadırlarını da dağıtdılar, çoxlu qoyun-keçi və dəvə apardılar. Sonra Yerusəlimə qayıtdılar.
 Oded oğlu Azaryanın üzərinə Allahın Ruhu gəldi.
 O, Asanın qarşısına çıxıb ona dedi: «Ey Asa, bütün Yəhudalılar və Binyaminlilər, məni dinləyin! Siz Rəbb ilə bərabər olarkən O da sizinlədir. Əgər siz Onu axtarsanız, O da Özünü sizə göstərər. Ancaq siz Onu tərk etsəniz, O da sizi tərk edər.
 Uzun zamandan bəri İsraildə həqiqi Allah yoxdur. Onun öyrədən kahini və Qanunu da yoxdur.
@@ -12362,12 +12362,6 @@ Kahinlərdən sonra İmmer oğlu Sadoq öz evinin qabağını bərpa etdi. Ondan
 Ondan sonra Şelemya oğlu Xananya və Salafın altıncı oğlu Xanun bir sahəni bərpa etdi. Xananya və Xanundan sonra Berekya oğlu Meşullam öz evinin qarşısını bərpa etdi.
 Ondan sonra Malkiya adlı bir zərgər məbəd qulluqçularının və tacirlərin Nəzarət darvazasının qarşısındakı binasına və divarın künc tərəfindəki otağa qədər sahəni bərpa etdi.
 Divarın künc tərəfindəki otağı ilə Qoyun darvazasının arasını zərgərlər və tacirlər bərpa etdilər.
-
-
-
-
-
-
 Sanballat divarı tikdiyimiz barədə eşidəndə qanı qaraldı, qəzəbləndi və biz Yəhudilərə rişxənd etməyə başladı.
 O, soydaşlarının və Samariyalıların silahlı dəstəsinin qarşısında belə dedi: «Bu yazıq Yəhudilər nə edirlər? Onlar buranı təzədən quracaqlarmı? Onlar qurban kəsəcəklərmi? Görəsən bu işi bir gün bitirə biləcəklərmi? Məgər yanmış viranəlikdən yenidən daşlar yaradacaqlar?»
 Onun yanında olan Ammonlu Toviya belə dedi: «Əgər tikdikləri daş divarın üstünə bir tülkü çıxarsa, ora dağılacaq».
@@ -12385,6 +12379,12 @@ Bu vəziyyəti görəndə mən qalxıb əyanlara, hökumət məmurlarına və xa
 Düşmənlərimiz eşitdi ki, bu iş bizə məlum olub, çünki Allah onların niyyətini boşa çıxarmışdı. Buna görə hamımız işimizə, divarın tikintisinə qayıtdıq.
 O gündən sonra adamlarımın yarısı tikintidə çalışdı. Yarısı isə nizələri, qalxanları, ox-kamanlarını tutub zireh geydi. Rəislər bütün divar tikən Yəhuda xalqının arxasında keşik çəkirdi.
 Yük daşıyan fəhlələr bir əli ilə iş görür, o biri əli ilə silah tuturdu.
+Bənnaların da hər biri qılıncı belinə bağlayaraq divar tikirdi. Şeypurçu isə mənim yanımda idi.
+Əyanlara, hökumət məmurlarına və xalqın qalan hissəsinə dedim: «İşimiz çoxdur, tikinti sahəmiz genişdir. Biz divar üzərində olan ayrı-ayrı sahələrdə bir-birimizdən uzaqdayıq.
+Harada şeypur səsi eşitsəniz, oraya – yanımıza toplanın. Allahımız bizim üçün vuruşacaq».
+Beləliklə, işimizi gördük və xalqın yarısı dan söküləndən ulduzlar görünənə qədər nizə tutmuşdu.
+O vaxt mən camaata dedim: «Hər kəs öz nökəri ilə birgə Yerusəlimdə gecələsin və gecə keşikdə durub, gündüz isə işləsin».
+Nə mən, nə soydaşlarım, nə nökərlərim, nə də arxamda dayanan keşikçilər, heç birimiz paltarlarımızı soyunmadıq. Su gətirəndə də silah əlimizdə idi.
 O zaman xalqın kişiləri və qadınları Yəhudi soydaşlarından bərk şikayət etməyə başladılar.
 Bəziləri belə deyirdi: «Bizim külfətimiz böyük, oğullarımız, qızlarımız çoxdur. Yaşamaq üçün yeməyə taxıl tapmalıyıq».
 Bəziləri isə belə deyirdi: «Qıtlığın üzündən tarlalarımızı, bağlarımızı və evlərimizi girov qoyuruq ki, taxıl tapaq».
@@ -12490,11 +12490,11 @@ Bunlar nəsil şəcərəsini axtardılar, lakin öz adlarını tapa bilmədilər
 Yəhudi valisi onlara əmr edib belə dedi: «Urim və Tummimi işlədən bir kahin olmayınca onlar ən müqəddəs yeməklərdən yeməsin».
 7337 nəfər kölə və kənizlərdən başqa,
 bütün camaat birlikdə 42 360 nəfər idi. Onların kişi və qadınlardan ibarət 245 ilahiçisi var idi.
-Bu adamların 736 atı və 245 qatırı,
-435 dəvəsi, 6720 eşşəyi var idi.
+Bu adamların 736 atı və 245 qatırı, 435 dəvəsi, 6720 eşşəyi var idi.
 Nəsil başçılarının bəziləri işin görülməsi üçün könüllü ianələr verdilər. Vali xəzinəyə 1000 darik qızıl, 50 ləyən, 530 kahin cübbəsi verdi.
 Nəsil başçılarından bəziləri iş üçün xəzinəyə 20 000 darik qızıl və 2200 mina gümüş verdilər.
 Xalqın sağ qalanlarının verdikləri 20 000 darik qızıl, 2000 mina gümüş, 67 kahin cübbəsi idi.
+Kahinlərlə Levililər, qapıçılarla ilahiçilər, xalqın bəzisi, məbəd qulluqçuları və bütün İsraillilər öz şəhərlərində yerləşdilər. Yeddinci ay çatanda artıq İsraillilər öz şəhərlərində idi.
 Bütün xalq bir nəfər kimi Su darvazasının qarşısındakı meydana toplaşdı. Xalq ilahiyyatçı Ezraya dedi ki, Rəbbin İsraillilərə əmr etdiyi Musanın Qanun kitabını gətirsin.
 Yeddinci ayın birinci günü Ezra Qanunu kişilərdən, qadınlardan və dinləyib anlaya bilən uşaqlardan ibarət olan camaatın qabağına gətirdi.
 Ezra Su darvazasının qarşısındakı meydanda kişilərin, qadınların və anlaya bilənlərin qabağında səhər açılandan günortaya qədər bu kitabdan oxudu. Bütün xalq Qanun kitabına qulaq asdı.
@@ -12550,6 +12550,7 @@ Padşahlarımız, rəislərimiz, kahinlərimiz, atalarımız Sənin Qanununa ria
 Onlar öz ölkələrində verdiyin böyük nemətlər içində, geniş, bərəkətli torpaqda belə, Sənə qulluq etmədilər və pis əməllərindən əl çəkmədilər.
 Budur, bu gün biz köləyik. Atalarımıza meyvəsini və gözəl məhsulunu yemək üçün verdiyin o torpaqda biz köləlik edirik.
 Günahlarımıza görə torpağımızın bol məhsulu üzərimizdə hökm sürən padşahlara nəsib olur. Bizim özümüzü də, heyvanlarımızı da istədikləri kimi idarə edirlər. Biz isə böyük zülm içindəyik.
+Bütün bunlara görə biz Səninlə yazılı sabit əhd bağlayırıq. Rəislərimiz, Levililərimiz və kahinlərimiz də bu əhdi möhürləyir».
 Əhdi möhürləyənlər bunlar idi: Xakalya oğlu vali Nehemya, Sidqiya,
 Seraya, Azarya, Yeremya,
 Paşxur, Amarya, Malkiya,
@@ -12589,7 +12590,6 @@ Qanunda yazıldığı kimi ilk doğulan oğullarımızı, heyvanlarımızı, ilk
 Həm də xəmirimizin, taxıl təqdimlərimizin, hər növ ağaclarımızın meyvəsinin, təzə şərablarımızın, zeytun yağımızın nübarını kahinlərə, Allahımızın məbədinin anbarına, torpaq məhsullarımızın onda bir hissəsini isə Levililərə gətirməliyik. Çünki işlədiyimiz bütün şəhərlərdə onda bir hissəni Levililər alır.
 Levililər onda bir hissəni alarkən Harun oğullarından olan kahin onlarla olacaq. Levililər isə alacaqları onda bir hissənin onda birini Allahımızın məbədinə, xəzinənin anbar otaqlarına aparacaq.
 Çünki İsrail övladları və Levililər taxılın, təzə şərabın və zeytun yağının təqdimlərini anbar otaqlarına gətirməlidir. Orada Müqəddəs məkanın qabları, xidmət edən kahinlər, məbəd qapıçıları və ilahiçilər olacaq. Beləcə biz Allahımızın məbədinə laqeyd yanaşmayacağıq.
-
 Xalqın rəisləri Yerusəlimdə yerləşdi. Xalqın yerdə qalanı isə püşk atdı ki, hər on nəfərindən biri müqəddəs Yerusəlim şəhərinə yaşamağa getsin, doqquzu isə o biri şəhərlərdə yaşasın.
 Yerusəlimdə könüllü yaşamağa gedənlərin hamısına xalq xeyir-dua verdi.
 Yerusəlimdə yerləşən vilayət başçıları bunlardır. Ancaq bəzi İsraillilər, kahinlər, Levililər, məbəd qulluqçuları və Süleymanın əyanlarının oğulları Yəhuda şəhərlərində, hər kəs öz şəhərindəki mülkündə yerləşdi.
@@ -13890,14 +13890,6 @@ Nilufərlərin altında, Qamışla örtülü bataqlıqlarda yatır.
 Nilufərlər üstünə kölgə salır, Dərənin söyüdləri onu əhatəyə alır.
 Coşğun çaylardan qorxmur, Sellər boğazına çatsa da, arxayındır.
 Gözləri açıq ikən kim onu tuta bilər? Kim qıra ilə onun burnunu deşər?
-
-
-
-
-
-
-
-
 Məgər sən Livyatanı qarmaqla çəkə bilərsənmi? Dilinə qaytan vura bilərsənmi?
 Burnuna ip taxa bilərsənmi? Qıra ilə çənəsini deşə bilərsənmi?
 Sənə yalvarıb-yaxararmı, Səninlə şirin-şirin danışarmı?
@@ -13924,6 +13916,14 @@ Boynunda qüvvət yaşayır, Qabağında dəhşət oynayır.
 Ürəyi daş kimi möhkəmdir, Dəyirmanın alt daşı kimi bərkdir.
 Qalxanda güclülər lərzəyə gəlir, Qorxub ürəkləri gedir.
 Üstünə qılınc çəkməyin faydasızdır, Nizə, tir, mizraqdan kar aşmır.
+Dəmiri saman çöpü, Tuncu çürük odun sayır.
+O, oxlardan qaçmır, Sapanddan daş atsan, elə bilər ki, çöpdür.
+Dəyənəkləri küləş qırıntısı sanır, Mizraqın vıyıltısına gülür.
+Qarnının altı sərt saxsıya oxşayır, Palçıq üstə vəl kimi iz qoyur.
+Dərin suları bir qazan kimi qaynadır, Dənizi ətir küpünə döndərir,
+Arxasınca parlaq bir iz buraxır, İnsan bu dərinliyi ağaran saça oxşadır.
+Yer üzündə misli-bərabəri yoxdur, Qorxu bilməyən məxluqdur.
+Hər lovğalanana xor baxır, Bütün məğrur heyvanların hakimidir».
 O vaxt Əyyub Rəbbə belə cavab verdi:
 «Bilirəm, Sən hər şeyə qadirsən, Sənin istəyinin qarşısı alınmaz.
 Soruşdun: “Məsləhəti savadsızcasına ört-basdır edən bu kimdir?” Doğrudan da, bilmədiyim şeylərdən, Əlim çatmadığı heyrətamiz işlərdən danışdım.
@@ -13959,6 +13959,7 @@ Onları dəmir əsa ilə qıracaqsan, Saxsı qab kimi çilik-çilik edəcəksən
 İndi, ey şahlar, müdrik olun! Ey dünya hakimləri, ibrət alın!
 Rəbdən qorxub Ona xidmət edin, Həm titrəyin, həm sevinin.
 Oğulu öpün ki, qəzəblənməsin, Yoxsa tutduğunuz yolda məhv olarsınız. Çünki qəzəbi tezliklə alovlanar. Ona pənah gətirənlərin hamısı nə bəxtiyardır!
+
 Ya Rəbb, düşmənlərim nə qədər çoxalıb! Əleyhimə qalxanlar nə qədər artıb!
 Mənim üçün çoxları deyir: «Allahdan ona xilas yoxdur». Sela
 Amma Sən, ya Rəbb, ətrafımda sipərsən, Şərəfimsən, başımı ucaldan Sənsən!
@@ -14049,7 +14050,6 @@ Pis adamlar ölülər diyarına düşəcək, Allahı unudan bütün millətlər 
 Çünki fəqir adam həmişəlik unudulmaz, Məzlumun ümidi əbədi olaraq boşa çıxmaz.
 Ya Rəbb, qalx, qoy insan qalib gəlməsin, Sənin hüzurunda millətlər məhkum edilsin.
 Ya Rəbb, qoy millətlər Səndən qorxsunlar, Qoy onlar bilsinlər ki, yalnız insandırlar. Sela
-
 Ya Rəbb, nə üçün uzaqda durmusan? Mən dara düşəndə niyə gizlənirsən?
 Pislər təkəbbürlə məzlumları təqib edir, Öz qurduqları fəndlərə özləri düşür.
 Pis insan könlünün istəkləri ilə fəxr edir, Acgöz Rəbbə xor baxır, Ona küfr edir.
@@ -14075,6 +14075,7 @@ Rəbb Öz müqəddəs məbədindədir, Onun taxtı göylərdədir. Rəbbin gör�
 Rəbb saleh adamı sınaqdan keçirir, Pisə, zülmkarasa nifrət edir.
 Pislərin üstünə odlu köz, kükürd yağdırır, Onların kasalarına düşən pay səmum yeli olacaq.
 Çünki Rəbb adildir, ədaləti sevir, Əməlisalehlər Onun üzünü görəcək.
+
 Ya Rəbb, bizə yardım et, mömin insan qalmayıb, Bəşər övladları arasında vəfalılar qurtarıb.
 Hər kəs başqasına yalan söyləyir, Ağzı yalan danışır, ikiüzlülük edir.
 Qoy Rəbb yalan danışan hər ağzı yumsun, Hər lovğa dili kəssin!
@@ -14088,8 +14089,7 @@ Ya Rəbb, nə vaxtadək, Yoxsa əbədilikmi məni unudacaqsan? Nə vaxtadək mə
 Nə vaxtadək qəlbim qəmli olacaq? Könlümdə hər günmü qubar qalacaq? Nə vaxtadək düşmənim üstün olacaq?
 Bax mənə, cavab ver, ey Allahım Rəbb! Gözümə nur ver ki, əcəl yuxusuna getməyim.
 Qoy düşmənlərim «uddum onu» deməsinlər, Mən sarsılarkən şənlənməsinlər.
-Sənin məhəbbətinə güvənirəm, Qurtuluşunla qəlbim şadlanacaq.
-Rəbbə ilahi nəğməmi oxuyacağam, Çünki mənə comərdlik etdi.
+<range>
 Axmaqlar ürəyində «Allah yoxdur!» deyə düşünürlər. İnsanlar pozulmuş, əməlləri iyrənc olmuş, Yaxşı iş görən yoxdur.
 Rəbb göylərdən bəşər övladına baxır. Görəsən Allahı dərk edən, Onu axtaran varmı?
 Hamı birgə pozulub, namus əldən gedib, Bir nəfər də olsun yaxşı iş görən yoxdur.
@@ -14128,6 +14128,7 @@ Onlar parçalamağa həris bir aslan kimidir, Pusquda duran cavan bir şir kimid
 Ya Rəbb, qalx, Onların önündə dayan, Onları yerlə yeksan et. Qılıncınla bu pis insanlardan canımı qurtar.
 Ya Rəbb, məni belə insanlardan, Nəsibi bu həyatda olanlardan Öz əlinlə xilas et! Qarınlarını xəzinənlə doldurursan, Onlar övladlarını doydurur, Nəvə-nəticələrinə də miras qoyur.
 Amma mən salehliklə üzünə baxacağam, Oyananda Səni görməklə doyacağam.
+
 O belə oxudu: Ey mənə qüvvət verən Rəbb, Səni sevirəm.
 Rəbb qayam, qalam, xilaskarımdır, Allahım qayamdır, Ona pənah gətirəcəyəm, Odur qalxanım, qüdrətli qurtarıcım, qülləm.
 Həmdə layiq Rəbbi çağıracağam, Düşmənlərimin əlindən qurtulacağam.
@@ -14249,7 +14250,6 @@ Yer üzünün qurtaracağınadək hər yerdə yaşayanlar Rəbbi xatırlayacaq, 
 Bütün dünya zənginləri yeyib-doyacaq, Rəbbin hüzurunda səcdə qılacaq. Torpağa düşənlərin hamısı – Özlərini ölümdən saxlaya bilməyənlər Onun hüzurunda diz çökəcəklər.
 Gələcək nəsillər Ona qulluq edəcək, Xudavənd haqqında övladlarına deyəcək;
 Onun ədalətini, Onun əməllərini Gələcəkdə doğulan xalqa bildirəcək.
-
 Rəbb mənim çobanımdır, möhtac olmaram.
 O, məni yaşıl çəmənlərdə dincəldir, Sakit axan sular kənarında gəzdirir.
 Məni yenə də canlandırır, İsmi şərəfinə salehlik yolları ilə aparır.
@@ -14334,6 +14334,7 @@ Rəbbin səsi çölləri lərzəyə salar, Rəbb Qadeş çölünü lərzəyə sa
 Rəbbin səsi maralları doğuzdurar, Rəbbin səsi meşələri çılpaq qoyar. Məbədində hamı deyər: «Ehtişamlısan!»
 Rəbb daşan sular üstündəki taxtında oturub, O, əbədi Padşahdır, taxtında oturub.
 Rəbb Öz xalqına qüvvət verir, O, xalqına firavanlıq və bərəkət verir.
+
 Ya Rəbb, Səni ucaldıram, Çünki Sən məni qurtardın, Düşməni mənə görə sevinməyə qoymadın.
 Ya Rəbb Allahım, Səni imdada çağırarkən Mənə şəfa verdin.
 Ya Rəbb, canımı Ölülər diyarından azad etdin, Qəbirə düşməyim deyə Sən mənə həyat verdin.
@@ -14371,7 +14372,6 @@ Qoy Rəbbə alqış olsun! Çünki mühasirəyə düşən şəhərdə Məhəbbə
 Mən təlaşa düşüb demişdim: «Sənin gözlərinin önündən kənara atıldım». Lakin Səni imdada çağıranda Yalvarış səsimi eşitdin.
 Rəbbi sevin, siz ey bütün möminlər! Rəbb həmişə Ona sadiq qalanı qoruyur, Təkəbbürlü insana isə layiq olduğunu verir.
 Ey Rəbbə ümid bağlayan bütün insanlar, Möhkəm olun, qoy ürəyiniz cəsarətli olsun!
-
 Üsyankarlığı bağışlanan, Günahı əfv olunan insan Nə bəxtiyardır!
 Rəbb tərəfindən təqsirkar sayılmayan, Qəlbində hiylə olmayan insan Nə bəxtiyardır!
 Etiraf etməyəndə Bütün gün nalə çəkməkdən Sümüklərim taqətdən düşdü.
@@ -14405,6 +14405,7 @@ Rəbbin gözü Ondan qorxanlara, Onun məhəbbətinə ümid bağlayanlara baxar.
 Könlümüz Rəbbin yolunu gözlər, Odur köməyimiz və sipərimiz.
 Bizim qəlbimiz Onda sevinc tapır, Müqəddəs isminə arxalanmışıq.
 Ya Rəbb, ümidimizi Sənə bağlamışıq, Məhəbbətin üzərimizdən tükənməsin.
+
 Hər zaman Rəbbə alqış edəcəyəm, Ona daim mənim dilim həmd edəcək.
 Rəblə könlüm fəxr edir, Ey məzlumlar, eşidib sevinin!
 Gəlin mənimlə birgə Rəbbi müqəddəs tutaq, Rəbbin ismini birgə ucaldaq.
@@ -14427,7 +14428,6 @@ Salehlər çox bəlaya düçar olar, Lakin Rəbb onları hər birindən qurtarı
 Rəbb onların hər bir sümüyünü qoruyur, Heç biri zədələnməz.
 Pislər öz şəri ilə məhv olacaq, Salehə nifrət edən məhkum olacaq.
 Rəbb qullarının canını azad edir, Rəbbə pənah gətirən məhkum olmur.
-
 Ya Rəbb, mənimlə çəkişənlərlə Sən çəkiş. Mənimlə döyüşənlərlə Sən döyüş.
 Qalxan və sipərini əlinə al, Qalx, mənim imdadıma çat.
 Nizəni tutub ardımca düşənlərin yolunu kəs, Qəlbimə söylə: «Səni qurtaran Mənəm».
@@ -14456,6 +14456,7 @@ Qoyma düşünsünlər: «Aha! Muradımıza çatmışıq!» Qoyma söyləsinlər
 Pis günümə şadlananlar Qoy utanıb biabır olsunlar, Qarşımda qürrələnənlər Xəcalətə, rüsvayçılığa bürünsünlər.
 Mənim haqlı çıxmağımı istəyənlər Sevinib Səni mədh etsinlər. Daim belə söyləsinlər: «Öz qulunun əmin-amanlığını istəyən Rəbb ucalsın!»
 Dilim Sənin salehliyindən deyəcək, Daim Sənə həmd edəcəyəm!
+
 Şər pis insanın ürəyinə pıçıldayır, Onun gözündə Allah qorxusu yoxdur.
 Öz gözündə özünü yüksək tutur, Nə təqsirini görür, nə də ona nifrət edir.
 Dilindən fitnə-fəsad düşmür, Müdrik, xeyirxah əməllərdən əl çəkib.
@@ -14468,7 +14469,6 @@ Evinin bolluğu ilə onları doydurursan, Sənin xoşhal edən axar çayından o
 Səni tanıyanlara məhəbbətini, Ürəyidüz olanlara salehliyini daima göstər.
 Qoy təkəbbürlülərin təpiyi altında qalmayım, Pis adamların əli ilə qovulmayım.
 Gördüm ki, şər iş görənlər yıxılıblar, Onlar yerə sərilib, daha qalxa bilməzlər.
-
 Pislik edənlərə görə narahat olma, Fitnəkarlıq edənlərə qibtə etmə.
 Tezliklə onlar ot kimi quruyacaq, Yaşıl çəmən kimi tez solacaq.
 Rəbbə güvən, yaxşılıq et, Bu diyarda arxayın ömür sür.
@@ -14509,6 +14509,7 @@ Kamil adama bax, əməlisaleh insana nəzər yetir, Gələcək sülhsevən adama
 Amma bütün üsyankarlar birlikdə yox olacaq, Pislərin kökü kəsiləcək.
 Salehlərin qurtuluşu Rəbdəndir, Dar gündə onlara pənah yeridir.
 Rəbb onların imdadına çatır, Onları qurtarıb pislərin əlindən alır, Çünki onlar Rəbbə pənah aparır.
+
 Ya Rəbb, qəzəblənib məni töhmətləndirmə, Hiddətlənib məni tənbeh eləmə.
 Artıq Sənin oxların mənə saplanıb, Əllərin üstümə ağırlıq salıb.
 Bədənimdə qəzəbindən sağ yer qalmadı, Günahıma görə sümüklərim də xəstəlik tapdı.
@@ -14589,12 +14590,12 @@ Rəbb mənə gündüz məhəbbət göstərir, Gecə isə həyatımın Allahına 
 Qayama – Allahıma deyirəm: «Niyə məni unutdun? Düşmənin zülmünə görə niyə yaslı gəzməliyəm?»
 Düşmənlərim sümüklərimi qırıb məni təhqir edirlər, Daim mənə «Bəs hanı Allahın?» deyirlər.
 Mənim qəlbim, niyə qırılmısan? Axı niyə bu köksümdə təlaşlanırsan? Ümidini yenə Allaha bağla, Qoy Allahıma – məni qurtarana şükür edim.
-
 Ey Allah, etibarsız millətə qarşı olan mübarizəmdən Məni haqlı çıxart, Məni hiyləgər, fitnəkar adamın əlindən qurtar.
 Çünki Sən pənah gətirdiyim Allahsan. Niyə məni atmısan? Düşmənin zülmünə görə niyə yaslı gəzməliyəm?
 Göndər Öz nurunu, həqiqətini, Qoy yolunu mənə göstərsinlər, Müqəddəs dağına, məskənlərinə Qoy məni aparsınlar.
 Onda Allahın qurbangahına, Sevincim, fərəhim olan Allahımın yanına gedərəm. Lira çalıb Sənə şükür edərəm, Ey Allah, mənim Allahım.
 Mənim qəlbim, niyə qırılmısan? Axı niyə bu köksümdə təlaşlanırsan? Ümidini yenə Allaha bağla, Qoy Allahıma – məni qurtarana şükür edim.
+
 Ey Allah, öz qulağımızla eşitmişik ki, Ata-babalarımızdan bizə çatıb ki, Onların dövründə, qədim zamanda Sən hansı işləri görmüsən.
 Öz əlinlə millətləri torpaqlarından götürdün, Atalarımızı orada yerləşdirdin. Xalqlara bəla verdin, Atalarımızın soyunu şaxələndirdin.
 Onlar qılıncları ilə deyil, Sənin sağ əlinlə torpaqlara sahib oldular. Öz qolları deyil, Sənin sağ qolun onlara zəfər qazandırdı. Onlara üzündən nur verdin, Çünki Sən onları sevirdin.
@@ -14697,7 +14698,6 @@ Qorxma bir adam varlı olanda, Evinə sərvət yığılanda.
 Sağ ikən özünü xoşbəxt saysa da, Uğur qazananda təriflənsə də,
 Ata-babalarının yanına gedəcək, Sonsuzadək orada işıq görməyəcək.
 İnsan dəyərli olsa da, anlamır, Həlak olan heyvana oxşayır.
-
 Güclü Rəbb Allah çağırır, Gündoğandan günbatanadək Bütün yer üzünü səsləyir.
 Qüsursuz, gözəl Siondan Allah Öz nurunu saçır.
 Allahımız gəlir, sakit dayanmaz, Önündə yandırıb-yaxan alov var, Ətrafında şiddətli tufan qopar.
@@ -14721,6 +14721,8 @@ Oturub qardaşından gileylənirsən, Ananın oğlundan qeybət edirsən.
 Sən belə edəndə Mən dinməmişəm. Məgər Məni özün kimi sanırsan? İndi isə səni tənbeh edəcəyəm, Əməllərini gözünün önünə düzəcəyəm.
 Ey Allahı unudanlar, Buna diqqət edin! Yoxsa sizi parça-parça edərəm, Heç birinizi xilas edən olmaz.
 Kim ki şükür qurbanı təqdim edir, Məni şərəfləndirir. Doğru yol tutan şəxsə Allahın xilasını göstərəcəyəm».
+
+
 Məhəbbətinə görə, ey Allah, mənə rəhm et, Bol mərhəmətinə görə qanunsuzluqlarımı sil.
 Təqsirimi tamamilə yu, Günahımdan məni təmizlə.
 Çünki qanunsuzluqlarımı bilirəm, Günahım daim gözümün qarşısındadır.
@@ -14752,13 +14754,13 @@ Salehlər buna baxıb qorxacaqlar, Gülə-gülə belə deyəcəklər:
 Amma mən Allahın evində Yaşıl zeytun ağacına bənzərəm, Daima, əbədilik Allahın məhəbbətinə güvənirəm.
 Sənin gördüyün işlərə görə daim şükür edirəm, Möminlərin qarşısında gözəl isminə ümid bağlayıram!
 
-
 Axmaqlar ürəyində «Allah yoxdur!» deyə düşünürlər, İnsanlar pozulmuş, əməlləri iyrənc olmuş, Yaxşı iş görən yoxdur.
 Allah göylərdən bəşər övladına baxır; Görəsən Allahı dərk edən, Onu axtaran varmı?
 Hamı birgə pozulub, namus əldən gedib, Bir nəfər də olsun yaxşı iş görən yoxdur.
 Şər iş görənlərin hər biri məgər heç nə qanmırmı? Xalqımı çörək yerinə yeyirlər, Allahı çağırmırlar.
 Onlar böyük dəhşətə düşəcək, Heç görünməmiş dəhşətə düçar olacaqlar. Allah bizi mühasirəyə salanların Sümüklərini qırıb dağıdacaq. Onlar qarşımızda pərt qalacaq, Çünki Allah tərəfindən rədd olunacaqlar.
 Kaş İsrailin azadlığı Siondan gələydi! Allah Öz xalqına bəxtəvər günlərini qaytaran zaman Yaqub övladları şadlıq edəcək, İsraillilər sevinəcək!
+
 
 Ey Allah, isminlə məni qurtar, Qüvvənlə mənə bəraət ver.
 Ey Allah, mənim duamı dinlə, Dilimdən çıxan sözlərə qulaq as.
@@ -14767,7 +14769,6 @@ Budur, Allah mənə kömək edir, Xudavənd ömrümə dayaq olur.
 O bu şəri düşmənlərimə tərəf döndərəcək. Mənim sadiq Allahım, düşmənləri yox et!
 Sənə könüllü qurban kəsəcəyəm, Ya Rəbb, gözəl isminə şükür edəcəyəm!
 Məni hər darlıqdan xilas etdin, Gözüm düşmənlərimin məhvini gördü.
-
 
 Ey Allah, duamı dinlə, Yalvarışımdan gizlənmə!
 Yaxşı qulaq as mənə, bir cavab söylə, Düşüncələrim məni narahat edir, Çaş-baş qalmışam.
@@ -14849,6 +14850,7 @@ Avara-avara gəzib yem axtarırlar, Doyunca tapmasalar, gecə boyu ulayırlar.
 Mən isə Sənin qüdrətini tərənnüm edəcəyəm, Sübh tezdən məhəbbətini mədh edəcəyəm. Çünki Sən mənə qala olmusan, Dar günümdə mənim pənahımsan.
 Ey mənə qüvvət verən, Səni tərənnüm edəcəyəm! Ey Allahım, qalamsan, Mənə məhəbbətini göstərirsən!
 
+
 Ey Allah, Sən bizi atmısan, Müdafiə qüvvələrimizi dağıtmısan. Bizə qəzəblənmisən, Bizi əvvəlki halımıza qaytar.
 Yeri lərzəyə salmısan, Torpağını dağıtmısan. Yarıqlarını yenə bitişdir, Çünki yer sarsılıb.
 Öz xalqını çətinliyə salmısan, Şərab içirərək bizi səndələtmisən.
@@ -14861,7 +14863,6 @@ Kim məni istehkamlı şəhərə apara bilər? Kim mənə Edoma qədər yol gös
 Ay Allah, Sən niyə bizi atmısan? Ay Allah, qoşunlarımızla niyə yürüşə çıxmırsan?
 Bizə düşmənin qarşısında imdad et, Çünki insanın köməyi puçdur.
 Allahın köməyi ilə igidlik edəcəyik, O, düşmənlərimizi tapdalayacaq!
-
 
 Ey Allah, fəryadımı eşit, Duamı dinlə.
 Düşkünlük qəlbimi alıb, Mən dünyanın ucqarından Səni çağırıram. Sən məni əlçatmaz bir qayaya apar.
@@ -14921,7 +14922,6 @@ Torpağın şırımlarını sulayırsan, Aralarını bərkidirsən, Gur yağış
 Yaxşılıqlarınla tac qoyursan, Yollarından yağ damır,
 Çöl otlaqlarına tökülür, Təpələr sevincə bürünür.
 Çəmənlərin sürülərlə dolur, Dərələrini taxıl bürüyür. Onlar cuşa gəlib tərənnüm söyləyir!
-
 Ey bütün dünya əhli, Cuşa gəlib Allaha nida edin,
 Şərəfli ismini tərənnüm edin, Ona şərəflə həmd edin!
 Siz Allaha belə deyin: «Əməllərin nə qədər zəhmlidir! O qədər qüdrətlisən ki, Düşmənlərin qarşında diz çökür!
@@ -14942,6 +14942,7 @@ Ağzımla Onu səslədim, Dilimlə Onu mədh etdim.
 Mən qəlbimdə təqsirə yer versəydim, Xudavənd məni eşitməzdi.
 Lakin Allah məni dinlədi, Duamın səsini eşitdi.
 Alqış olsun Allaha! Duamı rədd etmədi, Məndən məhəbbətini əsirgəmədi!
+
 Lütf edib, ey Allah, bizə xeyir-dua ver, Üzün üstümüzə nur saçsın. Sela
 Qoy yer üzündə Sənin yolun, Bütün millətlər arasında qurtuluşun tanınsın.
 Ey Allah, Sənə xalqlar şükür etsin, Qoy Sənə bütün xalqlar şükür etsin.
@@ -15028,7 +15029,6 @@ Canımın qəsdinə duranlar Qoy utanıb biabır olsunlar. Pis günümdən zövq
 «Aha! Aha!» deyənlər Xəcalət içində çaşıb-qalsınlar.
 Lakin Səni axtaranlar Sənə görə qoy şad olub sevinsinlər, Verdiyin xilası sevənlər Daim «Qoy ucalsın Allah!» desinlər.
 Budur, bir məzlum, bir fəqirəm, Ey Allah, Sən Özünü tez yetir. Köməyim, xilaskarım Sənsən, Ya Rəbb, ləngimə!
-
 Ya Rəbb, Sənə pənah gətirirəm, Heç vaxt məni xəcalətdə qoyma.
 Məni ədalətinlə qurtar, xilas et, Qulağını mənə sarı döndər, məni azad et.
 Mənə sığınacaq qaya ol, Qoy əmrinlə hər vaxt ora girib qurtulum. Çünki qayam da Sən, qalam da Sənsən.
@@ -15124,6 +15124,7 @@ Ya Rəbb, unutma, düşmən Səni söyür, Sənin adına axmaq bir xalq küfr ed
 Qoyma əzabkeş yenə də rüsvay olsun, Qoy sənin adına məzlumlar və fəqirlər həmd oxusun.
 Qalx, ey Allah, mübarizəni apar, Unutma ki, axmaqlar həmişə Səni söyür.
 Düşmənlərinin səsini, Əleyhdarlarının daim yüksələn vəlvələsini unutma.
+
 Ey Allah, biz Sənə şükür edirik, Bizə doğma olan isminə şükür olsun, Xariqələrin bunu bəyan edir!
 Allah deyir: «Müəyyən etdiyim zaman Mən insafla hakimlik edəcəyəm.
 Yer və üzərindəkilər lərzəyə gələrkən Onu saxlayıb sütunlarından tutan Mənəm. Sela
@@ -15168,7 +15169,6 @@ Buludlar yağışa döndü, Göylərdən gurultular eşidildi, Hər tərəfə ox
 Qasırğanın içindən ildırım çaxdı, Şimşəklər yer üzünə işıq saçdı, Yer lərzəyə gəlib sarsıldı.
 Sən dənizdə, ümman sularda yol açdın, Amma ayaq izlərin məlum olmadı.
 Sən Musa və Harunun əli ilə Xalqını bir sürü kimi aparmışdın.
-
 Ey xalqım, təlimimi dinləyin, Dilimdən çıxan sözləri eşidin.
 Ağzımı bu məsəllə açıb Keçmişdəki müəmmaları bəyan edəcəyəm.
 Bunları eşitmişik, bilirik, Bizə atalarımız nəql edib.
@@ -15254,6 +15254,7 @@ Niyə millətlər «Hanı onların Allahı?» desinlər? Qullarının tökülən
 Qoy əsirlərin ah-naləsi hüzuruna çatsın, Ölümə aparılanları böyük qüdrətinlə qoru.
 Ey Xudavənd, Sənə tənə vuran bizim qonşuların Tənələrini yeddi qat artıq kökslərinə qaytar.
 Biz Sənin xalqın, otlağının sürüsüyük, Əbədilik Sənə şükür edərik, Nəsildən-nəslə qədər həmdlərini bəyan edərik!
+
 Ey İsrailin Çobanı, Yusif nəslinə sürü kimi Baxan, qulaq as! Ey keruvlar üstündə Oturan, nurunu saç!
 Efrayim, Binyamin, Menaşşe qəbilələrinin önündə Qoy qüvvətin oyansın, gəl, bizi qurtar!
 Ey Allah, bizi əvvəlki halımıza qaytar, Üzündən nur saçıb bizi qurtar!
@@ -15290,7 +15291,6 @@ Kaş ki xalqım Mənə qulaq asaydı, İsrail nəsli Mənim yolumla gedəydi!
 Bir anda düşmənlərini yerə sərərdim, Əlimi yağılarının üstünə qaldırardım.
 Mən Rəbbə nifrət edənlər Mənə boyun əyərdi, Əbədi olaraq vaxtları belə keçərdi.
 Sizə taxılın əlasını yedirərdim, Sizi qayadan axan balla bəsləyərdim».
-
 Allah Öz toplantısında durub, Hökmünü verərək allahlar arasında deyir:
 «Nə vaxtadək nahaq hökm verəcəksiniz, Pislərə tərəfkeşlik edəcəksiniz? Sela
 Yoxsulun və yetimin işinə ədalətlə baxın, Məzlumun və fəqirin haqqını verin.
@@ -15299,6 +15299,7 @@ Nə bilirsiniz, nə də ki anlayırsınız! Yerin təməlləri sarsılır, qaran
 Demişəm: “Siz allahlarsınız, Hər biriniz Haqq-Taala övladlarısınız”.
 Lakin insan kimi öləcəksiniz, Adi bir hökmdar kimi torpağa düşəcəksiniz».
 Ey Allah, qalx, dünyaya hakim ol, Çünki bütün millətlərə Sən sahib olacaqsan!
+
 Ey Allah, susub səssiz durma! Ey Allah, sakit olma!
 Budur, düşmənlər qiyamət qoparır, Sənə nifrət edənlər Sənin əleyhinə qalxır.
 Xalqına qarşı fənd işlədirlər, Sənin qoruduqlarına qarşı birgə qərara gəlirlər.
@@ -15344,7 +15345,6 @@ Məhəbbətlə həqiqət bir-birinə qovuşacaq, Salehliklə əmin-amanlıq bir-
 Həqiqət yerdə bitib-göyərəcək, Ədalət göylərdən baxacaq.
 Bəli, Rəbb ən yaxşı şeyləri göndərəcək, Torpağımız bol məhsul verəcək.
 Ədalət Rəbbin önündə addımlayar, Qədəmləri üçün cığır salar.
-
 Ya Rəbb, mənə qulaq asıb cavab ver, Çünki mən məzlumam, fəqirəm.
 Möminəm, Sən Özün məni qoru, Ey Allahım, Sənə güvənən bəndəni qurtar.
 Rəhm et mənə, ey Xudavənd, Çünki bütün gün Səni səsləyirəm!
@@ -15369,6 +15369,7 @@ Ey Allahın şəhəri, Haqqında bu şanlı sözləri deyirlər: Sela
 Bəli, Sion barədə deyiləcək: “Onların hamısı bu yerdə doğulub, Haqq-Taala buranı sarsılmaz edəcək”.
 Rəbb xalqları siyahıda qeyd edəndə yazacaq: “Bunlar bu yerdə doğulub”. Sela
 Oxuyanlar, rəqs edənlər belə deyəcəklər: “Səndə mənim üçün hər cür çeşmə var”».
+
 Ya Rəbb, ey məni qurtaran Allah, Gecə-gündüz Sənə yalvarıram!
 Qoy duam Sənə çatsın, Qulaq as naləmə.
 Bəlalardan canım boğazıma gəldi, Həyatım ölülər diyarına yaxınlaşır.
@@ -15440,7 +15441,6 @@ Ey Xudavənd, əvvəlki məhəbbətin harada qaldı? Çünki bu barədə Davuda 
 Ey Xudavənd, unutma, gör bu bəndən necədir, Köksümdə nə qədər xalqın tənəsini gəzdirirəm.
 Ya Rəbb, düşmənlərinin etdiyi təhqirləri, Məsh etdiyinin yoluna vurduqları tənələri daşıyıram.
 Rəbbə əbədilik alqış olsun! Amin, Amin.
-
 Ey Xudavənd, bütün nəsillərdən bəri Bizə pənah yeri olmusan.
 Dağlara təvəllüd verməmişdən əvvəl, Kainatı, dünyanı doğmazdan əvvəl Əzəldən axıradək Allah Sənsən.
 İnsanları torpağa çevirirsən, Deyirsən: «Qoy bəşər övladları toza dönsün».
@@ -15474,6 +15474,7 @@ Səni əlləri üstündə aparsınlar, Ayağın bir daşa dəyməsin.
 «Mən Rəbbi sevdiyinə görə onu azad edəcəyəm, İsmimi tanıdığına görə onu yüksəldəcəyəm.
 Məni çağırarkən ona cavab verəcəyəm, Dar günündə ona yar olacağam, Onu xilas edib şərəfə-şana çatdıracağam.
 Onu uzun ömürlə doyduracağam, Ona qurtuluşumu göstərəcəyəm».
+
 Nə yaxşıdır Rəbbə şükür etmək, Ey Haqq-Taala, isminə tərənnüm söyləmək,
 Hər səhər məhəbbətini elan etmək, Hər gecə sədaqətini bəyan etmək,
 On telli alətin avazı ilə, Çəngin, liranın sədası ilə oxumaq.
@@ -15489,7 +15490,6 @@ Salehlər xurma ağacı kimi göyərir, Livandakı sidr ağacı kimi böyüyür.
 Onlar Rəbbin evində əkilib, Onlar Allahımızın həyətində göyərir.
 Qocalanda da bar verəcəklər, Təravətli, yamyaşıl qalacaqlar,
 Belə deyəcəklər: «Rəbb haqdır, O mənim qayamdır, Onda haqsızlıq yoxdur».
-
 Rəbb hökmranlıq edir, əzəmət libasıdır, Rəbbin libasına qüdrət qurşanıb. Dünya möhkəm durub, sarsılmazdır.
 Ya Rəbb, taxtın əvvəldən qurulub, Əzəldən var olan Sənsən.
 Ya Rəbb, sellər çağlayır, Şırıldayan sellər çağlayır, Uğuldayan sellər çağlayır.
@@ -15585,6 +15585,7 @@ Qonşusuna gizlincə böhtan atanı susduracağam, Yuxarıdan baxan lovğa insan
 Gözüm ölkənin sadiq insanlarına baxar, Qoy onlar yanımda yaşasın. Kamillik yolu ilə gedənlər qulluğumda dayanar.
 Fırıldaqçıları sarayımda yaşamağa qoymaram, Yalançını hüzurumda dayanmağa qoymaram.
 Hər səhər ölkədəki pisləri yox edəcəyəm, Bütün şər iş görənləri Rəbbin şəhərindən kəsib atacağam.
+
 Ya Rəbb, bu duama qulaq as, Qoy fəryadım Sənə çatsın.
 Nə olar, dar günümdə üzünü məndən gizlətmə, Qulaq as, Səni çağırarkən mənə tez cavab ver.
 Günlərim tüstü kimi çəkilir, Sümüklərim elə bil yanıb közə dönür.
@@ -15613,7 +15614,6 @@ Yerin təməlini əzəldən qurmusan, Göylər Sənin əllərinin işidir!
 Onlar yox olacaq, amma Sən qalacaqsan, Hamısı paltar kimi köhnələcək, Onları geyim kimi dəyişdirəcəksən, Keçib-gedəcəklər.
 Amma Sən dəyişməzsən, İllərin tükənməzdir.
 Qullarının övladları yaşayacaq, Nəvə-nəticələri hüzurunda dayanacaq.
-
 Rəbbə alqış et, ey könlüm, Ey bütün varlığım, Onun müqəddəs adına alqış et!
 Rəbbə alqış et, ey könlüm, Unutma etdiyi yaxşılıqları:
 Odur bütün təqsirlərini əfv edən, Bütün xəstəliklərinə şəfa verən.
@@ -15807,6 +15807,7 @@ Rəbb əsilzadələrin üstünə həqarət yağdırar, Onları sonsuz çöldə s
 Amma fəqiri zülm altından qaldırar, Övladlarını sürü kimi çoxaldar.
 Bunu görən əməlisalehlər şad olar, Fitnə söyləyən ağızlarsa yumular.
 Kimin ağlı varsa, qoy buna fikir versin, Qoy Rəbbin məhəbbətini dərk etsin!
+
 Ey Allahım, qəlbim Sənə möhkəm bağlanıb, Qoy bütün varlığımla ilahi oxuyum, Səni tərənnüm edim.
 Ey çəng və lira, oyan! Qoy səhəri oyadım.
 Ya Rəbb, xalqlar arasında Sənə şükür edəcəyəm. Ümmətlər arasında Səni tərənnüm edəcəyəm.
@@ -15820,7 +15821,6 @@ Kim məni istehkamlı şəhərə apara bilər? Edoma qədər kim mənə yol gös
 Ay Allah, niyə bizi atmısan? Ay Allah, qoşunlarımızla niyə yürüşə çıxmırsan?
 Düşmənin qarşısında bizə imdad et, Çünki insanın köməyi puçdur.
 Allahın köməyi ilə şücaət göstərəcəyik, O, düşmənlərimizi tapdalayacaq!
-
 Ey tərənnüm etdiyim Allah, susma!
 Çünki pislər, hiyləgərlər ağzını açıb Yalançı dilləri ilə məndən danışırlar.
 Mənə hər tərəfdən nifrət dolu sözlər deyirlər, Nahaq yerə hücumlarına məruz qalıram.
@@ -16329,6 +16329,7 @@ Ya Rəbb, Sənə nifrət edənlərə nifrət etmərəmmi? Əleyhdarlarından ikr
 Onlara tamamilə nifrət edirəm, Onları özümə düşmən sayıram.
 Ey Allah, məni yoxla, qəlbimi öyrən, Sən məni sınaqdan keçirib bütün fikirlərimi bil.
 Gör qəlbimdə pisliyə yol verirəmmi? Əbədi yolda mənə rəhbər ol!
+
 Ya Rəbb, məni şər adamlardan xilas et, Məni qəddar insanlardan hifz et.
 Ürəklərində pis niyyətləri var, Hər gün dava yaradırlar.
 Kəskin dilləri ilan tək çalar, Sanki dodaqlarında gürzə zəhəri var. Sela
@@ -16342,7 +16343,6 @@ Qoy onların üstünə yanar közlər tökülsün, Onlar quyuya düşüb, çıxa
 Qoyma ki bu ölkədə iftiraçı uğur qazansın, Bəlalar qəddarı vursun, onu ovlasın!
 Bilirəm ki, Rəbb məzlumların məhkəmə işinə baxır, Fəqirlərə haqq qazandırır.
 Bəli, salehlər Sənin isminə şükür oxuyacaq, Əməlisalehlər hüzurunda yaşayacaq.
-
 Ya Rəbb, Səni çağırıram, tez imdadıma yetiş, Fəryad edərkən səsimi eşit!
 Qoy hüzurunda dualarım buxur kimi, Açılan əllərim axşam qurbanı kimi qəbul olunsun!
 Ya Rəbb, ağzıma nəzarətçi qoy, Dodağımın qapısını qoru.
@@ -16353,6 +16353,7 @@ Hakimləri yarğandan atılarkən Qoy xalq sözlərimi eşitsin, şirinliyini bi
 Ey Xudavənd Rəbb, gözlərimi Sənə dikmişəm, Məni təhlükədə qoyma, Sənə pənah gətirmişəm.
 Şər iş görənlərin tələsindən, Onların qurduğu cələdən məni qoru.
 Qoy pislər öz torlarına düşsün, Mən də yolumu salamat keçib-gedim.
+
 Rəbbə fəryad qoparıb haray salıram, Rəbbə yalvararaq haray salıram.
 Hüzuruna şikayətimi tökürəm, Qarşısında əziyyətimi söyləyirəm.
 Ruhdan düşəndə hansı yolda olduğumu bildin, Yolumda gizli tələ qurublar.
@@ -16360,7 +16361,6 @@ Sağıma bax, Özün gör, heç kim məni saymır, Pənah yerim yoxdur, Heç kim
 Ya Rəbb, Sənə fəryad edərək dedim: «Pənahım Sənsən, Dirilər arasında Sən mənim nəsibimsən».
 Qulaq as fəryadıma, Nə qədər alçaldılmışam! Məni təqib edənlərdən qurtar, Çünki onlar məndən güclüdür.
 Canımı zindandan qurtar, Qoy isminə şükür edim! Onda salehlər məni əhatə edəcək, Çünki mənə comərdlik etdin!
-
 Ya Rəbb, eşit duamı, yalvararkən məni dinlə, Mənə sədaqətin, salehliyin naminə cavab söylə.
 Qulunu məhkəməyə çəkmə, Bu bəşəriyyət içindən kimsə qarşında saleh çıxmaz.
 Məni düşmən təqib etdi, Yerə vurdu, həyatım əldən getdi. Sanki lap çoxdan ölənlərin biriyəm, Bu düşmən məni zülmətə saldı.
@@ -17465,7 +17465,6 @@ Yoxsul və hikmətli bir cavan irad qəbul etməyən qoca və səfeh padşahdan 
 Çünki o cavan bu ölkədə yoxsulluq içində doğulsa da, zindana düşsə də, çıxıb padşah ola bilər.
 Gördüm ki, səma altında dolaşan bütün adamlar padşah taxtına oturan bu cavanın ardınca gedir.
 Onun başına yığışan bütün xalqın sayı-hesabı yox idi. Ancaq sonra gələn nəsillər onun üçün də sevinməyəcək. Bu da puçdur, külək dalınca qaçmağa bənzər.
-
 Allahın evinə getdiyin zaman hərəkətlərinə diqqət et. Qulaq asmaq üçün oraya girmək yaxşı və pisin nə olduğunu bilməyən səfeh adamların qurban təqdim etməsindən yaxşıdır.
 Dilin tələsməsin, Allahın hüzurunda söz deməyə Ürəyin tələsməsin. Çünki Allah göydədir, sən yerdə. Buna görə də az danış.
 Necə ki iş çox olanda adam yuxu görər, Söz də çox olanda səfeh danışığa çevrilər.
@@ -17485,6 +17484,7 @@ Bu da böyük bir dərddir: İnsan dünyaya necə gəlirsə, Elə də gedir. Bo�
 Ömrü boyu öz çörəyini Qaranlıq, böyük sıxıntı, xəstəlik və Qəzəb içində yeyir.
 İnsan üçün mənim gördüyüm yaxşı və gözəl olan budur ki, o yeyib-içsin və Allahın ona verdiyi bir neçə günlük ömründə səma altında çəkdiyi bütün zəhmətlərindən zövq alsın, çünki ona düşən bəxşiş budur.
 Həmçinin Allah hər kəsə var-dövlət bəxş edərək qüvvət verib ki, ondan yesin, payını götürsün və zəhmətindən zövq alsın. Bu, Allahın hədiyyəsidir.
+Çünki Allah insanın başını şənliklə qatdığı üçün insan ömrünün günlərini dərindən düşünmür.
 Səma altında gördüyüm bir dərd də var ki, insanlar arasında çox yayılıb:
 adam var ki, Allah ona var-dövlət, izzət verir, arzu etdiyi hər şeyi yerinə yetirir, ancaq ona bu şeylərdən yeyib-içməyə imkan vermir, yad bir adam onun malını yeyir. Bu da puçdur, böyük bir dərddir.
 Bir adam yüz uşaq atası olub, uzun illər yaşasa da, amma uzun ömrünün əvəzində firavanlığından doymayıb hörmətlə dəfn olunmazsa, məncə, ölü doğulmuş uşaq ondan yaxşıdır.
@@ -17694,6 +17694,7 @@ Göyərçinimin, eyibsizimin tayı yoxdur, Anasının yeganə qızıdır, Onu do
 Şəfəq saçan, Ay tək gözəl, gün tək parlayan, Müzəffər ordu kimi möhtəşəm olan kimdir?
 Mən qoz bağına endim, Yaşıllaşan vadini görmək istədim. Üzüm tumurcuqlanıbmı, narlar çiçəklənibmi? Bunu seyr edim.
 Heç özüm də bilmədən ruhum məni apardı, Şanlı xalqımın döyüş arabalarının üstünə qaldırdı.
+Qayıt, ey Şulam qızı, qayıt, Qayıt, səni görək, qayıt. Maxanayim oyununa tamaşa etdiyiniz kimi Niyə Şulam qızına baxmaq istəyirsiniz?
 Ey əsilzadə qızı, başmaqlı ayaqların gözəldir, Budlarını sanki heykəltəraş yonub, cəvahirə bənzəyir.
 Göbəyin cürbəcür şərabların tükənmədiyi Dəyirmi piyaləyə bənzəyir. Belin zanbaqlara bürünən Bir dəstə sünbülə bənzəyir,
 Döşlərin cüt ceyran balası kimi, Əkiz maral balası kimi qoşadır.
@@ -17707,7 +17708,6 @@ Mən sevgiliminkiyəm, Onun meyl etdiyi mənəm.
 Sevgilim, gəl çölə gedək, Kəndlərdə gecələyək.
 Səhər tezdən üzüm bağlarına gedək, Üzüm tumurcuqlanıbmı, pöhrə veribmi? Narlar çiçəklənibmi? Bunu seyr edək. Qoy orada sevgimi sənə verim.
 Ey sevgilim, məhəbbət otları ətir saçır, Qapımızın yanında köhnə, təzə – cürbəcür meyvələr var, Sənin üçün saxlanılıb.
-
 Kaş ki mənə ananın döşlərindən süd əmən Bir qardaş kimi olaydın, Küçədə səninlə rastlaşarkən səni öpərdim, Heç kim məni qınamazdı.
 Qarşına düşəydim, mənə öyüd verən Anamın evinə aparaydım. Şirin şərabdan, narımın şirəsindən Sənə içirəydim.
 Sevgilim sol əlini başımın altına salır, Sağ əli ilə məni qucağına alır.
@@ -17897,7 +17897,6 @@ Sizə bəzi adamlar deyəndə ki, «pıçıldayıb-mırtıldayan cindarlarla, ru
 Allahın təliminə, şəhadətinə sarı dönün! Əgər onlar Allahın kəlamı ilə danışmasa, onlar üçün nur şəfəqi saçmayacaq.
 Onlar çarəsiz və ac qalaraq oradan keçəcəklər. Ac qalanda qəzəblənəcəklər, padşahlarını və özlərinin Allahını lənətləyəcəklər.
 Göyə də, yerə də baxsalar, əzabdan, qaranlıqdan, zülmətdən savayı heç bir şey görməyəcəklər. Qatı zülmətə atılacaqlar».
-
 Lakin əzab çəkmiş xalq qaranlıqda qalmayacaq. Keçmişdə Rəbb Zevulun və Naftali bölgələrini alçaltdı, Gələcəkdə isə dənizkənarı yolu, İordan çayının o biri tayını, Müxtəlif millətlər yaşayan Qalileyanı Şərəfə çatdıracaq.
 Zülmətdə yaşayan xalq Möhtəşəm bir işıq gördü. Ölüm kölgəsi diyarında məskunlaşanların Üzərinə nur doğdu.
 Ya Rəbb, milləti çoxaldıb sevinclərini artırdın, Əkib-biçənlərin fərəhləndiyi, Qənimət bölənlərin sevindiyi kimi Onlar da Sənin hüzurunda sevindilər.
@@ -17918,6 +17917,7 @@ Buna görə də Xudavənd Onların cavanlarına görə sevinməyəcək, Yetimlə
 Ona görə pislik alovlanıb-yanır, Tikanla qanqalı yandırıb-yaxır, Meşədəki kolluqlar məhv olur, Tüstü sütunları qalxır.
 Ordular Rəbbinin qəzəbi Ölkəni od kimi yandırdı, Xalqı alov yandırıb-yaxır, Qardaş qardaşa rəhm etmir.
 Adamlar orada-burada tapdıqlarını yeyəcək, Amma doymayıb ac qalacaq. Hər kəs öz uşağının ətini yeyəcək.
+Menaşşe Efrayimi yeyəcək, Efrayim Menaşşeni. Sonra birlikdə Yəhudaya hücum edəcəklər. Bütün bunlara qarşı yenə də Rəbbin qəzəbi sönmədi, Əli hələ də cəzalandırmağa hazır idi.
 Haqsız qaydalar çıxaranların, Ədalətsiz qanun qoyanların,
 Yoxsullardan ədaləti əsirgəyənlərin, Xalqımın kasıblarının haqqını əlindən alanların, Dul qadınları soyanların, Yetimlərin malını ələ keçirənlərin vay halına!
 Cəza günü uzaqlardan başınıza bəla gələndə nə edəcəksiniz? Kömək üçün kimin yanına qaçacaqsınız? Mal-dövlətinizi harada saxlayacaqsınız?
@@ -18953,8 +18953,7 @@ Sənsən Atamız. İbrahim bizi tanımasa da, İsrail bizim kim olduğumuzu bilm
 Nə üçün, ya Rəbb, Bizi yolundan azdırırsan, Səndən qorxmayaq deyə Qəlblərimizi inadkar edirsən? Qullarının xatirinə, İrsin olan qəbilələrinin xatirinə geri dön.
 Müqəddəs xalqın qısa müddətə Sənin Müqəddəs məkanına sahib oldu. İndi isə oranı düşmənlərimizin ayağı tapdalayır.
 Əzəldən bəri heç vaxt Hakimlik etmədiyin xalqa bənzədik, Sanki Sənin adına bağlı xalq olmamışıq.
-Ya Rəbb, kaş göyləri yarıb enəydin, Dağlar hüzurunda sarsılardı!
-Alov kolluğu yandıran kimi, Od suyu qaynadan kimi Adını yağılarına tanıtdıraydın, Millətlər önündə lərzəyə gələrdi!
+Ya Rəbb, kaş göyləri yarıb enəydin, Dağlar hüzurunda sarsılardı! Alov kolluğu yandıran kimi, Od suyu qaynadan kimi Adını yağılarına tanıtdıraydın, Millətlər önündə lərzəyə gələrdi!
 Sən gözləmədiyimiz əzəmətli işlər edəndə Endin yer üzünə, dağlar önündə sarsıldı.
 Ona etibar edənlər üçün belə işlər edən Allahı, Əzəldən bəri Səndən başqasını nə göz görüb, nə də qulaq eşidib.
 Sevinə-sevinə salehlik edəni, Yollarında Səni xatırlayanları qarşılayırsan. Amma biz günaha batdıq, Sən qəzəbləndin. Beləcə xeyli vaxt yaşadıq, Bəs biz necə xilas ola bilərik?
@@ -18964,6 +18963,7 @@ Yenə də, ya Rəbb, Sənsən Atamız: Biz gilik, Sən isə dulusçu, Biz hamım
 Ya Rəbb, çox qəzəblənmə, Şər əməllərimizi heç vaxt xatırlama, Hamımız Sənin xalqınıq, bunu nəzərə al.
 Müqəddəs şəhərlərin səhraya, Sion çöllüyə döndü, Yerusəlim viran qaldı.
 Atalarımızın Sənə həmd etdikləri yer – Müqəddəs, şanlı məbədimiz yandı, Gözəl binalarımız xaraba qaldı.
+Bütün bunlardan sonra, Ya Rəbb, yenə də Özünü saxlayacaqsanmı? Susub bizi nə qədər alçaldacaqsan?
 «Məni soruşmayanlara Mən zühur etdim, Məni axtarmayanlar tərəfindən tapıldım. Adımı çağırmayan millətə dedim: “Buradayam! Buradayam!”
 Pis yolla gedən, Öz düşüncələri ilə hərəkət edən Dikbaş xalqa gün boyu əllərimi uzadıb durdum.
 O xalq ki bağlarda qurban kəsərək, Kərpiclərin üstündə buxur yandırıb Gözüm önündə daima Məni təhqir edir,
@@ -19242,7 +19242,6 @@ Baxın uzaq ölkədən Əziz xalqımın fəryadını eşidirəm: «Məgər Rəbb
 Biçin sona çatdı, yay qurtardı, Biz xilas olmadıq».
 Əziz xalqımın yarasından Mən də yaralandım, Yas tutub dəhşətə gəldim.
 Məgər Gileadda məlhəm yoxdur? Orada həkim yoxdur? Əgər varsa, Əziz xalqıma nə üçün şəfa verilmədi?
-
 Kaş ki başım bulaq olaydı, Gözlərim yaş çeşməsinə dönəydi, Əziz xalqımdan öldürülənlərə Gecə-gündüz yas tutaydım.
 Kaş ki kimsə mənə səhrada Səyyahların sığınacağını verəydi! Mən xalqımı tərk edib Onlardan uzaqlaşardım. Çünki onların hamısı Zinakar və xain yığınıdır.
 «Dillərini yalan üçün Kaman kimi dartırlar. Həqiqət naminə güc göstərmirlər. Çünki pisliyi pislik dalınca edirlər, Məni tanımırlar» Rəbb belə bəyan edir.
@@ -19268,6 +19267,7 @@ Sən söylə ki, Rəbb belə bəyan edir: «İnsan cəsədləri tarlada peyin ki
 Rəbb belə deyir: «Müdrik müdrikliyi ilə öyünməsin, İgid öz gücü ilə öyünməsin, Varlı öz sərvəti ilə öyünməsin.
 Ancaq öyünən onunla öyünsün ki, Mən Rəbbin dünyada Məhəbbət, ədalət və salehlik yaratdığını Dərk edir və Məni tanıyır. Çünki Mən bunlardan xoşlanıram» Rəbb belə bəyan edir.
 Bəli, Rəbb bəyan edir: «Gün gələcək ki, yalnız bədəni sünnət olanları cəzalandıracağam.
+Misiri, Yəhudanı, Edomu, Ammon övladlarını, Moavı, çöldə yaşayıb kəkillərini qırxanların hamısını cəzalandıracağam, çünki bütün bu millətlər sünnətsizdir, bütün İsrail nəslinin də ürəyi sünnətsizdir».
 Rəbbin sizə söylədiyi sözü eşidin, ey İsrail nəsli!
 Rəbb belə deyir: «Başqa millətlərin yolu ilə getməyin, Göy əlamətlərindən qorxmayın, Bunlardan başqa millətlər qorxur.
 Çünki xalqların adətləri boş şeydir. Meşədə ağac kəsirlər, Usta əli kəski ilə onu düzəldir.
@@ -21006,6 +21006,11 @@ Sizin arasında çıxardığım və səpələndiyiniz ölkələrdən topladığ�
 Sizi atalarınıza verməyi vəd etdiyim torpağa – İsrail torpağına gətirdiyim zaman biləcəksiniz ki, Rəbb Mənəm.
 Orada əməllərinizi və bütün işlərinizi yada salacaqsınız, bu işlərlə siz özünüzü murdar etdiniz. Etdiyiniz bütün pisliklərə görə öz-özünüzdən iyrənəcəksiniz.
 Ey İsrail nəsli, pis əməllərinizə və pozğun işlərinizə görə deyil, ancaq Öz adım naminə sizinlə belə rəftar edəndə biləcəksiniz ki, Rəbb Mənəm” Xudavənd Rəbb belə bəyan edir».
+Mənə yenə Rəbbin sözü nazil oldu:
+«Ey bəşər oğlu, üzünü cənuba doğru çevirib cənuba tərəf danış və Negev meşəsinə qarşı peyğəmbərlik et.
+Negev meşəsinə söylə ki, Rəbbin sözünü dinləsin. Xudavənd Rəbb belə deyir: “Mən sənin içində od yandıracağam və səndə olan bütün yaşıl və quru ağacları yandırıb-yaxacaq. Alışan alov sönməyəcək, cənubdan şimala qədər bütün üzlər odda qovrulacaq.
+Bütün bəşər görəcək ki, odu Mən Rəbb alışdırdım və o sönməyəcək”».
+Mən dedim: «Ah, ya Xudavənd Rəbb! Onlar mənim barəmdə belə deyir: “Bu adam ancaq məsəllərlə danışır, elə deyilmi?”»
 Mənə Rəbbin bu sözü nazil oldu:
 «Ey bəşər oğlu, üzünü Yerusəlimə tərəf çevirib Müqəddəs məkanlara qarşı danış və İsrail torpağının əleyhinə peyğəmbərlik et.
 Sən İsrail torpağına söylə ki, Rəbb belə deyir: “Budur, Mən sənin əleyhinəyəm. Qılıncımı qınından çıxararaq sənin içində olan salehi də, pis adamı da qırıb-çatacağam.
@@ -21038,11 +21043,6 @@ Elə bir zamanda ki Sənə boş görüntülər görünür, Sənə yalan falçıl
 Qılınc qınına qoyulsun! Səni yaradıldığın yerdə, Doğulduğun ölkədə mühakimə edəcəyəm.
 Qəzəbimi üstünə tökəcəyəm, Hiddətimin odunu üstünə püfləyəcəyəm, Səni vəhşi adamlara təslim edəcəyəm. Onlar məhv etməkdə mahirdir.
 Sən oda qida olacaqsan, Ölkə içində qanın töküləcək. Daha yada salınmayacaqsan, Çünki Mən Rəbb bunu söylədim”».
-
-
-
-
-
 Mənə Rəbbin bu sözü nazil oldu:
 «Sən ey bəşər oğlu, mühakimə edəcəksənmi, qan tökən şəhəri mühakimə edəcəksənmi? Gəl bütün iyrənc işlərini ona bildir.
 Ona söylə ki, Xudavənd Rəbb belə deyir: “Əcəli gəlsin deyə öz içində qan tökən bütlər düzəldərək özünü murdarlayan şəhər!
@@ -21904,9 +21904,6 @@ O zaman Navuxodonosor odla qızmış sobanın astanasına yaxınlaşdı və səs
 Onda Navuxodonosor dedi: «Şadrakın, Meşakın və Aved-Neqonun Allahına şükür olsun ki, Öz mələyini göndərib Ona arxalanan qullarını xilas etdi. Onlar padşahın əmrinə qarşı çıxıb özlərini qurban vermək istədilər ki, özlərinin Allahından başqa bir allaha qulluq yaxud səcdə etməsinlər.
 Mən fərman verirəm ki, Şadrakın, Meşakın və Aved-Neqonun Allahına küfr edən hər xalqa, millətə və dilə mənsub olan adam parça-parça ediləcək və onların evləri zibilliyə çevriləcək, çünki bu cür xilas edən başqa bir allah yoxdur».
 O zaman padşah Babil vilayətində Şadrakın, Meşakın və Aved-Neqonun vəzifələrini yüksəltdi.
-
-
-
 Padşah Navuxodonosor bütün dünyada yaşayan xalqlara, millətlərə və dillərə mənsub adamlara müraciət etdi: «Sülhünüz bol olsun!
 Məsləhət bildim ki, Allah-Taalanın mənim üçün etdiyi əlamətləri və möcüzələri sizə elan edim.
 Onun əlamətləri necə də böyükdür, Onun möcüzələri necə də qüdrətlidir! Onun padşahlığı əbədi padşahlıqdır, Onun hökmranlığı nəsildən-nəslə qalacaq».
@@ -21941,6 +21938,9 @@ Söz padşahın ağzından çıxmamışdı ki, göylərdən səs gəldi: «Ey pa
 Sən insanlar arasından qovulacaq, çöl heyvanları ilə yaşayacaqsan, sənə öküz kimi ot yedirəcəklər. Yeddi il keçəcək ki, Allah-Taalanın insan padşahlığı üzərində hökmranlıq etdiyini və onu kimə istəsə verdiyini dərk edəsən».
 Deyilən hadisələr o saat Navuxodonosorun başına gəldi: o, insanlar arasından qovuldu, öküz kimi ot yeməyə başladı və göylərin şehi ilə islandı. Onun tükü qartal tükü kimi, dırnağı quş dırnağı kimi uzandı.
 «O günlərin sonunda mən Navuxodonosor üzümü göylərə tutdum və ağlım başıma qayıtdı. Allah-Taalaya həmd etdim, Əbədi Yaşayanı mədh edib izzətləndirdim. Onun hökmranlığı əbədidir, Padşahlığı nəsildən-nəslə qalır.
+Dünyada yaşayanların hamısı heç bir şey sayılır. O həm səma ordusunun, həm də dünyada yaşayanların arasında Öz hökmünü yeridir. Onun əlini saxlayacaq yaxud Ona “Nə edirsən?” deyəcək bir kəs yoxdur.
+O zaman ağlım başıma gəldi. Padşahlığımın izzəti üçün cah-calalım yenə özümə qayıtdı. Müşavirlərim və əyanlarım məni axtarıb tapdı. Mən yenə öz taxtıma qayıtdım və əzəmətim daha da artdı.
+İndi isə mən Navuxodonosor göylərin Padşahına həmd edirəm və Onu mədh edib izzətləndirirəm, çünki Onun bütün işləri həqiqət, əməlləri ədalətlidir və qürurla gəzənləri alçaltmağa qüdrəti var».
 Padşah Belşassar min nəfər əyanı üçün böyük bir ziyafət qurdu və onlarla şərab içdi.
 Belşassar şərab içərkən əmr etdi ki, babası Navuxodonosorun Yerusəlimdəki məbəddən çıxardığı qızıl və gümüş qabları gətirsinlər və padşah, əyanları, arvadları və cariyələri onlarla şərab içsin.
 Onda məbəddən – Allahın Yerusəlimdə olan evindən çıxarılmış qızıl qablar gətirildi. Padşah, əyanları, arvadları və cariyələri bunlarla şərab içməyə başladı.
@@ -21971,6 +21971,7 @@ Teqel – sən tərəzidə çəkildin və yüngül olduğun bilindi;
 Peres – sənin padşahlığın bölünərək Midiyalılara və Farslara verildi».
 Onda Belşassarın əmri ilə Danielə qırmızı libas geyindirdilər, boynuna qızıl zəncir asdılar və o, padşahlıqda üçüncü adam elan olundu.
 Həmin gecə Xaldey padşahı Belşassar öldürüldü.
+Altmış iki yaşlı Midiyalı Dara hakimiyyəti əlinə aldı.
 Dara qərara aldı ki, ölkəyə başçılıq etmək üçün padşahlığın bütün ərazisinə yüz iyirmi canişin təyin etsin,
 onlara isə üç vəzir başçılıq etsin. Bu canişinlər onlara hesabat versin, padşaha da ziyan dəyməsin. Həmin üç vəzirdən biri Daniel idi.
 Bu adam – Daniel başqa vəzirlərdən və canişinlərdən üstün idi, çünki o, iti ağla malik idi. Buna görə də padşah qərara gəlmişdi ki, onu bütün ölkəyə başçı qoysun.
@@ -21999,7 +22000,6 @@ O zaman padşah Dara bütün dünyada yaşayan xalqlara, millətlərə və dill�
 Fərman verirəm ki, bütün padşahlığımın ərazisində olan adamlar Danielin Allahından qorxub titrəsin. O, var olan Allahdır, əbədi olaraq mövcuddur, Onun padşahlığı dağılmaz və hökmranlığı sonsuzdur.
 O qurtarıb xilas edər, göydə və yerdə əlamətlər, Möcüzələr göstərər. Danieli şirlərin pəncəsindən O qurtardı».
 Bu adam – Daniel Daranın, Fars Kirin padşahlığında uğur qazandı.
-
 Babil padşahı Belşassarın padşahlığının birinci ilində Daniel yatarkən bir yuxu gördü və ona görüntülər gəldi. Sonra yuxunu yazıb məzmununu qeyd etdi.
 Daniel danışmağa başlayıb dedi: mən gecə gələn görüntüdə gördüm ki, budur, göylərin dörd küləyi böyük bir dənizin üstündə çarpışır.
 Dənizdən bir-birinə oxşamayan dörd böyük heyvan çıxdı.
@@ -22170,6 +22170,8 @@ Qomer yenə hamilə olub bir qız doğdu. Rəbb Huşəyə dedi: «Onun adını L
 Yəhuda nəslinə isə Mən – onların Allahı Rəbb mərhəmət göstərəcəyəm, onları xilas edəcəyəm, ancaq onları nə kaman, nə qılınc, nə müharibə, nə atlar, nə də süvarilərlə xilas edəcəyəm».
 Qomer Lo-Ruxamanı süddən kəsən kimi yenə hamilə olub bir oğul doğdu.
 Rəbb dedi: «Onun adını Lo-Ammi qoy, çünki siz Mənim xalqım deyilsiniz, Mən də sizin Allahınız olmayacağam.
+Ancaq İsrail övladları dəniz qumu kimi saysız-hesabsız olacaq. Onlara “siz Mənim xalqım deyilsiniz” deyilən yerdə “siz var olan Allahın övladlarısınız” deyiləcək.
+Yəhuda və İsrail övladları bir yerə yığılıb özlərinə vahid başçı təyin edəcək. Onlar ölkədən çıxacaq, çünki İzreel günü möhtəşəm bir gün olacaq.
 Qardaşlarınızı “xalqım”, bacılarınızı isə “mərhəmət tapmış” deyə çağırın.
 Qınayın siz ananızı, qınayın, Çünki o Mənim arvadım deyil, Mən də onun əri deyiləm. Qoy üzündə görünən fahişəliyi, Qoynunda olan xəyanəti atsın.
 Yoxsa onu çıl-çılpaq soyundurub Lüt, anadangəlmə edəcəyəm. Mən onu səhra, quru torpaq kimi edəcəyəm, Susuzluqdan öldürəcəyəm.
@@ -22193,8 +22195,6 @@ Səni sədaqətlə Özümə nişanlayacağam, Sən də Rəbbi tanıyacaqsan».
 Rəbb bəyan edir: «O gün hay verəcəyəm, Göylərə hay verəcəyəm, Onlar da yerə hay verəcək.
 Yer isə taxıla, təzə şəraba və Zeytun yağına hay verəcək, Onlar da İzreelə hay verəcək.
 Xalqımı ölkədə Özüm üçün əkəcəyəm, “Mərhəmət tapmamış” dediyimə Mərhəmət edəcəyəm. “Xalqım deyil” dediyimə “Xalqımsan” deyəcəyəm. O isə Mənə “Allahımsan” deyəcək».
-
-
 Rəbb mənə dedi: «Get yenə də aşnasının sevdiyi zina edən qadını sev, necə ki Rəbb İsrail övladlarını sevir, onlarsa başqa allahlara üz tutur və bunlara təqdim edilən üzüm kökələrini sevir».
 Mən də qadını özüm üçün on beş gümüşə və bir yarım xomer arpaya satın aldım.
 Ona dedim: «Uzun müddət mənim yanımda qal, başqa bir kişi ilə olub zina etmə. Mən də səninlə belə rəftar edərəm.
@@ -22318,6 +22318,7 @@ Ey Efrayim, səni necə əldən verim? Ey İsrail, səni necə təslim edim? Adm
 Mən qızğın qəzəbimlə rəftar etmərəm, Efrayimi artıq məhv etmərəm. Çünki Mən Allaham, insan deyiləm, Aranızda Müqəddəs Olanam. Qəzəblə üzərinizə gəlmərəm.
 Onlar aslan kimi nərə çəkən Rəbbin arxasınca gedəcək. O nərə çəkəndə Övladları qərbdən titrəyərək gələcək.
 Misirdən quşlar kimi, Aşşur ölkəsindən göyərçinlər kimi Titrəyərək gələcəklər. Onları evlərində sakin edəcəyəm» Rəbb belə bəyan edir.
+Efrayim yalanla, İsrail nəsli hiylə ilə Ətrafımı bürüdü. Amma Yəhuda hələ də Allahla birgə gedir, Müqəddəs Olana sadiqdir.
 Efrayim yellə bəslənir, Bütün gün şərq küləyinin dalınca düşür. Yalanı, qoluzorluluğu artırır. Aşşurla saziş bağlayır, Misirə zeytun yağı göndərir.
 Yəhuda ilə Rəbbin davası var, Yaqubu getdiyi yola görə cəzalandıracaq, Əməllərinə görə əvəz verəcək.
 O hələ ana bətnində ikən Qardaşının topuğundan tutdu, Böyüklük çağında Allahla güləşdi.
@@ -22332,7 +22333,6 @@ Gilead xalqı pis xalqdır, Doğrudan da, yaramazdır. Qilqalda buğaları qurba
 Yaqub Aram torpağına qaçdı, İsrail arvad üçün qul oldu, Arvada görə qoyun otardı.
 Rəbb İsraili bir peyğəmbər vasitəsilə Misirdən çıxartdı, Bir peyğəmbər vasitəsilə qorudu.
 Efrayim Allahı bərk qəzəbləndirdi, Tökdüyü qanı öz başına gətirəcək, Xudavənd onun rüsvayçılığını özünə qaytaracaq.
-
 Efrayim danışanda hamı titrəyirdi. İsraildə ucalmışdı, Amma Baala tapınıb təqsir edəndə məhv oldu.
 İndi günah üstünə günah edirlər, Gümüşlərindən özlərinə tökmə bütlər, Məharətlə düşünülmüş bütlər düzəldirlər. Hamısı usta işidir. «Qurban gətirən adamlar Danaları öpsün!» deyirlər.
 Buna görə də səhər dumanı, Erkən uçub gedən şeh, Xırmanda sovrulan saman çöpü, Bacadan çıxan tüstü kimi olacaqlar.
@@ -22348,6 +22348,7 @@ Efrayimin qəbahəti yığılıb, Günahı qeydə alınıb.
 Doğan qadının ağrıları ona çatır, Amma o, ağılsız oğuldur. Çünki vaxtı çatanda Bətndən çıxmağa ləngiyir.
 Mən onları ölülər diyarının Əlindən satın alacağam, Onları ölümdən xilas edəcəyəm. Ey ölüm, bəlaların hanı? Ey ölülər diyarı, həlakın hanı? Gözümdə mərhəmət görünməyəcək.
 Efrayim öz qardaşları arasında Barlı-bəhərli olsa da, Şərq yeli, səhradan qalxan Rəbbin küləyi gələcək, Onun bulağı quruyacaq, Çeşməsinin suyu kəsiləcək. Bütün qiymətli şeylər xəzinəsi qarət olunacaq.
+Samariya günahının cəzasını çəkəcək, Çünki Allahına qarşı üsyankar oldu. Onlar qılıncdan həlak olacaq. Balaları yerə çırpılıb parçalanacaq, Hamilə qadınlarının qarnı yarılacaq».
 Allahın Rəbbə üz tut, ey İsrail, Çünki günahlarından ötrü büdrədin.
 Dua sözləri ilə Rəbbə tərəf dönün. Ona belə deyin: «Hər qəbahətimizi bağışla, Bizi mərhəmətlə qəbul et. Buğalar yerinə ağzımızdan çıxan Şükürləri təqdim edirik.
 Aşşur bizi xilas etməyəcək, Atların belinə minməyəcəyik, Artıq əl işlərimizə “Allahlarımız” deməyəcəyik. Çünki yetim Səndən mərhəmət görəcək».
@@ -22357,7 +22358,6 @@ Qollu-budaqlı olacaq, Zeytun ağacı kimi gözəl olacaq, Livan sidri kimi əti
 Adamlar yenə də kölgəsi altında oturub Buğda kimi cücərəcək, Meynə kimi tumurcuqlayacaq, Şöhrəti Livan şərabı kimi olacaq.
 Efrayim deyəcək: “Artıq bütlər nəyimə gərəkdir?” Mən onun səsini eşidəcəyəm, Ona nəzər salacağam. Mən həmişəyaşıl şam kimiyəm, Sənin bar verməyin Məndən gələcək.
 Kim müdrikdirsə, bu sözləri dərk etsin, Kim dərrakəlidirsə, bunları başa düşsün. Çünki Rəbbin yolları düzdür. Salehlər o yollarla gedir, Ancaq üsyankarlar o yollarda büdrəyir».
-
 Petuelin oğlu Yoelə nazil olan Rəbbin sözü budur:
 Ey ağsaqqallar, bunu dinləyin. Ey bütün ölkə əhalisi, buna qulaq asın, Sizin və atalarınızın dövründə Belə bir şey olubmu?
 Siz bunu övladlarınıza danışın. Övladlarınız da öz övladlarına, Onların övladları isə gələcək nəslə danışsın.
@@ -22405,32 +22405,32 @@ Xırmanlar taxılla dolu olacaq, Təknələr təzə şərab və zeytun yağı il
 «Aranıza göndərdiyim böyük qoşunumun – Kəsici çəyirtkənin, qaynaşan çəyirtkənin, Tullanan çəyirtkənin və dağıdıcı çəyirtkənin Yeyib-qurtardığı illərin əvəzini verəcəyəm.
 Bol-bol, doyunca yeyəcəksiniz, Sizin üçün möcüzəli şeylər edən Allahınız Rəbbin adına şükürlər edəcəksiniz. Xalqım əbədi olaraq rüsvay olmayacaq.
 Onda biləcəksiniz ki, Mən İsrailin arasındayam, Allahınız Rəbb Mənəm, Başqası yoxdur. Xalqım əbədi olaraq rüsvay olmayacaq.
+Ondan sonra isə Bütün bəşər üzərinə Ruhumu tökəcəyəm. Oğullarınız və qızlarınız peyğəmbərlik edəcək, Ağsaqqallarınız röyalar, Cavanlarınızsa görüntülər görəcək.
+O günlərdə qul və qarabaşların üzərinə də Ruhumu tökəcəyəm.
+Göylərdə və yerdə əlamətlər göstərəcəyəm: Qan, alov və tüstü dirəkləri görünəcək.
+Rəbbin möhtəşəm və dəhşətli günü gəlməzdən əvvəl Günəş qaranlığa və ay qan rənginə dönəcək.
+Amma Rəbbin adını çağıran hər kəs xilas olacaq, Çünki Rəbbin dediyi kimi Sion dağında və Yerusəlimdə qurtuluş olacaq, Rəbbin çağırdığı sağ qalanlar arasında olacaq.
 O günlərdə Yəhuda və Yerusəlimin Sərvətlərini geri qaytardığım zaman
 Bütün millətləri yığıb Yehoşafat vadisinə endirəcəyəm. İrsim və xalqım İsraildən ötrü Orada millətləri mühakimə edəcəyəm, Çünki xalqımı millətlər arasında dağıtdılar, Torpağımı da böldülər.
 Xalqım üçün püşk atdılar, Oğlan uşaqlarını fahişə əvəzinə verdilər, İçki içsinlər deyə Qızları şəraba satdılar».
 «Ey Surlular, Sidonlular və bütün Filişt vilayətlərinin əhalisi, siz kimsiniz ki, Məndən qisas alasınız. Əgər siz Məndən qisas alsanız, çox tezliklə Mən sizin etdiyinizin əvəzini öz başınıza döndərəcəyəm.
 Siz qızılımı və gümüşümü aldınız və qiymətli şeylərimi məbədlərinizə apardınız,
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Yəhuda və Yerusəlim xalqını öz vətənlərindən uzaqlaşdırmaq üçün Yunan xalqına satdınız.
+Amma Mən onları satdığınız yerdən götürəcəyəm, etdiyinizin əvəzini öz başınıza döndərəcəyəm.
+Oğul-qızlarınızı Yəhuda xalqına satacağam və Yəhuda xalqı isə onları ucqar bir millətə – Səbalılara satacaq». Rəbb belə söylədi.
+«Millətlər arasında bunu elan edin: Döyüşə hazırlaşın, İgidləri qızışdırın, Bütün döyüşçülər yaxınlaşıb yuxarı çıxsın.
+Kotanlarınızdan qılınc, Dəryazlarınızdan nizə düzəldin. Qoy zəif olan “güclüyəm” desin.
+Tələsin, ey hər tərəfdəki millətlər, Gəlin və toplaşın. Ya Rəbb, igidlərini oraya endir.
+Millətlər hərəkətə gələrək Yehoşafat vadisinə çıxsın, Çünki hər tərəfdəki bütün millətləri Mühakimə etmək üçün orada oturacağam.
+Oraq çalın, Çünki məhsul yetişib. Gəlin ayağınızla əzin, Çünki üzümsıxanlar doludur, Təknələr daşır. Çünki onların pisliyi böyükdür».
+Kütlələr, mühakimə vadisində olan kütlələr, Çünki mühakimə vadisində Rəbbin günü yaxındır!
+Günəş və ay qaralır, Ulduzlar işıqlarını gizlədir.
+Rəbb Siondan nərə çəkəcək, Yerusəlimdən guruldayacaq, Göy və yer sarsılacaq. Lakin Rəbb Öz xalqı üçün sığınacaq yer, İsrail övladları üçün qala olacaq.
+«O zaman biləcəksiniz ki, Müqəddəs dağım Sionda məskən salan Allahınız Rəbb Mənəm! Yerusəlim müqəddəs olacaq, Artıq yadellilər oradan keçməyəcək.
+O gün belə olacaq: Dağlardan şirin şərab damacaq, Təpələrdən süd axacaq, Yəhudanın bütün dərələrində sular axacaq. Rəbbin evindən bir qaynaq çıxacaq, Əbrişimlər vadisini sulayacaq.
+Yəhuda xalqına qəddarlıq etdiyinə, Torpaqlarında günahsız qan tökdüyünə görə Misir viran qalacaq, Edom izsiz bir səhra olacaq.
+Lakin Yəhuda əbədi qalacaq, Yerusəlim nəsildən-nəslə keçəcək.
+Onların tökdüyü qanları İndiyə qədər bağışlamamışam, Lakin bundan sonra bağışlayacağam. Rəbb Sionda məskən salır».
 Bu, Teqoada sürü sahiblərindən biri olan Amosun sözləridir. O, Yəhuda padşahı Uzziyanın və İsrail padşahı Yoaş oğlu Yarovamın dövründə – böyük zəlzələdən iki il qabaq İsrail barədə belə görüntü görmüşdü.
 Amos belə dedi: «Rəbb Siondan nərə çəkir, Yerusəlimdən guruldayır. Bundan otlaqlar solur, Karmel dağının başı quruyur.
 Rəbb belə deyir: “Dəməşqlilərin üç-dörd qat günahına görə Onları cəzasız buraxmayacağam, Çünki onlar Gileadı dəmirdişli vəllərlə döydü.
@@ -22614,6 +22614,7 @@ Lakin gəmiçilər sahilə yan almaq üçün səylə avar çəkməyə başladı,
 O zaman onlar Rəbbə fəryad edərək dedilər: «Ya Rəbb, Sənə yalvarırıq, qoyma bu adamın canından ötrü məhv olaq. Günahsız qan üstümüzdə qalmasın! Çünki Sən, ya Rəbb, Öz istədiyini etmisən».
 Onlar Yunusu götürüb dənizə atdı və dənizdəki fırtına yatdı.
 Onda adamlar Rəbdən bərk qorxdu və Rəbbə qurban təqdim edərək əhd etdi.
+Yunusu udmaq üçün Rəbb böyük bir balıq yetirdi və Yunus üç gün-üç gecə balığın qarnında qaldı.
 Yunus balığın qarnından Allahı Rəbbə dua edib dedi:
 «Əzab içində Rəbbi çağırdım, O mənə cavab verdi. Ölülər diyarının bağrından fəryad etdim, Sən mənim səsimi eşitdin.
 Sən məni dərinə, dənizin qoynuna atdın, Məni sellər sarıdı, Sənin bütün ləpələrin və dalğaların Üstümdən keçdi.
@@ -22624,7 +22625,6 @@ Daxilimdə canım üzüləndə Rəbbə üz tutdum, Mənim duam Sənə, Sənin m�
 Puç olan bütlərə səcdə edənlər Onlara verilən lütfdən imtina edərlər.
 Amma mən Sənə şükür nəğməsi ilə qurban gətirəcəyəm, Əhdimi yerinə yetirəcəyəm. Xilas Rəbdədir!»
 Rəbb balığa əmr etdi və balıq Yunusu ağzından quruya qaytardı.
-
 Rəbbin sözü Yunusa ikinci dəfə nazil oldu:
 «Qalx, Ninevaya – o böyük şəhərə get və sənə söyləyəcəyim sözləri onlara car çək».
 Yunus Rəbbin sözünə görə qalxıb Ninevaya getdi. Nineva Allahın nəzərində böyük şəhər idi. Oranı üç günə gəzib-dolaşmaq olardı.
@@ -22700,7 +22700,6 @@ Ey Sion qızı, ağrıdan qovrul, Doğan qadın kimi bərkdən qışqır, Çünk
 Amma indi çox millətlər Sənə qarşı birləşib belə deyir: «Qoy Sion rüsvay olub murdarlansın! Bunu öz gözümüzlə görək!»
 Lakin onlar Rəbbin düşüncələrini bilmir, Məsləhətini anlamır. Xırmanda yığılan dərzlər kimi Rəbb onları bir yerə toplamışdır.
 Rəbb belə deyir: «Ey Sion qızı, Qalx, xırmandakı taxılını döy! Səni dəmir buynuzlu buğa kimi, Tunc dırnaqlı öküz kimi güclü edəcəyəm. Sən çox xalqları əzəcəksən, Onların qənimətini Mənə – Rəbbə, Mal-dövlətini bütün yer üzünün Sahibinə həsr edəcəksən».
-
 Ey qoşunlar qızı, indi qoşunlarını topla! Bizi dövrəyə alıblar, İsrail hökmdarının üzünə dəyənəklə vuracaqlar.
 Rəbb deyir: «Ey Bet-Lexem Efrata, sən Yəhuda nəsillərinin kiçiyi olsan da, Mənim üçün İsrail üzərində Hökmdar səndən çıxacaq. Onun nəsli çox qədimlərə, Zamanın başlanğıcına gedir».
 Hamilə qadın doğana qədər Rəbb Öz xalqını təslim edəcək. İsrail övladlarının yanına Qalan qohumları qayıdacaq.
@@ -22715,6 +22714,7 @@ Yaqub nəslinin sağ qalanları Çoxlu xalqların, millətlərin arasında Sanki
 Əlinizdəki cadugərliyi məhv edəcəyəm, Sizdə gələcəyideyənlər bir daha olmayacaq.
 Sizin bütlərinizi qıracağam, Daş sütunlarınızı söküb-dağıdacağam. Əllərinizlə düzəltdiyiniz əşyaya Artıq səcdə etməyəcəksiniz.
 Sizin Aşera bütlərinizi qırıb-dağıdacağam. Şəhərlərinizi viran qoyacağam.
+İtaətsiz millətlərdən qəzəblə, hiddətlə qisas alacağam».
 Rəbbin nə dediyini indi dinləyin: «Məhkəmə qarşısında durun, Qoy dağlar bunun şahidi olsun, Qoy təpələr səsinizi eşitsin!
 Ey dağlar və yerin sarsılmaz təməlləri, Rəbbin ittihamını eşidin! Rəbb Öz xalqını ittiham edir, İsraili məhkəməyə verir.
 Ey xalqım, nə etmişəm sənə? Nə ilə yormuşam səni? Mənə cavab ver!
@@ -22765,6 +22765,7 @@ Ey Nineva, Rəbbə qarşı pislik düşünən Şər məsləhətçini sən yetird
 Rəbb belə deyir: «Aşşurlular çox və güclü olsa da, Yenə məhv olub gedəcək. Ey xalqım İsrail, sənə çox əzab vermişəm, Səni bir daha incitmərəm.
 İndi boyunduruğunu parçalayıb, Qandallarını qıracağam».
 Ey Nineva, Rəbb sənin haqqında Belə əmr verib: «Artıq övladların olmayacaq, adını daşımayacaq, Allahlarının məbədindən Oyma bütləri, tökmə bütləri məhv edəcəyəm. Qəbir qazacağam sənə, çünki alçaqsan!
+Budur, müjdə gətirənin Ayaqları dağlar aşır, gəlir, Sülh xəbəri gətirir. Ey Yəhuda, bayramlarını keçir, Əhdlərini yerinə yetir! O pis millətin ayağı ölkəndən artıq keçməyəcək, Çünki tamamilə məhv oldu».
 Ey Nineva, həlak edən qüvvə qarşına çıxdı, İstehkamını qoru, yolunu qoru, Belini möhkəm qurşa, Bütün gücünü topla!
 Rəbb Yaqub nəslini İsrailin əvvəlki əzəmətinə qaytaracaq. Hərçənd quldurlar onu viran etdi, Tənəklərini dağıtdı.
 İgidlərin qalxanları qıpqırmızıdır, Cəngavərlərin libasları al rəngdədir. Onlar hazır olan gün Döyüş arabalarının dəmirləri necə də parıldayır, Şam ağacından nizələr havada oynayır!
@@ -22778,7 +22779,6 @@ Nineva viran oldu, dağıldı, xaraba qaldı! Sakinlərinin ürəyi əsir, dizl�
 Nə oldu aslanlar yuvasına? Gənc aslanların bəsləndiyi, Şirlə dişisinin və balalarının qorxusuz gəzdiyi yerə nə oldu?
 Aslan öz balalarına kifayət qədər şikar ovladı, Dişisi üçün ovunu boğazladı, Mağarasını ovladığı heyvanlarla, Yuvasını şikarla doldurdu.
 Ordular Rəbbi bəyan edir: «Mən sizin əleyhinizəyəm, Döyüş arabalarınızı tüstüdə yandıracağam, Gənc aslanlarını qılınc yeyəcək, Yer üzündən şikarını kəsəcəyəm, Qasidlərinin səsi daha eşidilməyəcək».
-
 Qanlı şəhərin vay halına! O yalan və soyğunçuluqla doludur, Orada quldurluğun ardı kəsilmir!
 Qamçı səsi, təkərlər gurultusu, Çapan atların, yırğalanan döyüş arabalarının sədası!
 Süvarilər hücum edir, qılınclar parıldayır, Nizələr bərq vurur, ölənlər yığın-yığın, Cəsədlərin sayı yox, İnsanların ayağı meyitlərə dolaşır!
@@ -22962,6 +22962,10 @@ Mənimlə danışan mələk mənə dedi: «Müraciət edib söylə ki, Ordular R
 Qayğısız olan millətlərə qarşı çox qəzəbliyəm. Çünki Mən hələ az qəzəbləndiyim zaman Onlar öz pis əməllərini daha da artırdı”.
 Buna görə də Rəbb belə deyir: “Mən mərhəmətlə Yerusəlimə qayıtdım. Evim yenə orada qurulacaq, Yerusəlimin üzərinə ölçü ipi çəkiləcək” Bəyan edir Ordular Rəbbi.
 Sən bir daha müraciət edib söylə ki, Ordular Rəbbi belə deyir: “Şəhərlərim yenə bolluqla dolub-daşacaq. Rəbb Siona yenə təsəlli verəcək, Yenə Yerusəlimi seçəcək”».
+Sonra başımı qaldırıb baxdım və dörd buynuz gördüm.
+Mənimlə danışan mələyə dedim: «Bunlar nədir?» O mənə dedi: «Bunlar Yəhudanı, İsraili və Yerusəlimi dağıtmış buynuzlardır».
+Onda Rəbb mənə dörd usta göstərdi.
+Mən «Bunlar nə etməyə gəlir?» deyə soruşdum. O dedi: «Bu buynuzlar Yəhudanı elə dağıtdı ki, heç kəs başını qaldıra bilmədi. Bu ustalar da Yəhuda ölkəsini dağıtmaq üçün buynuz qaldıran millətləri dəhşətə gətirib buynuzlarını yerə çalmağa gəldi».
 Mən başımı qaldırıb baxdım və əlində ölçü ipi olan bir adam gördüm.
 «Hara gedirsən?» deyib soruşdum. O mənə dedi: «Yerusəlimi ölçməyə, en və uzunluğunun nə qədər olduğunu öyrənməyə gedirəm».
 Mənimlə danışan mələk yanımdan çıxanda başqa bir mələk onu qarşılamağa gəldi
@@ -22975,10 +22979,6 @@ Mən o millətlərə qarşı əlimi qaldıracağam, Əsarətlərində olanlar on
 «O gün çoxlu millətlər Rəbbə bağlanacaq, Mənim xalqım olacaq. O zaman aranızda yaşayacağam. Siz biləcəksiniz ki, Məni yanınıza Ordular Rəbbi göndərib.
 Rəbb müqəddəs torpaqda Yəhudanı Öz payı olaraq mülk alacaq, Yenə Yerusəlimi seçəcək.
 Ey bütün bəşər, Rəbbin önündə susun! Çünki O Öz müqəddəs məskənindən qalxıb gəlir!»
-
-
-
-
 Rəbb mənə bunu göstərdi: Rəbbin mələyinin önündə baş kahin Yeşua durmuşdu və onu ittiham etmək üçün sağında Şeytan dayanmışdı.
 Rəbb Şeytana dedi: «Rəbb səni məzəmmət etsin, ey Şeytan, Yerusəlimi seçən Rəbb səni məzəmmət etsin. Bu adam oddan çıxarılmış, yarısı yanmış odun parçasına bənzəmirmi?»
 O vaxt Yeşua əyninə çox çirkli paltar geyinib mələyin önündə dayanmışdı.
@@ -23205,12 +23205,12 @@ Siz dediniz: “Allaha xidmət etmək faydasızdır. Ordular Rəbbinin buyruğun
 O zaman Rəbdən qorxanlar bir-birləri ilə danışdı. Rəbb bu sözlərə qulaq asıb dinlədi. Rəbdən qorxub adına hörmət edənlər üçün Onun önündə bir yaddaş kitabı yazıldı.
 Ordular Rəbbi deyir: «Fəaliyyətə keçdiyim gün onlar Mənə məxsus xalq olacaq. Bir ata özünə xidmət edən oğluna necə rəhm edərsə, Mən də onlara elə rəhm edəcəyəm.
 O zaman siz salehlə pis adam, Allaha qulluq edənlə etməyən arasındakı fərqi yenə görəcəksiniz».
-
-
-
-
-
-
+Ordular Rəbbi deyir: «Budur, soba kimi yanan o gün gəlir. Bütün məğrurlar və pislik edənlər saman kimi olacaq. Gələn o gün onları yandıracaq. Onlardan nə kök, nə də budaq qalacaq.
+Ancaq adıma hörmət edən sizlər üçün şüalarında şəfa olan salehlik günəşi doğacaq. Tövlədən buraxılan danalar kimi oynayacaqsınız.
+Pis adamları tapdalayacaqsınız. Bu işləri etdiyim gün onlar sizin ayağınızın altında kül olacaq» deyir Ordular Rəbbi.
+«Qulum Musanın qanununu – Xorevdə olarkən bütün İsrail üçün ona verdiyim qaydaları və hökmləri yadda saxlayın.
+Rəbbin böyük və dəhşətli günü gəlməzdən qabaq İlyas peyğəmbəri sizin yanınıza göndərəcəyəm.
+O, ataların ürəklərini oğullarına, oğullarının ürəklərini isə atalarına tərəf döndərəcək ki, daha Mən gəlib ölkəni lənətləyib məhv etməyim».
 Davudun Oğlu, İbrahimin də Oğlu olan İsa Məsihin nəsil şəcərəsi:
 İbrahimdən İshaq törədi. İshaqdan Yaqub törədi. Yaqubdan Yəhuda və onun qardaşları törədi.
 Yəhudadan Tamarın doğduğu Peres və Zerah törədi. Peresdən Xesron törədi. Xesrondan Ram törədi.
@@ -27691,7 +27691,7 @@ Bunları heç kim inkar edə bilməz. Buna görə sakit olmanız və fikirləşm
 Buraya gətirdiyiniz adamlar nə məbədimizi soydu, nə də ilahəmizi söydü.
 Əgər Dimitrinin və onun sənətkar dostlarının kimdən şikayəti varsa, məhkəmələr açıqdır, valilər də var. Qoy bir-birlərini orada ittiham etsinlər.
 Sizin araşdıracağınız başqa hallar varsa, bunun da qanuni bir yığıncaqda həll olması lazımdır.
-Bugünkü hadisələrə görə üsyan qaldırdığımız üçün ittiham olunmaq təhlükəsi qarşısındayıq. Biz bu səbəbsiz iğtişaşa bəraət qazandıra bilmərik».
+Bugünkü hadisələrə görə üsyan qaldırdığımız üçün ittiham olunmaq təhlükəsi qarşısındayıq. Biz bu səbəbsiz iğtişaşa bəraət qazandıra bilmərik». O bu sözləri deyərək yığıncağı dağıtdı.
 Hay-küy sakitləşəndən sonra Paul şagirdləri çağırıb ruhlandırdı. Sonra onlarla vidalaşaraq Makedoniyaya getmək üçün yola çıxdı.
 O tərəfləri gəzib-dolaşaraq imanlılarla çoxlu söhbətlər aparıb onları ruhlandırandan sonra Yunanıstana getdi.
 Orada üç ay qaldı və dəniz yolu ilə Suriyaya getmək istəyirdi ki, ona qarşı Yəhudilərin hazırladığı sui-qəsdə görə Makedoniya yolu ilə qayıtmaq qərarına gəldi.

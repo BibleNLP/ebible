@@ -926,6 +926,7 @@ Ben Labã bènɛ dↄ: Ǹ gbɛ̀didikↄ̃ana kɛ̀kii gwa kↄ̃n gbɛ̀ kɛ̀
 Eégↄ̃ dɛ sèeda ũ kɛ̀ mɛ́ vĩàla mà mↄ́ mà à zaaa kɛnnɛro, mpi sↄ̃ nɛ́ vĩàla ǹ mↄ́ ǹ à zaaa kɛmɛro.
 Ibraĩ kↄ̃n Naoo kↄ̃n ń deo Ludan wa yãkpaɛkɛri ũ. Ben Yakubu sì kↄ̃n Luda kɛ̀ a de Isaaku à vĩa vĩ tↄ́o.
 À saa ò gusĩsĩdeen gwe, ben à a gbɛ̃nↄ sìsi aↄ̃ pↄ́ ble. Kɛ̀ aↄ̃ pↄ́ blè, ben aↄ̃ ì gwe.
+Labã fɛ̀ɛ kↄngↄ idɛ'idɛ, à lɛ́ zà a dionↄa kↄ̃n a nɛ́nↄ à sa maaa òńnɛ, ben à lìara à tà a bɛ.
 Yakubu dà zɛ́n, ben Luda malaikanↄ dààlɛ.
 Kɛ̀ à ń é, à bè: Luda bùran kɛ̀. Ben à tↄ́ kpà guu pìnɛ Manaimu.
 À zĩ̀rinↄ zĩ̀ a aɛ a vĩ̀i Isaua Sei bùsu kɛ̀ wè be dↄ Ɛdↄmu bùsun.
@@ -958,7 +959,6 @@ Yakubu bènɛ: Ǹ n tↄ́ omɛ se. A wèàla à bè: Bↄ́yãnzi nɛ́ɛ ma t
 Yakubu tↄ́ kpà guu pìnɛ Pɛniɛli, zaakɛ à bè: Wa wɛ́ɛ sìkↄ̃lɛ kↄ̃n Ludao, ben mɛ́ɛ garo.
 À bↄ̀ Pɛniɛli ↄfãntɛ̃bↄɛna, èe tↄ̃ↄtɛɛ a gisi yãnzi.
 Bee yãnzi ai gbã̀a Isarailinↄ è nↄ̀bↄ túgisi sóro, kɛ̀ Luda Yakubu lɛ̀ à túgisia yãnzi.
-
 Kɛ̀ Yakubu wɛ́ɛ sɛ̀, à è Isau e mↄↄ kↄ̃n gↄ̃ↄn wàa plaaanↄ. À a nɛ́nↄ kpàatɛtɛ Leanɛ kↄ̃n Rasɛlio kↄ̃n nↄgbɛ̃ zĩkɛri mɛ̀n plaaanↄ.
 Ben à nↄgbɛ̃ zĩkɛri pìnↄ gbàrɛ aↄ̃ dↄ aɛ kↄ̃n ń nɛ́nↄ. Beee gbɛra Lea kↄ̃n a nɛ́nↄ, ben Rasɛli kↄ̃n Yusufuo tɛ́ ń kpɛɛ.
 À dↄ̀ńnɛ aɛ à kùɛ tↄↄtɛ gɛ̃̀n swɛɛplaa ai à gàa à kào a vĩ̀i pì kiia.
@@ -1709,10 +1709,6 @@ Igipiti ɛ̃zɛ̃deenↄↄ kɛ̀ lɛ se ń ɛ̃zɛ̃dekɛɛ guu, ben Fili'auna 
 Fili'auna lìara à tà a bɛ, èe yã pì da sero.
 Igipitinↄ íbↄkii yↄ̃̀yↄ̃ Nili baa lɛ wà í mi, zaakɛ aↄ̃ↄe fↄ̃ wà swada í mìro.
 À kuu lɛ ai gurↄ swɛɛplaamɛ Dii Nili lɛna gbɛra.
-
-
-
-
 Ben Dii bè Musanɛ: Ǹ gá ǹ o Fili'aunanɛ, mamↄma Dii ma bè à ma gbɛ̃nↄ gbarɛ aↄ̃ gá dↄnzi kɛmɛ.
 Tó à gì ń gbarɛzi sↄ̃, mɛ́ tó blↄ̀nↄ da à bùsu gu píngila.
 Blↄ̀nↄ é Nili pa ai aↄ̃ bikũ baa, aↄ̃é gɛ̃ à ua guu ai à kpɛ́n, aↄ̃é didi à gádoa. Aↄ̃é gɛ̃ à ìbanↄ uanↄ guu kↄ̃n à gbɛ̃nↄ uanↄ. Aↄ̃é ká à kĩinↄ kↄ̃n à gónↄ guu.
@@ -1741,6 +1737,10 @@ Ben Fili'auna Musa kↄ̃n Arunao sìsi à bè: À gá saa o a Ludaa bùsu kɛ̀
 Ben Musa bènɛ: Eé sí kɛ wà kɛ lɛro, zaakɛ pↄ́ kɛ̀ wé saa oo Dii wa Ludaa pì dɛ Igipitinↄnɛ tɛ̃̀ ũmɛ. Tó wa saa ò kↄ̃n pↄ́ kɛ̀ dɛńnɛ tɛ̃̀ ũuo ń wáa, aↄ̃é wa pápa gbɛ̀o wà wa dɛdɛroo?
 Wé táa o gbáan gurↄ aagↄ̃mɛ, wé gbasa wà saa o Dii wa Ludaa lán à òwe nà.
 Ben Fili'auna bè: Mɛ́ a gbarɛ à gá saa o Dii a Ludaa gbáan, mↄde àton gá zã̀ro. À agbaa kpanɛmɛ sa.
+Musa bènɛ: Tó ma ta, mɛ́ agbaa kpánɛ, eé ifĩinↄ kɛ̃mma zia kↄ̃n n ìbanↄ kↄ̃n n gbɛ̃nↄ. Mↄde ǹton mↄnafiki kɛ dↄro. Ǹ tó gbɛ̃nↄ gá saa o Diia.
+Kɛ̀ Musa bↄ̀ Fili'auna kiia, à agbaa kpànɛ Diinɛ.
+Dii à wɛ́ɛkɛɛ sì, ben ifĩinↄ kɛ̃̀ Fili'aunaa kↄ̃n a ìbanↄ kↄ̃n a gbɛ̃nↄ. Èe gↄ̃ gukearo, baa mɛ̀n do.
+Mↄde Fili'auna swã kpɛ́ gbãa ai tia, à gì ń gbarɛzi.
 Dii bè Musanɛ: Ǹ gá ǹ Fili'auna le ǹ onɛ Dii Eberunↄ Luda bè à ma gbɛ̃nↄ gbarɛ aↄ̃ gá dↄnzi kɛmɛ.
 Tó à gì ń gbarɛzi, tó à kpɛ́ ń kũna ai tia,
 mɛ́ ↄ tↄ̃ à pↄ́kãdeenↄa bura. Mɛ́ gagyã pãsĩ ká à sↄ̃nↄn kↄ̃n à zaakinↄ kↄ̃n à lakuminↄ kↄ̃n à zùnↄ kↄ̃n à sãanↄ kↄ̃n à blènↄ.
@@ -7772,6 +7772,7 @@ Nɛ́ pì e yã pì dↄ̃ro, séde Yonatã kↄ̃n Daudao.
 Ben Yonatã a gↄ̃kɛbↄnↄ kpà nɛ́ pìa à bè: Ǹ sí ǹ táo bɛ.
 Kɛ̀ nɛ́ pì tà, Dauda fɛ̀ɛ gbɛ̀ kpɛɛ à mↄ̀ à kùɛ Yonatãnɛ gɛ̃̀n aagↄ̃ à dàɛ a puua. Ben aↄ̃ lɛ́ pɛ̀kↄ̃a aↄ̃ ↄ́ↄ dↄ̀ ń plaa ń píngi, Dauda pↄ́ bé à bíta.
 Ben Yonatã bènɛ: Ǹ tá aafia, zaakɛ wa lù sɛ̀ kↄ̃n Dii tↄ́o wa bè, Diin wa sèedadee ũ ma boriinↄ kↄ̃n n boriinↄ dagura ai gurↄ píngi. Dauda bↄ̀ gwe, ben Yonatã ɛ̀ara à tà a bɛ.
+Ben Yonatã bènɛ: Ǹ tá aafia, zaakɛ wa lù sɛ̀ kↄ̃n Dii tↄ́o wa bè, Diin wa sèedadee ũ ma boriinↄ kↄ̃n n boriinↄ dagura ai gurↄ píngi. Dauda bↄ̀ gwe, ben Yonatã ɛ̀ara à tà a bɛ.
 Kɛ̀ Dauda e gaa sa'oriki Aimɛlɛki kiia zaa Nↄbu, Aimɛlɛki pì bↄ̀ à gàa à daàlɛ. Vĩa à kũ̀, ben à à là à bè: Bↄ́ bé à tò ń tɛ́ ndo, gbɛ̃kee kúnyoroee?
 Dauda wèàla à bè: Kí bé à zĩi dàmɛ, à bè màton tó gbɛ̃ke yã kɛ̀ á dìɛmɛ à ma zĩ mà kɛɛ dↄ̃ro. Ben wa guu zↄ̃̀kↄ̃nɛ kↄ̃n ma ìbanↄ aↄ̃ dↄmɛ aɛ.
 Pↄ́ble kpareen ń vĩ kɛ̀ tiaa? Ǹ ma gba burɛdi mɛ̀n sↄↄro kesↄ̃ pↄ́ kɛ̀ ń vĩ píngi dé.
@@ -7787,7 +7788,6 @@ Yã pì Dauda kũ̀ gbãa, èe vĩa kɛɛ Akisinɛ maamaa.
 Ben à a zĩnda lìɛ, èe ĩadeyãnↄ kɛkɛɛ ń aɛzĩ. À ↄgbɛ gàɛgaɛ bĩi zɛ́ gbànↄa, à tò lóu e plaa a lɛ́tãnkaa.
 Ben Akisi bè a ìbanↄnɛ: À gwa! Gbɛ̃ pì nɛ́ ĩadeemɛ. Bↄ́yãnzin a à sɛ̀ a mↄo ma kiiazi?
 Ĩadeenↄ kɛ̃̀sãmamɛɛ, ben a gbɛ̃ pì sɛ̀ a mↄo ma kiia lɛ à ĩadeyãnↄ kɛkɛmɛↄ́? Eé e à gɛ̃ ma uaro.
-
 Dauda bↄ̀ gwe à bàa lɛ̀, à gàa à gɛ̃̀ Adulamu gbɛ̀wɛɛn. Kɛ̀ à vĩ̀inↄ kↄ̃n à de bɛdeenↄ à baaru mà, aↄ̃ gàa wà à lè gwe.
 Yã'ↄ̃ammadeenↄ kↄ̃n fĩadeenↄ kↄ̃n gbɛ̃ kɛ̀ yã è kɛńnɛroonↄ kàkↄ̃azi ń píngi, ben à gↄ̃̀ ń gbɛ̃nsi ũ. Aↄ̃ kà gↄ̃ↄn wàa plaa taka bà.
 Bↄna zaa gwe Dauda gàa Mizipa, Mↄabunↄ bùsun, à bè Mↄabu kínanɛ: Ǹ ma de kↄ̃n ma dao gba zɛ́ aↄ̃gↄ̃ kúnyo ai mà dↄ̃ lán Luda é kɛmɛ nà.
@@ -7839,6 +7839,7 @@ Kɛ̀ Solu kↄ̃n a gbɛ̃nↄↄ e mↄↄ pɛ́ɛzi, à à baaru mà, ben à 
 Solunↄ e táa oo kpiii kpɛɛ kãa kpa, Daudanↄ e táa oo à kpɛɛ kɛ̀ kpa, aↄ̃ↄe wãa aↄ̃ↄe bàa lɛɛ Solunɛ. Gurↄↄ kɛ̀ Solu kↄ̃n a gbɛ̃nↄↄ e ligaa Daudanↄzi aↄ̃ ń kũ,
 ben gbɛ̃ke mↄ̀ à baaru kpà Solunɛ à bè: Ǹ kɛ kpakpaa, Filisitininↄ mↄ̀ wà lɛ̀ɛ wa bùsua.
 Ben Solu pɛɛna Daudazi tò, à gàa Filisitininↄ le. Beee yãnzi wè guu pì sísi Kↄ̃kpaatɛkpiii.
+Beee gbɛra Dauda bↄ̀ gwe à gàa à vɛ̃̀ɛ sɛ̃̀tɛ pↄ̀rↄtu, guu kɛ̀ wè sísi Ɛngɛdi.
 Kɛ̀ Solu sù kↄ̃n pɛɛna Filisitininↄzio, wà bènɛ Dauda kú Ɛngɛdi gbáan.
 Ben à Isaraili zĩ̀kpɛɛnↄ sɛ̀ɛ gↄ̃ↄn bↄrↄ aagↄ̃ à dàńyo zɛ́n, lɛ aↄ̃ Daudanↄ wɛtɛ guu kɛ̀ wè sísi Zↄ̃nↄ Gbɛ̀a.
 Kɛ̀ à kà sãanↄ kara kɛ̀ kú zɛ́ saɛ kiia, à gbɛ̀wɛɛ è gwe, ben à gɛ̃̀n à gàa dↄzɛzi kɛ. Dauda kↄ̃n a gbɛ̃nↄ sↄ̃ↄ kú gbɛ̀wɛɛ pìn zaa à lɛ́zɛkiia.
@@ -7861,7 +7862,6 @@ Tó gbɛ̃ bↄ̀ a ibɛɛa, è tó à tá aafiaↄ́? Dii yã maaa kɛ̀ ń k�
 Má dↄ̃ sa kɛ̀ nɛ́ gↄ̃ kí ũ, nɛ́gↄ̃ kí blee Isarailinↄnɛ.
 Ǹ símɛ kↄ̃n Dii tↄ́o kɛ̀ nɛ́ ma borii kaatɛro, nɛ́ ma tↄ́ dɛ ma de bɛdeenↄ tɛ́ro.
 Ben Dauda la dà Solunɛ. Kɛ̀ Solu tà bɛ, ben Dauda kↄ̃n a gbɛ̃nↄ ɛ̀ara wà tà sɛ̃̀tɛ pↄ̀rↄtu.
-
 Samuɛli gà, ben Isarailinↄ kàkↄ̃a ń píngi, aↄ̃ↄe ↄ́ↄ dↄↄ à gaa musu, ben wà à vĩ̀i a bɛ zaa Rama. Beee gbɛra Dauda gàa Parani sɛ̃̀tɛ.
 Maↄni gbɛ̃kee kuu, à bↄkↄ̃tɛ vĩ Kamɛli gwe. Auzikide sàmɛ, à sãanↄ vĩ bↄrↄ aagↄ̃ kↄ̃n blènↄ wàa sↄↄro. Ben à mↄ̀ Kamɛli lɛ à a sãanↄ kã kɛ̃ɛ.
 À tↄ́n Nabala, à naↄ̃ tↄ́n Abigaili. Nↄgbɛ̃ pì làakari vĩ bensↄ̃ à kakana maa, mↄde à gↄ̃ↄ pì gbɛ̃ke wí vĩro, à yãkɛnanↄↄ dↄ̀rↄ vĩro. Kalɛbu boriimɛ.
@@ -8511,6 +8511,7 @@ Ben kí à là à bè: Gↄ̃kparɛ Abusalomu kú aafiaoↄ́? Aimaza wèàla à
 Kí bè: Ǹ zɛ kpado kɛ̀ gĩa. Ben à zɛ̀ gwe.
 Kɛ̀ Etiopia borii sù, à bè: Ma dii kí, ma mↄnnɛ kↄ̃n baaru nnaaomɛ. Dii yã nnaa kpàmma gbã̀a, à n bↄ gbɛ̃ kɛ̀ aↄ̃ bↄ̀ n kpɛɛnↄ ↄzĩ.
 Ben kí à là à bè: Gↄ̃kparɛ Abusalomu kú aafiaoↄ́? Etiopia borii pì wèàla à bè: Ma dii kí, Luda tó n ibɛɛnↄ kↄ̃n gbɛ̃ kɛ̀ aↄ̃ fɛ̀ɛ wèe ĩa daammaanↄ gↄ̃ lán gↄ̃kparɛ pì bà.
+Swɛ̃̀ kɛ̃̀ kín, à dìdi à gɛ̃̀ kpɛ́ kɛ̀ kú gãnu pì musu, ben à ↄ́ↄ dↄ̀ gwe. Gurↄↄ kɛ̀ èe didii gwe à bè: O'o ma nɛ́ Abusalomu! Ma nɛ́ Abusalomu! Ma gana n gɛ̃ɛ ũu sã̀ↄ yã! Abusalomu ma nɛ́! Ma nɛ́!
 Wà bè Yoabunɛ: Kí e ↄ́ↄ dↄↄ, èe sósobi kɛɛ Abusalomu yã musu.
 Zĩ beeea zĩ̀karinↄ zĩ̀blena pↄnnaa lì sósobikɛna ũ, zaakɛ aↄ̃ↄ mà wà bè, kí nↄ̀sɛ yàka a nɛ́ yã musu.
 Zĩ beeea zĩ̀karinↄ gɛ̃̀ wɛ́tɛn sↄ̀ↄↄsↄↄↄ lán gbɛ̃ kɛ̀ aↄ̃ bàa lɛ̀ zĩ̀lan, wí ń kũnↄ bà.
@@ -8554,7 +8555,6 @@ Kɛ̀ kí bikũ̀ à gàa Giligala, Kimamu bikũ̀o. Yuda zĩ̀karinↄ ń p�
 Ben Isaraili bori píngi mↄ̀ wà kí lè aↄ̃ bènɛ: À kɛ̀ dia wa gbɛ̃ Yudanↄ bikũ̀ao kpãi, mmↄn kↄ̃n n bɛdeenↄ kↄ̃n n gbɛ̃nↄ píngii?
 Ben Yudanↄ wèńla wà bè: Kɛ̀ kí dɛ wa danɛ ũ yãnzimɛ. Bↄ́yãnzi yã beee kɛ̀are zaazi? Wée kí kũsãɛ blero, wée à pↄ́ke sí wa pↄ́ ũro.
 Ben Isarailinↄ bè Yudanↄnɛ: Zaakɛ wa bori lɛo kurimɛ, wa baka kú kↄ̃n kí Daudao dɛ a pↄ́la. Bↄ́yãnzi a wa diɛ futazi lɛɛ? Wámbe wa kí gbɛsɛna yã ò káakuroo? Mↄde Yudanↄ wena pãsĩ dɛ Isarailinↄ pↄ́la.
-
 Gaabude ke bé à kú gwe, à tↄ́n Sɛba, Bikiri nɛ́, Bɛyãmi boriimɛ. Ben à kuru pɛ̀ à bè: Wa baka kakↄ̃ana kↄ̃n Daudaoro, wa bà kú kↄ̃n Yɛsɛ nɛ́oro, a Isarailinↄ, a baade tá a bɛ.
 Ben Isarailinↄ kɛ̃̀ Daudaa ń píngi aↄ̃ gàa wà nà Bikiri nɛ́ Sɛbaa, mↄde Yudanↄ zɛ̀ kↄ̃n ń kío bↄna zaa Yodazi ai Yerusalɛmu.
 Kɛ̀ Dauda sù a bɛ Yerusalɛmu, à a nↄ yìgisai gↄ̃ↄn kuri kɛ̀ à tò aↄ̃ↄe bɛɛ gwaanↄ sɛ̀ à ń ká kpɛ́n wàgↄ̃ ń dãkpaa. Dauda ń gwá, mↄde èe daɛńyo dↄro. Wà ń káka kpɛ́n gyaanↄnↄ ũmɛ ai aↄ̃ gàa wà gàgao.
@@ -8865,6 +8865,20 @@ Parua nɛ́ Yosafata bé à Isaka guu vĩ.
 Ela nɛ́ Simɛi bé à Bɛyãmi guu vĩ.
 Uri nɛ́ Gɛba bé à Giliada guu vĩ. Amↄrinↄ kí Siↄ̃ kↄ̃n Basã kí Oguo bé wà kú gwe yã. Gɛban guu pì dↄn'aɛdee ũ ado.
 Yudanↄ kↄ̃n Isarailinↄↄ pari lán ísialɛ bùsu'ãatɛ̃ bà. Aↄ̃ègↄ̃ pↄ́ blee wàgↄ̃ í mii wà pↄnnaa kɛ.
+Zaa Yuflati ai Filisitininↄ bùsun kↄ̃n Igipiti bùsu lɛ́o, Sulemanu bé à kí blè bùsu pìnↄa píngi. Bùsu pìnↄ gbɛ̃nↄ ègↄ̃ tángba kpaaa ai à wɛ̃̀ndi lɛ́n.
+Sulemanu ua gurↄ do blɛɛn yɛ̀: Flawa sàki baplaa akuri, wísiti sàki basↄↄro.
+Zù mɛ̀kpana kɛ̀ wà gwà bɛ mɛ̀n kuri, kpàsa zù mɛ̀n baro, sã mɛ̀n basↄↄro kↄ̃n gãanↄ kↄ̃n zↄ̃nↄ kↄ̃n dùanↄ kↄ̃n ko maaanↄ dↄ.
+Zaakɛ à kí blè bùsu kɛ̀ kú Yuflati ↄfãntɛ̃gɛ̃kpɛn kpaanↄa píngi sɛna zaa Tifisa ai Gaza, bensↄ̃ yãkete kú gukearo.
+Sulemanu gurↄↄa Yudanↄ kↄ̃n Isaraili kɛ̀ aↄ̃ↄ kú zaa Dani ai Bɛsɛbanↄ kaɛna ń bùsun ń làakaria, baade kↄ̃n a geepi línↄ kↄ̃n a kãkãpura línↄ.
+Sulemanu sↄ̃ kɛ̀ aↄ̃è góro gáɛnↄ kɛ́sɛ bↄrↄ siigↄ̃. À sↄ̃ kɛ̀ wè diḿmanↄ sↄ̃, bↄrↄ kuri awɛɛplaa.
+Gu gbɛ̃nsi pìnↄ sↄ̃, aↄ̃ baade ègↄ̃ mↄↄnɛ kↄ̃n blɛɛo a mↄↄn kí Sulemanu kↄ̃n gbɛ̃ kɛ̀ aↄ̃è mↄ́ pↄ́ bleonↄ pↄ́ ũ. Pↄ́ke è kɛ̃sãḿmaro.
+Aↄ̃ègↄ̃ mↄↄ sↄ̃ pìnↄnɛ kↄ̃n éseo kↄ̃n sɛ̃̀o dↄ guu kɛ̀ aↄ̃ↄ kún, lán wà dìɛ ń baadenɛ nà.
+Luda Sulemanu gbà ↄ̃ndↄ̃ kↄ̃n wɛ́ɛzɛ̃ɛo maamaa. Weé fↄ̃ wà à dↄ̃na lɛ́ dↄ̃ro, lán weé fↄ̃ wà ísialɛ bùsu'ãatɛ̃ lɛ́ dↄ̃ro nà.
+Sulemanu ↄ̃ndↄ̃ↄ dɛ ↄfãntɛ̃bↄɛkpadeenↄ kↄ̃n Igipitinↄ pↄ́la ń píngi.
+À ↄ̃ndↄ̃ↄ dɛ gbɛ̃ píngila. À dɛ Ɛzɛra bori Etani pↄ́la kↄ̃n Maↄli nɛ́nↄ Emani kↄ̃n Kalakↄlio kↄ̃n Daadao. À tↄ́ bↄ̀ bùsu kɛ̀ lìgazinↄ guu píngi.
+À yáasi zù bↄrↄ aagↄ̃ bensↄ̃ lɛ̀ kɛ̀ à dànↄ kà bↄrↄ do kↄ̃n mɛ̀n sↄↄroo.
+À línↄ kↄ̃n lánↄ yã bↄkↄ̃tɛna kɛ̀, naana zaa sida lí kɛ̀ kú Lɛbanↄ bùsun ai à gàa pɛ́ sɛ̃̀sↄ̃vlãa kɛ̀ è bↄɛ bĩianↄa. À nↄ̀bↄnↄ yã dàńnɛ dↄ kↄ̃n bãanↄ kↄ̃n pↄ́taa'onkusɛanↄ kↄ̃n kpↄ̀nↄ.
+Kína kɛ̀ aↄ̃ↄ kú anduna guunↄ à ↄ̃ndↄ̃ baaru mà ń píngi. Bùsu kↄ̃n bùsuo píngi ń gbɛ̃nↄ zĩ̀ wà gá à ↄ̃ndↄ̃yã ma.
 Kɛ̀ Taya kí Hiramu mà kɛ̀ wà Sulemanu kà kí ũ a de gɛ̃ɛ ũ, à a ìba kenↄ zĩ̀a, zaakɛ Dauda gbɛ̃nnamɛ yã.
 Ben Sulemanu lɛ́kpãsã kɛ̀ Hiramunɛ à bè:
 Ń dↄ̃ kɛ̀ ma de Dauda e e à kpɛ́ bò Dii a Ludanɛro, kɛ̀ borii kɛ̀ aↄ̃ↄ ligazinↄↄ e zĩ̀ kaao yãnzi, ai Dii gàa à ń kɛ́nɛ tinti ũ.
@@ -8883,20 +8897,6 @@ Sulemanu gbɛ̀'arinↄ vĩ gukpiideen gↄ̃ↄn bↄrↄ basiigↄ̃, à sɛ̀
 Gbɛ̃ pìnↄ baasi, Sulemanu gbɛ̃nↄ dìɛdiɛ gↄ̃ↄn bↄrↄ aagↄ̃ kↄ̃n wàa aagↄ̃o, aↄ̃gↄ̃ wɛ́ɛ tɛɛ zĩi pìzi.
 Kína yã dìɛ, ben wà gbɛ̀ gbɛ̃̀ntɛ̃ maaanↄ yↄ̃̀yↄ̃ wà à, wà sɛ̀ɛ wà sùo kpɛ́ pì ɛ̃daɛbↄnↄ ũ.
 Lɛn Sulemanu zĩkɛrinↄ kↄ̃n Hiramu zĩkɛrinↄ kↄ̃n Gebalideenↄ lí zↄ̃̀zↄ̃ lɛ aↄ̃ kɛ̀kɛ, aↄ̃ gbɛ̀ kɛ̀kɛ kpɛ́ pì bobↄ ũ.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Isarailinↄ bↄna Igipiti wɛ̃̀ wàa plaa kpɛ́ basiigↄ̃ↄ gbɛra, Sulemanu kíblena wɛ̃̀ siigↄ̃deen, à mↄ plaadee kɛ̀ wè be Zivi guu, ben à nà Dii ua kaɛnaa.
 Kpɛ́ kɛ̀ à bò Diinɛ pì gbã̀a kà gã̀sãsuu baaagↄ̃, à yàasa baro, à lezĩ baaakuri.
 Kpɛ́ pì gbàadaaa vĩ a aɛ, à gbã̀a sɛ̃nkpɛo gã̀sãsuu baro, à yàasa sↄ̃ gã̀sãsuu kuri.
@@ -9524,6 +9524,7 @@ Kɛ̀ Ahabu gà, ben à nɛ́ Aazia vɛ̃̀ɛ à gbɛ̀n.
 Isarailinↄ kí Ahabu kíblena wɛ̃̀ siigↄ̃dee guun Asa nɛ́ Yosafata kɛ̀ Yudanↄ kína ũ.
 À wɛ̃̀ baaakuri asↄↄrodee guun à kɛ̀ kí ũ, ben à kí blè Yerusalɛmu wɛ̃̀ baaasↄↄro. À da tↄ́n Azuba, Sili nɛ́mɛ.
 À zɛ̀ kↄ̃n a de Asa yãkɛnanↄ zɛ́ píngi guu, èe pãnɛro, à yã kɛ̀ Dii yezi kɛ̀. Baa kↄ̃n beeeo èe tãagbãgbãkii kɛ̀ wà bònↄ gbororo. Wà kpɛ́ wè saa ooa wèe tuaetiti kpataa gwe.
+À zɛ̀ kↄ̃n a de Asa yãkɛnanↄ zɛ́ píngi guu, èe pãnɛro, à yã kɛ̀ Dii yezi kɛ̀. Baa kↄ̃n beeeo èe tãagbãgbãkii kɛ̀ wà bònↄ gbororo. Wà kpɛ́ wè saa ooa wèe tuaetiti kpataa gwe.
 Yosafata kↄ̃n Isarailinↄ kínao kú kↄ̃o aafia.
 À yã kpaaanↄↄ kú Yudanↄ kínanↄ gĩayãkɛnanↄ takadan, à nɛ́gↄ̃gbɛ̃kɛyãnↄ kↄ̃n zĩ̀ kɛ̀ à kànↄ píngi.
 Tãagbãgbãki kaarua kpaaa kɛ̀ aↄ̃ gↄ̃̀ à bùsun zaa a de Asa gurↄↄanↄ, à pɛ̀ḿma gↄ̃gbɛ̃nↄ kↄ̃n nↄgbɛ̃nↄo ń píngi.
@@ -9534,7 +9535,6 @@ Kɛ̀ Yosafata gà, wà à mira kpàkↄ̃zi kↄ̃n a dezin pↄ́o a dezi Daud
 Yudanↄ kí Yosafata kíblena wɛ̃̀ gɛ̃ro awɛɛplaadee guun Ahabu nɛ́ Aazia kɛ̀ Isarailinↄ kína ũ Samaria, à kí blè wɛ̃̀ plaa.
 À yã kɛ̀ Dii yeziroo kɛ̀ kɛ̀ à zɛ̀ kↄ̃n a de kↄ̃n a dao yão kↄ̃n dↄ Nɛbati nɛ́ Yeroboamu kɛ̀ Isarailinↄ dà durunkɛnan yão.
 À dↄ̀ Baalizi à à gbã̀gbã, ben à Dii Isarailinↄ Luda pↄↄ fɛ̃̀nɛ lán à dee kɛ̀ nà.
-
 Ahabu gaa gbɛra Mↄabunↄ ń zĩnda sì Isarailinↄa.
 Gurↄↄ kɛ̀ Aazia bↄ̀ à lɛ̀ɛ zaa a kpɛ́ musu windo guu Samaria, à kɛ̃̀nna maamaa. Ben à gbɛ̃nↄ zĩ̀ à bè: À gá à Ɛkɛrↄnu tãa Baalizɛbubu gbekamɛ, tó mɛ́ kɛ̃kↄ̃a.
 Ben Dii Malaika bè Tisibɛ gbɛ̃ Ilianɛ: Ǹ fɛɛ ǹ gá da Samaria kína zĩ̀rinↄlɛ ǹ ń la, asa Ludaa kú Isarailinↄ bùsunlo, àmbe à tò aↄ̃ↄe gaa yã gbeka Ɛkɛrↄnu tãa Baalizɛbubua?
@@ -9851,6 +9851,7 @@ Yoyada tò kína kↄ̃n a gbɛ̃nↄ Dii bà kuunańyo yã kɛ̀kɛ, lɛ aↄ�
 Ben aↄ̃ gàa wà Baali kpɛ́ gbòro, aↄ̃ à gbãgbãkiinↄ kↄ̃n à tãanↄ wìwi dúgudugu, ben aↄ̃ Baali gbã̀gbãri Matã dɛ̀ gbãgbãkii pìnↄ saɛ. Yoyada Dii ua nà gudãkparinↄnɛ ń ↄzĩ,
 ben à zĩ̀kpɛ gbɛ̃nsinↄ sɛ̀ɛ kↄ̃n dogarinↄ kↄ̃n gbɛ̃ kpaaanↄ ń píngi, aↄ̃ bↄ̀ Dii ua kↄ̃n kína pìo, aↄ̃ kíbɛ gãnulɛ kɛ̀ dogarinↄ è gɛ̃n zɛ́ sɛ̀. Kɛ̀ aↄ̃ kà kíbɛ, ben kína pì vɛ̃̀ɛ kpatan,
 ben bùsu pì baade píngi pↄↄ kɛ̀ nna, bensↄ̃ wɛ́tɛ gↄ̃̀ kaɛna yãkete sai, kɛ̀ wà Atalia dɛ̀ kↄ̃n fɛ̃ɛdaao kíbɛ yãnzi.
+Yoasi kí blè a wɛ̃̀ swɛɛplaadee guumɛ.
 À kɛ̀ kí ũ Yehu kíblena wɛ̃̀ swɛɛplaadee guu, ben à kí blè Yerusalɛmu wɛ̃̀ baplaa. À da nɛ́ Bɛsɛba gbɛ̃mɛ, à tↄ́n Zibia.
 Gurↄↄ kɛ̀ sa'oriki Yoyada lɛ́ dà Yoasia, ben à yã kɛ̀ maa Diinɛ kɛ̀.
 Mↄde èe tãagbãgbãkii kɛ̀ wà bònↄ gbororo, wà kpɛ́ wèe saa oo gwe, wèe tuaetiti kpataa.
@@ -9872,7 +9873,6 @@ Ben Yudanↄ kí Yoasi pↄ́ kɛ̀ a dezi Yudanↄ kínanↄ Yosafata kↄ̃n Y
 Yoasi yã kpaaanↄ kↄ̃n yã kɛ̀ à kɛ̀nↄ píngi kú Yudanↄ kínanↄ gĩayãkɛnanↄ takadan.
 À ìbanↄ lɛ́ kpàkↄ̃sↄ̃zi, ben aↄ̃ à dɛ̀ zaa Bɛtɛmilo Sila zɛ́n.
 Gbɛ̃ kɛ̀ aↄ̃ à dɛ̀ pìnↄ tↄ́n yɛ̀: Simɛata nɛ́ Yozabada kↄ̃n Soma nɛ́ Yehozabadao. Kɛ̀ Yoasi gà, wà à mira kpàkↄ̃zi kↄ̃n a dezinↄ pↄ́o Dauda wɛ́tɛ, ben à nɛ́ Amazia vɛ̃̀ɛ à gbɛ̀n.
-
 Yudanↄ kí Aazia nɛ́ Yoasi kíblena wɛ̃̀ baro awɛɛ'aagↄ̃dee guun Yehu nɛ́ Yoaza kɛ̀ Isarailinↄ kí ũ, ben à kí blè Samaria wɛ̃̀ gɛ̃ro awɛɛplaa.
 À yã kɛ̀ Dii yeziroo kɛ̀ kɛ̀ à zɛ̀ kↄ̃n durun kɛ̀ Nɛbati nɛ́ Yeroboamu Isarailinↄ dà à kɛnan-o, èe pãnɛro.
 Ben Dii pↄ fɛ̃̀ Isarailinↄzi à ń ná Siria kí Azailinɛ a ↄzĩ kↄ̃n a nɛ́ Bɛnadadao ai Yoaza kíblena lɛ́n.
@@ -12362,12 +12362,6 @@ Ben ma yã sìńla ma bè: Luda Musude é wa dakↄ̃rɛ kↄ̃n mìnnaao. Wam�
 
 
 
-
-
-
-
-
-
 Kɛ̀ Sambala mà wa Yudanↄ wée Yerusalɛmu bĩi boo, à pↄ fɛ̃̀ à làakari fɛ̀ɛ maamaa, ben èe wa kɛɛ pↄ́nↄpↄnↄ.
 À bè a gbɛ̃nↄ kↄ̃n Samaria zĩ̀kpɛɛnↄ wáa: Bↄ́n Yuda gina pìnↄↄ e kɛɛ? Aↄ̃é fↄ̃ wà ɛara wà bĩi pì boↄ́? Aↄ̃é saa o aↄ̃ zĩi pì nɛ́ gurↄ doↄ́? Aↄ̃é fↄ̃ wà wɛ́tɛ pì vu kↄ̃n gbɛ̀ kɛ̀ tɛ́ kũ̀ à kaɛna pìnↄↄ́?
 Amↄni bori Tobia kú à saɛ, ben à bè: Bĩi kɛ̀ aↄ̃ↄe boo pì, tó gbɛ̃ngboo dìdia, à gbɛ̀nↄ é gboro fá!
@@ -12385,6 +12379,12 @@ Kɛ̀ ma wɛ́ɛ tɛ̀ guunↄzi, ma fɛɛ ma bè kínɛnↄnɛ kↄ̃n gbãade
 Kɛ̀ wa ibɛɛnↄↄ mà Luda ń fú à tò wa ń lɛ́kpakↄ̃sↄ̃na asii mà, ben wa píngi wa ɛara wa na bĩibonaa, baade kↄ̃n a zĩio.
 Zaa gurↄ beeea ma gbɛ̃nↄ kpàatɛ lɛo plaa. Gbɛ̃kenↄ e zĩi kɛɛ, gbɛ̃kenↄ sári kũna kↄ̃n sɛngbangoo kↄ̃n sáo kↄ̃n mↄ̀'utao dana. Gbɛ̃nsinↄↄ zɛna gbɛ̃ kɛ̀ aↄ̃ↄe bĩi boonↄ kpɛɛ.
 Gbɛ̃ kɛ̀ aↄ̃ↄ asoo sɛnanↄ aso kũna ↄdo, gↄ̃kɛbↄ ↄdo.
+Bĩiborinↄ fɛ̃ɛdaa dↄna ń piia ń píngi. Kurupɛri ègↄ̃ kú ma saɛ.
+Ben ma bè kínɛnↄnɛ kↄ̃n gbãadeenↄ kↄ̃n gbɛ̃ kpaaanↄ: Zĩi pari bensↄ̃ bĩi pì gbã̀a, ben wa kↄ̃ kpàatɛtɛ à lɛ́zi.
+Guu kɛ̀ á mà wèe kuu pɛɛn, à kↄ̃ kakↄ̃awazi gwe, wa Luda é zĩ̀ káwe.
+Ben wa ɛara wa na zĩia, gbɛ̃kenↄ sári kũna zaa bùgubugua ai sↄsↄnɛnↄ gàa wà bↄ̀ɛo.
+Zĩ beeean ma bè gbɛ̃nↄnɛ: A baade gae i Yerusalɛmu kɛ̀ kↄ̃n a ìbanↄ, lɛ àgae e à gu dãkpa gwãavĩ, àgae zĩi kɛ fãantɛ̃.
+Mapi kↄ̃n ma dãaronↄ kↄ̃n ma ìbanↄ kↄ̃n gudãkpari kɛ̀ aↄ̃ↄ kúmaonↄ, weè wa pↄ́kãsãa bↄro, baade ègↄ̃ a gↄ̃kɛbↄ kũna a ↄplaammɛ.
 Gurↄ beeean wa Yuda kenↄ kↄ̃n ń naↄ̃nↄ e wii lɛɛ ń gbɛ̃nↄa maamaa.
 Aↄ̃ gbɛ̃kenↄ bè: Wapinↄ kↄ̃n wa nɛ́nↄ wá pari. Wá ye pↄ́wɛɛzi wà pↄ́ ble wà e wàgↄ̃ aafia.
 Aↄ̃ gbɛ̃kenↄ bè dↄ: Nↄaa kuu, ben wa wa buraanↄ kↄ̃n wa geepi búnↄ kↄ̃n wa kpɛ́nↄ tↄↄba kpà pↄ́wɛɛ yãnzi.
@@ -12550,7 +12550,7 @@ Wa kínanↄ kↄ̃n wa dↄn'aɛdeenↄ kↄ̃n wa sa'orinↄ kↄ̃n wa dezin�
 Baa gurↄↄ kɛ̀ aↄ̃ ń zĩnda vĩ bensↄ̃ aↄ̃ pↄ́ maa parii kɛ̀ n ń gbánↄ vĩ kↄ̃n bùsu yàasa taakidee kɛ̀ ń kpàḿmao, aↄ̃ↄe dↄnziro, aↄ̃ↄe kpɛɛ li ń yã zaaanↄnɛro.
 Ǹ gwa! Zↄ̀nↄn wa ũ gbã̀a. Bùsu kɛ̀ ń kpà wa dezinↄa aↄ̃ à líbɛɛnↄ kↄ̃n à pↄ́ maaanↄ ble, zↄ̀nↄn wa ũ à guu.
 Kína kɛ̀ ń tò aↄ̃ kí blewaanↄ, wa búgbɛ yàasanↄ gↄ̃̀ ń pↄ́ ũ wa durunnↄ yãnzi. Aↄ̃è kí blewa kↄ̃n wa pↄ́kãdeenↄ lán aↄ̃ↄ yezi nà. Wá kú wɛ́ɛtãmma bíta guu.
-
+Yã beeenↄ yãnzi píngi wée lɛdolɛ kɛɛnyo kↄ̃n yãpuraao wée kɛ̃ɛ lá guu. Wa dↄn'aɛdeenↄ kↄ̃n Levinↄ kↄ̃n wa sa'orinↄↄ e ń sèeda kɛɛa.
 
 
 
@@ -13890,14 +13890,6 @@ Sĩ̀sĩnↄ musun è pↄ́ blen, gwen nↄ̀bↄsɛ̃tɛnↄ è kↄ̃kↄ̃ 
 Lɛ̀'itɛ ↄra è daàla, swagbaranↄ è ligazi.
 Baa tó ísↄ̃ e vĩvĩi, è bídi kɛro, tó Yoda ísↄ̃pɛɛna e à lɛ́ paa, à làakari ègↄ̃ kpaɛnamɛ.
 Weé fↄ̃ wà à wɛ́ɛ wíwi wà à kũↄ́? Weé fↄ̃ wà ↄ̃ndↄ̃ↄ daɛzi wà à yĩ fↄ̃ↄ́?
-
-
-
-
-
-
-
-
 Nɛ́ fↄ̃ ǹ kùkuku kũ kↄ̃n daburuo ǹ gáɛ ǹ bↄoↄ́? Nɛ́ fↄ̃ ǹ bà dↄ à nɛ́nɛaↄ́?
 Nɛ́ fↄ̃ ǹ bà ká à yĩn-ↄ́? Nɛ́ fↄ̃ ǹ à lɛ́tãnka fↄ̃ kↄ̃n kúraoↄ́?
 Eé agbaa kpákpannɛ ǹ a gbarɛↄ́? Eé bennɛ ǹ sùu kɛↄ́?
@@ -13924,6 +13916,14 @@ Tɛ́sukpɛ ègↄ̃ bↄɛ à yĩn lán í kɛ̀ wà dì tɛ́a èe pipii puusu
 À kù gbãa lán gbɛ̀ bà, lán wísilↄgbɛ daa bà.
 Tó à fɛ̀ɛ, swɛ̃̀ è kɛ̃ gↄ̃sagbãaanↄn, aↄ̃è kↄ̃ kɛ̃guu wà kora gákiizi.
 Fɛ̃ɛdaa kɛ̀ wà à lɛ̀o píngi è bↄaro ke sári ke kà ke saka.
+È mↄ̀si gwa lán kàba bàmɛ, mↄ̀gotɛ̃ ègↄ̃ dɛnɛ lán lí mùna bàmɛ.
+È bàa lɛ́ kànɛro, gbɛ̀mba gbɛ̀ ègↄ̃ dɛnɛ lán ése ũkã bàmɛ.
+Ègↄ̃ gò gwaa lán sɛ̃̀ kori bàmɛ, sári kĩi ègↄ̃ dɛnɛ yáadↄziyã ũmɛ.
+À gbɛɛ tɛ̀ɛ dɛ lán takaso bà, à gbɛ̀ ègↄ̃ tɛ́ bↄtↄngan lán zùswaaro guwibↄ bà.
+È í ya a lↄ̀n lán í kɛ̀ èe pipii oroon bà, è ísiaa dɛ lán nↄ́sidɛna bà.
+Í kutuwina ègↄ̃ tɛ́ à kpɛɛ, ísiaa pì è ya à kpɛɛ púu.
+À sáa kú anduna guuro, ma pↄ́kɛnanↄ tɛ́ àmbe à vĩa vĩro.
+È nↄ̀bↄ kɛ̀ aↄ̃è ń zĩnda diɛ bítanↄ da pↄ́ke ũro, àmbe nↄ̀bↄ kɛ̀ aↄ̃ dìɛ wà kànↄ kína ũ.
 Ben Ayuba bè Diinɛ:
 Má dↄ̃ kɛ̀ nɛ́ fↄ̃ ǹ yã píngi kɛ, gbɛ̃ke é fↄ̃ à kpá n pↄyezinanɛro.
 N bè, dé bé èe kpaa ↄ̃ndↄ̃ↄnɛ dↄ̃saii? Yãpuramɛ, ma yã kɛ̀ má à gbá dↄ̃roo ò, yãbↄnsaɛ kɛ̀ dɛ ma dↄ̃nalaa.
@@ -13959,6 +13959,7 @@ Nɛ́ kí bleḿma kↄ̃n mↄ̀ gòo, nɛ́ ń wíwi lán wè oroo wí nà.
 Kínanↄ, à lɛ́damma kɛ̀kii ma, anduna kpatablerinↄ, à ↄ̃ndↄ̃ kũ sa.
 À dↄ Diizi kↄ̃n vĩao, à pↄnnaa kɛo kↄ̃n luganao.
 À lɛ́ pɛ́ à Nɛ́a lɛ à pↄↄ tón fɛ̃azi à gaga zɛ́nlo, zaakɛ à pↄↄ è fɛ̃ kãndomɛ. Aubarikadeen gbɛ̃ kɛ̀ nàzi ũ.
+
 Dii, ma wɛdɛrinↄↄ kpámɛ fá, gbɛ̃ kɛ̀ aↄ̃ íbɛtɛ kpàmaonↄↄ pari.
 Wèe ma yã oo pari, wèe bee Luda é ma mì síro.
 Mpi sↄ̃ Dii, nɛɛ̀ ↄ ligamazi sɛngbango ũ, ma gakuin n ũ, nɛɛ̀ tó ma mì gↄ̃ da'ilana.
@@ -14049,7 +14050,6 @@ Gbɛ̃ zaaanↄ è tá gɛ̀wãan, borii kɛ̀ aↄ̃è Luda yã daroo pìnↄ
 Wɛ̃ndadeenↄ yã é sãn zikiro, takaasidee sↄ̃ wɛ́ɛdↄzina yãana vĩro.
 Ǹ fɛɛ Dii, ǹton tó gbɛ̃ntee n gã̀ fĩro, ǹ bori píngi kakↄ̃a ǹ yãkpaɛ kɛńyo.
 Dii, ǹ tó vĩa boriinↄ kũ, lɛ aↄ̃ e wà dↄ̃ kɛ̀ gbɛ̃nteenↄn ń ũ.
-
 Dii, bↄ́yãnzi ń zɛna zã̀azãzi? À kɛ̀ dia nɛɛ̀ n zĩnda utɛ nawɛ̃akɛgurↄ?
 Gbɛ̃ zaaa è gbãasaidee wɛtɛ à dɛ wadakɛɛ guu, è mↄnafiki kɛnɛ à à kũ.
 Gbɛ̃ zaaa è a pↄ́nidɛnanↄ ĩa dã, è sãnkarade sáabu kpá è Dii tↄ́ zaaa sí.
@@ -14075,6 +14075,7 @@ Dii kú a kpɛ́ kɛ̀ kú adona guu, à vɛ̃ɛna kpatan musu gwe. È wɛ́ɛ t
 Dii è gbɛ̃ maaanↄ yↄ̃ à gwa, mↄde à zà zaakɛrinↄn kↄ̃n gbɛ̃ kɛ̀ yã pãsĩ è kɛńnɛ nnaanↄ.
 Eé tɛ́yↄ̃ kↄ̃n ↄfãntɛ̃gbↄ̃o kú zaakɛrinↄa, ĩa wãaa bé eégↄ̃ dɛ ń baka ũ.
 Zaakɛ Dii è yã kɛ a zɛ́a, yãmaakɛna è kɛnɛ nna, gbɛ̃ maaanↄ é wɛ́ɛ siàlɛ.
+
 Ǹ ma mì sí, Dii, zaakɛ gbɛ̃ maa kee kuu dↄro, náanɛdee yã̀a gbɛ̃nteenↄ tɛ́.
 Baade è ɛgɛɛ to a gbɛ̃daaanɛ, è lɛ́nnaa kásańnɛ kↄ̃n nↄ̀sɛo plaa.
 Dii, ǹ lɛ́nnade lɛ́ kↄ̀ ɛ́ kↄ̃n gbɛ̃ kɛ̀ è a zĩnda sɛ́ lezĩo.
@@ -14088,8 +14089,7 @@ Ai bↄrɛ, Dii? Ma yã égↄ̃ sãangu gurↄ sãnda píngin yↄ́? Nɛ́g
 Mɛ́gↄ̃ kↄ̃dɛɛ kɛɛ kↄ̃n ma laasuunↄ ai bↄrɛmɛ? Ma pↄↄ ègↄ̃ sia lán guu e dↄↄ nà, ma ibɛɛ égↄ̃ gbãaa bleema ai bↄrɛmɛ?
 Dii ma Luda, ǹ ma gwa nɛ́ ma yã ma, ǹ ma uu weremɛ lɛ màton garo yãnzi,
 lɛ ma ibɛɛ tón be a ma nɛro yãnzi, lɛ ma zangurinↄ tón pↄnnaa kɛ ma funa yã musuro.
-Mɛ́ɛ n gbɛ̃kɛ náanɛ kɛɛ, ma pↄↄ kɛ̀ nna kɛ̀ n ma mì sì.
-Mɛ́ lɛ̀ sí Diinɛ, zaakɛ à yã maaa kɛ̀mɛ.
+<range>
 Yↄ̃nkↄↄ è be a swɛ̃̀n Ludaa kuuro. Gbɛ̃nↄ yàka, aↄ̃ yãkɛna zaa, yãmaakɛri kee kú ń tɛ́ro.
 Zaa musu Dii è gbɛ̃nteenↄ tàasi kɛ à gwa tó gbɛ̃ke ↄ̃ndↄ̃ↄ kà à a kii wɛtɛ.
 Aↄ̃ sã̀sã ń píngi aↄ̃ gↄ̃̀ dↄ̀rↄ sai míↄmiↄ, yãmaakɛri kee kú ń tɛ́ro, baa mɛ̀n do.
@@ -14128,6 +14128,7 @@ Aↄ̃ↄ yezi wà ma kɛ gyáigyai lán músu nↄadɛri è kɛ nà, lán músu
 Dii, ǹ fɛɛ ǹ dańlɛ ǹ ń nɛ, ǹ ma sí gbɛ̃ zaaanↄa kↄ̃n n fɛ̃ɛdaao.
 Ǹ ma bↄ ń ↄzĩ kↄ̃n n gbãaao. Aↄ̃ baka kú anduna kɛ̀kii guu, aↄ̃ auziki ègↄ̃ dińzi, aↄ̃ nɛ́nↄ è kã, aↄ̃è pↄ́ kɛ̀ dìńzinↄ káɛ ń nɛ́nↄnɛ.
 Mapi sↄ̃, mɛ́ wɛ́ɛ sinlɛ ma nↄ̀sɛ maaa yãnzi, tó ma n e ma fɛɛgurↄ, beee é mↄ́ma.
+
 Má yenzi Dii, ḿbe ma gbãaa ũ.
 Diin ma gbɛ̀si ũ kↄ̃n ma zɛki gbãaao, ma mìsirimɛ. Ma Ludan ma gbɛ̀si ũ, mɛɛ̀ nazi. Àmbe ma sɛngbango ũ, ma mìsiri gbãa kↄ̃n ma gulezĩo.
 Dii kà wà à sáabu kpá. Mɛɛ̀ à sísi, è ma bↄ ma ibɛɛnↄ ↄzĩ.
@@ -14249,7 +14250,6 @@ zaakɛ kíblena nɛ́ Dii pↄ́mɛ, è kí ble bori píngia.
 Anduna auzikideenↄ é dↄnzi kɛnɛ ń píngi kↄ̃n gbɛ̃ kɛ̀ aↄ̃ↄ kú gaa lɛ́zĩnↄ, gbɛ̃ kɛ̀ aↄ̃ gàa gákiianↄ é mì siɛnɛ ń píngi.
 Zia gbɛ̃nↄ é dↄzi, aↄ̃é Dii yã tↄ̃kɛ̃ gbɛ̃ kɛ̀ aↄ̃é suunↄnɛ,
 Aↄ̃é mìsina yã o gbɛ̃ kɛ̀ wèe ń i kↄ̀roonↄnɛ zaakɛ à gĩakɛ à kɛ̀.
-
 Diin ma dã̀ri ũ, pↄ́ke é kɛ̃sãmaro.
 È ma daɛ sɛ̃̀la bↄ̀rↄnↄn, è gámao í kaɛna kítikiti saɛ.
 È ma kuuna kɛkɛ dↄ, è dↄmɛ aɛ zɛ́ maaanↄ guu a tↄ́ bↄna yãnzi.
@@ -14334,6 +14334,7 @@ Dii kòto è gbáa nigã, Dii è Kadɛsi gbáa nigã.
 Dii kòto è línↄ nigã, è líkpɛnↄ pu, gbɛ̃ kɛ̀ aↄ̃ↄ kú à ua guunↄↄ e beenɛ, Gakuideen à ũ.
 Dii kú í kɛ̀ dana andunalaa musu, Dii vɛ̃ɛna Kí ũ gurↄ píngi.
 Dii è a gbɛ̃nↄ gba gbãaa, Dii è aubarika dańgu aↄ̃gↄ̃ aafia.
+
 Mɛ́ n tↄ́ sɛ́ lezĩ Dii, zaakɛ n ma kaara, nɛ́ɛ tó ma ibɛɛnↄ ma nɛro.
 Dii ma Luda, ma wii pɛ̀nzi, ben n ma gba aafia.
 Dii, n ma si miraa, nɛ́ɛ tó ma si gɛ̀wãanlo.
@@ -14371,7 +14372,6 @@ Aubarikadeen Dii ũ, zaakɛ à yenzi bíta ↄ̀dↄamɛ wɛ́tɛ kɛ̀ wà lì
 Swɛ̃̀ kɛ̃̀magu gwe, ben ma bè, wà n kii zɛ́ zↄ̃̀mɛ. Kɛ̀ ma faaba lɛ́ zùnzi, n ma wɛ̃nda wiipɛna mà.
 Àgↄ̃ ye Diizi, amↄa a gbɛ̃nↄ. Dii è a náanɛkɛrinↄ dãkpa, è fĩa bo ĩadãrinↄnɛ pãsĩpãsĩ.
 Amↄa kɛ̀ a wɛ́ɛ dↄ Diizinↄ, àgↄ̃ gbãa à a swɛ̃̀ kpáɛ.
-
 Aubarikadeen gbɛ̃ kɛ̀ Luda pↄ́ kù à taarinↄla à à durunnↄ kɛ̃̀nɛ ũ.
 Aubarikadeen gbɛ̃ kɛ̀ Dii è à durun yã daroo ũ, bensↄ̃ mↄnafiki kú à nↄ̀sɛ guuro.
 Kɛ̀ ma yĩtɛ kↄ̃n ma durun-o, ma yãyã, ma wiii ègↄ̃ dↄ zaa kↄngↄ ai uusiɛ.
@@ -14405,6 +14405,7 @@ Eé ń bↄ gaa lɛ́zĩ, eé ń gwa dekaagurↄ.
 Wa wɛ́ɛ ègↄ̃ dↄ Diizi, àmbe wa dↄnlɛri ũ kↄ̃n wa sɛngbangoo.
 Zaakɛ Diin wa pↄↄ ègↄ̃ nnaa, wá à tↄ́ kɛ̀ kú adona náanɛ vĩ.
 Dii, ǹ tó n yenzi gↄ̃ kúwao lán wa wɛ́ɛ dↄnzi nà.
+
 Mɛ́gↄ̃ Dii tↄ́ sɛ́ɛ lezĩ gurↄ yãana sai, mɛ́gↄ̃ à tↄ́ kpaa lán guu e dↄↄ nà.
 Mɛ́gↄ̃ ĩa dãa Dii yã musu, takaasideenↄ é ma aↄ̃ pↄnnaa kɛ.
 À bítakɛɛ dↄ̃ Diinɛmao, à tó wà à tↄ́ bↄ lɛdo.
@@ -14427,7 +14428,6 @@ Wahaa ègↄ̃ gbɛ̃ maaa lee gɛ̃̀n baaagↄ̃, mↄde Dii è à bↄ à guu
 È à wánↄ dãkpa píngi, à ke è ɛ́ro, baa mɛ̀n do.
 Kisia é gbɛ̃ zaaanↄ dɛdɛ, yã é vɛ̃ɛ gbɛ̃ maaa ibɛɛnↄa.
 Dii è a zↄ̀blerinↄ mì sí, yã é vɛ̃ɛ gbɛ̃ kɛ̀ naziaro.
-
 Dii, ǹ íbɛtɛ kpá kↄ̃n ma ibɛɛnↄo, ǹ zĩ̀ ká kↄ̃n gbɛ̃ kɛ̀ aↄ̃ↄe zĩ̀ kaamaonↄ.
 Ǹ n sɛngbango kↄ̃n n gↄ̃kɛbↄnↄ sɛ́ɛ, ǹ fɛɛ ǹ dↄmalɛ.
 Ǹ n sári kↄ̃n n fɛ̃ɛdaao sɛ́ dↄ, ǹ fɛɛ gbɛ̃ kɛ̀ aↄ̃ↄe ma gbɛsɛɛnↄzi. Ǹ bemɛ ma mìsirin n ũ.
@@ -14456,6 +14456,7 @@ Nɛɛ̀ yã kɛ a zɛ́a, Dii ma Luda, ǹ yã nnaa kpáma, ǹton tó aↄ̃ ma
 Lán aↄ̃ↄe pↄnnaa kɛɛ ma wɛ́ɛtãmma musu nà, ǹ tó wí ń kũ mà ń kpɛɛ e. Lán aↄ̃ↄe bítakɛɛ ↄdↄamɛ nà, ǹ wí daḿma ǹ ń kpɛ bↄ.
 Gbɛ̃ kɛ̀ ma bↄna maaa è kɛńnɛ nnaanↄ ǹ tó aↄ̃ pↄnnaa kɛ aↄ̃ guda kɛ. Gbɛ̃ kɛ̀ ma bↄna aafia è kɛńnɛnↄ ǹ tó aↄ̃gↄ̃ bee Dii bé à bíta.
 Mapi sↄ̃, mɛ́ n maakɛ yã o, mɛ́gↄ̃ n sáabu kpaa gurↄ píngi.
+
 Gbɛ̃ zaaa durun yã da ma swɛ̃̀n, à wɛ́ɛ ègↄ̃ Luda wí vĩro.
 Zaakɛ ègↄ̃ a zĩnda ee gbɛ̃ maaa ũmɛ, è a durun dↄ̃ gbasa à zanlo.
 Ɛgɛ kↄ̃n mↄnafikio kú à lɛ́n, à ↄ̃ndↄ̃ kↄ̃n maakɛnao tò.
@@ -14468,7 +14469,6 @@ Zaakɛ ḿbe wɛ̃̀ndibↄkii ũ, wa kuuna n gupuraan bé à wa wɛ́ɛ kɛ̃�
 Ǹgↄ̃ yenzi ↄdↄa gbɛ̃ kɛ̀ aↄ̃ↄ n dↄ̃ↄnↄnɛ ǹgↄ̃ gaa, ǹgↄ̃ kpɛɛ ǹgↄ̃ nↄ̀sɛpuradeenↄ mì sii.
 Ǹton tó ĩadãrinↄ ma dúgu zↄ̃ro, ǹton tó zaakɛrinↄ ↄ yĩpamaziro.
 Ǹ gwa, mↄnafikidee pìnↄ lɛ̀ɛ, aↄ̃ gↄ̃̀ daɛna sↄ̀rↄrↄ, aↄ̃é fↄ̃ wà fɛɛ dↄro.
-
 Ǹton tó gbɛ̃ zaaanↄ yã n kũ gbãaro, ǹton zaakɛrinↄ gwena ni dɛro,
 zaakɛ aↄ̃é kori kũ wà gaga tia lán sɛ̃̀ bàmɛ, aↄ̃ maakɛɛ é yãa lán sɛ̃̀la ísi bà.
 Ǹ Dii náanɛ kɛ, ǹgↄ̃ yã maaa kɛɛ, ǹgↄ̃ kú bùsu kɛ̀n, ǹgↄ̃ nnaa maa.
@@ -14509,6 +14509,7 @@ Kɛ̀ tá ma kpa gwe, à kú gwe dↄro, ma à wɛ̀tɛ, mɛ́ɛ à ero.
 Durunkɛrinↄ sↄ̃ é kaatɛ lɛdolɛ, gbɛ̃ zaaanↄ borii é mì dɛ.
 Dii bé eé gbɛ̃ maaanↄ mì sí, eégↄ̃ dɛńnɛ utɛkii ũ nawɛ̃akɛgurↄ.
 Dii é dↄńlɛ à ń bↄ, eé ń sí gbɛ̃ zaaanↄa à ń mì sí kɛ̀ aↄ̃ nàzi yãnzi.
+
 Dii, ǹton ma toto kↄ̃n pↄfɛ̃oro, ǹton ma swã sↄ̃kãmɛ kↄ̃n pɛ̃tɛ̃oro.
 N kànↄ ma papa n ↄ tↄ̃̀ma.
 Ma mɛ̀ gbãaa yã̀a n pɛ̃tɛ̃ yãnzi, ma wá aafiaro ma durun yãnzi.
@@ -14589,12 +14590,12 @@ Dii è yenzi ↄdↄamɛ fãantɛ̃, à lɛ̀ ègↄ̃ da ma lɛ́n gwãavĩ, 
 Mɛɛ̀ be Luda ma gbɛ̀sinɛ: Bↄ́yãnzin ma yã sã̀nguzi? À kɛ̀ dia ń tò màgↄ̃ tɛ́ kↄ̃n pↄsiaao ma ibɛɛ wɛ́ɛtãmma yãnzii?
 Ma ĩadammarinↄ è ma sↄ̃sↄ̃, beee yãnzi ma wánↄ ègↄ̃ wii, aↄ̃ègↄ̃ beemɛ gurↄ píngi: N Ludaa kú mámɛee?
 Bↄ́yãnzin ma nↄ̀sɛ yàkazi? À kɛ̀ dia ma làakari fɛ̀ɛɛ? Séde màgↄ̃ wɛ́ɛ dↄↄ Ludazi, zaakɛ mɛ́ ɛara màgↄ̃ à sáabu kpaa, ma Mìsiri, ma Luda.
-
 Ǹ ma yã nnaa kpáma Luda, ǹ yã símao bori ludadↄ̃risaideenↄ yã musu, ǹ ma bↄ gbɛ̃ zaa mↄnafikideenↄ ↄzĩ.
 Luda, ḿbe ma utɛkii ũ, bↄ́yãnzin n gimazii? À kɛ̀ dia ń tò ma gↄ̃ tɛ́ kↄ̃n pↄsiaao ma ibɛɛ wɛ́ɛtãmmana yãnzii?
 Ǹ n gupura kↄ̃n n yãpuraao zĩma, à dↄmɛ aɛ n kpiii musu, à gámao ai n kúkiia gwe.
 Mɛ́ gbasa mà gá n gbãgbãkiia Luda, ma pↄↄ é kɛmma nna, Luda ma pↄnnaa, mɛ́ n tↄ́ kpá kↄ̃n mↄrↄo, Luda ma Luda.
 Bↄ́yãnzin ma nↄ̀sɛ yàkazi? À kɛ̀ dia ma làakari fɛ̀ɛɛ? Mɛ́gↄ̃ wɛ́ɛ dↄ Ludazi, zaakɛ mɛ́ ɛara màgↄ̃ à sáabu kpaamɛ, ma Mìsiri, ma Luda.
+
 Luda, yã kɛ̀ ń kɛ̀ zaa gìkɛna wa dezinↄ gurↄ, aↄ̃ↄ òwe wa swã mà.
 N ↄ yĩ̀pa bori pãndenↄzi n ĩa dàḿma, n wa dezinↄ kàɛ ń gbɛ̀n, n ń kaara aↄ̃ dàgula.
 Aↄ̃ fɛ̃ɛdaa bé à ń ká bùsu kɛ̀aro, aↄ̃ gã̀sã gbãaan aↄ̃ zĩ̀ blèoro. N zĩnda gã̀sã gbãaa bé à tò, n aɛ dↄ̀ḿma kɛ̀ ń yeńzi yãnzi.
@@ -14697,7 +14698,6 @@ zaakɛ eé e à pↄ́ke sɛ́ à táo a gagurↄro, à auzikinↄ é pɛ́ɛzir
 Baa tó à a zĩnda dↄ̃̀ aubarikadee ũ a wɛ̃̀ndi gurↄ bensↄ̃ wà à sáabu kpà à nnamana yãnzi,
 eé ká a dezinↄlamɛ, eé wɛ́ɛ si gupuraalɛ ziki dↄro.
 Gbɛ̃ntee kↄ̃n a bɛ̀ɛkɛɛo, tó à wɛ́ɛ e kɛ̃ro, eé gɛ̃tɛ lán nↄ̀bↄnↄ bàmɛ.
-
 Dii Luda Gbãapingidee e yã oo, èe lɛ́ zuu anduna gbɛ̃nↄzi zaa ↄfãntɛ̃bↄɛ kpa ai à gɛ̃kii kpa.
 Luda gakui e bii Zayↄn, wɛ́tɛ kɛ̀ à maakɛɛ papana.
 Wa Ludaa e mↄↄ, eégↄ̃ yĩtɛnaro. Tɛ́ kɛ̀ è ń blee kú à aɛ, zàga'ĩa pãsĩ ligazi.
@@ -14721,6 +14721,8 @@ Eègↄ̃ a gbɛ̃ndoo pee, eè a da nɛ́ ɛgɛ bo.
 A yã beeenↄ kɛ̀, ben má yĩtɛna. Ée daa má dɛ lán a bàmɛ, mↄde mɛ́ kpãkɛ̃azi mà a bↄbↄ a dàn.
 Amↄa kɛ̀ ma yã sã̀aguunↄ, à yã pì ma. Tó lɛn sↄ̃ro, mɛ́ a kɛ gyáigyai, gbɛ̃ke é fↄ̃ à a símaro.
 Gbɛ̃ kɛ̀ kɛnnakↄ̃o saa òmaa bɛ̀ɛ lìmɛ, èe ma gba zɛ́ mà ↄdↄaare lán mɛɛ̀ gbɛ̃nↄ mì sí nà.
+
+
 Luda, ǹ ma wɛ̃nda gwa n yenzi guu, ǹ ma taarinↄ gogo n maa bíta yãnzi.
 Ǹ ma yã zaaa kɛ̃ma mà gↄ̃ wásawasa, ǹ ma durun kɛ̃mɛ míↄmiↄ.
 Má a taarinↄ dↄ̃ sa, ma durun ègↄ̃ sãamaguro.
@@ -14752,13 +14754,13 @@ Gbɛ̃ kɛ̀ èe Luda kɛ a utɛkii ũroon yɛ̀! À náanɛ kpà a auziki bít
 Má dɛ lán kù lásiadee kɛ̀ kú Luda ua bà, mɛ́gↄ̃ zɛ kↄ̃n Luda yenzio gurↄ píngimɛ.
 Mɛ́gↄ̃ n sáabu kpaa gurↄ píngi yã kɛ̀ ń kɛ̀ yãnzi, mɛ́ n tↄ́ sɛ́ lezĩ n yãmarinↄ aɛzĩ, kɛ̀ ń maa yãnzi.
 
-
 Yↄ̃nkↄↄ è be a swɛ̃̀n Ludaa kuuro. Gbɛ̃nↄ yàka, aↄ̃ yãkɛna zaa, yãmaakɛri kee kú ń tɛ́ro.
 Zaa musu Luda è gbɛ̃nteenↄ tàasi kɛ à gwa tó gbɛ̃ke ↄ̃ndↄ̃ↄ kà à a kii wɛtɛ.
 Aↄ̃ sã̀sã ń píngi aↄ̃ gↄ̃̀ dↄ̀rↄ sai míↄmiↄ, yãmaakɛri kee kú ń tɛ́ro, baa mɛ̀n do.
 Zaakɛrinↄↄ dↄ̃na vĩroo? Aↄ̃è ma gbɛ̃nↄ mↄ́mↄ lán ú bà, aↄ̃è Luda sísiro.
 Gwen vĩa ń kũn maamaa, vĩapↄnↄↄ kú gwe sↄ̃ro. Ludaa tò gbɛ̃ kɛ̀ aↄ̃ lɛ̀ɛawaanↄ gↄ̃̀ kaɛna gɛ̀nↄ ũ, a wí dàḿma kɛ̀ Luda gìńzi yãnzi.
 Luda, ǹ bↄ Zayↄn ǹ mↄ́ ǹ Isarailinↄ mì sí! Tó Luda sↄ̀kpa kↄ̃n a gbɛ̃nↄ ń gwena ziin, Yakubu boriinↄ é pↄnnaa kɛ, Isarailinↄ é yáa dↄ.
+
 
 Luda, ǹ ma mì sí n tↄ́ yãnzi, ǹ yã símao kↄ̃n n gbãaao.
 Luda, ǹ ma aduakɛna ma, ǹ swã kpá ma yã'onazi.
@@ -14767,7 +14769,6 @@ Ludan ma dↄnlɛri ũ, Dii bé à ma kũna.
 Ǹ ma zangurinↄ zaaa sↄkpaḿma, ǹ ń dúgu zↄ̃ n náanɛ yãnzi.
 Mɛ́ saa omma kↄ̃n ma pↄyezio, mɛ́ n tↄ́ bↄ Dii, zaakɛ ń maa.
 À ma bↄ ma nawɛ̃anↄ guu píngi, à tò ma yↄ̃̀gↄ̃ kɛ̀ ma ibɛɛnↄa.
-
 
 Luda, ǹ ma aduakɛna ma, ǹton lá kú ma yãlaro.
 Ǹ swã kpá ma yãzi ǹ wemala, ma laasuu ma likↄ̃a ma gↄ̃ bídi guu
@@ -14849,6 +14850,7 @@ Aↄ̃è ligaliga wàgↄ̃ pↄ́blee wɛtɛɛ, tó aↄ̃ↄe kãro, aↄ̃è
 Mapi sↄ̃, mɛ́ lɛ̀ sí n gbãaa yã musu, mà guda kɛ kↄngↄ n gbɛ̃kɛ yãnzi, zaakɛ ḿbe ma aafia'ekii ũ, ḿbe ma utɛkii ũ nawɛ̃akɛgurↄ.
 Luda ma gbãaa, mɛ́ n táaki lɛ́, zaakɛ ḿbe ma aafia'ekii ũ, Luda kɛ̀ è gbɛ̃kɛɛ kɛmɛɛ.
 
+
 Luda, n pↄ fɛ̃̀wazi, n ↄ gbàrɛwazi n wa zĩnna. Ǹ sↄkpa ǹ aɛ dↄwa sa.
 Ń tò wa bùsu nìgã ai à pàra. Ǹ ɛara ǹ tata a gbɛ̀n, zaakɛ à gↄ̃̀ kpámmɛ.
 Ń tò yã zĩ'ũu sù n gbɛ̃nↄa, n wa kaka í gbãaao, ben wée tàtaatataa boo.
@@ -14861,7 +14863,6 @@ Dé bé eé gɛ̃mao wɛ́tɛ bĩidee guuu? Dé bé eé dↄmɛ aɛ ai Ɛdↄmun
 Luda, à dɛ ḿbe n ↄ gbàrɛwazi, nɛɛ̀ bↄ kↄ̃n wa zĩ̀kpɛɛnↄ dↄroo?
 Ǹ ↄ dawa wa ibɛɛnↄ yãnzi, zaakɛ gbɛ̃ntee dↄnlɛ nɛ́ yã pãamɛ.
 Wé zĩ̀ ble kↄ̃n Luda gbãaao, àmbe eé kìti pá wa ibɛɛnↄa.
-
 
 Luda, ǹ swã kpá ma wiipɛnazi, ǹ ma aduakɛna ma.
 Kuuna zaa anduna lɛ́a ma wii pɛ̀nzi, kɛ̀ ma suuna lɛ̀, ben ma n sisi. Ǹ gámao gbɛ̀si kɛ̀ lezĩ dɛmalaa kiia.
@@ -14921,7 +14922,6 @@ Nɛɛ̀ í dagula ai búgbarunↄ pa, nɛɛ̀ guunↄ foo fↄ̃ kↄ̃n louo, n
 Nɛɛ̀ aubarika da burazĩin wɛ̃̀ kↄ̃n wɛ̃̀o, blɛ nↄ́sidee è kwɛ́ɛ n tuuban.
 Pↄ́dãdãkiinↄ sɛ̃̀ lá bↄ̀rↄ kù sɛ̃̀tɛ, sĩ̀sĩnↄ pↄnnaa dà uta ũ.
 Pↄ́kãdeenↄ dàgula ń dãdãkiinↄa, blɛwɛɛ dàgula sĩ̀sĩgɛɛzi. Wèe pↄnna wii lɛɛ, wèe lɛ̀ sii.
-
 Anduna gbɛ̃ píngi, à guda dↄ Diia.
 À lɛ̀ sí à tↄ́ gakuikɛɛ musu, à à táaki lɛ́ à à tↄ́ bↄ.
 À be Ludanɛ: N yãkɛnanↄↄ naasi vĩ, n gbãa bíta è tó n ibɛɛnↄ na ń sàsaa.
@@ -14942,6 +14942,7 @@ Ma wii pɛ̀zi, à táakilɛna da ma lɛ́n.
 Tó ma yã zaaa dà ma swɛ̃̀n, lɛ Dii gì ma yã mazi.
 Mↄde à ma yã mà, ben à ma aduakɛna sì.
 Aubarikadeen Luda ũ, èe gí ma aduakɛna maziro, èe gímɛ a gbɛ̃kɛɛoro.
+
 Luda, ǹ wa wɛ̃nda gwa, ǹ n uu werewa ǹ aubarika dawagu,
 lɛ anduna gbɛ̃nↄ gↄ̃ n zɛ́ dↄ̃, bori píngi dↄ̃ lán nɛɛ̀ gbɛ̃ mì sí nà.
 Wà n táaki lɛ́ Luda, baade píngi n táaki lɛ́.
@@ -15028,7 +15029,6 @@ N yã nna Luda, ǹ ma mì sí, Dii, ǹ kɛ kpakpaa ǹ mↄ́ ǹ dↄmalɛ.
 Gbɛ̃ kɛ̀ aↄ̃è bemɛ taalɛ taalɛɛnↄ, ǹ tó aↄ̃ ɛara kↄ̃n wíyão.
 Gbɛ̃ kɛ̀ aↄ̃ↄe n kii wɛtɛɛnↄ pↄↄ kɛmma nna aↄ̃ yáa dↄ. Gbɛ̃ kɛ̀ aↄ̃ↄ ye n mìsinazinↄ gↄ̃ bee Luda bíta.
 Takaaside wɛ̃ndadeen ma ũ, Luda, ǹ kɛ kpaa. Ḿbe ma dↄnlɛri ũ kↄ̃n ma mìsirio, Dii, ǹton gì kɛro.
-
 Dii, ḿbe ma nanzi, ǹton tó wí ma kũ zikiro.
 Ǹ ma bↄ ǹ ma mì sí n maakɛna yãnzi, ǹ swã kpámazi ǹ ma faaba kɛ.
 Ǹgↄ̃ dɛ ma utɛki gbɛ̀ kɛ̀ mɛ́gae gá utɛn ũ. Ń dìɛ ǹ ma mì sí, zaakɛ ma gbɛ̀si kↄ̃n ma zɛki gbãaaon n ũ.
@@ -15124,6 +15124,7 @@ N yá kɛ̀ n ibɛɛnↄ dↄ̀ yãa dↄngu Dii, yↄ̃nkↄↄnↄ kya kà n 
 Ǹton tó wa gwenawɛ̃ndadeenↄ bↄru kpɛɛ kↄ̃n wíoro, ǹ tó takaasideenↄ kↄ̃n pↄ́nidɛrinↄ n táaki lɛ́.
 Luda, ǹ fɛɛ ǹ gí kↄ̃n n zĩndao, ǹ n yá kɛ̀ yↄ̃nkↄↄnↄↄ e dↄↄ zɛna sai ma dé!
 Ǹton zↄka kɛ̀ n ibɛɛnↄↄ e kaanzi kpá swãkotoro, n zangurinↄ kĩi dìgↄ̃ dↄ yãana sai.
+
 Wa sáabu kɛ̀nnɛ Luda, wa sáabu kɛ̀nnɛ. Tó wà n yãbↄnsaɛnↄ tↄ̃kɛ̃̀, nɛɛ̀gↄ̃ kú kĩi.
 Luda bè: Ma gurↄↄ dìɛ kɛ̀ mɛ́ yãkpaɛ kɛ a zɛ́a.
 Tó anduna nìgã kↄ̃n gbɛ̃ kɛ̀ aↄ̃ kúnnↄ ń píngi, mámbe mɛɛ̀ à wesagbanↄ kũ gíngin.
@@ -15168,7 +15169,6 @@ Ludambɛɛ í kwɛ̀ɛ, lapatana kĩi gↄ̃ dↄ musu, n kànↄↄ e fãa lou
 N pũtãna kĩi dↄ zàga'ĩa guu, n loupina anduna pù píngi, tↄↄtɛ kɛ̀ gìri, à nìgãnigã.
 N zɛ́ bↄ̀ ísiaan, n gɛ̃kii kɛ̀ í bítanↄ dagura, wèe n kɛ̀sɛgbɛ ero.
 N dↄ n gbɛ̃nↄnɛ aɛ lán sã kpàsa bà Musa kↄ̃n Arunao gãzĩ.
-
 Ma gbɛ̃nↄ, à ma yãdannɛna ma, à swã kpá ma yãzi.
 Mɛ́ yã oare kↄ̃n yáasio, mɛ́ yã kɛ̀ utɛna zaa zii bↄkↄ̃tɛ kɛare,
 yã kɛ̀ wá mà bensↄ̃ wá dↄ̃, yã kɛ̀ wa denↄ tↄ̃kɛ̃̀wee.
@@ -15254,6 +15254,7 @@ Bↄ́yãnzin nɛ́ tó bori pãndenↄ wa la wà be: Wa Ludaa kú mámɛee? �
 Ǹ tó zĩ̀zↄnↄ ↄ́ↄdↄna gɛ̃ n swãn, ǹ gbɛ̃ kɛ̀ aↄ̃ↄ kú ga lɛ́zĩ pìnↄ bↄ kↄ̃n n gã̀sã gbãaao.
 Ǹ lalandi kɛ̀ bori pãnde kɛ̀ ligawazinↄↄ kɛ̀nnɛɛ fĩa boḿma gɛ̃̀n swɛɛplaa, Dii.
 Wamↄwa n gbɛ̃nↄ, n kpàsa sãanↄ, wé gbasa wàgↄ̃ n sáabu kpaa gurↄ píngi, wégↄ̃ n tↄ́ tↄ̃kɛ̃ɛńnɛ ai wa boriia.
+
 Ǹ swã kpá, Isarailinↄ Dↄn'aɛde, mmↄn kɛ̀ nɛɛ̀ Yusufu boriinↄ dã lán sãa bà. Ǹ bↄ ǹ mↄ́, mmↄn kɛ̀ ń vɛ̃ɛna kɛrubunↄ dagura,
 ǹ dↄ Ɛflaimu boriinↄnɛ aɛ kↄ̃n Bɛyãmi boriinↄ kↄ̃n Manase boriinↄ. Ǹ fɛɛ kↄ̃n n gbãaao, ǹ mↄ́ ǹ wa mì sí!
 Luda, ǹ tó wà ɛara wà su wa gwena ziin, ǹ uu werewa, ǹ wa mì sí.
@@ -15290,7 +15291,6 @@ Tó wà be Isarailinↄ é ma yã ma, tó ma gbɛ̃nↄↄ tɛ́ ma yãzi,
 lɛ mɛ́ ń ibɛɛnↄ sↄ̃ɛ gↄ̃ↄgↄ̃ↄ, mɛ́ ↄ sↄ̃ ń zangurinↄzi.
 Ma zangurinↄ é na ń sàsaa ma aɛ, aↄ̃ wɛ́ɛtãmmana égↄ̃ yãana vĩro.
 Mɛ́ gbasa mà a gwa kↄ̃n pↄ́wɛɛ maaao, mɛ́ ɛara mà gbɛ̀ zↄ́'i kpáawa à mↄ́awa.
-
 Ludaa vɛ̃ɛna pari kakↄ̃ana guu, èe yãkpaɛ kɛɛ kↄ̃n Ludanↄ à bè:
 Ai bↄrɛn égↄ̃ yãkpaɛ kɛɛ a kpɛɛgãnda à yã sí kↄ̃n zaakɛrinↄo?
 À yã nnaa kpá gbãasaideenↄa kↄ̃n tonɛnↄ, à zɛ kↄ̃n takaasideenↄ kↄ̃n gbɛ̃ kɛ̀ wèe wɛ́ɛ tãaḿmanↄo.
@@ -15299,6 +15299,7 @@ Aↄ̃ yãke dↄ̃ro, aↄ̃ↄ à ke gbá zɛ́ dↄ̃ro, aↄ̃ↄ kú gusia
 Ma bè Ludanↄn a ũ, Luda Musude nɛ́nↄn a ũ a píngi.
 Baa kↄ̃n beeeo é ga gbɛ̃ntee gana ũmɛ, é kpá guuzi lán gbãade kpaaanↄ bàmɛ.
 Luda, ǹ fɛɛ ǹ yãkpaɛ kɛ kↄ̃n andunao, zaakɛ bori píngi nɛ́ n pↄ́mɛ.
+
 Luda, ǹtongↄ̃ yĩtɛnaro, n lɛ́ tóngↄ̃ nakↄ̃anaro, ǹton zɛ sitiigiro, Luda.
 Ǹ n ibɛɛnↄ gwa lán aↄ̃ fɛ̀ɛ wà zɛ̀ nà, n zangurinↄↄ e ń mì zuzuu.
 Aↄ̃ↄe ↄ̃ndↄ̃ↄ kɛɛ n gbɛ̃nↄzi, aↄ̃ↄe lɛ́ kpaakↄ̃sↄ̃ n gbɛ̃ yenzideenↄzi.
@@ -15344,7 +15345,6 @@ Gbɛ̃kɛ kↄ̃n náanɛo è dakↄ̃rɛ, yãzɛde kↄ̃n aafiao è ↄ kpák
 Náanɛ è ↄ poro musu, yãzɛdee è ↄ nↄnↄ tↄↄtɛa.
 Dii é à maaa kɛwe, wa tↄↄtɛ é pↄ́blee kɛ.
 Yãzɛdee ègↄ̃ tɛ́ à aɛ, è zɛ́ kɛkɛnɛ.
-
 Dii, ǹ swã kpá ma yãzi ǹ wemala, zaakɛ takaaside wɛ̃ndadeen ma ũ.
 Ǹ ma wɛ̃̀ndi dãkpa, zaakɛ má a zĩnda kpàmma. Ǹ mamↄma n zↄ̀bleri mì sí, zaakɛ mɛ́ɛ n náanɛ kɛɛ. Ḿbe ma Luda ũ.
 Ǹ sùu kɛmao, Dii, zaakɛ mɛɛ̀gↄ̃ n sisii kↄngↄ kↄ̃n uusiɛo.
@@ -15369,6 +15369,7 @@ Mɛ́ Igipitinↄ kↄ̃n Babilↄnudeenↄ da gbɛ̃ kɛ̀ aↄ̃ↄ ma dↄ̃�
 Zayↄn yã musu weé be: Wà wãanɛ kↄ̃n wãanɛo ì gwemɛ, Luda Musude bé è à kãsãa pɛ́ɛ gíngin.
 Tó Dii e gbɛ̃nↄ tↄ́ daa takadan, eé be: Wà gbɛ̃ kɛ̀ ì gwemɛ.
 Lɛ̀sirinↄ kↄ̃n ↄ̃wãrinↄ ń píngi aↄ̃é be: Wa maakɛ píngi è bↄ Zayↄmmɛ.
+
 Dii Luda ma Mìsiri, mɛ́ɛ wii pɛɛnzi fãantɛ̃ kↄ̃n gwãavĩo.
 Ǹ tó ma aduakɛna ká n kiia, ǹ swã kpá ma wiipɛnazi.
 Zaakɛ yã'ↄ̃amma ma nↄ̀sɛ pà, ma wɛ̃̀ndi kú gaa lɛ́zĩ.
@@ -15440,7 +15441,6 @@ Dii, gbɛ̃kɛɛ kɛ̀ ń vĩ yãa gàa mámɛ? N yenzi kɛ̀ ń à lɛ́ gbɛ�
 Ǹ tó n zↄ̀bleri fabona yã dↄngu, boriinↄ ma atafii kɛ̀ wà ma nↄ̀sɛ yàka.
 N ibɛɛnↄ kína kɛ̀ ń kà lalandi kɛ̀ ai guu kɛ̀ à kɛ̀sɛ pɛ̀ɛn, Dii.
 Aubarikadeen Dii ũ ai gurↄ píngi! Aami! Aami!
-
 Dii, wa utɛkiin n ũ wɛ̃̀ kↄ̃n wɛ̃̀o.
 Lɛ ń kpɛ́ ǹ kpiiinↄ kɛ, lɛ ń kpɛ́ ǹ tↄↄtɛ kↄ̃n andunao káɛ, Ludan n ũ zaa káaku ai gurↄ píngi.
 Ń dìɛ kɛ̀ gbɛ̃ntee é sↄkpa tↄↄtɛ, nɛɛ̀ beńnɛ aↄ̃ ɛara bùsutin.
@@ -15474,6 +15474,7 @@ Nɛ́ kɛ̀sɛ zɛ músua kↄ̃n kárɛo, nɛ́ kɛ̀sɛ pɛ́ɛpɛɛ gbèkaa k
 Dii bè: Zaakɛ à nàmazi, mɛ́ à bↄ, zaakɛ à ma dↄ̃, mɛ́ ↄ kúa.
 Eé ma sísi, mɛ́ weàla, tó yã nàkↄ̃rɛa, mɛ́gↄ̃ kúo, mɛ́ à mì sí mà à kpe da.
 Mɛ́ à pↄↄ kɛ nna kↄ̃n wɛ̃̀ndi gbã̀ao, mɛ́ tó à e lán mɛɛ̀ gbɛ̃ mì sí nà.
+
 À maa wà n sáabu kpá, Dii, wà lɛ̀ sí wà n tↄ́ bↄ, Luda Musude,
 wà n gbɛ̃kɛɛ tↄ̃kɛ̃ kↄngↄ, wà n náanɛkɛyã o gwãavĩ,
 wà n táaki lɛ́ kↄ̃n mↄrↄo kↄ̃n kuntigi ↄ́ nnaao.
@@ -15489,7 +15490,6 @@ Gbɛ̃ maaanↄ é gbã lán damina línↄ bà, aↄ̃é kɛ bíta lán Lɛban
 Aↄ̃ pɛna Dii bɛɛ guu, aↄ̃é gbã wa Luda ua.
 Baa kↄ̃n ń zikũkɛɛo aↄ̃égↄ̃ nɛ́ iimɛ, aↄ̃ lá égↄ̃ tɛ́ kɛɛ sí plɛ̀plɛ.
 Aↄ̃é be, Dii maa, àmbe wa gbɛ̀si ũ, zaa kee kú à guuro.
-
 Dii bé èe kí blee, à bítakɛɛ dana uta ũ. Dii bítakɛɛ dana, à gbãaa dↄ̀ a pii, à anduna kàɛ gíngin, eé degero.
 N kpata pɛɛna zaa zizi, ń kuu zaa káaku.
 Í bíta dàgula Dii, í bíta kĩi dↄ, í bíta e gã̀gã lɛɛ.
@@ -15585,6 +15585,7 @@ Mɛ́ gbɛ̃ kɛ̀ è a gbɛ̃daaa yaka à kpɛɛ kaatɛ, mɛ́ sùu fↄ̃ kↄ
 Ma wɛ́ɛ égↄ̃ kú ma bùsu náanɛdeenↄa, lɛ aↄ̃gↄ̃ kúmao, gbɛ̃ kɛ̀ ègↄ̃ kú taari sai égↄ̃ dɛ ma zĩkɛri ũ.
 Mɛ́ we gbɛ̃sãsãri gↄ̃ kú ma bɛro, mɛ́ tó mↄnafikidee zɛ ma aɛro.
 Mɛ́gↄ̃ ma bùsu gbɛ̃ zaaanↄ kaatɛ lán guu e dↄↄ nà, mɛ́gↄ̃ zaakɛrinↄ borii bↄↄ Dii wɛ́tɛ guu.
+
 Dii, ǹ ma aduakɛna ma, ǹ tó ma wiii n kii le.
 Ǹton wɛ́ɛ gá ǹ zumɛ ma nawɛ̃akɛgurↄro, ǹ swã kpámazi, tó ma n sisi, ǹ wemala kpakpaa,
 Zaakɛ ma gurↄↄ e gɛ̃tɛɛ lán tɛ́sukpɛ bà, ma mɛ̀ e puusu bↄↄ lán tɛ́yↄ̃ bà.
@@ -15613,7 +15614,6 @@ N anduna kãsãa pɛ̀ɛ zaa káaku, musu nɛ́ n ↄzĩimɛ.
 Aↄ̃ píngi é gɛ̃tɛ, mↄde nɛ́gↄ̃ kuu, aↄ̃é zi kũ lán pↄ́kãsãa bà, nɛ́ ń liɛ lán uta bà ǹ ń zĩnna.
 Mpi sↄ̃ n kuuna ègↄ̃ dↄ̃nkↄ̃, n gurↄↄ yãana vĩro.
 N zↄ̀blerinↄ nɛ́nↄ égↄ̃ kuu aafia, aↄ̃ boriinↄ é kãsãa pɛ́ɛ n kuu.
-
 Ma swɛ̃̀, ǹ Dii sáabu kpá, ma baabↄ píngi, ǹ à tↄ́ kɛ̀ kú adona bↄ.
 Ma swɛ̃̀, ǹ Dii sáabu kpá, ǹton sã à yãmaakɛna kenlo.
 È ma taarinↄ kɛ̃mɛ píngi, è ma kɛ̃kↄ̃a kↄ̃n ma gyãanↄ píngi.
@@ -15807,6 +15807,7 @@ Ben à ń lago dↄ, aↄ̃ bùsa gbãamↄnnɛna kↄ̃n mↄ́nzio kↄ̃n p�
 Mↄde à wɛ̃ndadeenↄ bↄ̀ takaasikɛɛn à ń sɛ́ lezĩ, à tò aↄ̃ ua kↄ̃̀ lán kpàsapↄnↄ bà.
 Tó gbɛ̃ maaanↄↄ è, aↄ̃è pↄnnaa kɛ, gbɛ̃ zaaanↄ sↄ̃ è ń lɛ́ nakↄ̃a.
 Ɔ̃ndↄ̃dee làakari dↄ yã pìnↄa, à Dii gbɛ̃kɛɛ gwa lán à dɛ nà.
+
 Ma làakari kpaɛna, Luda, mɛ́ lɛ̀ sí mà n táaki lɛ́ kↄ̃n nↄ̀sɛo do.
 Ma mↄrↄ kↄ̃n ma kuntigio kú máa? Mɛ́ gudↄↄ pá mìo.
 Dii, mɛ́ n sáabu kpá boriinↄ tɛ́, mɛ́ n táaki lɛ́ gbɛ̃nↄnɛ.
@@ -15820,7 +15821,6 @@ Dé bé eé gɛ̃mao wɛ́tɛ bĩidee guuu? Dé bé eé dↄmɛ aɛ ai Ɛdↄmun
 Luda, à dɛ ḿbe n ↄ gbàrɛwazi, nɛɛ̀ bↄ kↄ̃n wa zĩ̀kpɛɛnↄ dↄroo?
 Ǹ ↄ dawa wa ibɛɛnↄ yãnzi, zaakɛ gbɛ̃ntee dↄnlɛ nɛ́ yã pãamɛ.
 Wé zĩ̀ ble kↄ̃n Luda gbãaao, àmbe eé kìti pá wa ibɛɛnↄa.
-
 Luda, ḿbe mɛɛ̀ n táaki lɛ́, ǹtongↄ̃ yĩtɛnaro.
 Zaakɛ gbɛ̃ zaa bↄnkpɛɛdeenↄ è ma yaka, aↄ̃è lɛ́ bↄ wà ɛgɛyã dima.
 Aↄ̃è ligamazi kↄ̃n zangu yão, aↄ̃è swèe kɛmao pↄ́ke wíwinnɛna sai.
@@ -16329,6 +16329,7 @@ Dii, mɛɛ̀ za gbɛ̃ kɛ̀ aↄ̃ zanguunↄnloo? Mɛɛ̀ gí gbɛ̃ kɛ̀ a�
 Má yãke vĩńnɛro, se zangu, mɛɛ̀ ń diɛ ma ibɛɛnↄ ũmɛ.
 Luda, ǹ ma gwagwa ǹ ma nↄ̀sɛ dↄ̃, ǹ ma yↄ̃ ǹ ma gwa ǹ ma laasuu dↄ̃.
 Ǹ gwa tó má laasuu zaa ke vĩ, ǹ ma da zɛ́ kɛ̀ ègↄ̃ kuu gurↄ píngia guu.
+
 Dii, ǹ ma sí gbɛ̃ zaaanↄa, ǹ ma dãkpa gbɛ̃ pãsĩnↄ yãnzi.
 Aↄ̃è yã zaaa laasuu lɛ́ ń swɛ̃̀ guu, swèen aↄ̃ègↄ̃ wɛtɛɛ gurↄ píngi.
 Aↄ̃è ń lɛ́ kɛkɛ lán mlɛ̃̀ bà, aↄ̃ lɛ́gbɛ nɛ́ pitigoo sɛwɛɛmɛ.
@@ -16342,7 +16343,6 @@ Tɛ́yↄ̃ wãaa kúḿma, wà ń zu tɛ́n, aↄ̃ si wɛ̀ɛ kɛ̀ aↄ̃é 
 Ǹton tó gbɛ̃yakarinↄ zɛkii e anduna guuro, ǹ tó kisira gↄ̃ gbɛ̃ pãsĩnↄ wɛɛ zɛna sai.
 Má dↄ̃ kɛ̀ Dii è yã nnaa kpá wɛ̃ndadeenↄa, è yã kɛkɛ takaasideenↄnɛ a zɛ́a.
 Yãpura, gbɛ̃ maaanↄ é n tↄ́ bↄ, nↄ̀sɛpuradeenↄ égↄ̃ kú n aɛzĩ.
-
 Dii, mɛ́ɛ wii pɛɛnzi, ǹ kɛ kpakpaa, tó ma n sisi, ǹ swã kpá ma yãzi.
 Ǹ tó ma aduakɛna ká n kiia lán tuaetiti tɛ́sukpɛ bà. Ǹ tó ma ↄ dↄna musu gↄ̃ dɛnnɛ sa uusiɛ ona ũ.
 Dii, ǹ lɛ́sↄ damɛ ma lɛ́nɛ, ǹ tó mà a lɛ́ fↄ̃.
@@ -16353,6 +16353,7 @@ Lán wè yàka para à bùu fãakↄ̃a nà, lɛn aↄ̃ wá égↄ̃ fãakↄ
 Dii Luda, ḿbe ma wɛ́ɛ dↄnzi, ma nanzi, ǹton ma kpá gaaziro.
 Ǹ ma bↄ takutɛɛ kɛ̀ wà kpàkpamɛɛnↄn, bà kɛ̀ zaakɛrinↄↄ kpàkpamɛɛ pìnↄ.
 Ǹ tó gbɛ̃ zaaanↄ si ń zĩnda bà guu, mapi sↄ̃ mɛ́ gɛ̃tɛ aafia.
+
 Mɛ́ɛ ↄ́ gbãaa dↄↄ Diinɛ, mɛ́ɛ wɛ̃nda wii pɛɛ Diizi.
 Mɛ́ɛ ma yã'ↄ̃amma bↄɛɛnɛ, mɛ́ɛ ma nawɛ̃akɛna tↄ̃kɛ̃ɛnɛ.
 Tó ma nↄ̀sɛ yàka búgubugu, ḿbe nɛɛ̀gↄ̃ ma tá kɛ̀sɛ dↄ̃. Wà takutɛɛ kpàkpamɛ ma zɛ́n.
@@ -16360,7 +16361,6 @@ Tó ma nↄ̀sɛ yàka búgubugu, ḿbe nɛɛ̀gↄ̃ ma tá kɛ̀sɛ dↄ̃. W�
 Dii, mɛ́ɛ wii pɛɛnzi ma bè: Ḿbe ma utɛkii ũ, ḿbe ma baka ũ andunan.
 Ǹ swã kpá ma wiipɛnazi, zaakɛ ma gↄ̃ múkumukumɛ. Ǹ ma sí gbɛ̃ kɛ̀ aↄ̃ↄe pɛɛɛmaziinↄa, zaakɛ aↄ̃ gbãaa dɛmala.
 Ǹ ma bↄ kagurakɛna kɛ̀kiin, lɛ mà n tↄ́ bↄ, gbasa gbɛ̃ maaanↄ ligamazi kɛ̀ n yã maaa kɛ̀mɛ yãnzi.
-
 Dii, ǹ ma aduakɛna sí, ǹ swã kpá ma wɛ̃nda wiiizi, ǹ wemala n náanɛ kↄ̃n n maaao yãnzi.
 Ǹton yãkpaɛ kɛ kↄ̃n mamↄma n zↄ̀blerioro, zaakɛ gbɛ̃kee taari sai n kiiaro.
 Ma ibɛɛ pɛ̀ɛma à ma nɛ, à tò má kú gusiaan lán gbɛ̃ kɛ̀ gà zaa gìkɛna bà.
@@ -17465,7 +17465,6 @@ Gↄ̃kparɛ ↄ̃ndↄ̃de takaasidee maa dɛ kína zikũna yↄ̃nkↄↄ kɛ
 baa tó gↄ̃kparɛ pì bↄ̀ kpɛ́siaa guu, ben à gↄ̃̀ kí ũ, ke tó wà à ì bùsu pìn takaasidee ũ.
 Má è anduna tɛ̀ kína gɛ̃ɛbleri gↄ̃kparɛ pìzimɛ.
 Gurↄ beeea à gbɛ̃nↄ pari lɛ́ vĩro, à dɛ ń dↄn'aɛdee ũ. Mↄde gbɛ̃ kɛ̀ aↄ̃ mↄ̀ zãanↄↄ e à sáabu kpáro. Beee nɛ́ yã pãamɛ dↄ, pɛna gukoriamɛ.
-
 Tó n gaa Luda ua guu, ǹgↄ̃ kú kↄ̃n làakario. Ǹ sↄ̃zi ǹ à yã maa maa dɛ yↄ̃nkↄↄnↄ sa'ona gweela, zaakɛ aↄ̃ yãdↄ̃nasai bé è tó aↄ̃ yã zaaa kɛ.
 N lɛ́ tóngↄ̃ wãaro, ǹton wã ǹ yã o Ludanɛro. Lán à kú musu ń kú tↄↄtɛ nà, ǹton yã o pariro.
 Lán yãbↄkↄ̃tɛ parii è mↄ́ kↄ̃n nana'onao nà, lɛn yã pari bↄɛna è mↄ́ kↄ̃n yↄ̃nkↄyão lɛ.
@@ -17485,6 +17484,7 @@ Yã kɛ̀kii nɛ́ nↄ̀sɛyakayã pãsĩmɛ dↄ. Lán gbɛ̃ mↄ̀ nà l�
 Beee gbɛra à a gurↄ dɛ̀ gusiaan kↄ̃n nↄ̀sɛyakana bítao kↄ̃n gyãao kↄ̃n pↄfɛ̃o.
 Ben má è à maa kↄ̃n gbɛ̃nteeo à pↄ́ ble à í mi à zĩi kɛ̀ à kɛ̀ kↄ̃n nawɛ̃ao anduna guu sáabu kpá a wɛ̃̀ndi zaka kɛ̀ Luda à gbà lɛ́n, zaakɛ à bakan gwe.
 Beee gbɛra tó Luda gbɛ̃ kà ↄↄdaaa kↄ̃n auzikio, ben à à gbà zɛ́ à aufãni kɛo, à zɛ kↄ̃n a bakao à a zĩ sáabu kpá. Luda bé à à gbà.
+Ègↄ̃ laasuu lɛɛ a wɛ̃̀ndi zakaa pari dↄro, zaakɛ Luda bé à yã màa kↄ̃n pↄnnaao.
 Ma nↄ̀sɛyakayã è anduna guu dↄ kɛ̀ ↄ tↄ̃̀ gbɛ̃nteenↄa.
 Luda gbɛ̃ kà ↄↄdaaa à à gbà auziki kↄ̃n bɛ̀ɛo, à pↄ́ kɛ̀ dɛ àgↄ̃ à nii dɛɛ píngi vĩ, ben Ludaa e à gba zɛ́ à aufãni kɛ̀oro, gbɛ̃ pãnde bé à gↄ̃̀ vĩ. Beee nɛ́ yã pãamɛ, nↄ̀sɛyakayã pãsĩmɛ dↄ.
 Tó gbɛ̃ nɛ́ ì mɛ̀n basↄↄro, ben à zi kũ̀ kótokoto, baa kↄ̃n à gìkɛnao, tó èe pↄnnaa kɛoro, tó à gà, tó à vĩina kpedanaro, ma bè nɛ́ kɛ̀ wà ì gɛ̀ ũu sã̀ↄ dɛàla.
@@ -21904,9 +21904,6 @@ Bùsu gbɛ̃nsinↄ kↄ̃n lɛ́dammarinↄ kↄ̃n zĩ̀kpɛ gbɛ̃nsinↄ k�
 Ben Nɛbukanɛza bè: Wà Sadaraka kↄ̃n Mɛsakio kↄ̃n Abɛdinɛgoo Luda sáabu kpá! À a malaika zĩ̀ à a zↄ̀bleri kɛ̀ aↄ̃ↄ à náanɛ vĩinↄ mì sì. Aↄ̃ gì yã kɛ̀ má dìɛ kɛzi aↄ̃ ń zĩnda kpà gaaa, lɛ wàton kúɛ wà dↄnzi kɛ dii pãndenↄnɛro yãnzi, sé ń Dii.
 Beee yãnzi yã kɛ̀ má dìɛn yɛ̀. Tó gbɛ̃ke Sadaraka kↄ̃n Mɛsakio kↄ̃n Abɛdinɛgoo Luda tↄ́ zaaa sì, bùsu píngi gbɛ̃ ke bori kpareen yoo, weé à zↄ̃zↄ̃kↄ̃rɛ wà à ua kɛ tuburaa ũmɛ. Zaakɛ dii pãnde é fↄ̃ à gbɛ̃ mì sí lɛro.
 Ben kína Sadaraka kↄ̃n Mɛsakio kↄ̃n Abɛdinɛgoo gwena kàarańnɛ Babilↄnu bùsun.
-
-
-
 Kí Nɛbukanɛza bé èe yã kɛ̀ oo gbɛ̃ pínginɛ, bùsu gbɛ̃ píngi kↄ̃n borii kɛ̀ kú anduna guu píngio à bè: Àgↄ̃ kuu kↄ̃n aafiao maamaa!
 Má è à kɛ̀ maa mà dabuyã kↄ̃n yãbↄnsaɛ kɛ̀ Luda Musude kɛ̀mɛɛnↄ oare.
 À dabuyãnↄ bíta fá! À yãbↄnsaɛnↄↄ pãsĩ. À kpata yãana vĩro, à kíblena égↄ̃ kuu gurↄ píngimɛ.
@@ -21941,6 +21938,9 @@ Ai kína gↄ̃ yã pì o à yãa, kòto ke bↄ̀ ludambɛ à bè: Kí Nɛbuk
 Weé pɛ́mma wà n bↄ gbɛ̃nteenↄ tɛ́, nɛ́gↄ̃ kú kↄ̃n nↄ̀bↄsɛ̃tɛnↄ nɛ́gↄ̃ sɛ̃̀ soo lán zù bà. Nɛ́gↄ̃ kuu lɛ wɛ̃̀ swɛɛplaa ai ǹ gá dↄ̃ kɛ̀ Luda Musude bé à iko vĩ gbɛ̃ntee kpatanↄa, è gbɛ̃ kpá kpatan lán à yezi nà.
 Gwe gↄ̃ↄ yã kɛ̀ wà ò Nɛbukanɛza musu kɛ̀. Wà pɛ̀a wà à bↄ̀ gbɛ̃nteenↄ tɛ́, à sɛ̃̀ sò lán zù bà, kpíi à yàku. À mìkã gbã̀ lán kúu kã bà, à ↄnkↄkↄ bↄ̀bↄ sↄ̀ↄↄsↄↄↄ lán bã ↄnkↄkↄ bà.
 Kɛ̀ wɛ̃̀ swɛɛplaaa pì pàpa, mamↄma Nɛbukanɛza ma wɛ́ɛ sɛ̀ ma musu gwà, ben ma su ma làakaria. Ben ma Luda Musude sáabu kpà ma Gurↄpingide tↄ́ kpà ma bɛ̀ɛ lìnɛ. Zaakɛ à kíkɛɛ yãana vĩro, à kpata ègↄ̃ kuu gurↄ píngi.
+Gbɛ̃ kɛ̀ aↄ̃ↄ kú anduna guunↄ ń píngi dɛnɛ pↄ́ke ũro. È kɛ lán à yezi nà kↄ̃n gbãadee kɛ̀ aↄ̃ↄ kú musunↄ kↄ̃n gbɛ̃ntee kɛ̀ aↄ̃ↄ kú tↄↄtɛnↄ. Gbɛ̃ke è fↄ̃ à kpànɛro, gbɛ̃ke è fↄ̃ à benɛ bↄ́n èe kɛɛro.
+Gurↄↄ kɛ̀ ma su ma làakaria, ben ma ɛara ma su ma kíkɛgakuin kↄ̃n bɛ̀ɛo kↄ̃n bítakɛɛo. Ma ìbanↄ kↄ̃n ma bùsu gbãadeenↄ ma gbeka, aↄ̃ ma ka kpatan, ben ma iko dɛ káakupↄla.
+Mamↄma Nɛbukanɛza mɛ́ɛ musu Kína sáabu kpaa sa mɛ́ɛ bɛ̀ɛ liinɛ mɛ́ɛ à tↄ́ kpaa, zaakɛ à yãkɛnanↄↄ maa píngi, ègↄ̃ yã kɛɛ a zɛ́a. Eé fↄ̃ à gbɛ̃ kɛ̀ è a zĩnda sɛ́ lezĩ busa.
 Kí Bɛlisaza a bùsu gbãadeenↄ sìsi zĩbaa pↄ́bleea gↄ̃ↄn wàa sↄↄro, ben èe wɛ̃ɛ miińyo.
 Kɛ̀ à pↄↄ kɛ̀ í pìa nna, à bè wà mↄ́ kↄ̃n vura ímibↄnↄ kↄ̃n kondogi ímibↄ kɛ̀ a dezi Nɛbukanɛza sɛ̀ɛ Luda kpɛ́n Yerusalɛmunↄ lɛ à í mio, àpi kↄ̃n a bùsu gbãadeenↄ kↄ̃n a nↄↄnↄ kↄ̃n a nↄ yìgisainↄ.
 Ben wà mↄ̀ kↄ̃n togoo pìnↄ, aↄ̃ↄe í miio.
@@ -21971,6 +21971,7 @@ Tɛkɛli bè, wà n tìisi lɛ́ gwà kilooa wà è nɛ́ɛ kiloo sɛ́ro.
 Paasi bè, wà n kpata kpàatɛtɛ Midiãnↄ kↄ̃n Pɛsianↄnɛ.
 Bɛlisaza yã ò a ìbanↄnɛ, ben aↄ̃ gumusu tɛ̃a kↄ̃n vura kã̀mbɛɛo dà Daniɛlinɛ wà kpàakpa kɛ̀ wà bè, bùsu gbãadeenↄ gbɛ̃ aagↄ̃deen à ũ.
 Gwãavĩ dↄ̃nkↄ̃ pì guun wà Babilↄnia kí Bɛlisaza dɛ̀.
+Midiã borii kɛ̀ wè benɛ Dariusu bé à vɛ̃̀ɛ à gɛ̃ɛ ũ a wɛ̃̀ baaagↄ̃ awɛɛplaadee guu.
 À kà Dariusunɛ à bùsu gbãadeenↄ diɛ gↄ̃ↄn baswɛɛdo, ben à ń díɛdiɛ a bùsun píngi.
 À gↄ̃ↄn aagↄ̃ↄ dìɛ ń gbɛ̃nsinↄ ũ. Daniɛli nɛ́ gↄ̃ↄn aagↄ̃ↄ pìnↄ dokemɛ. Bùsu gbãadeenↄ è ń yãnↄ tↄ̃kɛ̃ gbɛ̃ pìnↄnɛ, lɛ wàton ásaru kɛ kínanɛro yãnzi.
 Daniɛli ↄ̃ndↄ̃ↄ wɛ́ɛbↄna dɛ gbɛ̃nsinↄla kↄ̃n bùsu gbãadeenↄ ń píngi, ben kína zɛ̀o à à diɛ a bùsu gbɛ̃nsi ũ.
@@ -21999,7 +22000,6 @@ Kí Dariusu takada kɛ̃̀ gbɛ̃ kɛ̀ aↄ̃ↄ kú a bùsu guunↄnɛ ń pín
 Ma yã kɛ̀ dìɛ ma bùsu gbɛ̃ pínginɛ, kɛ̀ aↄ̃gↄ̃ Daniɛli Luda vĩa vĩ aↄ̃ dↄnzi kɛnɛ. Zaakɛ Luda Wɛ̃̀ndide kɛ̀ kuu gurↄ píngin à ũ. À kpata yãana vĩro, ègↄ̃ kí blee gurↄ píngimɛ.
 È gbɛ̃ mì sí è ń bↄ. È dabuyãnↄ kↄ̃n yãbↄnsaɛnↄ kɛ musu kↄ̃n tↄↄtɛo. Àmbe à Daniɛli bↄ̀ músunↄ lɛ́zĩ.
 Daniɛli gbãaa è Dariusu kíblegurↄ kↄ̃n Pɛsia bori Sirusu kíblegurↄↄo.
-
 Babilↄnu kí Bɛlisaza kíblena wɛ̃̀ káaku guu Daniɛli wɛ́ɛgupu è, à yãke è a laasuu guu gurↄↄ kɛ̀ à daɛna a gádoa, ben à wɛ́ɛgupu pì yã kɛ̃̀ takadan à à yã mìnↄ ò.
 Daniɛli bè: Mɛ́ɛ guu gwaa wɛ́ɛgupu'ena guu gwãavĩ, ben ma ludambɛ ĩa mɛ̀n siigↄ̃ↄ è, aↄ̃ↄe kakaa ísia bítala.
 Ben pↄ́ bɛ̃ɛ bíta mɛ̀n siigↄ̃ↄnↄ bↄ̀ ísiaan, aↄ̃ borii bↄ̀ doodo.
@@ -22614,6 +22614,7 @@ Aↄ̃ nà górolinaa lɛ wà e wà bikũ, mↄde aↄ̃ↄe fↄ̃ro, zaakɛ �
 Ben aↄ̃ wii pɛ̀ Diizi wà bè: N yã nna Dii! Ǹton wa kaatɛ gbɛ̃ kɛ̀ wɛ̃̀ndibↄna yãnziro. Dii, ǹton wa diɛ taarideenↄ ũ à dɛna yã musuro, zaakɛ n n pↄyezi dàwemɛ.
 Ben aↄ̃ Yunusa sɛ̀ wà zù ísiaan, ben í pì zuzuna kpàɛ.
 Dii yã pì tò vĩa gbɛ̃ pìnↄ kũ̀ maamaa, ben aↄ̃ saa òa aↄ̃ lù sɛ̀nɛ.
+Ben Dii tò kpↄ̀ gbɛ̃̀ntɛ̃ bↄ̀ à Yunusa mↄ̀, ben à kɛ̀ kpↄ̀ pì gbɛɛɛn fãantɛ̃ aagↄ̃ gwãavĩ aagↄ̃.
 Zaa kpↄ̀ pì gbɛɛɛn Yunusa wɛ́ɛ kɛ̀ Dii a Ludaa à bè:
 Ma lɛ́ zù Diizi ma kagurakɛna guu, ben à wèmala. Zaa gɛ̀wãa lↄ̀n ma wii pɛ̀, ben à ma yã mà.
 N ma zu ísia lↄ̀n ai zaa à guragura, ísↄ̃ dìdima kↄ̃n à kakanao, n ísↄ̃kana fùta táa ò ma mìla.
@@ -22624,7 +22625,6 @@ Kɛ̀ má yezi mà anduna tó, Dii, n yã dↄ̀magu, ben ma wɛ́ɛ kɛ̀mma, 
 Gbɛ̃ kɛ̀ aↄ̃ pↄ́ gina yã kũnanↄ kɛ̃̀ Luda aubarikaa,
 mapi sↄ̃, mɛ́ saa omma kↄ̃n sáabukɛnao, mɛ́ lù kɛ̀ má sɛ̀nnɛɛ fĩa bo. Dii bé è ń mì sí.
 Kɛ̀ Dii yã dà kpↄ̀ pìnɛ, ben à Yunusa pìsi ísiaa lɛ́zi.
-
 Dii yã ò Yunusanɛ à gɛ̃̀n plaade dↄ à bè:
 Ǹ fɛɛ ǹ gá wɛ́tɛda bíta kɛ̀ wè be Ninɛva guu ǹ yã kɛ̀ má ònnɛɛ kpàakpa kɛńnɛ gwe.
 Ben Yunusa fɛ̀ɛ à gàa Ninɛva lán Dii ònɛ nà. Ninɛva sↄ̃ wɛ́tɛ bítamɛ maamaa. Tá kɛ̀ weé o wà wɛ́tɛ pì paa wà bↄo kà gurↄ aagↄ̃ tá ũ.
@@ -23205,12 +23205,12 @@ Tia la eè be wadadeenↄn aubarikadeenↄ ũ. Ée daa zaakɛrinↄ bé wèe ka
 Ben gbɛ̃ kɛ̀ aↄ̃ↄ Dii vĩa vĩinↄ yã ò kↄ̃o, ben à swã kpà ń yãzi à mà. Ben wà gbɛ̃ kɛ̀ aↄ̃ↄ Dii vĩa vĩi kɛ̀ aↄ̃è laasuu lɛ́anↄ tↄ́ kɛ̃̀ dↄngu takadan à aɛ.
 Mamↄma Dii Zĩ̀kpɛde ma bè gurↄↄ kɛ̀ ma bↄ kↄ̃n yão, aↄ̃égↄ̃ dɛ ma pↄ́ ũ ma auziki ũ. Mɛ́ sùu kɛńyo lán gbɛ̃ è sùu kɛ kↄ̃n a nɛ́ kɛ̀ èe zĩi kɛɛnɛo nà.
 É gbɛ̃ maaanↄ kↄ̃n gbɛ̃ zaaanↄ dↄ̃kↄ̃zi sa, gbɛ̃ kɛ̀ aↄ̃ↄe dↄↄ Ludazinↄ kↄ̃n gbɛ̃ kɛ̀ aↄ̃ↄe dↄↄziroonↄ.
-
-
-
-
-
-
+Mamↄma Dii Zĩ̀kpɛde ma bè: À ma! Gurↄↄ pì e mↄↄ, eégↄ̃ wãa lán mↄ̀datɛ bà, bensↄ̃ wadadeenↄ kↄ̃n zaakɛrinↄ égↄ̃ dɛ lán sɛ̃̀ kori bà. Gurↄↄ pì é ń kpata ń píngi, aↄ̃ kãsãa ke aↄ̃ ↄnɛ é gↄ̃ro.
+Amↄa kɛ̀ á ma vĩa vĩinↄ sↄ̃, a mìsina Ɔfãntɛ̃ é bↄ, aafia égↄ̃ kú à gupuraazi. É bↄɛ àgↄ̃ vĩvĩi lán zùnɛ kɛ̀ wà ń gbáɛnↄ bà.
+Mamↄma Dii Zĩ̀kpɛde ma bè: Gurↄↄ kɛ̀ ma bↄ kↄ̃n yão, é kìti pá gbɛ̃ zaaanↄa, aↄ̃égↄ̃ dɛ lán túbu bà a gbá gĩzĩ.
+À tó doka kɛ̀ má kpà ma zↄ̀bleri Musaa zaa Orɛbu gↄ̃ dↄagu, yã kɛ̀ má dìɛ Isarailinↄnɛ kↄ̃n yã kɛ̀ má dàńnɛo.
+À ma! Mɛ́ annabi Ilia zĩawa ai ma mↄ́gurↄ bíta naasidee gↄ̃ gá ká.
+Eé tó denↄ pↄↄ gↄ̃ kú ń nɛ́nↄa bensↄ̃ nɛ́nↄ pↄↄ égↄ̃ kú ń denↄa. Tó lɛnlo, mɛ́ mↄ́ mà ↄ pãɛ a bùsua mà lɛ́ kɛare.
 Ibraĩ kↄ̃n Daudao bori Yesu Kirisi bↄzian yɛ̀:
 Ibraĩ Isaaku ì, Isaaku Yakubu ì, Yakubu Yuda ì kↄ̃n a vĩ̀inↄ kↄ̃n a dãaronↄ,
 Yuda Pɛrɛzi kↄ̃n Zɛrao ì kↄ̃n a nↄ Tamao, Pɛrɛzi Ɛzɛrↄnu ì, Ɛzɛrↄnu Ramu ì,
@@ -27691,7 +27691,7 @@ Lán gbɛ̃ke é fↄ̃ à bↄ beee kpɛɛro nà, à a zĩnda kũ tɛɛɛ. Àt
 A mↄ kↄ̃n gbɛ̃ kɛ̀nↄ gura kɛ̀, aↄ̃ↄe ↄ kɛ wa tãakpɛ pↄ́kearo aↄ̃ↄe wa tãa tↄ́ zaaa síro.
 Beee yãnzi, tó Dɛmɛtɛriu kↄ̃n a pìri daanↄ yã vĩ kↄ̃n gbɛ̃keo, yãkpaɛkɛgurↄↄ kuu kↄ̃n yãkɛkɛrinↄ. Aↄ̃ gá kↄ̃ káara kɛ gwe.
 Tó á yã pãnde vĩ dↄ, weé gↄ̃gↄ̃are kakↄ̃ana kɛ̀ gbãadeenↄↄ sìsi guu.
-Zaakɛ weé fↄ̃ wà wa taari e zↄka kɛ̀ wà kà gbã̀a kɛ̀kii yãnzi. Wé yãzɛdee e wà o zↄka pì musuro, zaakɛ à gbázɛ vĩro.
+Zaakɛ weé fↄ̃ wà wa taari e zↄka kɛ̀ wà kà gbã̀a kɛ̀kii yãnzi. Wé yãzɛdee e wà o zↄka pì musuro, zaakɛ à gbázɛ vĩro. Yãbee'ona gbɛran à gbɛ̃nↄ gbàrɛ.
 Kɛ̀ zↄka yã̀a, Pↄlu Yesudeenↄ kàkↄ̃a à ń gbá swɛ̃̀ à lɛ́ zàḿma, ben à gàa Masedonia.
 Kɛ̀ èe gɛ̃tɛɛ bùsu beeela, à gbɛ̃nↄ gbà swɛ̃̀ kↄ̃n yãnↄ pari ai à gàa à kào Girisi,
 ben à mↄ aagↄ̃ↄ kɛ̀ gwe. Kɛ̀ èe gaa gɛ̃ góro'itɛn lɛ à tá Siria bùsun, à mà Yudanↄ lɛ́ kpàkↄ̃sↄ̃azi, ben à zɛ̀o à ɛara à tá kↄ̃n Masedonia kpaao.

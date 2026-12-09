@@ -926,6 +926,7 @@ Laivanɨ wɨdaꞌ “Nyɨraavaangewaalyɨ, aataasɨ, aataravajɨ nɨmɨre jɨlɨ
 <range>
 <range>
 <range>
+<range>
 Jaikopɨ kaanna wɨna yakegaaꞌ dara wanganakeꞌ “Nɨmɨjɨ Gotɨyare mamaayara ejelɨyarajɨ mwaaiho.” Sara daka Jaikopɨ sɨhumale yaasadɨvɨsaraavɨ gathaakaanga Yɨzorɨna wɨdaasaꞌ. Yaasadɨvɨsara kaanna waweva Yɨzorɨ wɨdeꞌ “Jaikopɨ gɨmɨnyawɨnna bɨvanɨꞌ. Gamɨre gɨlyɨvɨta naanga warɨka.” Yaasadɨvɨsara Yɨzorɨ wɨꞌneva kaanna bɨna yeva Jaikopɨmɨ wɨdeꞌ “Yɨzolyɨ aꞌmwe kwala naangerajɨ sara bɨvanɨgava.” Miꞌna kudeꞌ Jaikopɨ lɨka yaka Gotɨyarɨ wɨdaꞌ “Gɨhaimwagɨdeinyɨ nyɨdahɨnyaꞌ ‘Gɨmɨre kaimɨraaya kwala naanga yɨmaꞌnɨpɨꞌdere.’ Nyɨgaimwadɨnyaigɨnyɨ. Nabaai dahaaꞌ nɨmɨre gɨlyɨvɨta naanga warɨꞌ. ‘Gɨnnya angewɨnna dɨwodera,’ nyɨdahɨnyaꞌ saꞌ nyɨdaakaanga Yɨzorɨna nɨmɨ lɨka yena ‘Yɨzoi naneramakadɨka!’ dena ‘Nyɨgaimwana!’ gɨthɨwa.”
 <range>
 <range>
@@ -958,7 +959,6 @@ Jaikopɨ gamɨrengɨ kudaasaꞌ kumɨza gamɨre gɨlyɨvɨtajɨ Aalya Javokɨ ma
 <range>
 <range>
 <range>
-
 Jaikopɨ dara wanganakeꞌ “Yɨzolyɨ gamɨre aꞌmwerajɨ sara jɨnɨgava!” Daka gannyangɨ wavɨlaꞌna yaꞌ. Wavɨlaꞌna kyaꞌ Lɨyaasɨ Rasalasɨ kaimɨraayajɨ aꞌmwe wɨdaayadisawaalyɨ sa mɨdɨnna yeꞌ. Mɨdɨnna kyeꞌ Jaikopɨ gathaakaangeryawɨnna bɨna. Bɨna kyaꞌ Yɨzoi tewaanya mwaalaka “Jaikopɨjɨ ata bwaꞌnaka!” daka kaanyɨveꞌna bɨna kyaꞌ kɨnna maredɨnagi. Miꞌna kamaredɨnagi Jaikopɨmɨva bɨna yeva Yɨzorɨna “Ata bwaꞌnaana!” dɨna yeva ata bwaꞌnyɨna yeꞌ. Tɨviꞌna bwaꞌnyɨna kyeꞌ Yɨzoi wɨdaꞌ “Jɨlɨkyaawarya nɨmɨnyɨne makabɨwaanya waramaryana!” Sara kudaꞌ Jaikopɨ “Nɨmɨ kuneinyɨ daaka!” kudaꞌ Yɨzoi maaraꞌ. Yɨzoi miꞌna maaraka wɨdaꞌ “Nemɨjɨ sarɨmɨjɨ sanna kaanyaana!” Sara kudaꞌ Jaikopɨ wɨdaꞌ “Nɨmɨre jɨlɨkyaawaryajɨ nɨmɨre kaimɨraayajɨ kave kave wɨna yɨna yaadennera.” Tɨviꞌna kudaꞌ Yɨzolyɨ gannya wɨdaayadɨvɨsarajɨ sara Jaikopɨ yagalyaꞌmaꞌna yeva Kwaaka Sɨyaana waweꞌ. Kaanna kwaweꞌ angeba Sekɨmɨ Kwaaka Kainanɨ mannɨkebanna yɨꞌmavaawɨna yaka kwaaka mubaka saba mwaalaꞌ. Miꞌna mwaalaka Yɨzɨrelɨ Gotɨyarɨne simɨnyeꞌ lɨvalaabaꞌ.
 <range>
 <range>
@@ -27691,7 +27691,7 @@ Dɨvi aꞌmwe naangei Anga Epazaazɨ pɨkarɨyɨkwia yavɨkaryadei kwala bwaꞌn
 Sareꞌ dareꞌnesɨ. Aꞌmwe daraarɨ makabɨwaasaraai Aatemizavɨre yɨleangevɨ kuka mipalamaryɨwaala. Nemɨre Naangevɨna bɨrala myɨwaala!
 Sarevɨdaaꞌnyɨ Dɨmitɨrɨyaazalyɨ gamɨjɨyarajɨ dɨnyɨna ‘Aꞌmwe pwarɨ kotɨyaꞌna wɨdaana!’ dɨnyɨna yɨpɨjaꞌ kotɨyagaaꞌ aꞌmwe naangeraayawɨnna kwawapɨjɨ yagaainaka salyɨ sahwarajɨ kamwaalapɨjɨ jawɨbwarakɨpɨꞌdera.
 Yagaala pɨrɨꞌ warɨkeꞌ daakajɨ aꞌmwera nayaa kyɨkabapɨjɨ, sagaaꞌ dɨzɨla!
-Sareꞌ dareꞌnesɨ. Dahaaꞌ sara yɨvanɨgasaꞌna gaꞌmaanɨyara ‘Aꞌmwera kayaaꞌna yɨvanɨgasara daaka!’ dɨnɨpɨꞌjɨwaava? Jaka naangeꞌ wɨdɨvanɨgasaihɨrɨna naangera kanedapɨjɨ ‘Baaꞌna dɨvanɨgasaihɨlaka?’ nemɨ gara wɨdaazɨwona! Aawano, nemɨ yagaala mujɨ yaadeinera.”
+Sareꞌ dareꞌnesɨ. Dahaaꞌ sara yɨvanɨgasaꞌna gaꞌmaanɨyara ‘Aꞌmwera kayaaꞌna yɨvanɨgasara daaka!’ dɨnɨpɨꞌjɨwaava? Jaka naangeꞌ wɨdɨvanɨgasaihɨrɨna naangera kanedapɨjɨ ‘Baaꞌna dɨvanɨgasaihɨlaka?’ nemɨ gara wɨdaazɨwona! Aawano, nemɨ yagaala mujɨ yaadeinera.” Sara wɨdaka wɨdaꞌ “Aꞌmweihi sarɨnnya angengɨ dɨwila!” Kudaꞌ kaanna wɨna yeꞌ.
 Aꞌmwera kayaaꞌna yesagaaꞌ wavɨlaꞌna kyaꞌ mɨdɨdɨvɨsara yɨkabyaꞌna Polɨ pwaraavɨ wɨdaasɨna yaꞌ. Wɨdaasɨna kyaꞌ mɨdɨdɨvɨsara yɨkabɨna kyeꞌ yɨvaimwagyaꞌnajɨ dɨhaaꞌbwasaꞌnajɨ yagaala wɨdaka wɨdaꞌ “Kaanya wɨdera. Tewaanya dɨmwaalyɨla!” Miꞌna wɨdaka Maazathonɨya sawɨnnei yaꞌmaꞌna yaꞌ.
 Yaꞌmaꞌna yaka kwaaka sangɨ yagaala naanga aꞌmweraavɨ dɨragɨnyaꞌ dɨhaaꞌbwasaꞌna wɨjɨwaakada kaanya yamarina yaꞌ. Kaanya yamarina yaka Kwaaka Gɨrizana yɨꞌmavaawɨna yaka
 saba lawe dɨkaai dɨsa wavɨlaꞌdaasɨ mwaalɨna yaꞌ. Mwaalɨna yaka “Sɨpɨyaꞌ Kwaaka Sɨrɨyana nyɨmakwodera,” yawɨraka dara wɨꞌnakeꞌ “O, Juyara Polɨnyɨ nyɨramakɨpɨꞌdera daaka!” Sara daka “Maazathonɨyana ayɨna wɨlaawɨdeinyɨra.”

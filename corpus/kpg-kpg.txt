@@ -926,6 +926,7 @@ Aanei la nia hadu ne bae ko au i tau mehanga, gei deenei di hadu haga lang
 Di bae hadu mo di hadu haga langahia la nia mee haga langahia. Au e deemee di hana e diiagi gi muli di bae hadu belee heebagi adu, gei goe hogi e deemee di diiagi gi muli tagabae hadu be go di hadu hagalangahia belee heebagi mai.
 Di God o Abraham mo di God o Nahor e hagiaga nia donu i tau mehanga.” Gei Jacob guu hai dana hagamodu i di ingoo di God e daumaha ginai dono damana go Isaac, bolo ia ga daudali di hagababa deenei.
 Mee ga daaligi dana manu, ga tigidaumaha i hongo di gonduu, ga gahi mai ana daangada gi di miami. I muli di nadau miami, digaula gaa kii di boo deelaa i hongo di gonduu.
+Luada loo dono daiaa, Laban gaa hongi nia dama ana dama ahina mo ana dama ahina e hai di haga maewae, ga hagatanga gaa hana gi dono guongo.
 Di madagoaa hua Jacob e hana i dono ala, gei mee ga heetugi gi digau di langi a God.
 Dono madagoaa hua ne mmada gi digaula, gei mee ga helekai, “Aanei digau dauwa a God.” Gei mee ga haga ingoo di gowaa deelaa bolo “Mahanaim”.
 Jacob ga hagau ana daangada kae hegau i ono mua gi dono duaahina daane go Esau i lodo di guongo go Seir, dela e haga ingoo labelaa bolo Edom.
@@ -958,7 +959,6 @@ Jacob ga helekai adu, “Hagia mai malaa do ingoo.” Gei mee ga helekai
 Jacob ga helekai, “Au guu mmada gi nia hadumada donu o God, gei au deenei hua e mouli”, gei mee ga haga ingoo di gowaa deelaa bolo Peniel.
 Di laa gaa hobo, gei Jacob ga hagatanga i Peniel, gei mee gu habehabe i dono gaba la guu mmae.
 Dangi nei gei di madawaawa Israel hagalee gai di goneiga dela i hongo tudaginga o di gaba manu, idimaa deelaa di goneiga ne tugi go tangada i di gaba o Jacob.
-
 Jacob gaa mmada gi Esau e hanimoi mo ana daane e haa lau, gei mee gaa duhe nia dama lligi i Leah, Rachel mo nia lodo hege dogolua.
 Mee gaa hai nia lodo hege mo nau dama gii hula i mua, nomuli go Leah mo ana dama, muliagina go Rachel mo Joseph.
 Jacob gaa hana i mua digaula, ga bala gi lala gi hongo di gelegele hagahidu i dono hanimoi gi dono duaahina.
@@ -1709,10 +1709,6 @@ Gei digau hai mogobuna o Egypt guu hai hogi nadau mogobuna beelaa, gei di ha
 Gei di king gaa huli gaa hana gi dono hale, gei di mee ne haga ngalua dono manawa i nia mee aanei ai.
 Malaa, digau Egypt gu geligeli nadau madapua i daha mo di monowai belee inu ai ginaadou. Idimaa digaula gu deemee di inu nia wai o di monowai damana.
 Nia laangi e hidu i muli o Dimaadua ne hagamaawa di monowai, gei di lua hagaduadua gaa hai.
-
-
-
-
 Dimaadua ga helekai gi Moses, “Hana gi di king, helekai gi mee boloo, ‘Aanei nnelekai Dimaadua: Diagia agu daangada gii hula, e daumaha mai gi di Au.
 Maa goe ga hagalee hai digaula gii hula, gei Au ga hagahuaidu goodou gi nia kailuu gii honu i hongo do henua hagatau.
 Nia kailuu ga logowaahee i lodo di monowai Nile, ga lloo aga gi lodo doo hale, mo lodo do ruum kii, mo hongo doo hada, mo lodo nia hale oo gau aamua mo au daangada, mo lodo au mee daa palaawaa, mo au gowaa hai meegai.
@@ -1741,6 +1737,10 @@ Di king ga gahi mai a Moses mo Aaron, ga helekai gi meemaa boloo, “Goolu
 Moses ga helekai, “Deemee di hai beenaa, idimaa tigidaumaha manu dela e hai go gimaadou ang gi Dimaadua go di madau God, le e haga lodo huaidu digau Egypt. Maa gimaadou ga hai hegau gi nia manu ala e hagahuaidu nadau manawa, ga tigidaumaha iei gimaadou, gaa mmada ginai digaula, gei ogo digaula ga dilidili gimaadou gii mmade.
 Gimaadou belee hula gi lodo di anggowaa i lodo nia laangi e dolu e tigidaumaha gi Dimaadua go di madau God, be nia helekai a Mee ala ne hai mai gi gimaadou.”
 Di king ga helekai, “Au ga hagau goodou e daumaha gi Dimaadua go di godou God i di anggowaa dela e hoohoo mai, hagalee mogowaa. Dalodalo laa i di au.”
+Gei Moses ga helekai, “Di madagoaa hua dela ga hagatanga iei au i ginei, gei au ga dalodalo gi Dimaadua, gei daiaa nia lamu gaa hula gi daha mo goe mo au gau aamua mo au daangada huogodoo. Goe hudee halahalau ina labelaa gimaadou be dugu gimaadou ala belee hula e daumaha gi Dimaadua.”
+Moses ga hagatanga gi daha mo di king gaa hana, ga dalodalo ang gi Dimaadua.
+Gei Dimaadua gu dumaalia gi talodalo a Moses ne hai. Nia lamu gu de igolo i baahi di king mo digau aamua mo di gau huogodoo. Di lamu e dahi ne dubu i golo ai.
+Gei di king gu haga hamaaloo ono lodo hua igolo, hagalee hagau digau Israel.
 Gei Dimaadua ga helekai gi Moses, “Hana, hai gi di king o Egypt bolo Yihowah go di God o digau Hebrew le e helekai boloo, ‘Heia agu daangada gii hula gi daumaha mai gi di Au.
 Maa goe ga daahi hua digaula gi dee hula,
 gei Au ga daaligi au manu gii mmade: nia hoodo, ‘donkey’, ‘camel’, kau, siibi mono kuudi.
@@ -2112,7 +2112,6 @@ Maa di kau ga daaligi dana hege daane be ahina, tangada dana kau e hui nia s
 mee e hai gii hui di manu gi tangada ana manu, gei e mee di hai mee gi di manu ne made.
 Maa di kau daane o tangada ga daaligi di kau daane o tangada i golo, nia daane dogolua aanei le e hui gi daha di kau deelaa e mouli, ga wwae lua nia bahihadu i ginaua. Meemaa belee wwae labelaa i ginaua nia goneiga di kau dela ne made.
 Gei di manu le e nnoo mau e heheebagi gi nia manu, gei tangada dana manu digi duulia dana manu, mee e hagahumalia tangada ne made dana manu, e wanga gi mee dana manu mouli, gei mee e hai mee gi di manu ne made.
-
 “Maa tangada ga gaiaa dana kau be siibi ga daaligi be e hui di maa gi daha, mee e hai loo gii hui gi muli ana kau e lima ang gi di kau e dahi, mo ana siibi e haa ang gi di siibi e dahi.
 Tangada gaiaa le e hai loo gii hui gi muli ana mee ne gaiaa. Maa mee ana mee ai, mee e hui ia gi daha be di hege e hui ana mee ne gaiaa. Maa di kau, ‘donkey’ be di siibi gaa gida mouli i baahi tangada deenei, mee e hui ana manu e lua ang gi di manu e dahi. “Maa tangada gaiaa gaa poo e ulu i di boo gi lodo di hale tangada, ga daaligi gaa made, tangada dela ne daaligi tangada gaiaa le e hagalee hala, maa di mee deenei ne hai i di aa, gei tangada dono hale e hala di daaligi tangada gaiaa.
 <range>
@@ -2143,6 +2142,7 @@ idimaa ma deelaa hua di gahu o maa e haga mahanahana ai. Ma di aha i�
 “Hudee helekai huaidu i God, hudee hagahuaidu ina di tagi o godou daangada.
 “Tigidaumaha ina mai gi di Au godou huwa laagau, godou waini, mo godou lolo olib i di madagoaa nia maa gu togomaalia. “Gaamai gi di Au godou dama daane ulu mmaadua.
 Gaamai gi di Au di ulu madua o godou kau mo godou siibi. Dugu ang gi di ulu madua gii noho i baahi dono dinana i nia laangi e hidu, gei di walu laangi, tigidaumaha ina mai gi di Au.
+“Goodou go agu daangada, deenei laa goodou hudee geina loo nia goneiga o dahi manu ma ga daaligi go nia manu lodo geinga; malaa, wanga ina gi nia paana.
 “Hudee hagadele ina nnelekai dilikai, hudee hagamaamaa ina tangada e hala gi di hai hegau gi nnelekai hagalee donu.
 Hudee daudalia di baahi dogologo ma ga hai gee be e hai nadau helekai hai gee e hagahuaidu nia donu.
 Hudee hai baahi hala gi tangada hagaloale i lodo dono gabunga.
@@ -2848,13 +2848,6 @@ Tangada deelaa le e hai loo gi hagadonu labelaa dana mee dela digi gaamai,
 Maa tangada i goodou ga dibaiaa hua gaa oho dana haganoho i nia haganoho o Dimaadua, geia guu doo gi lodo di hala, e hai gii hui dana huaidu deelaa.
 Mee e hai gi gaamai gi tangada hai mee dabu dana siibi daane be di kuudi daane dela ono milimilia ai, e hai tigidaumaha haga donu. Di hui o di manu deelaa le e daudali hua gii hai be di mee dela gu haganoho. Tangada hai mee dabu ga hai tigidaumaha e wwede nia huaidu ala ne dibaiaa hua gaa hai go tangada deelaa, gei ono huaidu la ga maahede.
 Deenei tigidaumaha dela e haga donu di huaidu dela ne hai go tangada ang gi Dimaadua.
-
-
-
-
-
-
-
 Dimaadua gaa wanga gi Moses nia haganoho aanei:
 Tigidaumaha le e hai gii hai, maa tangada i goodou gu ihala ang gi Dimaadua i dono dee hiihai e wanga gi muli di mee dono duaahina Israel ne dugu i dono baahi, be e gaiaa dana mee i baahi o mee, be e halahalau a mee gaa kae di mee a maa,
 be e hai dana kai dilikai i di mee dela ne ngala gaa hai dana hagamodu bolo ia digi gidee ia di maa.
@@ -2878,6 +2871,13 @@ i di hai o di hagadabu tangada hai mee dabu mai di madawaawa Aaron: I 
 Di palaawaa deenei le e unugi gi nia lolo gaa dunu i hongo di mee pilain mee. Nomuli gei mee ga ginigini di maa ga tigidaumaha gadoo be tigidaumaha huwa laagau. Di hauiha o di maa le e haga tenetene di manawa o Dimaadua.
 Digau huogodoo di madawaawa Aaron ala ma gaa hai nnegau o tagi aamua hai mee dabu le e hai gii hai tigidaumaha deenei i nia madagoaa huogodoo. Nia mee aanei le e hai gii dudu hagatau e hai tigidaumaha ang gi Dimaadua.
 Tangada e gai dana mee i tigidaumaha huwa laagau dela ma ga tigidaumaha go tangada hai mee dabu ai, huogodoo e hai gii dudu.
+Dimaadua ga helekai gi Moses,
+bolo gi hagi anga ina gi Aaron mo ana dama daane nia haganoho aanei i di hai o tigidaumaha wwede nia huaidu: Di manu dela e hai di mee e tigidaumaha wwede nia huaidu, le e daaligi i baahi ngeia di gowaa dudu tigidaumaha, i di gowaa dela e daaligi ai nia manu ang gi tigidaumaha dudu. Tigidaumaha deenei le e dabuaahia huoloo.
+Tangada hai mee dabu dela ma ga tigidaumaha di manu deenei le e hai gii gai nia goneiga di manu i lodo di gowaa dabu, i lodo di abaaba di Hale laa Dimaadua.
+Tangada, be dahi mee dela ma gaa bili gi nia goneiga o di manu deelaa, le e huaidu ang gi deia, idimaa di manu deelaa le e dabu. Ma nia dodo o di manu gaa tale gi di ingoo hua di gahu, gei di gahu deelaa e hai gi nnogu i lodo di gowaa dabu.
+Nia goneiga di manu gaa dunu i lodo di boolo dela ne hai gi nia gelegele, gei nomuli, ohoina di boolo deelaa. Gei di maa gaa dunu i lodo di boolo ne hai gi nia baalanga, gei di maa e hai gii olo ga gaugau gi nia wai.
+Nia daane huogodoo di madahaanau o tangada hai mee dabu le e mee hua di gai tigidaumaha deenei. Tigidaumaha deenei le e dabuaahia huoloo.
+Maa digaula gaa kae nia dodo o di manu deelaa gi lodo di Hale laa e hai hegau i taumaha e tigidaumaha e wwede nia huaidu, nia goneiga o di manu deelaa la hagalee gai, e hai gii dudu.
 Aanei nia haganoho di hai nia tigidaumaha ala koia e dabu e hui nia mee hala.
 Di manu dela e tigidaumaha, le e daaligi i baahi ngeia di gowaa dudu tigidaumaha, i di gowaa dela e daaligi ai nia manu ala e hai tigidaumaha dudu, gei nia dodo le e llingi gi nia baahi e haa o di gowaa dudu tigidaumaha.
 Nia kiliidi huogodoo o di manu le e daa gi daha ga tigidaumaha i hongo di gowaa dudu tigidaumaha deelaa, ala go nia kiliidi o di hugu, mo nia kiliidi ala i di gili nia mee ala i lodo,
@@ -4229,6 +4229,21 @@ Digaula gaa hula gi lala mouli gi baahi digau mmade mo nadau goloo. Tenua 
 Digau Israel huogodoo ala nogo i golo guu llele gi daha i di nadau longono digaula ala ne tangitangi. Digaula nogo wwolo boloo, “Llele gi daha! Tenua la ga hagabugu gidaadou labelaa!”
 Dimaadua ga hagau mai dana ahi gu ulaula guu dudu digau e lua lau madalima (250) ala nogo dahi aga nadau ‘incense’.
 Dimaadua ga helekai gi Moses,
+“Helekai gi Eleazar tama daane Aaron, tangada hai mee dabu, gi daawa ina nia baisin dugu ahi ne hai gi nia baalanga mmee, gi daha mo nia mee ala guu wwele, ga haga monnono nia malala nia maa i di gowaa mogowaa, idimaa nia baisin aalaa le e hagamadagu.
+Nia baisin aanei la gu hagamadagu i nadau dahi aga gi di gowaa dudu tigidaumaha Dimaadua. Malaa, kaina nia baisin o digau ala ne daaligi i nadau ihala, duugia gi baabaa, e uhi di gowaa dudu tigidaumaha. Deenei le e hai di haga iloo haga lliga ang gi digau Israel.”
+Malaa, Eleazar tangada hai mee dabu gaa kae nia baisin dugu ahi, gaa tugi gi baabaa e hai di uhi ni di gowaa dudu tigidaumaha,
+gii hai be nnelekai Dimaadua ne hai ang gi Moses. Deenei la di haga iloo haga lliga ang gi digau Israel bolo tangada dela hagalee di hagadili ni Aaron hagalee hanimoi gi di gowaa dudu tigidaumaha, e dudu ana ‘incense’ ang gi Dimaadua. Maa mee ga hanimoi gi di gowaa dudu tigidaumaha, mee ga daaligi gii made, gii hai be di hai dela ne hai gi Korah mo ana daangada.
+Di laangi nomuli di golohenua hagatau gu helekai hai baahi gi Moses mo Aaron, ga helekai, “Goolua gu daaligi hunu gau o nia daangada Dimaadua.”
+I muli di nadau dagabuli huogodoo belee helekai hai baahi gi Moses mo Aaron, digaula gaa huli gi di Hale laa gaa mmada gi di gololangi e hagaholi di maa ge di maahina o Dimaadua gu maahina i di gowaa deelaa.
+Moses mo Aaron gaa hula gaa tuu i mua di Hale laa,
+gei Dimaadua ga helekai gi Moses,
+“Mmaanege gi muli gi daha mo digau aanei gi daaligi digaula ko Au!” Meemaa dogolua gaa pala gi lala, nau golomada gu i hongo di gelegele,
+gei Moses ga helekai gi Aaron, “Kaina dau baisin dugu ahi, wanga ina ono malala gaa mai di gowaa dudu tigidaumaha, wanga ina ono ‘incense’ gi hongo nia malala aalaa. Kaina haga limalima gi nia daangada, heia taumaha haga madammaa. Haga limalima. Di hagawelewele Dimaadua la gu daamada, ge taumagi la gu daamada.”
+Aaron gu hagalongo, guu kae dana baisin dugu ahi, guu lele gu ulu adu gi lodo digaula ala e dagabuli. Dono madagoaa ne gidee bolo taumagi la gu daamada, gei mee gaa wanga nia ‘incense’ gi hongo nia malala gaa hai taumaha o di haga madammaa o nia daangada.
+Di hai deenei guu hai taumagi gii noho, gei mee guu duu i mehanga digau mmade mo digau mouli.
+Digau ala ne mmade le 14,700, digi daulia digau ne mmade i baahi o Korah.
+Di madagoaa taumagi ne noho, gei Aaron gaa hana gi Moses i di bontai o di Hale laa.
+Dimaadua ga helekai gi Moses,
 “Helekai gi digau Israel bolo gi gowadu nia dogodogo e madangaholu maa lua, e dahi mai di tagi o di madawaawa e dahi. Hihia di ingoo taane deelaa i hongo dana dogodogo,
 ge hihia di ingoo Aaron i hongo togodogo digau Levi. Togodogo e dahi ang gi tagi o di madawaawa e dahi.
 Kaina nia maa gi di Hale laa dela e noho iei Au, gaa dugu i mua Tebedebe o di Hagababa, di gowaa dela e heheetugi iei Au adu gi di goe.
@@ -4241,21 +4256,6 @@ Dimaadua ga helekai gi Moses, “Dugua togodogo Aaron i mua Tebedebe o di 
 Moses guu hai be di hai Dimaadua ne helekai ai.
 Digau Israel ga helekai gi Moses, “Malaa, deenei hua di madau hagalawa!
 Di ingoo hua tangada ma ga hanimoi gi hoohoo gi di Hale laa le e made. Malaa, gimaadou e humalia hua belee mmade!”
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Dimaadua ga helekai gi Aaron, “Goe mo au dama daane, mo digau Levi e kae di hagaduadua gi godou hegau ihala ala ma gaa hai go goodou gi muli i lodo di Hale laa dela e noho iei Au no lodo; gei ma kooe hua mo au dama daane ala e kae di hagaduadua gi godou mee hala ala e hai go goodou i lodo godou hegau hai mee dabu.
 Laha mai godou duaahina, ala go di madawaawa Levi, e ngalua dalia goodou e hagamaamaa goodou i di madagoaa goe mo au dama daane ma ga ngalua i lodo di Hale laa.
 Digaula e hai gii hai nadau waawa hegau adu gi di goe, mo nadau waawa ang gi di Hale laa, gei digaula hagalee bilibili gi nia mee haga madagu ala i lodo di Gowaa Dabu be gi di gowaa dudu tigidaumaha. Maa digaula gaa bili gi nia maa, gei digaula mo goe ga daaligi gii mmade.
@@ -4647,6 +4647,7 @@ Heia tigidaumaha dudu e hai ai tigidaumaha o nia meegai ang gi Dimaadua,
 Wanga ina dalia nia tigidaumaha dudu aanei nia tigidaumaha huogodoo ala bolo e hai gii hai i di laangi matagidagi.
 <range>
 Aanei nnaganoho o nia tigidaumaha dudu, nia tigidaumaha huwa laagau, nia tigidaumaha waini, mo nia tigidaumaha o di hagadaubuni ala e hai go goodou gi Dimaadua i godou daumaha. Aanei le e hagabuni ang gi nia tigidaumaha o godou hai hagamodu be nia tigidaumaha mai godou hiihai.
+Malaa, Moses ga hagi anga nia mee huogodoo a Dimaadua ala ne hagi anga gi deia.
 Moses ga helekai nnelekai aanei gi nia dagi nia madawaawa digau Israel:
 Tangada dela ma gaa hai dana hagababa hagamodu belee wanga dana mee gi Dimaadua, be e hai dana hagamodu bolo ia hagalee hai dahi mee, mee hagalee hai loo gi oho dana hagababa ne hai, mee e hai loo gii hai ana mee huogodoo ala bolo e hai koia.
 Tama ahina e noho i di hale dono damana ma gaa hai dana hagamodu bolo ia e wanga dana mee gi Dimaadua, be e hagababa bolo ia hagalee hai dahi mee,
@@ -4663,7 +4664,6 @@ Di lodo di ahina deelaa la ono donu i golo e daahi be e dugu di hagamodu b
 Gei hila hua be taane i di laangi e dahi i muli dono longono di hagamodu, gei mee digi hai dono dee donu ginai, di ahina deelaa e hai loo gii hai ana mee huogodoo ala ne hagamodu koia bolo e hai. Taane la gu hiihai gi di hagamodu, i de ia dela digi dee donu gi di maa i di laangi dela ne longono ia di maa.
 Maa taane ga haga balumee di hagamodu no muli, gei mee e hai gii kae di hagaduadua o dana de haga gila aga di hagamodu.
 Aanei go nnaganoho a Dimaadua ne wanga gi Moses i di gili nia hagamodu e hai go di ahina dono lodo e noho i lodo di hale dono damana mo di ahina guu hai dono lodo.
-
 Dimaadua ga helekai gi Moses,
 “Daaligidia digau Midian i di nadau hai ne hai gi digau Israel. I muli dau hai di mee deelaa, gei goe gaa made.”
 Moses ga helekai gi nia daangada, “Hagatogomaalia gi tauwa, e heebagi gi digau Midian, e daaligi digaula i nadau mee ne hai gi Dimaadua.
@@ -5271,6 +5271,7 @@ Daudalia nia mee huogodoo ala ne hagi adu ko au gi goodou, gei nia mee huo
 “Dimaadua di godou God ga hunahuna nia henua aalaa, i di godou madagoaa ma ga heebagi gi digaula, gei goodou ga hai mee gi tenua deelaa gaa noho i golo.
 I muli Dimaadua ga hunahuna gi daha nia henua aalaa, goodou gi madamada humalia i goodou, hudee daudalia nadau hai daumaha, idimaa, deelaa di mee e huaidu huoloo. Goodou hudee halahala ina di nadau hai dela e daumaha ai gi nadau balu god belee kabe go goodou.
 Goodou hudee daumaha gi Dimaadua di godou God be di nadau hai e daumaha ai gi nadau balu god, idimaa, nadau hai e daumaha ai, digaula e hai nia mee hagaginagina dangada huogodoo ala e de hiihai ginai Dimaadua. Digaula e tigidaumaha hogi nadau dama i lodo di ahi, i hongo nadau gowaa dudu tigidaumaha.
+“Heia nia mee huogodoo ala ne hagi adu ko au bolo goodou gi heia. Goodou hudee wanga dahi mee be e daa dahi mee i nia maa gi daha.
 “Dolomaa dahi soukohp be tangada haga donu midi e hagababa adu gi goodou dana mogobuna, be go dana mee haga goboina,
 bolo gii dagi goodou gi daumaha gi nia god ala digi daumaha ginai goodou i mua. Ma e aha maa ana mee ala gu hagababa le e kila aga,
 goodou hudee hagalongo gi mee. Dimaadua di godou God e hai a mee belee hagamada goodou, gi iloo Ia be goodou e aloho i Dimaadua mai i lodo godou manawa hagatau.
@@ -5289,7 +5290,6 @@ daaligidia nia daangada huogodoo ala i lodo di waahale deelaa, mo nadau manu l
 Hagabudu ina mai nia goloo huogodoo o nia daangada ala nogo noho i golo, hagabae ina gi nua i di gowaa maalama o di waahale deelaa, gaa dudu di waahale deelaa mono mee huogodoo i ono lodo, e hai ai tigidaumaha gi Dimaadua di godou God. Di waahale deelaa belee hai loo gii dugu mooho hua beelaa, hagalee hau labelaa.
 Hudee hai mee gi di ingoo hua di mee dela gu hagahuaidu bolo e hunahuna gi daha, gei Dimaadua gaa huli gi daha mo dono hagawelewele damanaiee, ga dumaalia adu gi goodou. Mee ga dumaalia adu gi goodou ga hagadogologo goodou, be dana hagababa ne hai gi godou maadua mmaadua,
 maa goodou ga daudali ana hagababa hagatau ala ne gowadu ko au gi goodou dangi nei, mo di hai ana mee ala bolo gi heia.
-
 “Goodou nia daangada ni Dimaadua di godou God. Goodou ma gaa lodo huaidu gi tangada made, goodou hudee duuduu ina godou gili be e dahi gi daha nia ngaahulu ala i hongo godou lae, be di hai digau ala i golo.
 Goodou nia daangada ni Dimaadua di godou God. Mee ne hilihili goodou belee hai ana daangada mai i lodo nia daangada huogodoo ala e noho i hongo henuailala.
 “Hudee geina di ingoo hua di mee dela gu helekai ai Dimaadua bolo hagalee mada mmaa.
@@ -5499,6 +5499,7 @@ hagalee di hai e hai gi tama ahina ai, idimaa mee digi hai di huaidu dela e�
 Taane ne mada maaloo gaa kumi tama ahina dela guu lawa di hagababa, i di gowaa mogowaa, gei mee hogi gu wolowolo bolo gi hagamaamaa ina ia, gei di maa tangada e hagamaamaa a mee ai.
 “Dolomaa taane gaa gida bolo mee ne mada maaloo gaa kumi dana dama ahina dono hagababa ai.
 Taane deelaa le e hui gi tamana tama ahina di hui o di ahina nogo hai hua dono lodo, nia silber e madalima ge tama ahina le e noho gi taane, idimaa taane la ne mada maaloo gi tama ahina gii kii ginaua. Taane e deemee di hudu a mee gi daha, i di waalooloo o dono mouli.
+“Deai taane e haga langaadia be e haga balumee dono damana ai, i dono kii i baahi tei o nia lodo o dono damana.
 “Taane dela guu kabe ono goloo daane, le e deemee di dau gi baahi nia daangada Dimaadua.
 “Deai tangada ne haanau go di ahina dono lodo ai, e mee di madalia be e daumaha dalia nia daangada Dimaadua ai. Nia dama, be go di hagadili o tangada beelaa, e deemee labelaa, gaa hana loo gaa tugi i di madangaholu adu dangada.
 “Deai tangada Ammon be Moab, be tei o nadau hagadili e tugi adu loo gi di madangaholu adu dangada, e mee di dau gi baahi nia daangada Dimaadua ai.
@@ -5524,7 +5525,6 @@ Ma hagalee di hala, maa gidaadou ga hagalee hai tadau hagababa gi Dimaadua.
 gei goodou gaa bida hiihai hua bolo e hai godou hagababa, gei goodou gi modongoohia bolo goodou e hai loo gi daudali di maa.
 “Maa goodou ga taele i di ala i lodo tadagee waini tangada, goodou e mee di gai godou huwa ‘grape’ ala e hiihai ginai, malaa, goodou hagalee haa godou ‘grape’ gi lodo nia mee e kae.
 Maa goodou ga taele di ala i lodo tadagee huwa ‘wheat’ tangada, goodou e mee di gai nia ‘wheat’ ala e mee di hagi gi godou lima, malaa, goodou hudee duuduu ina nia maa gi di hulumanu.
-
 “Dolomaa taane gaa lodo gi di ahina ga noho mai gi nomuli, gei mee ga hagalee hiihai e noho gi mee, idimaa, mee guu gida dana hala i baahi o mee. Mee gaa hai dana beebaa haga maewae gaa wanga gi di ahina, ga hagau a mee gi daha mo dono hale.
 Dolomaa di ahina deelaa gaa hai dono lodo gi tuai daane,
 gei taane dela ne lodo ginai mee, gaa buhi labelaa i di ahina deelaa, gaa hudu gi daha a mee, gei taane deelaa gaa hai labelaa dana beebaa haga maewae gaa wanga gi di ahina, ga hagau a mee gi daha mo dono hale. Be dolomaa taane deelaa gaa made.
@@ -5679,7 +5679,6 @@ Nia madagoaa huogodoo, goodou ga deemee di noho i di aumaalia. Deai di madag
 Nia madagoaa huogodoo, godou mouli e mouli i lodo di hagalliga. Boo mo aa, gei goodou e noho uli godou gai di waalooloo, ge goodou e noho mmaadagu di made.
 Godou manawa ga bolebole, ga mmaadagu i godou mee huogodoo ala ma gaa mmada ginai. Nia luada huogodoo, goodou e hiihai bolo ma gi hiahi hua laa, gei nia hiahi huogodoo, goodou ga hiihai bolo ma gi luada.
 Dimaadua ga hagau goodou gi muli gi Egypt i nia wagabaalii, ma e aha maa Mee hogi gu helekai bolo goodou hagalee loo e hula gi golo labelaa. Goodou ga hagamada bolo e huihui goodou gi godou hagadaumee be nia hege, ge di maa hagalee, tangada e hiihai e hui goodou ai.”
-
 Aanei nnelekai hagamodongoohia di hagababa Dimaadua gi Moses bolo gi heia gi digau Israel, i lodo di guongo go Moab. Nnelekai aanei huogodoo e hagapuni gi di hagababa dela ne hai go Dimaadua gi digaula i di Gonduu Sinai.
 Moses ga gahi mai digau Israel huogodoo gi di gowaa e dahi, ga helekai gi digaula, “Goodou gu gidee nia mee Dimaadua ne hai ang gi di king o Egypt, mo ang gi ana gau aamua, mo ang gi dana henua hagatau.
 Goodou guu mmada gi nia hagaduadua huaidu huoloo, mono mogobuna, mo nia mee hagagoboina ala ne hai go Dimaadua.
@@ -5708,6 +5707,7 @@ Gei deenei telekai gaa hai gi digaula, ‘Idimaa, nia daangada Dimaadua gu o
 Digaula gu hai hegau gi nia balu ieidu digi daumaha ginai ginaadou i mua, nia god ala ne bule go Dimaadua bolo gi de daumaha ginai.
 Malaa, Dimaadua gu hagawelewele gi ana daangada, ga gaamai nia haingadaa huogodoo ala gu hihi i lodo di beebaa deenei.
 Dimaadua gu hagawelewele huoloo, gei i lodo dono hagawelewele, Mee gu daagi digaula gi daha mo nadau gowaa, guu kili digaula gi hongo tuai henua, dela e noho ai digaula dangi nei.’
+“Ma iai nia mee e hagammuni go tadau God go Dimaadua, gei Mee gu hagagila aga madammaa ana haganoho, gei gidaadou mo tadau hagadili gi muli la gi daudalia nia maa gaa hana hua beelaa.
 “Dolomeenei gei au gu gowadu gi goodou di hilihili i mehanga di hagahumalia mo di hagahuaidu. Di madagoaa nia mee aanei huogodoo gaa kila adu gi goodou, gei goodou gaa noho dagidahi i lodo nia henua a Dimaadua di godou God ne hagabagi ginai goodou, goodou ga langahia dagu hilihili dela ne gowadu gi goodou bolo gi heia.
 Maa goodou mo godou hagadili ga lloomoi labelaa gi Dimaadua di godou God, mo di daudali aga i lodo godou manawa mo godou mouli hagatau ana helekai ala e gowadu ko au gi goodou dangi nei,
 malaa, Dimaadua di godou God ga dumaalia adu goodou. Mee ga laha mai goodou gi daha mo nia henua ala nogo noho goodou dagidahi, gaa hai goodou gi maluagina labelaa.
@@ -7772,6 +7772,7 @@ Gei e de iloo be di maa di aha dela ne hai. Go Jonathan hua mo David a
 Jonathan gaa wanga ono goloo dauwa gi tama deelaa bolo gi kae ina gi lodo di waahale.
 I muli hua tama deelaa ne hana, gei David e duu i baahi tagabae hadu, mo di balabala ia gi lala haga dolu gi hongo di gelegele. Mee mo Jonathan gu tangitangi huoloo mo di hagadau hongihongi ginaua. Di lodo huaidu o David la koia e damanaiee i di lodo huaidu o Jonathan.
 Jonathan ga helekai gi David, “Hana i lodo di aumaalia. Tau hagababa dela ne haga duu aga i tau mehanga dela gu hagamodu i di ingoo o Dimaadua boloo: Dimaadua la Tangada hagadootonu i tau mehanga, mo i mehanga agu dama mo au dama, gaa hana hua beelaa.” David ga hagatanga gaa hana, gei Jonathan gaa hana gi muli gi di waahale.
+Jonathan ga helekai gi David, “Hana i lodo di aumaalia. Tau hagababa dela ne haga duu aga i tau mehanga dela gu hagamodu i di ingoo o Dimaadua boloo: Dimaadua la Tangada hagadootonu i tau mehanga, mo i mehanga agu dama mo au dama, gaa hana hua beelaa.” David ga hagatanga gaa hana, gei Jonathan gaa hana gi muli gi di waahale.
 David gaa hana gi baahi tangada hai mee dabu go Ahimelech i Nob, gei Ahimelech gu homouli gei gu bolebole huoloo i dana mmada gi David, ga heeu adu gi mee, “Goe ne hanimoi modogooe beleiaha?”
 David ga helekai gi mee, “Tegau hagalabagau huoloo ni di king dela e hanimoi iei au gi kinei. Di king ne hai mai bolo au gi hudee heia dahi dangada gi iloo ia tegau hagalabagau deenei. Deelaa laa, gei au gu helekai gi agu daangada bolo gi heetugi gi di au i tei gowaa.
 Malaa, nia meegai aha ala i do baahi dolomeenei? Goe gi gaamai hunu palaawaa e lima be ni aha ala i do baahi.”
@@ -7787,7 +7788,6 @@ Nia helekai aanei guu hai David gi madagu huoloo i di king go Achish.
 Deenei laa, nia madagoaa huogodoo o David dela e noho i baahi digaula, gei mee guu hai be tangada e laba mo di dadaulia. Di madagoaa ma gaa kumi go digaula, mee e lagulagu di ngudu di bontai di waahale, mo nia wai o dono ngudu e hali ia gi lala gi lodo nia huluhulu o dono ngudu.
 Achish ga helekai gi ana gau aamua, “Goodou mmada gi tangada boiboi deenaa! Goodou e laha mai a mee gi di au eiaha?
 Ma hagalee gu dogologo digau dadaulia beenaa i dogu baahi? Goodou e laha mai a mee gi di au belee haga daadaamee au gi ono hangaahai laba i lodo dogu hale nei?”
-
 David ga hagatanga i Gath gaa lele hagammuni gi di bongoo hadugalaa dela e hoohoo gi di waahale Adullam. Di madagoaa o ono duaahina mo dono madahaanau ga iloo bolo mee i golo, gei digaula gaa hula gi mee ga madalia a mee.
 Digau ala nogo noho i lala di hagaduadua, be nogo hai nadau boibana be digau e lodo huaidu, gaa hula gi mee, gei mee gaa dagi digaula, holongo nia daane huogodoo e haa lau (400).
 David ga hagatanga i di gowaa deelaa, gaa hana gi Mizpah i lodo o Moab, ga helekai gi di king o Moab, “Goe dumaalia ang gi dogu damana mo dogu dinana e loo adu e noho i do baahi, gaa dae loo gi dogu iloo di mee a God dela ga helekai mai gi di au.
@@ -7839,6 +7839,7 @@ Saul mo ana gau dauwa ga hagatanga gaa hula e halahala a David, gei Davi
 Saul mo ana gau dauwa gu i di baahi i golo di gonduu, gei David mo ana gau dauwa gu i di baahi dela i golo o di gonduu. David gu haga limalima belee lele gi daha, gei digau dauwa a Saul gu duuli digaula, bolo gaa kumi digaula.
 I di madagoaa hua deelaa, gei di hagailoo gaa dau i Saul boloo, “Goe hagalimalima hanimoi, idimaa digau Philistia gu heebagi mai gi gimaadou guu kumi tadau henua!”
 Malaa, Saul gaa dugu dono waluwalu David, gaa hana ga dauwa gi digau Philistia. Deelaa tadinga o di gowaa deelaa dela gu haga ingoo boloo “Di Gonduu o di Maewae”.
+David ga hagatanga gaa hana gi lodo tenua go Engedi, di gowaa dela e noho iei mee hagammuni.
 Di haga iloo gaa hai ang gi Saul i dono haneia hua i tauwa ang gi digau Philistia, bolo David e noho i lodo di Anggowaa o Engedi.
 Saul gaa hili ana gau dauwa maaloo e dolu mana (3,000) mai i lodo dana buini dauwa o Israel gaa hula e halahala a David mo dana buini i baahi gi dua di gowaa dela e haga ingoo bolo “Di Hadu galaa o nia Kuudi Lodo henua”.
 Gei mee gaa dau adu gi di bongoo hadugalaa i baahi nia abaaba siibi i taalinga di ala, gaa hana gi di aehanga i lodo di bongoo deelaa. David mo ana gau dauwa e pala hagammuni i lodo di bongoo deelaa adu gi lodo.
@@ -7861,7 +7862,6 @@ Ma koai dela ne kumi dono hagadaumee, gaa lawa ga hagau gii hana, gei di
 Gei au gu modongoohia huoloo hagahumalia bolo ma kooe dela gaa hai di king o Israel, gei tenua deenei gaa noho i lala o mogobuna.
 Gei goe gi hagababa mai gi di au i di ingoo o Dimaadua, bolo goe ga dadaahi hua beelaa dogu madawaawa, hagalee haga mmaa gi daha, gi dee ngala hua dogu ingoo mo di ingoo o dogu madahaanau gi de hagalee.”
 David ga hagamodu bolo ia ga haga gila aga di hagababa deenei. Saul gaa hana gi dono hale, gei David mo ana daangada gaa hula gi di nadau lohongo nogo pala ai.
-
 Samuel guu made, gei digau Israel ga dagabuli mai ga tangitangi gi mee, gaa danu a mee i lodo taalunga i di guongo o maa go Ramah. Gei David ga hagatanga i golo ga haneia gi lala gi lodo di Anggowaa o Paran.
 Dahi daane i di madawaawa Caleb e noho i di waahale go Maon, gei mee dana gowaa i Carmel. Mee tangada e maluagina huoloo, mee ana siibi e dolu mana (3,000), ge e mana kuudi (1,000). Di ingoo o taane deenei go Nabal, gei dono lodo go Abigail, di ahina koia e iloo ia nia mee, gei e madanga, gei Nabal tangada dumaanga gei e hagamuamua. Mee e dahi nia huluhulu o ana siibi i Carmel,
 <range>
@@ -8511,6 +8511,7 @@ Di king ga heeu, “Tama daane go Absalom le e humalia hua?” Ahimaaz g
 Di king ga helekai gi mee gii duu i golo, gei mee guu hana guu duu i golo.
 Nomuli gei di hege, tangada Ethiopia, gaa dau gaa hai gi di king boloo, “Au dagu longo humalia adu gi di goe, go di madau dagi di king. Dangi nei, gei Dimaadua gu dugu adu gi di goe gi aali i digau huogodoo ala ne hai baahi adu gi di goe!”
 Di king ga heeu, “Tama daane go Absalom le e humalia hua?” Di hege ga helekai boloo, “Meenei, au bolo di mee dela ne hai gi mee la ne belee hai gi o hagadaumee huogodoo, mo ang gi digau huogodoo ala e hai baahi adu gi di goe.”
+Di king gu lodo huaidu huoloo, gaa hana gaa gaga gi di ruum dela i hongo di bontai di abaaba, ga dangidangi. Dono hanadu hua, gei mee ga dangidangi, e hai dana hagahaa boloo, “Dagu dama daane! Dagu dama daane, go Absalom! Absalom, dagu dama daane! Maa belee ko au dela e made i do lohongo, dagu dama daane! Absalom, dagu dama daane!”
 Di haga iloo la guu hai gi Joab bolo di king le e lodo huaidu gei e dangidangi i Absalom.
 Malaa, di madamada o di aali guu huli ang gi di lodo huaidu, idimaa, i di laangi deelaa, nia buini dauwa David huogodoo gu longono bolo di king le e dangidangi i dana dama daane.
 Digaula gaa hula dee muu gi lodo di waahale, gei e manawa gee, e hai gadoo be digau dauwa langaadia ala ne llele gi daha mo tauwa.
@@ -8554,7 +8555,6 @@ I muli di king ne hanadu gi di baahi i golo di monowai, gei mee ga han
 Nomuli gei nia daane huogodoo o Israel ga lloomoi gi di king, ga helekai, “Meenei di king, ma di hai e hai behee dela guu hai go madau duaahina nia daane o Judah ala ne gaiaa di king, ga laha mai a mee mo digau o dono hale laa lodo Jordan ngaadahi mo nia daane huogodoo?”
 Gei ogo nia daane o Judah ga helekai gi nia daane o Israel boloo, “Gimaadou ne hai di maa beenei i mee dela tangada ni gimaadou. Malaa, goodou e hagawelewele gi di maa eimaha? Mee hagalee ne haangai gimaadou be ne gaamai madau mee.”
 Digau Israel ga helekai, “Ma go gimaadou ala madau donu haga madangaholu gi nonua i goodou, ma e aha maa mee tangada ni goodou. Goodou e haga balumee gimaadou bolo di aha? Hudee de langahia bolo ma go gimaadou ala ne daamada i mua ne helehelekai i di hai dela e laha mai di king!” Gei digau Judah e maaloo hua i nadau lagamaaloo ang gi digau Israel.
-
 Taane i Gilgal tangada hai mee huaidu, dono ingoo go Sheba, tama ni Bikri, mai i di madawaawa Benjamin. Tangada deelaa ga ili di buu, ga wowolo gi nua, gaa hai, “David hagalee i tadau baahi! Gidaadou hudee daudalia a mee! Nia daane o Israel huogodoo, gidaadou gaa hula gi tadau hale!”
 Digau Israel gu diiagi David guu hula i muli o Sheba, gei digau Judah e manawa dahi hua di nadau daudali David mai Jordan gaa dae loo gi Jerusalem.
 Di madagoaa David ne dau i dono hale i Jerusalem, gei mee gaa lahi ono lodo hege e madangaholu, ala ne dugu belee madamada humalia dono hale, gaa dugu i di gowaa i golo i di hale king, ga hagaloohi digaula. Mee guu wanga gi digaula nia mee huogodoo ala e hai mee ginai digaula, gei digi hai di hai o tagahai lodo gi digaula, gei digaula e noho i lodo nadau lawalawa i di waalooloo o nadau mouli, e mouli gadoo be nia ahina guu mmade nadau lodo.
@@ -8865,6 +8865,20 @@ Jehoshaphat, tama daane a Paruah: tenua o Issachar.
 Shimei, tama daane Ela: tenua o Benjamin.
 Geber, tama daane a Uri: tenua go Gilead, dela nogo dagi go di king Sihon o digau Amor mo di king Og o Bashan. I daha mo nia gau dilongoholu maa lua aanei, di gobinaa e dahi e dagi tenua hagatau.
 Nia daangada o Judah mo Israel gu dogologowaahee, guu hai be nia gelegele o tongo tai; digaula e miami gei e inuinu mo di tenetene huoloo.
+King Solomon e daabui nia henua huogodoo mai di monowai Euphrates gaa tugi i Philistia mo tagageinga o Egypt. Digaula guu hai nia daangada ni mee gei e hui nadau dagitedi gi mee i dono madagoaa e mouli ai.
+Nia meegai a Solomon e hiihai ginai i lodo di laangi e dahi: nia peege palaawaa humalia e 150, mo nia peege ‘wheat’ lolo e 300,
+nia kau ala ne haangai i lodo nia abaaba e dilongoholu (10), nia kau lodo henua e madalua (20) ge lau (100) siibi mono hagadilinga ee, mono manu mamaangi.
+Solomon guu dagi tenua hagatau mai baahi gi dai di Monowai Euphrates, mai Tiphsah i taalinga di Monowai Euphrates gaa hana loo gi baahi dai di waahale go Gaza. Nia king huogodoo ala i baahi gi dai di Monowai Euphrates le e noho i lala dono mogobuna, gei mee e noho baba ang gi nia henua ala e hoohoo mai gi dono baahi.
+I di waalooloo dono mouli, nia daangada huogodoo mai Dan i bahi i ngeia gaa tugi i Beersheba i bahi i ngaaga gu mouli humalia, di madahaanau nei mo di madahaanau nei guu hai nadau hadagee waini mono laagau ‘fig’.
+Solomon ana abaaba hoodo e 40,000 ang gi ana hoodo e dagi nia waga hongo henua, ge 12,000 hoodo hai dauwa.
+Ana gobinaa dilongoholu maa lua, di gobinaa e dahi e dahi aga ana meegai gi di King Solomon i lodo di malama e dahi e gaamai gi mee, e hai gii dohu ang gi nia daangada huogodoo ala e miami i lodo dono hale; digaula e gaamai gi mee nia mee huogodoo ala e hiihai ginai mee.
+Di gobinaa e dahi e dahi aga dono duhongo ‘barley’, mono geinga haangai manu, ang gi di gowaa dela e hiihai ginai, ang gi nia hoodo waga hongo henua mono hoodo hai moomee.
+God guu wanga gi Solomon di kabemee mo di iloo nia mee mo di kabemee e deemee di hagatau.
+Solomon koia gu kabemee i digau kabemee o baahi dua be go digau kabemee o Egypt.
+Solomon guu hai tangada e kabemee i nia daane huogodoo: e koia e kabemee i Ethan tangada Ezrahite, mo Hemar, Calcol, Darda, nia dama daane Mahol. Gei mee tangada e dau huoloo, gei guu dele ono longo gi nia henua huogodoo ala i ono daha.
+Mee ne hai ana agoago podo e dolu mana (3,000) gei e logo ana daahili i baahi nua di mana e dahi (1,000).
+Mee gu helekai i nia mouli o nia laagau, mai nia laagau ‘cedar’ o Lebanon gaa tugi loo nia laagau hisop ala e tomo i hongo nia abaaba. Mee gu helekai labelaa i nia manu mamaangi, manu dolodolo, mono iga.
+Nia king o henuailala hagatau guu longo di hai o dono kabemee, gei gu hagau nadau daangada e hagalongo gi nia helekai kabemee a maa.
 Hiram di king o Tyre la nogo hai di hoo ni David, ga longono ia bolo Solomon guu pono dono damana go David guu hai di king. Gei mee ga hagau ana daangada e pono dono lohongo gi mee.
 Nomuli, gei Solomon ga hagau dana hegau deenei gi Hiram:
 “Goe e iloo bolo dogu damana go David nogo hai ana dauwa e hai baahi ang gi ono hagadaumee ala e hii mai dono henua, mee gu deemee di haga duu di Hale Daumaha e hagalaamua ai di ingoo Dimaadua go dono God, gaa dae mai loo gi di madagoaa Dimaadua ne wanga gi mee gi maaloo i ono hagadaumee.
@@ -8883,20 +8897,6 @@ Solomon gu hagau ana daane e huowalu mana (80,000) gi nia gowaa gonduu
 gei guu dugu ana gau e dolu mana maa dolu lau (3,300) e madamada humalia ge dagi digaula i nadau moomee.
 King Solomon gu haga noho bolo digaula gi paa ina nia hadu llauehe ala e hagalabagau e hai di hagamau di Hale Daumaha.
 Nia daane ngalua a Solomon mo Hiram mo nia daane mai i di waahale o Gebal gu hagatogomaalia nia hadu mo nia laagau ala e hau di Hale Daumaha.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Nia ngadau e haa lau maa huowalu (480) i muli digau Israel ne hagatanga i Egypt, i di madagoaa di haa ngadau o Solomon nogo dagi Israel, i lodo di lua malama, di malama go Ziv, gei ogo Solomon ga daamada ga haga duu aga di Hale Daumaha o Dimaadua.
 Di looloo lodo di Hale deelaa la nia piidi e matiwa, di palaha le e motolu, ge tuuduu la nia piidi e mada haa maa lima.
 Di ruum dela e ulu gi lodo di hale, le e looloo nia piidi e madangaholu maa lima, ge e motolu piidi di palaha, gadoo be di palaha o di hale.
@@ -9524,6 +9524,7 @@ Ahab gu hagamolooloo dalia ono damana mmaadua, gei ogo dana dama daane g
 I lodo di haa ngadau i di madagoaa Ahab nogo hai di king o Israel, gei Jehoshaphat tama daane Asa gaa hai di king o Judah.
 Ono ngadau e motolu maa lima (35), gei mee nogo dagi Jerusalem i nia ngadau e madalua maa lima (25). Dono dinana go Azubah, tama ahina ni Shilhi.
 Mee e hai gadoo be dono damana Asa i nomua, e hai nia mee humalia i mua nnadumada Dimaadua, gei nia gowaa hai daumaha digi oho ina, gei nia daangada e wanga hua igolo nadau tigidaumaha mo di dudu nadau ‘incense’ ang gi nia balu ieidu i nia gowaa aalaa.
+Mee e hai gadoo be dono damana Asa i nomua, e hai nia mee humalia i mua nnadumada Dimaadua, gei nia gowaa hai daumaha digi oho ina, gei nia daangada e wanga hua igolo nadau tigidaumaha mo di dudu nadau ‘incense’ ang gi nia balu ieidu i nia gowaa aalaa.
 Jehoshaphat guu noho i di aumaalia i baahi di king Israel.
 Nia mee huogodoo Jehoshaphat ne hai, dono hagamataane mo ana dauwa, huogodoo la guu hihi gi lodo Di Kai o nia King o Judah.
 Mee gu hagabagi nia daane mono ahina ala e huihui nadau huaidina ala e hai hegau i nia gowaa dudu tigidaumaha o digau bouli ala hua nogo dugu mai loo i di madagoaa dono damana go Asa.
@@ -9534,7 +9535,6 @@ Jehoshaphat ne made gaa danu i lodo di waa daalunga o nia king i lod
 I lodo di madangaholu maa hidu ngadau i di madagoaa Jehoshaphat nogo king i Judah, Ahaziah tama daane Ahab gaa hai di king o Israel, gei mee gaa dagi i Samaria i nia ngadau e lua.
 Mee gu ihala gu hai baahi gi Dimaadua, gu daudali nia mee huaidu o dono damana Ahab, mo dono dinana Jezebel, mo di king Jeroboam, dela ne dagi Israel gi lodo di huaidu.
 Mee e hai hegau ge daumaha gi Baal, gei mee guu hai Dimaadua di God o Israel gi hagawelewele, gii hai be di hai dono damana i mua.
-
 I muli di made di king Ahab o Israel, di guongo damana go Moab nogo hai baahi gi Israel.
 King Ahaziah guu doo gi lala mai di baba i tua tala o dono hale king i Samaria, gu lauwa huoloo. Gei mee ga hagau ana daangada kae hegau gi Belsebub, di god o digau Philistia i di waahale go Ekron, belee halahala be ia gaa hili be deeai.
 Gei tangada di langi o Dimaadua ga helekai gi Elijah, soukohp mai Tishbe, gii hana gi heetugi gi nia daangada kae hegau o di king Ahaziah gi heeu gi digaula, “Goodou e aha ala e halahala godou hagamodongoohia mai baahi o Belsebub, di god o Ekron? Goodou e hagamaanadu bolo ma deai di God i Israel ai?
@@ -9851,6 +9851,7 @@ Tangada hai mee dabu go Jehoiada gu haganoho bolo King Joash mo nia daanga
 Gei nia daangada gaa hula gi di hale daumaha Baal, gaa oho di maa gi lala. Digaula ga oho di gowaa dudu tigidaumaha mo nia ada balu god, gei ga daaligi a Mattan, tangada hai mee dabu a Baal, i mua nia gowaa dudu tigidaumaha. Jehoiada guu dugu ana gau hagaloohi i di Hale Daumaha Dimaadua,
 gei mee mono dagi dauwa, mono gau hagaloohi di king, mono gau hagaloohi di hale di king gaa hula madalia di king ga lloomoi gi daha mo di Hale Daumaha, gaa hula gi di hale di king, gei nia daangada huogodoo ga lloomoi i muli digaula. Joash ga ulu gi lodo di hale king i di bontai dela e hagaingoo bolo di Bontai Hagaloohi, gaa noho i hongo dono lohongo king.
 Nia daangada huogodoo gu tenetene huoloo, gei di waahale guu noho i di aumaalia i muli o Athaliah ne daaligi i lodo di hale king.
+Joash guu hai di king o Judah i dono madagoaa nogo hidu ono ngadau.
 I di hidu ngadau o King Jehu o Israel, Joash gaa hai di king o Judah, mee nogo dagi i Jerusalem i nia ngadau e madahaa, dono dinana go Zibiah mai i di waahale Beersheba.
 Dono mouli hagatau mee nogo hai nia mee ala e hagamanawa lamalia Dimaadua, idimaa Jehoiada tangada hai mee dabu nogo kuulu a mee.
 Nia gowaa hai daumaha o digau huaidu digi ohaa gi daha, gei nia daangada e haihai nadau tigidaumaha ge dutudu nadau ‘incense’ i golo.
@@ -9872,7 +9873,6 @@ King Joash o Judah guu kae nia tigidaumaha huogodoo ala mai i nia king i o
 Nia mee huogodoo ala nogo hai go di king Joash la guu hihi gi lodo Di Kai o nia King o Judah.
 Nia gau hai hegau aamua o di king Joash gu hai baahi ang gi mee, gei dogolua daangada mai i digaula, go Jozacar, tama daane ni Shimeath, mo Jehozabad, tama daane ni Shomer, gu daaligi a mee i di hale e hau i hongo di gowaa dela ne haa i bahi i dua o Jerusalem, i hongo di ala dela e haneia gi Silla. Joash guu danu i lodo di waa daalunga o nia king i lodo di Waahale o David, gei dana dama daane go Amaziah gaa pono a mee gaa king.
 <range>
-
 I di madalua maa dolu ngadau o Joash, tama daane Ahaziah, nogo king i Judah, gei Jehoahaz tama daane Jehu gaa hai di king o Israel, gei mee nogo dagi i Samaria i nia ngadau e madangaholu maa hidu.
 Mee gu ihala gu hai baahi gi Dimaadua, gei guu dagi Israel gi lodo di hala, gadoo be di king Jeroboam nogo dagi i mua o mee. Mee digi dugua loo ana hangahaihai huaidu.
 Gei deelaa laa, Dimaadua gu de hiihai gi Israel, gei Mee gu dumaalia gi di king Hazael o Syria mo dana dama daane Benhadad gi haga magemagedaa ina digau Israel gi muli.
@@ -10456,21 +10456,6 @@ Nia daangada o di madawaawa o Manasseh Bahi i dua guu noho i lodo tenu
 Digau aanei laa aalaa go nia dagi o nia madahaanau llauehe: go Epher, Ishi, Eliel, Azriel, Jeremiah, Hodaviah, mo Jahdiel. Digaula huogodoo la digau dauwa e dau, nia dagi guu dele nadau ingoo mo e hagalabagau i lodo nadau madahaanau llauehe.
 Nia daangada ala nogo noho i bahi i dua di Monowai Jordan gu hagalee hagadahidamee di God o nadau maadua mmaadua, gu diiagi a Mee, gu daumaha gi nia balu god o nia henua ala ne hagabagi go God gi daha mo tenua deelaa.
 Deenei laa God ne hai di tagi muginua o Assyria go Pul (dono ehoo ingoo labelaa go Tiglath-Pileser) gi heebagi gi di nadau henua. Mee gu hagabagi nia madawaawa Reuben, Gad, mo Manasseh Bahi i dua, gu haga noho digaula gii mau i lodo Halah, Habor mo Hara, mo i baahi di Monowai Gozan.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Levi ne hai ana dama daane dogodolu: go Gershon, Kohath mo Merari.
 Kohath ne hai ana dama daane dogohaa: Amram, Izhar, Hebron mo Uzziel.
 Amram guu hai ana dama daane dogolua: go Aaron mo Moses, ge dahi dama ahina go Miriam. Aaron guu hai ana dama daane dogohaa: go Nadab, Abihu, Eleazar mo Ithamar.
@@ -10537,6 +10522,21 @@ I di hai la hua, nia waahale e madangaholu maa lua i lodo tenua damana
 Ma gaa hai beenei, digau Israel la ne wanga nadau waahale gi digau Levi gii noho i no lodo ngaadahi mo nia henua ala e haganiga mai i daha o nia waahale aalaa.
 (Nia waahale ala i lodo tenua damana o Judah, Simeon, mo Benjamin ala gu haga modongoohia i nua, guu wanga labelaa gi digaula ne hai di hudihudi.)
 Hunu gau i di madahaanau damana o Kohath, guu wanga ginai nadau waahale mono henua dugu manu i lodo tenua damana o Ephraim:
+Shechem, di waahale e pala ginai dela i lodo nia gonduu o Ephraim, Gezer,
+Jokmeam, Beth-Horon,
+Aijalon, mo Gath-Rimmon.
+I lodo tenua damana o Manasseh Bahi i Dai, digaula guu wanga ginai nia waahale a Aner mo Bileam ngaadahi mo nia henua dugu manu ala e haganiga mai i daha.
+Nia gau o di madahaanau damana o Gershon guu wanga ginai nia waahale aanei ngaadahi mo nia henua dugu manu ala e haganiga mai i daha: I lodo tenua damana dela i Manasseh Bahi i Dua ala go Golan i lodo Bashan, mo Ashtaroth.
+I lodo tenua damana a Issachar go Kedesh, Daberath,
+Ramoth, mo Anem.
+I lodo tenua damana o Asher go Mashal, Abdon,
+Hukok mo Rehob.
+I lodo tenua damana o Naphtali go Kedesh i lodo Galilee, Hammon mo Kiriathaim.
+Nia madahaanau o di madahaanau damana o Merari ala e dubu i golo guu wanga ginai nia waahale aanei ngaadahi mo nia henua dugu manu ala e haganiga mai i daha: I lodo tenua damana a Zebulun go Rimmono mo Tabor.
+I lodo tenua damana a Reuben, i bahi i dua di monowai Jordan i baahi gi golo Jericho, go Bezer i hongo di gowaa nnoonua baba, Jahzah,
+Kedemoth, mo Mephaath.
+I lodo tenua damana a Gad go Ramoth i Gilead, Mahanaim,
+Heshbon mo Jazer.
 Issachar guu hai ana dama daane dogohaa go Tola, Puah, Jashub mo Shimron.
 Tola guu hai ana dama daane dogoono go Uzzi, Rephaiah, Jeriel, Jahmai, Ibsam, mo Shemuel. Digaula la nia dagi o nia madahaanau lligi o di madahaanau damana a Tola, digaula digau dauwa e dau. I di madagoaa o King David, nia hagadili digaula guu tugi di hulu e 22,600.
 Uzzi guu hai dana dama daane e dahi go Izrahiah. Izrahiah mo ana dama daane dogohaa go Michael, Obadiah, Joel mo Isshiah, digaula huogodoo la nia dagi nia madahaanau.
@@ -10729,6 +10729,7 @@ Digaula e noho i lala nia mogobuna a Ahiezer mo Joash, nia dama daane ni S
 <range>
 <range>
 <range>
+<range>
 Aanei nia ingoo digau dauwa e dau, guu dohu mai ni di madawaawa Gad ala ne dau gi digau dauwa David i di madagoaa o mee nogo i lodo di abaaba dauwa i lodo di anggowaa. Digaula e iloo huoloo di hai hegau gi nia mee abaaba mo nia daalo, e mmada hagamadagudagu dangada ge manawa maaloo be nia laion, gei e limalima be nia ee lodo geinga.
 Nia aamua digaula e hagatau beenei: Ezer, Obadiah, Eliab, Mishmannah, Jeremiah, Attai, Eliel, Johanan, Elzabad, Jeremiah, mo Machbannai.
 <range>
@@ -10762,7 +10763,6 @@ Di madagoaa David nogo i Hebron, digau dauwa dogologo guu kuulu di moomee ha
 Digau dauwa huogodoo aanei, gu togomaalia gi tauwa, gaa hula gi Hebron, i nadau hagamodu nadau lodo gi David e hai di king i hongo Israel huogodoo. Nia daangada huogodoo o Israel ala i golo le e hagabuni mai gi di gowaa e dahi i di hadinga e dahi.
 Digaula nogo noho i golo nia laangi e dolu i baahi o David, e haihai nadau hagamiami gi nia meegai mono mee inuinu ala ne hagatogomaalia go nadau gau ang gi digaula.
 Mai i nia gowaa ala e mogowaa be nia gowaa o nia madawaawaa Issachar, Zebulun mo Naphtali ala i bahi i ngeia loo, nia daangada gu loomoi e gaamai nadau manu be nia ‘donkey’, ‘camel’, hoodo ‘donkey’ mono kau, gu haga uda ginai nia meegai, ala go nia palaawaa, nia huwa laagau ‘fig’, nia ‘grape’, nia waini, mo nia lolo olib. Digaula e gaamai labelaa nadau kau mono siibi belee daaligi e gai. Nia mee huogodoo aanei e hagamodongoohia di tenetene dela guu dele i hongo tenua hagatau.
-
 King David gu heeu gi nia dagi huogodoo ala e dagi nadau buini gau dauwa e mana mo nia dagi e dagi nadau gau dauwa dagi llau.
 Gei mee gaa hai dana hagailoo gi nia daangada huogodoo Israel, e hai boloo, “Maa goodou ma ga hiihai, gei deelaa di hiihai o Dimaadua go tadau God, gidaadou e hagau tadau gau kae hegau gi tadau daangada, mo gi digau hai mee dabu, mo digau Levi i lodo nadau waahale, gi haga iloo bolo gi dagabuli mai gi kinei gi tadau baahi.
 Gei gidaadou gaa hula gaa kae Tebedebe o di Hagababa a God, dela ne haga de iloo go nia daangada i di madagoaa Saul nogo king.”
@@ -11214,7 +11214,6 @@ Solomon guu hai ana waga dauwa hongo henua e mana mo e haa lau (1,
 I dono madagoaa king, nia silber guu logo huoloo i Jerusalem be nia hadugalaa, gei ogo nia laagau ‘cedar’ gu logowaahee be nia laagau ‘sycamore’ i nia dono nia dama gonduu o Judah.
 Nia gau ngalua di king e madamada humalia di hai dela e gaamai nia hoodo mai i Musri mo Cilicia,
 mo di gaamai nia waga hongo henua mai Egypt. Digaula e hui gi daha nia hoodo mono waga hongo henua gi nia king o digau Hittite mo Syria. Di hui di waga hongo henua nia baahi hadu silber e ono lau (600), gei di hui di hoodo e lau madalima (150).
-
 King Solomon gu hagamaanadu bolo e hau di Hale Daumaha, di gowaa dela e hagalaamua ai nia daangada di ingoo Dimaadua, mo e hau labelaa dono hale king e noho ieia.
 Mee gu haga ngalua ana daane e madahidu mana (70,000) ala di nadau moomee e dali nadau goloo hau hale, gei e huowalu mana (80,000) daangada e daadaa nadau hadu i lodo tenua gonduu. Nia daangada e dolu mana ge ono lau (3,600) i golo le e dagi nia moomee.
 Solomon guu kae dana hegau gi King Hiram o Tyre: “Buni mai gi di au i dau hagamaamaa be dau hai nogo buni gi dogu damana King David, i do madagoaa ne hui gi mee au laagau ‘cedar’ e hau dono hale king.
@@ -11232,6 +11231,7 @@ Dono dinana la tangada mai di madawaawa Dan ge dono damana la tangada donu o Tyr
 Deelaa laa, hagau ina mai nia palaawaa, ‘barley’, waini mono lolo olib ala ne hagababa kooe.
 I lodo nia gonduu o Lebanon, gimaadou gaa hele gi lala nia laagau ‘cedar’ huogodoo ala e hiihai e hai hegau ginai goe, gaa nnoo nia maa gi di gowaa e dahi, ga hagadaahee gi tongotai i Joppa. Mai i golo, goodou gaa kae nia maa gi Jerusalem.”
 King Solomon guu hai dana hihi e dau digau mai i daha huogodoo ala e noho i lodo tenua o Israel, gadoo be di dau dela ne hai go dono damana David. Nia daangada mai i daha ala e noho i lodo Israel le e lau madalima maa dolu mana ge ono lau (153,600).
+Mee guu wanga gi digau e madahidu mana (70,000) i digau aanei tegau e dali nia laagau, ge huowalu mana (80,000) e daadaa nadau hadu i lodo nia gonduu, ge guu dongo ana daangada dagi moomee e dolu mana mo ono lau (3,600) e madamada humalia nia moomee gii lawa.
 King David, tamana Solomon, guu lawa i dana hagatogomaalia dana gowaa e hau di Hale Daumaha. Di gowaa la i lodo Jerusalem, i hongo di Gonduu Moriah, di gowaa Dimaadua ne hagagida Ia gi David, i di gowaa Araunah, tangada Jebusite nogo hai hegau ai e hili ana hua meegai mai nia laagau. King Solomon gu daamada di moomee
 i lodo di lua malama o di haa ngadau dela nogo king iei mee.
 Di Hale Daumaha dela ne hau go King Solomon la nia piidi matiwa (90) di looloo, ge motolu (30) piidi di palaha.
@@ -11478,7 +11478,6 @@ Abijah gu waluwalu di buini dauwa Jeroboam guu kumi guu noho i lodo nia 
 Jeroboam digi kae labelaa ono mogobuna i di madagoaa Abijah nogo king. Hagaodi gi muli, Dimaadua ga daaligi a mee, gei mee guu made.
 Malaa, Abijah gu maaloo aga. Mee guu hai ono lodo e madangaholu maa haa, ana dama daane mada lua maa lua mo nia dama ahina dilongoholu maa ono.
 Di baahi di kai o di mouli o Abijah dela i golo, mo nia mee a maa ne helekai ai, mo nia mee ala ne hai go mee la guu hihi i lodo Di Kai a Soukohp Iddo.
-
 King Abijah guu made guu danu i lodo di waa daalunga o nia king i lodo di Waahale o David. Tama daane a maa go Asa gaa pono di lohongo o maa gaa king. I lodo dono madagoaa king, tenua nogo noho i di aumaalia i lodo nia ngadau e madangaholu.
 Asa gu hagamanawa lamalia Dimaadua, dono God, i dana haihai nia mee ala e donu mo e humalia.
 Mee gu daa gi daha nia gowaa dudu tigidaumaha o digau mai i daha, mo nia gowaa hai daumaha a digau ala e noho i lodo di bouli, gu oho gi lala nia waduu hadu hagamadagu, gei gu hagahingahinga gi lala nia ada o di god Asherah.
@@ -11493,6 +11492,7 @@ Asa ga dalodalo gi Dimaadua dono God, “Meenei Dimaadua, Goe e mee di hag
 Malaa, Dimaadua gu hagamagedaa di buini dauwa Ethiopia i di madagoaa Asa mo di buini dauwa o Judah ne heebagi gi digaula. Digaula guu llele,
 gei Asa mo dana buini dauwa gu waluwalu adu digaula gaa tugi loo i Gerar. Digau dauwa dogologo i di buini dauwa digau Ethiopia ne mmade, dela digaula gu deemee di dagabuli belee heebagi. Digaula gu hagamagedaa go Dimaadua mo dana buini dauwa, gei digau dauwa Israel guu kae nadau hagabae goloo dauwa.
 Digaula guu mee labelaa di oho gi daha nia waahale ala e haganiga Gerar, idimaa nia daangada ala i golo gu mmaadagu huoloo i Dimaadua. Di buini dauwa guu kumi nia waahale huogodoo aalaa, ge guu kae nadau hagabae goloo o nia waahale aalaa.
+Digaula gu heebagi labelaa gi nia gowaa e noho ai digau hagaloohi siibi, guu kumi di nadau hulu damana siibi mono ‘camel’. Nomuli digaula gaa hula gi muli gi Jerusalem.
 Di Hagataalunga o God gu haneia gi hongo o Azariah tama daane a Oded,
 gei mee gaa hana e heetugi gi King Asa, ga gahigahi a mee, “Hagalongo mai gi di au, King Asa, mo goodou huogodoo nia daangada o Judah mo Benjamin! Dimaadua e madalia goodou i di godou madalia a Mee. Maa goodou ga halahala a Mee, Mee ga dumaalia adu gi goodou gi gidee goodou a Mee. Maa goodou gaa huli gi daha mo Mee, gei Mee ga diiagi goodou.
 I di madagoaa waalooloo Israel nogo mouli, digaula deai di nadau God donu ai, nadau gau hai mee dabu belee aago digaula ai, mo nadau haganoho ai.
@@ -12362,12 +12362,6 @@ Zadok, tama ni Immer, guu hau di gunga nomuli dela hualaa i mua dono hale. S
 Hananiah, tama ni Shelemiah, mo Hanun, di ono dama a Zalaph, guu hau di gunga nomuli i di nau lua holongo. Meshullam, tama ni Berechiah, guu hau di gunga nomuli dela i mua dono hale.
 Malchijah, tangada tugi goolo, guu hau di gunga nomuli, gii tugi loo i di hale digau ngalua o di Hale Daumaha, mo digau huihui mee e ngalua i di ngudu di Bontai Miphkad, hoohoo gi di madaaduge o di abaaba dela i baahi gi dua ngeia.
 Digau tugi goolo mo digau huihui mee guu hau di gunga muliagi loo, daamada i di madaaduge, gaa tugi loo gi di Bontai Siibi.
-
-
-
-
-
-
 Di madagoaa Sanballat ne longono ia bolo gimaadou digau o Jew gu daamada gaa hau di abaaba o di waahale, mee gu hagawelewele huoloo, ga daamada ga hagahuaidu gimaadou.
 Mee gu helekai i mua ono ehoo mo digau dauwa Samaria, “Digau paagege o Jew aanei e haga mamaanadu belee hai di nadau aha? Digaula bolo ginaadou gaa hau hoou di abaaba di waahale? Digaula bolo ginaadou ma gaa hai di nadau tigidaumaha, gaa mee hua di hai di nadau moomee gii lawa i di laangi hua e dahi? Digaula e mee hua di hau di waahale gi nia hadu ala guu hai nia lehu?”
 Tobiah tangada Ammon, e duu i baahi o mee, ga helekai, “Di abaaba aha dela e mee di nadau haga duu? Di manu ‘fox’ hua e dahi e mee di oho di maa!”
@@ -12385,6 +12379,12 @@ Au gu gidee bolo nia daangada le e hai be digau gu mmaadagu, dela gaa hi
 Malaa, madau hagadaumee gu longono ginaadou bolo gimaadou gu iloo nadau hagamamaanadu, gei digaula gu iloo laa di hai a God, dana hagahinihini nadau mee ala ne haga noho. Malaa, gimaadou huogodoo guu hula gu ngalua labelaa i di abaaba deelaa.
 Daamada hua i di madagoaa deelaa, hunu agu daangada e ngalua, ge hunu gau e hagaloohi, e ulu nadau gahu baalanga, e kumi nadau goloo heebagi, nia daalo, nia amu maalei, nia mee duuli, mo nia amu. Madau dagi aamua e madalia e hagamaamaa digau
 ala e hai di nadau moomee e haga duu aga di abaaba. Gei ogo digau ala e dagidagi nia goloo hau di abaaba, e hai nadau moomee gi nadau lima dagidahi, gei e dagidagi nadau goloo heebagi i nadau lima ala i golo.
+Digau hau abaaba huogodoo e dagidagi nadau hulumanu dauwa, guu dui i nadau gaba. Gei ogo tangada dela ma ga ili di labaa, e haga iloo teebagi, le e noho hua i dogu baahi.
+Gei au ga hagi anga gi digau huogodoo mo nadau dagi mo nadau gau aamua, “Di gowaa ngalua le e koia e palaha, gei gidaadou le e hogoohi.
+Maa goodou ga longono di labaa ma ga ili, goodou llele mai e haga dagabuli mai i dogu gili. Tadau God gaa pono gidaadou ga heebagi!”
+Malaa, nia laangi huogodoo, mai luada gaa dae gi nia heduu ma ga kila ia, hunu gimaadou e ngalua i di abaaba, hunu gimaadou e hagaloohi gimaadou mo nadau goloo dauwa.
+Di madagoaa hua deelaa, gei au guu hai ang gi digau ala e madamada humalia di moomee, bolo digaula mo nadau gau hagamaamaa la gii noho i lodo Jerusalem ma gaa boo, bolo gii mee gimaadou di hagaloohi di waahale boo, mo di hai madau moomee aa.
+Au hagalee daa gi daha ogu gahu i di boo, gei ogu ihoo hogi mo agu hege mo agu gau madaloohi. Gei gimaadou huogodoo e dadaahi madau goloo dauwa.
 Muli tama madagoaa dulii, nia daane mono ahina dogologowaahee gu daamada gu leelee logo i nadau duaahina digau o Jew ala i golo.
 Hunu gau e helekai, “Gimaadou la di madahaanau damanaiee, gimaadou e hiihai gi nia huwa laagau e logo gii mee di mouli gimaadou.”
 Hunu gau e helekai, “Gidaadou e boibana tadau gowaa dogi mee, mo tadau hadagee waini, mo tadau hale gii dohu tadau meegai gi de hiigai gidaadou.”
@@ -12491,10 +12491,10 @@ Di gobinaa o digau o Jew ga hagi anga gi digaula bolo digaula e deemee di�
 Togologo digau ala ne lahi gi daha gaa lawa ga lloomoi le e 42,360. Nadau gau hai hegau, nia daane mono ahina — 7,337 Digau daahili, nia daane mono ahina — 245 Nia hoodo — 736 Nia hoodo ‘donkey’ — 245 Nia ‘camel’ — 435 Nia ‘donkey’ — 6,720
 <range>
 <range>
-<range>
 Aanei la digau ala ne taiaga nadau hagamaamaa nogo hui nia mee hau di Hale Daumaha: Di Gobinaa 19 pauna goolo 50 boolo ngalua taumaha 530 gahu lloo digau hai mee dabu Nia dagi o nia madawaawa 375 pauna goolo 2,625 pauna silber Digau ala i golo 375 pauna goolo 2,310 pauna silber 67 gahu lloo ang gi digau hai mee dabu
 <range>
 <range>
+Digau hai mee dabu, digau Levi, digau hagaloohi di Hale Daumaha, digau daahili, togologo digau ala i golo, digau ngalua di Hale Daumaha, mo digau Israel ala i golo, la guu noho i nia dama waahale, mo nia waahale llauehe o Judah.
 Di hidu malama, gei digau Israel guu noho i lodo nadau gowaa, mo i lodo nadau waahale. Dahi laangi hua o di malama deelaa, gei digaula huogodoo ga dagabuli mai gi di gowaa e dahi i Jerusalem, i di malaelae i taalinga di abaaba, dela e haga ingoo bolo di Bontai Wai. Digaula ga tangi gi Ezra bolo gi gaamai di Beebaa Nnaganoho. Ezra la tangada hai mee dabu dela e kabemee huoloo di hai o Nnaganoho a Moses ala ne wanga go Dimaadua gi digau Israel.
 Malaa, Ezra gaa daa di beebaa, gaa kae gi di gowaa dela e dagabuli ai nia daangada, nia daane, nia ahina mono dama ala gu iloo di hagabaubau ge gu iloo di tonu gi nia mee.
 Ezra gaa dau di Beebaa Nnaganoho gi digaula i di gowaa dela e hoohoo gi di bontai di abaaba, daamada mai luada gaa dae gi di oodee, gei digaula gu hagalongo hagahumalia huoloo gi di dau o di Beebaa Nnaganoho.
@@ -12550,6 +12550,7 @@ Madau maadua mmaadua, madau king, madau dagi, mo madau gau hai mee dabu gu
 Mai i do manawa humalia, nia king nogo dagi au daangada i lodo tenua damana ge humalia dono gelegele dela ne wanga Kooe gi digaula. Gei digaula digi huli gi daha mo nadau huaidu, ga hai hegau adu gi di Goe.
 Malaa, dolomeenei, gei gimaadou guu hai nia hege i lodo tenua dela ne gaamai Kooe gi gimaadou, tenua humalia deenei dela e gaamai madau meegai.
 Nia hagahonu o tenua deenei le e hula hua gi nia king, ala guu dugu Kooe belee dagi gimaadou, idimaa, gimaadou gu ihala. Digaula e hai nadau hiihai mai gi gimaadou mo madau manu. Gimaadou guu noho i lodo nia haingadaa llauehaa!”
+“Mai i tagadilinga deenei guu lawa di hai, gimaadou ala go digau o Jew, gimaadou e hai di madau hagababa hagalabagau, e hihi gi lodo di lau beebaa, gei madau dagi mo digau Levi mo madau gau hai mee dabu gu haga modongoohia di maa gi nadau maaga.”
 Tangada ne sain matagidagi la go di gobinaa go Nehemiah, tama Hacaliah. Zedekiah nomuli. Digau aanei guu dau labelaa e sain:
 Digau hai mee dabu: Seraiah, Azariah, Jeremiah, Passhur, Amariah, Malchijah, Hattush, Shebaniah, Malluch, Harim, Meremoth, Obadiah, Daniel, Ginnethon, Baruch, Meshullam, Abijah, Mijamin, Maaziah, Bilgai mo Shemaiah.
 <range>
@@ -12589,7 +12590,6 @@ Tama daane dela e haanau matagidagi le e lahi gi digau hai mee dabu i�
 Gimaadou e kae gi digau hai mee dabu i lodo di Hale Daumaha nia palaawaa ala ne daamada ne hai i di hagi matagidagi i nia ngadau dagidahi mo madau tigidaumaha waini, lolo olib, mono hagadilinga huwa laagau ala i golo. Gimaadou e wanga gi digau Levi ala e hagabudu nadau mee i madau hadagee, dahi baahi madangaholu o madau huwa laagau ala e tomo i lodo madau gowaa.
 Digau hai mee dabu o di madawaawa Aaron le e buni gi digau Levi e kae tahi baahi madangaholu i nia huwa laagau aalaa. Digau Levi e kae dahi baahi madangaholu i nadau mee ala ne hagabudu, gaa wanga gi lodo nia ruum benebene mee di Hale Daumaha, ang gi nia moomee o di Hale Daumaha.
 Digau Israel mo digau Levi e kae nadau palaawaa, waini, mo nadau lolo olib ala ne hagabudu go digaula gaa dugu i lodo nia ruum benebene mee di Hale Daumaha, dela e benebene nia goloo di Hale Daumaha. Deelaa hogi di gowaa digau hai mee dabu, mo digau daahili ala e noho ai. Gimaadou hagalee huli gi daha mo nia mee o di Hale Daumaha o di madau God.
-
 Nia dagi la guu noho i Jerusalem, gei digau ala i golo guu hai di nadau hilihili, belee hili di madahaanau mai i nia madahaanau e madangaholu huogodoo belee hula e noho i lodo di waahale hagamadagu Jerusalem, gei digau ala ne dubu le e noho i lodo nia dama waahale mono waahale llauehe ala i golo.
 Nia daangada guu hai nadau hagaamu gi tangada dela ne bida hilihili bolo ia e noho i Jerusalem.
 I lodo nia waahale ala i golo, digau Israel, digau hai mee dabu, digau Levi, digau ngalua o di Hale Daumaha, mo nia hagadili o digau ngalua Solomon, e noho i lodo nadau guongo donu i lodo nadau waahale donu. Digau aanei i lala, la nia ingoo nia dagi digau mai Judah ala nogo noho i Jerusalem:
@@ -13890,14 +13890,6 @@ Mee e moe i lala nia geinga duduia, ge e noho hagammuni i lodo di gowaa 
 Nia geinga duduia mono laagau ‘willow’ i nia daalinga nia monowai e haga malu a mee.
 Mee hagalee madagu i di monowai mmidi. Mee e noho dee madagu i di madagoaa nia wai Jordan gaa biia gi nia golomada o maa.
 Ma koai dela e mee di hai a mee gi dee gida, be e kumi a mee? Ma koai dela e mee di kumi di ngudu o maa i lodo di hele?
-
-
-
-
-
-
-
-
 “Goe e mee di hudi di manu dragon go ‘Leviathan’ gi di maadau, be e nnoo dono holole gi di loahi?
 Goe e mee di daalo dau loahi laa lodo di uhi o maa, be e hagalau ono gauwae gi di maadau?
 Mee gaa dangi adu bolo goe gi diiagi ia gii hana? Mee ga helekai balabala adu gi di goe?
@@ -13924,6 +13916,14 @@ Deai di mee i dono gili e maluu ai, dono gili e hamaaloo hua be di baalang
 Dono manawa hamaaloo la hagalee dono madagu ai, hagalee hagadautugi ge hamaaloo dangihi be di hadu mmili ‘wheat’.
 Mee ga manawa aga gei digau ala koia e maaloo hogi la gu uli nadau gai, gu nadau hagamaamaa ai, gu mmaadagu.
 Deai tulumanu dauwa e mee di haga mohole dono gili ai. Deai taalo be di amu e mee di haga mmae a mee ai.
+Ang gi mee, di baalanga le e hai hua be di laagau maluu, ge di baalanga mmee le e maluu hua be di laagau bala.
+Di amu maalei e hai a mee gii lele ai. Nia hadu ala e dilidili a mee le e hai hua be nia mada geinga.
+Di laagau daaligi dangada le e hai labelaa be nia geinga, gei mee e gadagada hua gi nia daalo ala e kili ang gi deia.
+Nia ganauna ala i hongo dono dinae e hai gadoo be nia baahi baalanga mahaahaa; gei nia maa e oho di gelegele llebu gadoo be di baalanga haga maluu gelegele.
+Mee e hai di tai gii hai gadoo be nia wai ala e dunu, gaa hai ono buna gadoo be di baalanga lolo.
+Di hana o maa guu hai di ala dingidingia i ono muli, guu hai di tai gi abiabi kene.
+Ma di mee e hagatau gi mee i henuailala ai. Mee di manu deai dono madagu ai.
+Mee e de hei eia nia manu ala e hagamuamua. Mee go di king o nia manu lodo geinga huogodoo.”
 Job ga helekai gi Dimaadua,
 “Meenei Dimaadua, au gu iloo bolo ma Kooe dela e kaedahi e mogobuna, ma Kooe dela e mee di hai di ingoo hua di mee dela e hiihai ginai Goe.
 Goe ne heeu mai be dagu hai la di aha dela e heeu adu do iloo mee, gei au tangada de kabemee. Au ne helekai i nia mee digi modongoohia eau, i nia mee haga goboina e deemee di iloo eau.
@@ -13959,6 +13959,7 @@ Goe ga daaligi digaula gi togodogo baalanga. Goe ga hagamaawa digaula gi m
 Malaa, goodou go nia king, goodou hagalongo gi dagu helekai, ge goodou go nia dagi o henuailala, goodou la gi hagalongo gi di haga iloo deenei:
 Goodou hai hegau gi Dimaadua mo di mmaadagu, mo di polepole,
 mo di pala gi Mee gi de nnoo aga di hagawelewele o Maa hagalimalima, gei goodou gaa mmade hagalimalima. E haga maluagina go digau huogodoo ala e hula gi Mee bolo gi abaaba lia ginaadou.
+
 Meenei Dimaadua, ogu hagadaumee e dogologowaahee, digau ala e hai baahi mai gi di au le e dogologowaahee!
 Digaula e leelee i di au boloo, “God hagalee hagamaamaa a mee.”
 Meenei Dimaadua, Goe go dogu abaaba dela e haga dagaloaha au i nia madagoaa huogodoo gi daha mo ogu haingadaa, Goe dela ne hai au gi aali, gaa hai labelaa au gi manawa maaloo.
@@ -14049,7 +14050,6 @@ Di made la go di hagaodi gi muli o nia daangada huaidu huogodoo, mo di h
 Digau hagaloale la hagalee de langahia i nia madagoaa huogodoo. Nadau hagadagadagagee la hagalee mooho ga hana hua dee odi.
 Hanimoi, meenei Dimaadua! Goe hudee dugu ang gi nia daangada gi hai baahi adu! Laha mai digau o di bouli gi oo mua, hagi aga ina digaula.
 Meenei Dimaadua, heia digaula gi mmaadagu, heia digaula gi iloo bolo ginaadou la nia daangada hua.
-
 Meenei Dimaadua, Goe e haga mogowaa Goe gi daha mo gimaadou eiaha? Ma e aha dela Goe e hagammuni Goe i di madagoaa gimaadou e noho i lodo madau haingadaa?
 Digau huaidu e bida hagaamu ginaadou ge e dadaaligi digau hagaloale. Kumudia digaula gi nia hele digaula ala ne hai.
 Digau huaidu le e hagapuu gi nadau hiihai huaidu. Tangada haga gailaa le e hagahalaua ge e haga balumee Dimaadua.
@@ -14075,6 +14075,7 @@ Dimaadua e noho i lodo dono hale haga madagu. Mee dono lohongo king i 
 Mee e hagadina digau humalia mo digau huaidu be di mee e dahi. Mee e hagadugina Ia huoloo digau ala e oho ana haganoho.
 Mee e hagadoo iha dana ahi mo nia malala gaa gi hongo digau huaidu. Mee e hagaduadua digaula gi di madangi welengina.
 Dimaadua le e donu, Mee e hiihai gi nia hangahaihai donu. Digau ala e hai nia maa la ga mouli i mua o Mee.
+
 Meenei Dimaadua, hagamaamaa ina gimaadou! Tangada humalia ne dubu ai, tangada e mee di gidee digau humalia ai.
 Digaula huogodoo e haihai nadau kai tilikai i nadau mehanga i nia helekai halahalau.
 Meenei Dimaadua, Goe dugua nia helekai halahalau o nia daangada aalaa! Bondia nia ngudu ala e helekai hagamuamua boloo:
@@ -14088,8 +14089,7 @@ Meenei Dimaadua, e waalooloo behee go do haga delangahia e Goe au? E d
 Au belee hai gii noho waalooloo behee i lodo ogu haingadaa? E waalooloo behee go dogu manawa gee i di boo mo di aa? E waalooloo behee go ogu hagadaumee ala e haga magedaa au?
 Meenei Dimaadua go dogu God, mmada mai gi di au, helekai mai gi agu helekai. Hagamaaloo ina aga au, hudee heia au gii made.
 Hudee heia ogu hagadaumee gi helekai boloo, “Gidaadou gu haga magedaa a mee.” Hudee heia digaula gii mmada tene gi dogu doo gi lala.
-Au e hagadagadagagee gi do manawa aloho dee modu. Au ga tenetene idimaa Goe dela ga haga dagaloaha au.
-Meenei Dimaadua, au ga daahili adu gi di Goe, idimaa Goe dela e humalia mai gi di au.
+<range>
 Digau hagabaubau ihala e helekai i lodo nadau manawa boloo: “Ma hagalee di God ai.” Digaula huogodoo le e huaidu, digaula guu hai nia mee ala koia e huaidu, tangada i digaula e hai nia mee humalia ai.
 Dimaadua e mmada ia i di langi gi nia daangada dangada be di maa iai tangada e kabemee, be ma iai tangada e daumaha ang gi de Ia.
 Malaa, digaula huogodoo guu huli gi daha, digaula huogodoo gu huaidu be di mee e dahi, deai tangada i digaula e hai di mee e donu ai, tangada e dahi ai.
@@ -14128,6 +14128,7 @@ Digaula e hai gadoo be nia laion, e talitali au belee hahaahi hagaligiligi.
 Meenei Dimaadua, hanimoi! Hai baahi gi ogu hagadaumee, gei gi hagamagedaa ina digaula! Daawa ina au gi daha mo digau huaidu gi dau hulumanu dauwa.
 Haga dagaloaha ina au gi daha mo digau ala gu hai mee gi nia mee huogodoo ala e hiihai ginai ginaadou i henuailala. Daaligidia digaula gi taaligi dela gu haga togomaalia Kooe gi digaula. Heia nia dadaaligi gi dohu anga gi nadau dama, mo e wanga labelaa gi nia dama o nia dama digaula.
 Gei au ga mmada adu gi di Goe, idimaa au digi hai dagu mee hala. Dogu madagoaa ma ga ala aga, gei au ga tenetene, idimaa Goe dela i dogu baahi.
+
 Meenei Dimaadua, au e aloho i di Goe! Goe dela go dogu Dangada Daa.
 Dimaadua la go dogu madaloohi, go Mee go dogu abaaba mau dangihi. Dogu God la go dogu hagaloohi, au e benebene hagahumalia i baahi o Mee. Mee e abaaba au gadoo be di mee abaaba. Mee e daa mai au gi daha, ge e benebene au.
 Au e gahigahi Dimaadua, gei Mee ga daa mai au gi daha mo ogu hagadaumee. Hagaamu ina Dimaadua!
@@ -14249,7 +14250,6 @@ Dimaadua la di king, go Mee e dagi nia henua.
 Nia daangada hagamuamua huogodoo gaa pala gi Mee. Nia daangada dangada huogodoo gaa pala gi mua o Mee.
 Nia adu daangada huogodoo ala ga lloo aga dagidilaangi ga hai hegau gi Mee. Digaula ga hagi anga gi nia madahaanau ala ga lloo aga maalia di hai o Dimaadua.
 Nia daangada ala digi haanau ga hagalongo boloo, “Di Tagi gu benebene ana daangada!”
-
 Dimaadua go dogu Hagaloohi. Au guu dohu i nia mee huogodoo.
 Mee e hai au gi hagamolooloo i lodo di gowaa geinga tolo humalia, gaa dagi au gi nia monowai madammaa.
 Mee e hagamaaloo aga au, e dagi au i lodo nia ala e donu, e hagalaamua ai dono ingoo.
@@ -14334,6 +14334,7 @@ Di lee o Maa e hai di anggowaa gi lullulu. Mee e lullulu di Anggowaa o K
 Di lee o Dimaadua e lullulu nia laagau llauehe, gaa hai nia lau laagau la gi monnono i di madagoaa nia daangada huogodoo ala i lodo di Hale Daumaha a Maa e wwolowwolo boloo: “Haga madamada ina a God!”
 Dimaadua e dagi nia wai llala, Mee e dagi gadoo be di king gaa hana hua beelaa.
 Dimaadua e haga maaloo aga ana daangada, ga haga maluagina digaula gii noho i di aumaalia.
+
 Au e hagaamu Goe, meenei Dimaadua, idimaa Goe dela ne haga dagaloaha au, ne hai ogu hagadaumee gi de gadagada haganneennee au.
 Au ne dangidangi adu gi di Goe belee hagamaamaa au, meenei Dimaadua, go dogu God, gei Goe hogi gu hagamaaloo aga au.
 Goe gu benebene au gi daha mo taalunga. Dogu hana hua gi baahi digau mmade, gei Goe guu hai au gi mouli.
@@ -14371,7 +14372,6 @@ Hagaamu ina Dimaadua! E hagagoboina huoloo behee go Mee dela ne hagamodong
 Au gu madagu huoloo, gu maanadu bolo Mee guu hudu au gi daha, ge deeai, Mee gu longono Ia dagu dangi i dogu madagoaa ne gahigahi a Mee belee hagamaamaa au.
 Aloho i Dimaadua, goodou huogodoo ala go ana daangada manawa dahi! Dimaadua e abaaba digau ala e manawa dahi! Gei Mee e hagaduadua digau ala e hagamuamua gii tau gi nadau mee hala ala ne hai.
 Goodou huogodoo ala e hagadagadagagee gi Dimaadua, goodou gi maaloo mo di hagamahi.
-
 E maluagina go tangada dela gu maahede ono huaidu, gu haga de langahia ono hala go God.
 E maluagina go tangada dela hagalee hai baahi ginai a Dimaadua i ana mee hala ne hai, gei mee gu mehede gi daha mo nia hagadilinga halahalau huogodoo.
 Dogu madagoaa dela digi haagia ogu huaidu, gei au nogo dangidangi duadua i di boo mo di aa.
@@ -14405,6 +14405,7 @@ Mee e haga dagaloaha digaula gi daha mo di made. Mee e hagamouli digau
 Dimaadua la go tadau hagadagadagagee, go Mee go tadau hagaloohi mo tadau hagamaamaa.
 Gidaadou e tenetene mai i Mee. Gidaadou e hagadagadagagee gi dono ingoo dabu.
 Meenei Dimaadua, do manawa aloho dee modu gii noho i madau baahi, i gimaadou ala e hagadagadagagee hua adu gi di Goe.
+
 Au ga danggee gi Dimaadua i nia madagoaa huogodoo. Au hagalee dugu dogu hagahagaamu a Mee.
 Au ga hagaamu a Mee i nia mee a Maa ala ne hai. Goodou ala gu haga daamaha, goodou hagalongo mo di manawa lamalia!
 Hagadele ina di aamua o Dimaadua madalia au, gidaadou gi buni mai gi di gowaa e dahi e hagaamu dono ingoo!
@@ -14427,7 +14428,6 @@ Digau humalia le e tale ginai nia haingadaa e logo, gei Dimaadua e haga 
 Dimaadua e benebene digaula hagahumalia, di iwi e mooho i nia iwi digaula ai.
 Di mee huaidu le e daaligi tangada huaidu, gei digau ala e hudi nadau wou gi digau ala e donu, le e hagaduadua.
 Dimaadua le e haga dagaloaha ana daangada, gei digau ala e hula gi Mee bolo gi hagaloohia ginaadou la ga mouli.
-
 Meenei Dimaadua, hai baahi ang gi digau ala e hai baahi mai gi di au, heebagi gi digau ala e heebagi mai gi di au!
 Dahi aga ina dau mee abaaba mo au goloo dauwa, hanimoi e haga dagaloaha au.
 Dahi aga ina dau daalo mo dau dalai dauwa, hai baahi gi digau ala e waluwalu au. Hagababa bolo Goe ga haga dagaloaha au.
@@ -14456,6 +14456,7 @@ Goe hudee heia digaula gi helekai boloo: “Mee gu doo gi daha. Deelaa tad
 Digau ala nogo mmada tene gi dogu dadaaligi, la heia gi magedaa gi hinihini. Digau ala e hai bolo ginaadou la koia e humalia i di au la gi langaadia gi balumee.
 Gei digau ala e hiihai e mmada gi di tonu humalia o dogu gabunga la gi momoogo tenetene mo di tataanga ina telekai deenei: “Dimaadua le e aamua huoloo! Mee e manawa tene gi dana dangada hai hegau dela guu gila.”
 Malaa, au ga hagadele ang gi nia daangada bolo Goe di God e donu, mo di hagaamu Goe mai luada gaa dae loo gi di hiahi.
+
 Di huaidu le e mouli i lodo nia manawa o digau huaidu. Digaula gu haga balumee a God ge gu hagalee hagalabagau a Mee.
 Idimaa digaula e hai bolo ginaadou nia mee, e hagabaubau bolo God la hagalee gidee nadau ihala belee hagi aga ginaadou.
 Nadau helekai le e honu i nia huaidu, ge e honu i nia kai tilikai. Digaula gu hagalee hai nia mee ala e humalia ge donu.
@@ -14468,7 +14469,6 @@ Ma dela hua Kooe dela go di hagamau o nia mouli huogodoo. Idimaa go do maala
 Dudagia adu beelaa do manawa aloho dee modu ang gi digau ala e iloo ginaadou Goe, gei gi heia di humalia ang gi digau ala e donu.
 Hudee heia digau hagamuamua gi heebagi mai gi di au be go digau huaidu e hai au gii lele gi daha.
 Mmada malaa gi digau huaidu ala ne monnono. Digaula e mmoemmoe i golo, e deemee di nnoo i nua.
-
 Goe hudee de nnoomaalia i digau ala e huaidu. Goe hudee dubua ang gi digau ala e hai nadau mee hala.
 Idimaa, digaula e limalima hua di hagalee, gadoo be nia geinga ala gu maangoo. Digaula gaa mmade gadoo be nia laagau ne mae.
 Hagadagadagagee gi Dimaadua mo di hai nia mee humalia, gei goe gaa noho i hongo tenua dela hagalee lliga i di maa.
@@ -14509,6 +14509,7 @@ Haga dina ina tangada humalia, mmada gi tangada e haihai nia mee donu: tan
 Gei digau ala e haihai nia huaidu le e daaligi gi daha, gei nia hagadili ni digaula le e haga mmaa gi daha.
 Dimaadua le e haga dagaloaha digau ala e haihai nia mee donu, ge e madamada humalia i digaula i lodo nia madagoaa haingadaa.
 Mee e hagamaamaa digaula ge e haga dagaloaha digaula. Mee e haga dagaloaha digaula gi daha mo digau huaidu, idimaa, digaula e hula gi Mee bolo gi abaaba ginaadou.
+
 Meenei Dimaadua, Goe hudee daaligidia au i do madagoaa ma ga hagawelewele!
 Goe guu hai au gi lauwa i au amu maalei. Goe gu hagamaawa au gi hinga gi lala.
 Au guu mmae huoloo i di Goe dela e hagawelewele mai. Dogu huaidina hagatau guu magi idimaa go ogu huaidu.
@@ -14589,12 +14590,12 @@ Dimaadua gi haga gida mai dono manawa aloho deemodu i di aa, gi dada
 Au e helekai gi God, dogu Dangada Daa, e hai boloo: “Goe gu de langahia au beleiaha? Ma e aha dela au e hai loo gi hagaduadua gi haga mmaemmae go ogu hagadaumee?”
 Au gu beehi go nia helekai haganneennee digaula, e heheeu mai boloo: “Doo God la i hee?”
 Au e manawa gee huoloo beleiaha? Au e de nnoomaalia huoloo beleiaha? Ge deeai, au ga hagadagadagagee hua gi God, gei au ga hagaamu labelaa a Mee, dela go dogu Dangada Hagamouli mo dogu God.
-
 Meenei God, haga modongoohia ina bolo au ogu huaidu ai, gei Goe gi hagamaamaa ina au i dagu gabunga e hai baahi gi digau huaidu. Duulia au gi daha mo digau hai kai tilikai mo digau hai mee huaidu!
 Goe go dogu hagaloohi, Goe ne diiagi au beleiaha? Ma e aha dela au e hai loo gi hagaduadua gi haga mmaemmae go ogu hagadaumee?
 Hagau ina mai do maalama mo di tonu e dagi au, ge lahi labelaa au gi muli gi dau gonduu haga madagu go Zion, gi di gowaa dela e noho iei Goe.
 Meenei God, au ga hana laa gi dau gowaa dudu tigidaumaha. Ma deelaa hua Kooe dela go di gowaa iai dogu tene. Meenei God, au ga daahili i di ‘harp’ e hagaamu Goe, dela go dogu God.
 Au e manawa gee huoloo beleiaha? Au e de nnoomaalia huoloo beleiaha? Ge deeai, au ga hagadagadagagee hua gi God, gei au ga hagaamu labelaa a Mee, dela go dogu Dangada Hagamouli mo dogu God.
+
 Meenei God, gimaadou gu hagalongo gi madau dalinga, madau maadua mmaadua gu hagi mai gi gimaadou di hai o nia mee hagagoboina ala ne hai Kooe i nadau madagoaa i mua,
 i dau hai dela ne hagabagi digau o di bouli gi daha, ga haga noho au daangada gi hongo tenua digaula, mo dau hai dela ne daaligi nia henua ala i golo, ga haga maluagina au daangada ala ne hilihili.
 Au daangada digi kumudia nia henua aalaa gi nadau hulumanu dauwa, digaula hagalee ne aali i nadau hagadaumee mai i nadau mahi, gei mai hua i oo mahi mo o mogobuna, mo mai i do madalia digaula dela gu hagamodongoohia bolo Goe e aloho i digaula.
@@ -14697,7 +14698,6 @@ Mee e deemee di kae nia maa madalia ia i dono madagoaa ma gaa made. Nia 
 Ma e aha maa tangada e manawa lamalia gi dono mouli, ga hagaamu go nia daangada i mee dela e gila humalia,
 gei mee gaa made ga madalia ono maadua mmaadua ala e noho i di gowaa bouli dongoeho dela e waalooloo beelaa dono hagaodi ai.
 Tadau aamua le e deemee di daa gidaadou gi daha mo di made. Gidaadou e mmade hua gadoo be nia manu.
-
 Dimaadua, go di God Aamua Huoloo, e helekai ang gi henuailala hagatau e tugi i bahi gi dua gaa hana gi bahi i dai.
 Di madamada o God le e mamaahina mai i Zion, go di waahale madamada hagatau.
 Tadau God e hanimoi, malaa, hagalee hanimoi deemuu. Di ahi maaloo e ulaula i mua o Mee, di madangi maaloo e haganiga i di gili o Mee.
@@ -14721,6 +14721,8 @@ Goe e hai baahi gi oo gau donu, ge e halahala au huaidu gi digaula.
 Goe guu hai nia mee huogodoo aanei, gei Au nogo noho hua deemuu, malaa, goe e hai bolo Au e hai gadoo be goe. Gei dolomeenei, gei Au ga haga donu adu gi di goe, ga hagamodongoohia haga mmaa adu gi di goe.
 “Goodou ala e haga balumee au, hagalongo mai. Maa goodou hagalee hagalongo, gei Au ga daaligi goodou gi daha, deai tangada e mee di haga dagaloaha goodou ai.
 Di danggee la tigidaumaha dela e hagalaamua Au, gei Au ga haga dagaloaha digau huogodoo ala e hagalongo mai gi di Au.”
+
+
 Meenei God, Goe dumaalia mai gi di au, mai i do manawa aloho dee odi. Goe weedee ogu huaidu gi daha mo au mai i do dumaalia aamua.
 Gaugau ina gi daha mo au ogu huaidu huogodoo, haga madammaa ina gi daha ogu huaidu!
 Au e iloo ogu huaidu, ogu huaidu e modongoohia eau i nia madagoaa huogodoo.
@@ -14752,13 +14754,13 @@ Digau ala e hai di tonu gaa mmada gi di mee deenei ma gaa hai, ga mm
 Gei au, au e hai gadoo be di laagau olib e tomo i lodo di hale o God. Au e hagadagadagagee gi di aloho dee modu o maa, gaa hana hua beelaa dono hagaodi ai.
 Au ga danggee adu gi di Goe i nia madagoaa huogodoo, meenei God, i au mee ala ne hai. Au ga hagadele gi mua au daangada bolo Goe e humalia.
 
-
 Digau dadaulia e helekai i lodo nadau manawa boloo, “Ma hagalee di God ai.” Digaula huogodoo guu huli gee mo di tonu, digaula guu hai nia mee ala koia e huaidu, tangada i digaula e hai nia mee humalia ai.
 God e mmada iha i di langi gi nia daangada be di maa iai tangada i golo e kabemee, be di maa tangada e daumaha ang gi de Ia.
 Malaa, digaula huogodoo guu huli gi daha, digaula gu huaidu huogodoo be di mee e dahi. Tangada e dahi i digaula e hai nia mee e donu ai, hagalee hua tangada e dahi ai.
 God ga heeu, “Ma e aha, digaula e de iloo? Digau huogodoo hai mee huaidu aanei, la hagalee kabemee? Digaula e mouli mai i nadau gaiaa agu daangada, gei digaula hagalee loo e dalodalo mai gi di Au.”
 Malaa, digaula ga mmaadagu huoloo, tagadilinga madagu ne hai beelaa mai mua gaa dae mai loo gi dangi nei ai, idimaa, God ga haga malae nia iwi nia hagadaumee o ana daangada. God gu diiagi digaula, gei Israel ga haga magedaa digaula.
 Au e hai dalodalo huoloo bolo di aali la gi hanimoi gi Israel mai i Zion. Digau Israel ga tenetene hualaa behee i di madagoaa a God ma gaa hai digaula gi haadanga lamalia labelaa!
+
 
 Meenei God, haga dagaloaha ina au gi o maaloo. Hagamehede ina au gi oo mahi!
 Meenei God, hagalongo mai gi dagu dalodalo. Hagalongo mai gi agu helekai!
@@ -14767,7 +14769,6 @@ Gei God go dogu hagamaamaa. Di Tagi go dogu dangada daa.
 God gi daaligidia ogu hagadaumee i nia hegau huaidu digaula ala e hai. Mee ga daaligi digaula gi daha, idimaa Mee e manawa dahi.
 Meenei Dimaadua, au gaa hai dagu tigidaumaha adu gi di Goe mo di tenetene. Au gaa hai dagu hagaamu adu gi di Goe, idimaa Goe dela e humalia.
 Goe dela ne haga dagaloaha au gi daha mo ogu haingadaa huogodoo, gei au gu gidee ogu hagadaumee ala ne paagege.
-
 
 Meenei God, hagalongo mai gi dagu dalodalo. Goe hudee huli gi daha mo dagu dangidangi!
 Hagalongo mai mo di helekai mai. Au gu duadua i dogu de nnoomaalia.
@@ -14849,6 +14850,7 @@ e hai be nia paana ma ga halaangaa dolohi, e halahala nadau meegai mo 
 Gei au ga daahili i di hai oo mahi. Nia luada huogodoo gei au ga daahili gi nua i di hai o do aloho dee modu. Goe go dagu gowaa dela e bala iei au, gei di abaaba ni oogu i dogu madagoaa ma ga haingadaa.
 Au ga hagaamu Goe, go dogu Dangada Daa, dagu gowaa e bala ginai au la go God, di God dela e aloho i di au.
 
+
 Meenei God, goe gu diiagi gimaadou, gu haga magedaa gimaadou. Goe nogo hagawelewele mai gi gimaadou, malaa dolomeenei huli mai gi gimaadou.
 Goe ne hai tenua gi ngalungalua, ga haahi di maa gi mahuge. Hagahumalia ina nia gowaa mooho aanei, idimaa ma gu monnono dagidahi.
 Goe ne hai au daangada gi hagaduadua gii kono. Gimaadou gu heehee haga inaina be digau ne inu nadau dagaao gu libaliba.
@@ -14861,7 +14863,6 @@ Meenei God, ma koai dela gaa lahi au gi lodo di waahale mau dangihi? Ma ko
 Ma e donu bolo Goe dela hua gu diiagi gimaadou? Goe hagalee hana madalia madau gau dauwa?
 Hagamaamaa ina gimaadou e heebagi gi nia hagadaumee. Nia hagamaamaa o nia daangada dangada le e balumee gei deai ono hadinga ai.
 Maa God ga madalia gidaadou, gei gidaadou ga aali. Mee ga daaligi tadau hagadaumee.
-
 
 Meenei God, hagalongo mai gi dagu gahigahi. Hagalongo mai gi dagu dalodalo!
 I lodo hua dogu manawa gee mo dogu mogowaa i dogu guongo, gei au e gahigahi Goe! Lahia au gi di gowaa dela e noho iei au humalia,
@@ -14921,7 +14922,6 @@ Goe e gaamai dau uwa nngolo gi hongo nia gowaa ala gu hagamaluu, ga haga
 Goe e gaamai gi gimaadou nia huwa laagau e logo, idimaa Goe dela e humalia! Nia gowaa huogodoo ala e hana ginai Goe, aalaa hogi nia gowaa ala iai nia goloo e logo.
 Nia manu dolodolo guu honu i hongo nia gowaa maalama, nia daalinga nia gonduu guu gahu gi di tenetene.
 Nia gowaa maalama guu gahu go nia siibi. Nia gowaa baba guu honu i nia ‘wheat’. Nia mee huogodoo e momoogo gei e dadaahili tenetene.
-
 Nia daangada huogodoo gi momoogo tenetene mo di haga hagaamu a God!
 Goodou daahili gi nia madamada o dono ingoo. Goodou hagaamu ina a Mee gi nia daahili hagaamu!
 Helekai gi God boloo, “Au mee ala ne hai le e haga goboina huoloo! Au mogobuna le e aamua huoloo dela e hidi ai o hagadaumee e pala gi lala mmaadagu i oo mua.
@@ -14942,6 +14942,7 @@ Au gu gahigahi a Mee belee hagamaamaa au. Au gu daahili gu hagaamu a M
 Maa au gu haga de iloo eau ogu huaidu, gei di Tagi hagalee hagalongo mai gi di au.
 God gu longono Ia au, Mee gu longono Ia dagu dalodalo.
 Au e hagaamu a God, idimaa Mee digi hudua gi daha dagu dalodalo, be e dugu dono manawa aloho deemodu i di au.
+
 Meenei God, Goe dumaalia mai gi gimaadou, haga maluagina ina gimaadou. Goe gi haga maalama ina gimaadou gi o hadumada,
 gi iloo ai digau huogodoo o henuailala di ala o do manawa, ge gi iloo nia henua huogodoo dau hagamouli.
 Nia daangada la gi hagaamuina Goe, meenei God. Nia daangada huogodoo la gi hagaamuina Goe!
@@ -15028,7 +15029,6 @@ Heia digau ala e hagamada bolo ginaadou e daaligi au gii made, la gi p
 Heia digau ala e haganneennee au la gi uli nadau gai i nadau paagege.
 Heia digau huogodoo ala e lloomoi gi di Goe la gi manawa lamalia mo di tenetene. Heia digau ala e danggee adu gi di Goe i dau hagamouli, la gi helehelekai i nia madagoaa huogodoo boloo, “God la koia e aamua!”
 Meenei God, au e bagege ge e hagaloale. Hanimoi gi di au hagalimalima. Goe go Dimaadua, go dogu Dangada hagamouli. Hagalimalima mai e hagamaamaa au!
-
 Meenei Dimaadua, au e hanadu gi di Goe e abaaba Kooe. Goe hudee heia au gi magedaa!
 Idimaa Goe dela e donu, hagamaamaa ina au, haga dagaloaha ina au. Hagalongo mai, daawa ina au gi daha mo di haingadaa!
 Goe gii hai di hadugalaa bala hagammuni mau dangihi ni oogu, mo di gowaa abaaba mau dangihi dela e abaaba au. Goe go dogu gowaa e bala ginai au mo dogu haga dagaloaha.
@@ -15124,6 +15124,7 @@ Goe gi langahia dau hagababa dela ne hai mai gi gimaadou. Ma iai taaligi d
 Goe hudee heia digau ala guu noho i lodo nadau hagahuaidu gi langaadia. Goe heia digau ala e hagaloale mo digau haadanga balua gi hagaamu ina Goe.
 Meenei God, du gi nua, abaaba ina Goe! Goe gi langahia bolo digau huaidu le e gadagada adu gi di goe mai loo luada gaa hana loo gi di boo.
 Hudee de langahia nia wwolowwolo hagawelewele o hagadaumee, nia hagalongoaa ala e haihai go digaula la hagalee noho.
+
 Meenei God, gimaadou e hai danggee adu gi di Goe, gimaadou e danggee adu gi di Goe! Gimaadou e hagadele di hai o do aamua mo di hagadele au hegau haga goboina ala ne hai.
 God e helekai, “Au gu haganoho dagu madagoaa belee hai dagu gabunga, gei Au gaa hai dagu gabunga gi di hai dela e donu.
 Ma e aha maa nia mee huogodoo i henuailala ga bolebole, mo henuailala hagatau ga ngalungalua, gei Au gaa hai di hagamau o henuailala gi mau dangihi.
@@ -15168,7 +15169,6 @@ Nia gololangi gu malingi iha nia uwa, nia atili gu haluihalulu mai i lal
 Di lee o au atili gu haluihalulu, gei henuailala gu maahina i au ila ala e dabadaba. Henuailala gu bolebole gu ngalungalua.
 Goe gu haele i lodo nia beau, Goe e hana laa lodo di moana llala, gei o lohongo babaawae le e de gidee.
 Goe ne dagi au daangada gadoo be tangada hagaloohi siibi i lala nia madamada humalia o Moses mo Aaron.
-
 Agu daangada, goodou hagalongo gi agu agoago, hagalongo gi humalia gi agu mee ala ga helekai iei au.
 Au ga helekai i nia ala agoago hagatautau, ga hagamodongoohia gi digaula nia mee huogodoo ala hagalee modongoohia mai loo i mua loo,
 nia mee ala gu longo ai gidaadou ge gu iloo ai, nia mee ala gu hagi mai go tadau maadua mmaadua mai gi gidaadou.
@@ -15254,6 +15254,7 @@ Ma e aha dela nia daangada e heheeu mai gi gimaadou boloo, “Di godou G
 Hagalongo gi nia nnguu manawa gee o digau galabudi, hagamehede ina gi o mogobuna aamua digau ala belee daaligi gii mmade.
 Meenei Tagi, heia di tala di hui nnolongo haga hidu ang gi nia daangada o nia guongo ala e haganiga gimaadou i nia helekai huaidu huogodoo digaula ala ne hai adu gi di Goe.
 Gei gimaadou, ala go au daangada, ala go nia siibi o dau hagabuulinga siibi, ga danggee adu gi di Goe, gaa hana hua beelaa, mo di hagaamu Goe i nia madagoaa huogodoo i nia laangi ala gi maalia.
+
 Meenei di Hagaloohi o Israel, hagalongo mai gi gimaadou. Goe go Tagi o dau hagabuulinga siibi, hagalongo mai mua gi gimaadou. Goe dela e noho i hongo do lohongo king i hongo nia ada manu hai ono bakau.
 Haga gida ina mai Goe gi nia madawaawa Ephraim, Benjamin mo Manasseh. Haga modongoohia ina mai gi gimaadou oo mahi. Hanimoi, haga dagaloaha ina gimaadou!
 Meenei God, laha adu gimaadou gi muli! Goe haga maalama ina gimaadou gi o hadumada, gei gimaadou ga mouli!
@@ -15290,7 +15291,6 @@ Au bolo agu daangada la belee hagalongo mai gi di Au, gei Au e hiihai bo
 gei Au ga hagalimalima ga haga magedaa nia hagadaumee digaula, gaa kumi digau huogodoo ala e hai baahi gi digaula.
 Digau ala e hudi nadau wou mai gi di Au la ga mmaadagu gaa pala gi lala i ogu mua. Nadau hagaduadua le e hana hua beelaa, hagalee lawa.
 Gei Au ga haangai goodou gi nia palaawaa ala e koia e humalia, gaa hai goodou gi maaluu gi nia mee maangala lamu llauehe!”
-
 God e dagi nia dagabuli o di langi, i lodo nia dagabuli o nia god, gei Mee e hai dana maanadu boloo,
 “Goodou hudee heia godou gabunga hai gee, goodou hudee hegeege ina digau huaidu!
 Hagamaamaa ina nia donu o digau ala e hagaloale mo nia dama ala gu deai nadau maadua ai. Hai gabunga gi humalia gi digau ala nadau mee ai mo digau ala nadau hagamaamaa ai.
@@ -15299,6 +15299,7 @@ Hagadagaloaha ina digaula gi daha mo nia mogobuna o digau huaidu.
 Gei Au guu hai bolo goodou la nia god, goodou huogodoo la nia dama ni di Gowaa Aamua huoloo.
 Malaa, goodou la gaa mmade gadoo be nia daangada dangada. Godou mouli la ga hagalee gadoo be nia mouli nia dama daane di king.”
 Meenei God, hanimoi e dagi henuailala. Nia henua llauehe huogodoo la nia mee ni aau.
+
 Meenei God, goe hudee noho deemuu. Goe hudee noho de ngalungalua be noho hagakila!
 Mmada! O hagadaumee la gu hagalongoaa, gei digau ala e hudi nadau wou adu gi di Goe le e hai baahi.
 Digaula e haganohonoho hagammuni di nadau hai dela belee hai baahi gi au daangada. Digaula e hai baahi gi au daangada ala e abaaba Kooe.
@@ -15344,7 +15345,6 @@ Di aloho mo di manawa dahi gaa buni, di tonu mo di aumaalia ga bulubul
 Tadau manawa dahi gaa tugi i nua mai henuailala, gei di tonu o God ga mmada iha i di langi.
 Dimaadua gaa hai gidaadou gi haadanga lamalia, gei tadau henua gaa huwa dau logo.
 Di tonu la gaa hana i mua Dimaadua, e hagatogomaalia di ala o Maa.
-
 Meenei Dimaadua, hagalongo mai, helekai mai, idimaa au gu bagege, gu deai dogu hagamaamaa ai.
 Haga dagaloaha ina au gi daha mo di made, idimaa au e manawa dahi adu gi di Goe. Haga dagaloaha ina au, idimaa au tangada hai hegau ni aau, gei au e hagadagadagagee adu gi di Goe.
 Goe di God ni oogu, malaa, Goe gi manawa dumaalia mai gi di au. Au e dalodalo adu gi di Goe mai i nia luada gaa hana gi di boo.
@@ -15369,6 +15369,7 @@ Kooe go di waahale damana a God, hagalongo gi nia mee humalia a God ala e he
 Nia daangada huogodoo ga helekai i di gili o Zion, bolo nia henua huogodoo la ne daamada mai i golo, gei Tangada Aamua Muginua gaa hai a mee gi maaloo.
 Dimaadua gaa hihi nia ingoo digau o nia henua ala i golo gi lodo dana beebaa, gaa hai digaula huogodoo gii hai nia daangada donu o Jerusalem.
 Digaula e gonigoni mo di dadaahili boloo, “Zion deelaa di gowaa e daamada ai tadau hagahumalia!”
+
 Meenei Dimaadua, go dogu God mo dogu Dangada Hagamouli, au e dangidangi mai luada gaa hana loo gi di boo, ma gaa boo gei au ga hanimoi gi oo mua.
 Hagalongo mai gi dagu dalodalo. Hagalongo mai gi dagu dangidangi i di hagamaamaa!
 Nia haingadaa e logowaahee guu tale mai gi di au, gei au gu hoohoo gaa made.
@@ -15440,7 +15441,6 @@ Meenei di madau Dagi, aahee nia haga modongoohia namua i di hai o do aloho
 Goe hudee de langahia digau ala ne haganneennee au, go dau dangada hai hegau, mo dogu manawa hagakono gi nia haganneennee huogodoo o digau bouli.
 Meenei Dimaadua, o hagadaumee e haganneennee dau king dela ne hilihili aga! Digaula e haganneennee a mee i nia madagoaa huogodoo ala ma gaa hana ginai mee.
 Hagaamuina Dimaadua gaa hana hua beelaa! Amen! Amen!
-
 Meenei Tagi, Goe go di madau gowaa nogo noho ai i nia madagoaa huogodoo.
 I mua dau hai nia gonduu mo dau hai henuailala, Goe go di God dee odi, gei go di God e noho dono hagaodi ai, gaa hana hua beelaa.
 Goe dela ne helekai mai gi gimaadou bolo gii hula labelaa gi di gowaa dela nogo iei gimaadou. Goe e huli gimaadou gii hai labelaa nia gelegele.
@@ -15474,6 +15474,7 @@ Goe ga dagadagahi nia laion mono gihaa, nia laion llamu dauwa mono gihaa poi
 Dimaadua ga helekai, “Au ga benebene digau ala e aloho i di Au, ge e abaaba digau ala e iloo ginaadou au bolo au go Yihowah.
 Digaula ma gaa gahi Au, gei Au gaa hila ang gi digaula. Digaula ma gaa tale gi di haingadaa, gei Au ga madalia digaula. Au ga benebene digaula mai gi daha, ga hagalaamua digaula.
 Au gaa dugu ang gi digaula gi mouli waalooloo. Au ga benebene digaula.”
+
 Ma e humalia behee ma ga danggee adu gi di Goe, meenei Dimaadua, ge daahili e hagalaamua do ingoo, go di God di Gowaa Aamua,
 gei e hagadele di hai o do aloho dee modu i nia luada huogodoo, mo do manawa dahi i nia boo huogodoo,
 ngaadahi mo nia lee o nia uga o nia mee hai daahili, mo di lee o di ‘harp’.
@@ -15489,7 +15490,6 @@ Digau ala e haihai nia mee donu la gaa tomo hagadubuagina gadoo be nia niu
 Digaula e hai gadoo be nia laagau e dogi i lodo di hale a Dimaadua, e tomo hagadubuagina i lodo di Hale Daumaha o tadau God.
 Digaula gu mmaadua ge huwa daulogo hua igolo, gei e tomo halatee i nia madagoaa huogodoo be nia laagau hoou dogo tomo aga.
 Deenei le e hagamodongoohia bolo Dimaadua le e donu, deai di mee e hala i baahi dogu Hagaloohi ai.
-
 Dimaadua la di King. Mee e laagei gi nia mahi mo nia madamada. Henuailala gu mau dangihi gi dono lohongo, gu deemee di ngalungalua.
 Meenei Dimaadua, do lohongo king la nogo mau dangihi mai loo i taamada, gaa dae mai gi dangi nei, gei Goe nogo i golo mai taamada.
 Meenei Dimaadua, di llala di moana e ngoloolo, digaula e ngoloolo loo gi nua.
@@ -15585,6 +15585,7 @@ Au gaa dugu tangada dela e leelee hagamoolee huaidu i digau ala i golo. Au
 Au gaa donu hua gi digau ala e manawa dahi ang gi God, gei e hai digaula gii noho madalia au i lodo dogu hale king. Digau ala e hai hegau humalia aalaa la digau e mee di hai agu gau hai hegau.
 Tangada hai kai tilikai e noho i lodo dogu hale ai. Tangada halahalau dangada e mee di duu i ogu mua ai.
 Nia laangi huogodoo gei au ga daaligi gii mmade digau hai mee huaidu ala i lodo tadau henua. Au ga hagabagi digau huaidu gi daha mo di waahale o Dimaadua.
+
 Meenei Dimaadua, hagalongo mai gi dagu dalodalo, hagalongo mai gi dagu dangidangi i di hagamaamaa!
 Dogu madagoaa ma ga haingadaa mai gi di au, gei Goe hudee huli gi daha mo au! Hagalongo mai gi di au, mo di helekai mai hagalimalima i dogu madagoaa ma ga gahigahi Goe.
 Dogu mouli e ngudu mai gadoo be di huiahi, dogu huaidina e wele gadoo be di ahi.
@@ -15613,7 +15614,6 @@ Namua loo gei Goe ne hai henuailala, gei Goe ne hai di langi i nua gi oo
 Nia maa ga hagalee, gei Goe e noho hua igolo. Nia maa gaa pobo gadoo be nia gahu. Goe gaa kili nia maa gi daha gadoo be nia gahu, gei nia maa ga hagalee.
 Gei Goe e noho hua beelaa i nia madagoaa huogodoo, gei do mouli la dono hagaodi ai.
 Madau dama ga mouli i di aumaalia, di hagadili digaula ga mouli mau dangihi i lala do madamada humalia.
-
 Dogu mouli nei, hagaamuina Dimaadua! Dogu huaidina nei, hagaamuina dono ingoo haga madagu!
 Dogu mouli nei, hagaamuina Dimaadua, hudee de langahia dono dumaalia.
 Mee gu haga madammaa ogu huaidu huogodoo, ge e hagahili ogu magi huogodoo.
@@ -15807,6 +15807,7 @@ malaa, Mee gu haga modongoohia aga dono dee hiihai ang gi nia dagi ala
 Gei Mee gu daa mai gi daha digau hagaloale mo nadau haingadaa, guu hai nadau madahaanau gi logowaahee gadoo be nia hagabuulinga manu.
 Digau ala e haihai nia mee donu gaa mmada gi di hai deenei ga manawa lamalia, gei digau ala e huaidu le e noho hua deemuu.
 Digau ala e kabemee gi hagamamaanadu ina nia mee aanei, ge gi hagamamaanadu ina labelaa di aloho dee odi o Dimaadua.
+
 Dogu hagadagadagagee la guu dohu, meenei Dimaadua! Au ga daahili e hagaamu Goe! Ala aga, go dogu hagataalunga!
 Ala aga dagu ‘harp’ mo dagu ‘lyre’! Au ga hangahanga di laa gii ala.
 Au ga danggee adu gi di Goe i mehanga nia henua, meenei Dimaadua. Au ga hagaamu Goe i baahi nia daangada.
@@ -15820,7 +15821,6 @@ Meenei God, ma koai dela gaa lahi au gi lodo di waahale mau dangihi? Ma ko
 Ma e donu bolo Goe dela hua gu diiagi gimaadou? Goe hagalee hana madalia madau gau dauwa?
 Hagamaamaa ina gimaadou e heebagi gi madau hagadaumee. Nia hagamaamaa o nia daangada dangada le e balumee hua, ono hadinga ai.
 Maa God ga madalia gidaadou, gidaadou ga aali. Mee ga daaligi tadau hagadaumee.
-
 Meenei God, au e hagaamu Goe, Goe hudee noho deemuu!
 Digau huaidu mo digau hai kai tilikai e hai baahi mai gi di au.
 Digaula e helekai nia mee huaidu i di au, gei e hai baahi mai gi di au dono hadinga ai.
@@ -16329,6 +16329,7 @@ Meenei Dimaadua, au e hagadugina eau digau ala e hagadugina e ginaadou
 Au e hagadugina huoloo i digaula. Au guu dugu digaula bolo nia hagadaumee ni oogu.
 Meenei God, hagadina ina au, gi iloo e Goe dogu manawa. Hagamada ina au, gi iloo e Goe agu hagamaanadu.
 Halahala ina be ma nia huaidu i dogu baahi, mo di dagi au gi di ala o di mouli dee odi.
+
 Meenei Dimaadua, haga dagaloaha ina au gi daha mo digau huaidu. Benebene ina au gi daha mo digau daaligi dangada.
 Digaula e haga tataele nadau mee huaidu i nia madagoaa huogodoo, e nnoo mau e hai nia daangada gi lagamaaloo.
 Nia holole digaula e hai gadoo be nia holole gihaa daaligi dangada. Nia helekai digaula e hai be nia poisin gihaa.
@@ -16342,7 +16343,6 @@ Heia nia malala gaa gi monnono gi hongo digaula, kilia digaula gi lodo d
 Hudee heia digau ala e hai baahi tilikai gi nia daangada la gii gila. Di huaidu la gi daaligidia gii mmade digau daaligi dangada.
 Meenei Dimaadua, au e iloo bolo Goe e hagamaamaa nia donu o digau hagaloale, mo nia donu o digau ala gu haadanga balua.
 E donu, digau ala e haihai nia mee donu ga hagaamu Goe. Digaula ga mouli i oo mua.
-
 Au e gahigahi Goe, meenei Dimaadua, hagamaamaa ina au dolomeenei! Hagalongo mai gi di au i dogu madagoaa ma ga gahigahi Goe.
 Daahia adu dagu dalodalo gadoo be nia ‘incense’, daahia adu ogu lima ala e daahi gi nua e dalodalo, gii hai be dau hai dela e daahi adu tigidaumaha o di hiahi.
 Meenei Dimaadua, dugua dau dangada e loohi dogu ngudu, dugua dau dangada dauwa e hagaloohi di bontai o dogu ngudu.
@@ -16353,6 +16353,7 @@ Nia iwi digaula ga malae i hongo nadau daalunga gadoo be nia laagau ma ga�
 Meenei dogu Dagi go Yihowah, au e hagadagadagagee adu gi di Goe. Au e halahala doo duuli, hudee diagia au gii made!
 Abaaba ina au gi daha mo nia hele digaula ala ne hai belee hele au, mo nia hele o digau hai mee huaidu.
 Digau huaidu la heia gi monnono gi lodo nadau hele donu, gei au gii hana hagahumalia.
+
 Au e gahigahi a Dimaadua belee hagamaamaa au, e madau hagamahi gi Mee.
 Au e hagi anga gi Mee ogu dee donu huogodoo. Au e hagi anga gi Mee ogu haingadaa huogodoo.
 Dogu madagoaa hua ga bagege ogu lodo, gei Mee e iloo Ia be ma di aha dela e humalia belee hai ko au. Ogu hagadaumee guu dugu hagammuni nadau hele belee hele au i lodo nia ala e haele iei au.
@@ -16360,7 +16361,6 @@ Dogu madagoaa ne mmada gi ogu daha, gei au gu gidee bolo ma tangada i golo
 Meenei Dimaadua, au e gahigahi Goe belee hagamaamaa au. Kooe, meenei Dimaadua, ma dela hua Kooe dela go dogu abaaba, ma dela hua Kooe dela e hiihai ginai au i lodo di mouli nei.
 Hagalongo mai gi dagu gahigahi di hagamaamaa, idimaa au gu abulu gi lodo di haingadaa. Haga dagaloaha ina au gi daha mo ogu hagadaumee, digaula e maaloo dangihi balua i di au.
 Hagamehede ina au gi daha mo ogu haingadaa, gei au ga hagaamu Goe i lodo nia dagadagabuli o au daangada, idimaa Goe dela e dumaalia mai gi di au.
-
 Meenei Dimaadua, hagalongo mai gi dagu dalodalo! Hagalongo gi dagu dangidangi, idimaa Goe dela e donu. Helekai mai gi di au, idimaa Goe e manawa dahi.
 Goe hudee hagi aga ina au, go dau dangada hai hegau, idimaa ma tangada e donu i oo mua ai.
 Ogu hagadaumee guu kumi au gu hagamagedaa. Digaula guu dugu au gi lodo di hale galabudi bouli dongoeho, au guu hai gadoo be tangada guu made i mua loo.
@@ -17465,7 +17465,6 @@ Tangada e mee di daamada i di hagaloale ga hanaga gaa hai di king dono
 <range>
 Au gu maanadu nia daangada huogodoo i henuailala, gei au gu modongoohia bolo i tei gowaa hua i lodo digaula tama daane i golo dela gaa pono di lohongo di king.
 Togologo daangada e dagi go di king, gei di madagoaa di king ma ga hagalee, deai dahi dangada e hai bolo di mee bolo mee i ana mee ne hai ai. Ma e maa gi daha. Ma e hai be di waluwalu di madangi.
-
 Gii pula i doo hana gi di Hale Daumaha. E hana e kabe la koia e humalia i di hai tigidaumaha o digau dadaulia ala e de iloo di tonu mo di hai gee.
 Hagabaubau i mua i dau helekai, hudee hai hagababa hagalellele balumee gi God. Mee e noho i di langi i nua, gei goe e noho i henuailala, malaa, hudee helekai gi nonua i au helekai belee helekai ai.
 Mai do hagabaubau e logo, goe ga midimidi nia midi huaidu, mai do helehelekai e logo, goe ga helekai nnelekai dadaulia.
@@ -17485,6 +17484,7 @@ Ma e hagalee donu! Gidaadou e hula i di ala ne lloomoi ai gidaadou. Gi
 Gidaadou e mouli di mouli o di bouli, manawa gee, manawa logo, hagawelewele, ge e magimagi.
 Deenei dagu mee humalia ne gidee au: Di mee kaedahi e humalia e hai go gidaadou, gidaadou gi miamiami, inuinu, gi tenetene ang gi nia mee ala ne ngalua ginai gidaadou i di mouli bodobodo a God ne dugu mai gi gidaadou. Deenei tadau duhongo.
 Maa God e haga tenetene gidaadou gi ono maluagina, gidaadou belee danggee gi Mee mo di tenetene gi tadau mee ala ne ngalua ginai. Deenei di kisakis mai baahi o God.
+Idimaa God gu haga tenetene gidaadou, gidaadou e hagalee mamaanadu e logo i di bodobodo o tadau mouli.
 Au gu gidee bolo i lodo henuailala di mee hagalee donu guu hai:
 God gaa wanga gi tangada di maluagina, di hagalaamua, nia gowaa, nia mee huogodoo ala e hiihai ginai ia, malaa Mee e hagalee dumaalia ang gi mee gii tene ginai. Tangada hua gee gaa pono dono lohongo ga tenetene i nia maa. Di mee deenei le e maa gi daha gei e hagalee donu.
 Tangada e mee di hai mee gi nia dama dogologo e llau, mo e mouli duainau, malaa, maa mee e hagalee tene gi ono hagahumalia i di waalooloo o dono mouli, ge hagalee benebene hagahumalia i di madagoaa ma gaa made ai, au e helekai bolo di tama dela ga haanau mai made la koia e humalia i tangada deelaa.
@@ -17694,6 +17694,7 @@ Gei au dagu dangada hua e dahi dela e aloho iei au, dela e madanga gadoo
 Tangada la koai deenei, dela e daba mai ono golomada gadoo be di heniheni? Mee e madanga ge maahina gadoo be di laa be di malama.
 Au ne haneia gi lala i mehanga nia laagau ‘almond’ belee mmada nia laagau lligi ala e tomo i mehanga gonduu, gi gidee labelaa nia lau laagau hoou ala e matilitili mai i di gili nia laagau ‘grape’ mo nia akai laagau ‘pomegranate’ ala gu moholoholo.
 Au gu bolebole mo di tenetene. Goe guu hai au gi hagamahidi ogu lodo ang gi di aloho, gadoo be tangada deledele waga dauwa hongo henua ma ga hagamahidi gi tauwa.
+Gaalege, gaalege, go tama ahina o Shulam, gi mmada adu gimaadou gi di goe dela e gaalege. Goodou e aha ala e hiihai e daumada au e gaalege i mehanga nia goolongo dangada ala e mmada?
 Tama ahina goe e madanga hualaa behee! Oo wae e humalia huoloo ma ga ulu nia hiiwae. Nia mogogo o gadawae e hai gadoo be di moomee ni tangada hihi ada ne hai.
 Di boolo i golo dela e deemee di odi ono waini gu hagakala. Di uu ‘wheat’ i golo dela e haganiga dono gili gi nia akai daladala.
 Oo uu le e hai be tagahaanau ee, e hai labelaa be nia manu ‘gazelle’ e lua.
@@ -17707,7 +17708,6 @@ Au di mee ni dogu aloho, gei mee e hiihai mai gi di au.
 Hanimoi, go dogu aloho, gidaua gaa hula gi lodo henua, gaa noho boo i lodo nia waahale lligi ala i golo.
 Gidaua gaa aala hagaluada loo ga madamada gi nia laagau ‘grape’ be nia maa gu daamada di tomo, be gu daamada di mahanga gi daha, be nia laagau ‘pomegranate’ la gu mahangahanga. Deelaa di gowaa e dugu adu ai dogu aloho gi di goe.
 Goe ga hagadungu iha di hauiha kala o nia laagau ‘mandrake’, mo nia hagadilinga huwa laagau ala e hoohoo mai gi tau bontai. Dogu aloho, au gu benebene ogu hagatenetene pobo mo ogu hagatenetene hoou adu gi di goe.
-
 Au bolo goe gii hai hualaa tuaahina daane donu ni oogu, dela ne haga uu go dogu dinana gi ono uu. Maa nei bolo guu hai beelaa, dogu madagoaa ga heetugi adu gi di goe i hongo di ala gaa hongi goe, gei deai tangada ga haga balumee au gi di hai deenei ai.
 Au gaa lahi goe gi di hale o dogu dinana, gei goe ga aago au gi di hai o di aloho. Au ga gowadu gi di goe nia waini ala gu haga kala, mo nia waini o di laagau ‘pomegranate’ gi inumia.
 Doo lima dau ihala i lala dogu libogo, gei doo lima dau donu e haga daledale au.
@@ -17897,7 +17897,6 @@ Gei nia daangada ga helekai adu gi goodou bolo gi heheeu ina nia helekai
 Gei goodou ga helekai gi digaula boloo, “Hagalongo malaa gi nia mee a Dimaadua e aago goodou! Hudee hagalongo gi nia hagataalunga, nia mee digaula ala e helekai ai le e deemee di daa di haingadaa deelaa gi daha.”
 Nia daangada Israel gaa hula laa lodo di gowaa deelaa, digaula ga manawa gee ge hiigai. Gei di madagoaa dela ga hiigai iei digaula mo nadau hagawelewele, gei digaula ga haga halauwa nadau king mo di nadau God. Holongo digaula ga mmada aga gi nua gi di langi,
 be gaa mmada gi lala gi hongo di gelegele, gei digaula hagalee gidee ginaadou di mee, dela hua go nia haingadaa mo di bouli dongoeho dela e daudali go digaula.
-
 Gei di maa gu deai di madagoaa e llele hagammuni gi daha mo nia haingadaa aanei ai. Tenua go Zebulun mo Naphtali la gu haga balumee, gei di madagoaa gaa dae mai ga hagalaamua labelaa go di gowaa deelaa, e tugi i di tai go Mediterranean gaa hana loo gi baahi i dua gi nia gowaa ala i baahi gi golo Jordan, ge tugi hogi i Galilee, go tenua ni digau tuadimee.
 Digau ala nogo noho i lodo di bouli, gu gidee ginaadou di maalama aamua. Di maalama gu haga maalama digau ala nogo noho i lodo di bouli o di made.
 Meenei Dimaadua, Goe guu wanga gi digaula di tenetene aamua. Goe guu hai digaula gi manawa tenetene. Digaula e tenetene gi au mee ala ne hai, e hai be digau e tenetene i di nadau madagoaa ma gaa hadi tau gai, be e duwweduwwe nadau goloo ala ne kumi i tauwa.
@@ -17918,6 +17917,7 @@ Malaa Tagi ga hagalee dumaalia gi dahi dama daane gii lele gi daha, gei 
 Nia huaidu o nia daangada e ulaula be di ahi dela e dudu ana madageinga mono geinga duduia. E lalaula be di ahi lodo henua dela e hanaga dono huiahi gi nua.
 Idimaa i di hagawelewele Dimaadua di Gowaa Aamua, dono hagaduadua le e lalaula be di ahi i lodo tenua hagatau, gaa dudu nia daangada. Tangada nei gii bida madamada humalia i dono huaidina.
 I lodo nia madagoaa huogodoo i tenua deelaa, nia daangada e gumigumi ge gai nia hagadilinga mee huogodoo ala ma gaa kida, gei e hagalee maaluu ginai. Digaula gaa gai labelaa nadau dama donu!
+Nia daangada o Manasseh mo nia daangada o Ephraim ga heebagi i nadau mehanga, ga huli ga heebagi gi Judah. Malaa, di hagawelewele o Dimaadua digi hagalawa ina, gei Mee ga dahi aga gaa holo dono lima belee hagaduadua digaula.
 E huaidu huoloo adu gi goodou, i goodou ala e hai nia haganoho hai gee ala e haga haingadaa agu daangada.
 Deenei di godou hai e duuli nia donu o digau hagaloale. Deenei di godou hai e kae nia goloo nia ahina nadau lodo ai mo nia damagiigi ala guu mmade nadau maadua.
 Ma di aha gaa hai go goodou, maa God ga hagaduadua goodou? Ma di aha gaa hai go goodou, maa God ga hagau mai ana haingadaa mai tenua mogowaa loo? Goodou gaa llele gi hee e halahala di godou hagamaamaa? Di gowaa i hee ga daalo hagammuni godou maluagina?
@@ -18953,8 +18953,7 @@ Kooe dela go di madau Damana. Madau damana mmaadua go Abraham mo Jacob digi 
 Ma e aha dela Goe e hai gimaadou gii hula laa daha mo oo ala? Goe e aha dela e hai gimaadou gi lodo hamaaloo ga hula iei gimaadou gi daha mo Goe? Hanimoi labelaa gi gimaadou, mai i do aloho i digau ala e hai hegau adu gi di Goe, ge mai i do aloho i nia daangada ala nogo hai au daangada mai i taamada loo.
 Gimaadou ala go au daangada dabuaahia, la ne hagabagi gi daha go madau hagadaumee i lodo tama madagoaa hagadulii, digaula gu dagadagahi gi lala do lohongo dabuaahia.
 Goe e hai gimaadou gadoo be digau digi dagia Kooe, ge hagalee hai gimaadou be nia daangada ni aau.
-Goe e aha dela hagalee haahi di ahiaalangi gi mahuge ga haneia? Nia gonduu ga gidee ginaadou Goe, ga polepole i di nadau mmaadagu.
-Digaula ga polepole huoloo be nia wai ma ga kolokolo i hongo di ahi wele. Hanimoi haga gila aga ina do mogobuna ang gi o hagadaumee, gaa hai nia henua llauehe gi polepole i do hanimoi!
+Goe e aha dela hagalee haahi di ahiaalangi gi mahuge ga haneia? Nia gonduu ga gidee ginaadou Goe, ga polepole i di nadau mmaadagu. Digaula ga polepole huoloo be nia wai ma ga kolokolo i hongo di ahi wele. Hanimoi haga gila aga ina do mogobuna ang gi o hagadaumee, gaa hai nia henua llauehe gi polepole i do hanimoi!
 Di madagoaa i golo dela ne hanimoi iei Goe gaa hai au mee hagamadagudagu dangada ala digi iloo ai gimaadou bolo nia mee beelaa gaa hai, gei ogo nia gonduu gu gidee ginaadou goe, gu mmaadagu gu polepole.
 Ma deai tangada ne longono be ne gidee ia di God be Goe ai, dela e hai au mee beenei ang gi digau ala e hagadagadagagee adu gi di Goe.
 Goe e hila ang gi digau ala e manawa tenetene i di nadau hai hegau gi di mee dela e donu, go digau ala e langahia e ginaadou i au mee ala e hiihai ginai Goe bolo ginaadou gi heia i lodo nadau mouli. Goe gu hagawelewele mai gi gimaadou, gei gimaadou e haihai hua madau huaidu. Ma e aha maa Goe nogo hagawelewele huoloo mai gi gimaadou, gei gimaadou nogo daudali hua madau hiihai hala mai loo namua.
@@ -18964,6 +18963,7 @@ Gei Goe go Dimaadua, ma Kooe dela go di madau Damana. Gimaadou e hai be nia 
 malaa, Goe hudee hagawelewele mai gi gimaadou be e langalangahia madau huaidu gaa hana hua beelaa. Gimaadou nia daangada ni aau, aloho mai gi gimaadou!
 Au waahale dabuaahia la guu hai be di anggowaa, gei Jerusalem hogi la guu hai di anggowaa.
 Di madau Hale Daumaha, di gowaa dabuaahia ge madamada dela nogo hagahagaamu iei Goe go madau maadua mmaadua, la gu haga mooho i di wele o di ahi, mono gowaa huogodoo ala e aloho ai gimaadou la gu mooho.
+Meenei Dimaadua, Goe ga noho hua, dau mee e hai gi di mee deenei ai?! E hai behee? Goe ga diiagi gimaadou gii too gi lodo di hagaduadua dela koia e damanaiee, e deemee di madau kae?!
 Dimaadua ga helekai boloo, “Au gu togomaalia bolo ga helekai gi nia dalodalo o agu daangada, gei digaula digi dalodalo. Au gu togomaalia gii gida Au go digaula, gei digaula digi hagamada e halahala au. Di golohenua la digi dalodalo mai gi di Au, ma e aha maa Au gu togomaalia bolo ga helekai boloo, ‘Deenei Au, Au ga hagamaamaa goodou!’
 Au gu togomaalia i nia madagoaa huogodoo bolo e hila anga gi agu daangada ala e hamaaloo dangihi nadau manawa, ala e haihai nadau mee hala, ge e hai hua nadau hiihai.
 Digaula e haihai hua nadau mee haga langaadia gi hagawelewele au, e hai nadau tigidaumaha i nia tigidaumaha o digau ala e noho i lodo di bouli i lodo nadau hadagee dabu, ge e dudu nadau ‘incense’ i hongo nia gowaa dudu tigidaumaha o digau bouli.
@@ -19242,7 +19242,6 @@ Hagalongo! Au gu longono eau nia lee o agu daangada ala e wwolowwolo i l
 Nia daangada e wwolowwolo boloo, “Di madagoaa mahanahana gu doo gi daha, di madagoaa di hadi o taugai guu lawa, gei gidaadou digi hagamouli.”
 Ogu lodo gu mooho, idimaa agu daangada la gu mooho. Au e dangi huoloo, au e manawa gee huoloo.
 E hai behee, ma nia wanii i Gilead ai? Digau hagahili magi i golo ai? Ma e aha go agu daangada ala e magi gei digi haga hili ina?
-
 Au bolo dogu libogo la gi hai hualaa di monowai, gei ogu golomada gii hai di gowaa e haga hali mai nia wai, bolo gii mee au di dangidangi i di boo mo di aa, e dangidangi i agu daangada ala gu daaligi guu mmade.
 Au bolo gi iai hualaa dagu gowaa noho i lodo di anggowaa gii mee di hana ginai au, e noho i daha mo agu daangada. Digaula huogodoo la digau dee manawa dahi, digau huaidu de hagalongo.
 Nia madagoaa huogodoo, gei digaula gu togomaalia e hai nadau kai tilikai. Tenua deenei hagalee e dagi go di tonu, e dagi hua go di huaidu. Dimaadua ga helekai, “Agu daangada e haihai hua di huaidu i nia madagoaa huogodoo, gei hagalee e langahia e ginaadou bolo ma ko Au go di nadau God.”
@@ -19268,6 +19267,7 @@ Nnuaidina gau mmade gu mmoemmoe i nia gowaa huogodoo, gadoo be nia duudae ma
 Dimaadua ga helekai, “Goodou ala e kabemee, goodou hudee hai bolo goodou digau e iloo nia mee. Gei ogo digau ala e maaloo, goodou hudee hai bolo goodou digau e maaloo. Gei ogo digau ala e maluagina, goodou hudee hai bolo goodou digau e maluagina.
 Maa iai tangada ga hagaamu ia gi di mee, ia gi helekai bolo ia e iloo ia Au, gei e modongoohia ia Au, idimaa, dogu aloho le e hana hua beelaa, gei Au e hai go nia mee ala e madammaa gei e donu. Aanei agu mee ala e manawa tene ginai Au. Ma ko Au go Dimaadua ne helekai.”
 Dimaadua ga helekai, “Di madagoaa ga dau mai, gei Au ga hagaduadua digau Egypt, Judah, Edom, Ammon, Moab, mo digau ala i lodo di anggowaa, ala go digau ala guu dahi gi daha nia ngaahulu o nadau libogo. Digau huogodoo aanei la guu lawa di sirkumsais, gei digaula hagalee e hagagila aga di hagababa dela e haga modongoohia aga go di hai deenei. Deai tangada i digau aanei ge deai hogi tangada i digau Israel dela ne hagagila aga di hagababa deenei ai.”
+<range>
 Goodou go digau Israel, goodou hagalongo gi nnelekai mai baahi Dimaadua adu gi goodou.
 Mee e helekai, “Goodou hudee daudalia nia hangahaihai o nia henua ala i golo. Ma e aha maa nia henua ala i golo ga mmaadagu huoloo, gei goodou hudee uli godou gai gi nia mee ala ga kila aga i lala di langi, nia mee ala digi heia mai i mua.
 Nia god o digau aanei ala e daumaha ginai la dono hadinga ai. Di laagau ne hele gi lala i lodo henua, ga daadaa gi nia goloo o digau paa mee,
@@ -21007,6 +21007,11 @@ Dogu madagoaa ma ga laha mai goodou gi Israel, go tenua dela ne hagababa
 Gei goodou ga maanadu mai laa nia hagadilinga huaidu huogodoo ala nogo hai go goodou, mo di godou hai ne hagamilimilia goodou, gei goodou ga de hiihai adu gi goodou i godou hai huaidu ala nogo hai.
 Dogu madagoaa ma ga nnooaga ga abaaba di aamua o dogu ingoo, goodou go digau Israel la ga iloo laa bolo ko Au go Dimaadua, idimaa i dogu de hagaduadua goodou e tau anga gi godou hangaahai gulugulua.” Aanei la nnelekai mai baahi o Tagi go Yihowah.
 Dimaadua ga helekai mai,
+“Kooe go tangada dangada, mmada gi di baahi ngaaga. Helekai kokohp ang gi di baahi ngaaga, ge helekai hai baahi ang gi lodo henua o baahi la ngaaga.
+Helekai ang gi lodo henua o di baahi la ngaaga gi hagalongo gi nnelekai Dimaadua ala e helekai ai: Mmada! Au gu akaa dagu ahi, e dudu au laagau huogodoo, nia mee gu maangoo be nia mee mouli. Deai dahi mee e mee di diinai di maa ai, ga ulaula mai ngaaga gaa hana loo gaa tugi i baahi ngeia, gei digau huogodoo ga longono nia mahi o di welengina o di ahi deelaa.
+Digaula huogodoo gaa mmada ga iloo laa bolo ma ko Au go Dimaadua dela ne dudu di maa, gei tangada e mee di diinai di maa ai.”
+Gei Au digi heia, ga helekai, “Meenei Tagi go Yihowah, goe hudee dugua mai gi di au gi heia di mee deenei. Nia daangada gu helehelekai bolo agu agoago le e haingadaa, e modongoohia ngadaa.”
+Dimaadua ga helekai mai,
 “Kooe go tangada dangada, haga halauwa ina Jerusalem. Hagahalauwa ina nia gowaa ala e hai daumaha ai digaula. Hagianga ina gi tenua Israel
 i agu mee ala e helehelekai iei Au go Dimaadua: Deenei ko Au go do hagadaumee. Au ga hagammuu dagu hulumanu ga daaligi goodou huogodoo ala e humalia mo digau huaidu.
 Au ga hai hegau gi dagu hulumanu ang gi digau huogodoo ala i baahi ngaaga ga tugi adu loo gi baahi ngeia.
@@ -21038,11 +21043,6 @@ Mooho! Mooho! Au gaa hai di waahale deenaa gii hai di hagabae hale mooho. Di
 “Daalo ina tulumanu gi lodo dono hii! Au ga hagiaga goe i di gowaa dela ne hai goe, i lodo tenua dela ne haanau mai goe.
 Gei goe ga longono nia mahi o dogu hagawelewele i dogu madagoaa ma ga diiagi di ahi gi hanadu gi di goe, gei Au gaa wanga goe gi digau hagamuamua ala koia e iloo di taaligi.
 Di ahi ga daaligi goe; oo dodo gaa hali gi lala gi lodo do henua, tangada e langahia goe ai.” Ko Au Dimaadua dela ne helekai adu.
-
-
-
-
-
 Dimaadua ga helekai mai,
 “Tangada dangada, goe gu togomaalia e hai dau gabunga gi di waahale daaligi dangada? Hagamodongoohia ina gi madammaa gi mee ana hai gulugulua ala ne hai.
 Hagianga ina gi di waahale i nia mee ala e helehelekai iei Au, go Tagi go Yihowah: Idimaa i dau daaligi au daangada dogologo i au daangada donu mo di hagamilimilia do huaidina i di hai daumaha gi nia ada balu ieidu, do madagoaa gu dau mai.
@@ -21904,9 +21904,6 @@ Malaa, nia dama di king, nia gobinaa, mo nadau togolua gobinaa, mo digau aamua d
 Nebuchadnezzar ga helekai, “Hagaamuina di God o Shadrach, Meshach mo Abednego dela ne hagau mai dana dangada di langi dela ne haga dagaloaha ana dama hai hegau ala e hagadagadagagee gi de Ia. Digaula gu de hagahuodia nadau mouli gi lodo di hagaduadua i di nadau de haga gila aga taganoho di king, bolo ginaadou hagalee hai hegau anga be e pala gi di god gee, i daha mo di nadau God.
 “Malaa, deenei ne hidi iei au, gaa hai dagu haga iloo deenei boloo: Be go ai i nia daangada mo nia henua mo nia hagadilinga helekai ala ma ga leelee haga balumee di God o Shadrach, Meshach mo Abednego, gei digaula ga hagihagi nadau dudaginga gi daha. Gei nadau hale le e ohooho labelaa gi lala, idimaa, deai di god i golo e mee di haga dagaloaha beenei ai!”
 Nomuli gei di king ga haga menege aga Shadrach, Meshach mo Abednego i di guongo go Babylon.
-
-
-
 Di king go Nebuchadnezzar ne haga iloo ang gi nia daangada o nia henua huogodoo, mo nia hagadilinga daangada, mo digau ala e helekai i nnagadilinga helekai i henuailala boloo: “Di aumaalia gi madalia goodou.
 Hagalongo mai gi di au dela e haga modongoohia nia mee haga goboina ala gu hagagida mai gi di au go di God Aamua Muginua.
 E aali huoloo go ana haga modongoohia! E aali huoloo go ana mee haga goboina! God go di King gaa dagi hua beelaa, gei dono mogobuna dagi e hagadau hua beelaa gi muli.
@@ -21941,6 +21938,9 @@ Di madagoaa hua di king dela e leelee beenei, gei di lee ga haneia i di 
 Gei goe ga hagabagi gi daha mo nia daangada, gaa noho madalia nia manu lodo geinga. Gei goe gaa gai au geinga tolo gadoo be nia kau i nia ngadau e hidu, gaa dae loo gi do madagoaa dela ga iloo e goe bolo ma go di God Aamua Muginua dela e huahua nia madagoaa dagi o nia daangada, gei go Mee dela e wanga di mogobuna deenei gi di ingoo hua tangada a Mee dela e hiihai e wanga ginai.”
 Di madagoaa hua deelaa, gei nia mee aanei guu kila i baahi Nebuchadnezzar. Mee gu hagabagi gi daha mo nia daangada, gu gaigai ana geinga tolo gadoo be nia kau. Guu noho tiutiu i nia magalillili o di ahiaalangi, nia ngaahulu dono libogo gu lloowehaa gadoo be nia ngaahulu ‘eagle’. Nia madaniha o maa guu hai gadoo be nia madaniha manu mamaangi.
 “I muli nia ngadau e hidu, gei au go Nebuchadnezzar ga mmada aga gi di langi i nua, gei agu maanadu dangada la gu hanimoi labelaa gi di au. Gei au gu hagaamu di God Aamua Muginua mo di danggee gi Mee dela e mouli gaa hana hua beelaa. Idimaa ma go Mee dela e dagi hua beelaa, dono Henua King le e noho hua beelaa dalia nia adu daangada gi muli.
+Nia daangada huogodoo ala e haga honu henuailala la hagalee nia mee i baahi o Mee. Digau di langi mo digau henuailala huogodoo e noho i lala ono mogobuna. Deai tangada e mee di hai baahi gi Mee be de hiihai gi nia hai a Mee ala e hai ai.
+“Di madagoaa hua dela ne hanimoi ai dogu mouli hagalua gi di au, dogu hagalabagau mo dogu aamua mo nia madamada o dogu madagoaa king gu gaamai labelaa gi di au. Agu gau hai hegau gu hagaahi mai au, gei au guu hai labelaa di king o dogu henua, gei dogu hagalabagau koia gu i nonua i di mee anadilaangi.
+“Malaa dolomeenei, gei au go Nebuchadnezzar e hagaamu gei e hagalaamua di King o di langi i nua i ana hegau donu mo ana ala huudonu. Mee dela e mee di haga manawa balabala digau ala e ngalua hagamuamua.”
 King Belshazzar gaa hai dana hagamiami damana ang gi ana gau aamua e mana, gei digaula gu inuinu nadau waini.
 Di madagoaa o digaula nogo inuinu nia waini, gei Belshazzar ga helekai bolo nia ibu mono boolo goolo mo silber ala ne gaamai go dono damana go Nebuchadnezzar i di Hale Daumaha i Jerusalem la gi gaamai e hai hegau ai ginaadou mo ana gau aamua, mo ono lodo mo ono lodo hege.
 Malaa, digaula gu gaamai nia ibu mono boolo goolo, gei di king mo ana gau aamua mo ono lodo mo ono lodo hege gu inuinu ai,
@@ -21971,6 +21971,7 @@ Tekel, dono hadinga boloo: Pauna: Goe guu lawa di pauna i hongo di mee pau
 Farsin, dono hadinga boloo: Duwwe: Do henua gu haahi lua, guu duwwe i Persia mo Media.”
 Di madagoaa hua deelaa, gei Belshazzar gaa hai gi ana gau hai hegau gi haga ulu ina a Daniel gi di gahu halatee luuli o digau aamua, ge gi wanga ina di hau goolo gi di uwa o maa. Gei mee guu hai a Daniel di togodolu dagi aamua i lodo dono henua.
 Di boo hua deelaa, gei di king o Babylonia go Belshazzar la gu daaligi guu made.
+gei ogo Darius, tangada o Media, guu pono di lohongo o maa guu king. Mee gu modoono maa lua ono ngadau i di madagoaa deelaa.
 Darius ga hagamaanadu bolo ia e dongo ana gobinaa e lau madalua e dagi i hongo ana guongo.
 Haga puni anga, mee gu hilihili labelaa bolo Daniel mo ono ehoo dogolua e madamada humalia i nia hegau nia gobinaa aalaa mo e benebene humalia nia maluagina o di king.
 Digi duai, gei di maa gu modongoohia bolo Daniel koia e ngalua humalia i ono ehoo ga dagi aalaa mo nia gobinaa. Mee e tanga hua i daha mo digaula, gei di king guu hai dana maanadu bolo ia gaa dugu a mee e madamada humalia i ana guongo huogodoo.
@@ -21999,7 +22000,6 @@ King Darius gaa hihi ang gi digau huogodoo o nia hagadilinga henua, hagadi
 Au e haga iloo bolo i lodo agu guongo huogodoo, nia daangada huogodoo gi hagalaamua ina gei gi hagalabagau ina di God o Daniel. “Mee di God dela e mouli, ge e dagi gaa hana hua beelaa. Dono henua king le e deemee di oho, gei ono mogobuna deai ono hagaodi ai.
 Mee e benebene ge e haga dagaloaha. Mee e hai ana mee de iloo gidaadou, mono mee haga goboina dangada i di langi i nua mo i henuailala. Mee ne haga dagaloaha a Daniel gi de daaligi go nia laion.”
 Daniel guu kila ana hegau i di madagoaa o Darius nogo king mo di madagoaa labelaa o Cyrus tangada Persia nogo king.
-
 Di tahi ngadau o Belshazzar nogo king i Babylon, gei au ne hai dagu midi boo. Dagu midi deenei guu hihi ko au ono hagailongo
 dagu mee dela ne mmada ginai au di boo deelaa: Nia madangi e gono mai i nia baahi huogodoo gu haga bagibagia i hongo di moana.
 Nia manu hagamadagudagu dangada llauehaa e haa ga loo aga i lodo di moana, digaula e hai geegee huogodoo.
@@ -22170,6 +22170,8 @@ Gei Gomer ga hai dama labelaa, ga haanau tama ahina. Dimaadua ga helek
 Malaa, Au ga haga modongoohia dogu aloho gi digau Judah. Au, go Dimaadua go di nadau God, ga benebene digaula. Dagu benebene digaula e hagalee hai gi tauwa, nia hulumanu dauwa, nia maalei, nia amu maalei, be nia hoodo mono daane hongo hoodo.”
 Muli hua dana dama ahina ne daa gi daha mo di uu, gei Gomer ga hai dama labelaa, ga haanau tama daane.
 Dimaadua ga helekai gi Hosea “Wanga ina dono ingoo bolo ‘Lo-Ammi’, idimaa, nia daangada Israel gu hagalee hai nia daangada ni aagu, gei Au gu hagalee hai di God ni digaula.”
+Nia daangada Israel ga dogologowaahee be nia gelegele o tongotai, gu logowaahee e deemee di dau be e hagatau. Malaa, dolomeenei gei God e helekai gi digaula, “Goodou hagalee nia daangada ni aagu,” gei di madagoaa ga dau mai i golo, gei Mee ga helekai gi digaula, “Goodou nia dama ni di God mouli.
+Nia daangada o Judah mo Israel ga buni mai labelaa gi di gowaa e dahi. Digaula ga hilihili di nadau dagi e dahi, gei digaula ga tomo aga, ga humalia ang gi ginaadou i lodo di nadau henua. Uaa, di laangi o Jezreel la gaa hai di laangi aamua!
 “Gahia digau ala e dau gi Israel boloo, ‘Nia daangada ni God’ mo ‘Nia daangada a God e aloho ai’.
 “Agu dama nei, dangidangi haga mahi gi di godou dinana, ma e aha maa mee gu hagalee hai di lodo ni oogu, gei Au gu hagalee hai labelaa di lodo ni mee. Dangidangi gi mee bolo gi dugua dono mouli hai be di manu, mo dono mouli huihui dono huaidina.
 Maa mee ga hagalee lawa i dana hai, gei Au gaa hai a mee gii noho beelaa ono goloo ai be dono laangi dela ne haanau mai ai. Au gaa hai a mee gii hai be di anggowaa maangoo, gei mee gaa made i dono hieinu.
@@ -22193,8 +22195,6 @@ Au ga daahi dagu hagababa la gii donu, dela bolo goe gaa hai di mee ni�
 Di madagoaa hua deelaa, gei Au ga hagagila nia dalodalo o agu daangada Israel. Au ga haga doo iha dagu uwa gi hongo henuailala, gei henuailala ga huwa aga nia meegai mo nia waini mono olib.
 <range>
 Au ga haga noho agu daangada donu i tenua deelaa, gaa hai digaula gi maluagina. Au ga aloho i digau ala e haga ingoo bolo ‘Tee aloho’, mo digau ala e haga ingoo bolo ‘Hagalee nia daangada ni aagu,’ gei Au ga helekai, ‘Goodou la nia daangada ni aagu.’ Gei digaula ga helekai, ‘Goe go di madau God.’”
-
-
 Dimaadua ga helekai mai, “Hana labelaa, hagi anga ina do aloho gi di ahina dela e mouli huaidu be di manu ang gi ono ehoo daane. Goe gi aloho i mee, gadoo be dagu hai dela e aloho hua igolo i digau Israel, ma e aha maa digaula la guu huli gi nia balu ieidu mo di hiihai e tigidaumaha nia huwa laagau haga maangoo ‘raisin’ ang gi nia ada balu ieidu.”
 Malaa, au gaa hui di ahina deelaa gi nia bahihadu silber e madangaholu maa lima, ge e hidu peege ‘barley’.
 Au gu helekai gi mee bolo mee gi noho hua talitali au di madagoaa looloowehaa gi hudee huihuia dono huaidina, be hudee hai be di manu, gei au ga talitali a mee i lodo hua di madagoaa deelaa.
@@ -22318,6 +22318,7 @@ Digaula gu mau hua di nadau huli gi daha mo Au. Digaula gaa hai hua 
 Au hagalee hagaduadua goodou ma ga hagawelewele iei Au, gei Au hagalee daaligi labelaa Israel, idimaa, Au go God, Au hagalee tangada dangada. Au go di God Hagamadagu dela e noho i godou baahi. Au hagalee haneia gi goodou mo dogu hagawelewele.
 “Agu daangada la ga daudali Au i dogu madagoaa ma ga ngoloolo be di laion ang gi nadau hagadaumee. Digaula ga loomoi gi di Au hagalimalima mai baahi dai.
 Digaula ga loomoi i Egypt, hagalimalima gadoo be nia manu mammaangi, ge mai i Assyria gadoo be nia mwuroi. Au ga laha mai labelaa digaula gi nadau guongo. Au, go Dimaadua ne helekai.”
+Dimaadua ga helekai, “Digau Israel gu daabui Au gi nadau dilikai mo nadau halahalau dangada, gei digau Judah e hai baahi hua igolo mai gi di Au, go di God manawa dahi ge haga madagu.
 “Nia mee huogodoo digau Israel e hai mai luada gaa dae gi di boo e balumee hua ge haga mooho mee. Di hai mee huaidu mo di ngalungalua hagamuamua la gu llauehe mai i nadau baahi. Digaula e hai nadau hagababa gi Assyria mo di huihui mee gi Egypt.”
 Dimaadua la dana hai e hai baahi gi Judah, Mee e hagaduadua digau Israel gi nadau hai ala e ngalungalua ai. Mee gaa tala di hui gi digaula i nadau mee ala ne hai.
 Jacob go di nadau damana madua nogo ngalungalua haingadaa dalia dono duaahina go Esau nau madagoaa nogo i lodo tinae di nau dinana. Dono madagoaa ne tomo aga, gei mee gu heebagi gi God.
@@ -22332,7 +22333,6 @@ Gei nia ada balu god e daumaha ginai digaula i Gilead, ge digau ala e daum
 Tadau damana madua go Jacob guu lele gi Mesopotamia. Mee gu ngalua gi tuai daane, gu madamada humalia i nia siibi a maa bolo e hai dono lodo.
 Dimaadua gu hagau dana soukohp belee laha mai gi daha digau Israel mo di hai hege i Egypt, ge nogo madamada humalia i digaula.
 Digau Israel guu hai Dimaadua gi hagawelewele gu haga manawa gee a Mee. Digaula e humalia hua e mmade gii tau gi nadau ihala. Dimaadua ga hagaduadua digaula i di nadau haga manawa gee a Mee.
-
 I lodo di madagoaa gu doo gi daha, di madagoaa di madawaawa Ephraim ma ga helekai, gei nia madawaawa Israel ala i golo gu mmaadagu. Digaula e mmada gi Ephraim ga hagadagadagagee gi mee. Gei nia daangada di madawaawa deelaa gu ihala i di nadau daumaha gi di balu god go Baal, gei digaula gaa mmade i di nadau hai deenei.
 Digaula ga haihai hua nadau ihala e hai nadau ada mee baalanga e daumaha ginai, nia ada mee silber ne hai go nia daangada gi nadau hagamaanadu mo nadau lima. Gei digaula ga helekai, “Heia nia tigidaumaha gi digaula!” Nia daangada e mee di hongi nia ada mee aalaa behee, go nia ada damaa kau!
 Malaa, nia daangada aanei la ga nggala ga hagalee be nia wai ala e maa gi daha i di luada o di laangi. Digaula gaa nngala be nia geinga e ili gi daha go di madangi i di gowaa hili mee, e hai be nia huiahi e buu gi daha mai di bongoo di hale.
@@ -22348,6 +22348,7 @@ Au gu gowadu godou king i lodo dogu hagawelewele, gei Au gaa daa digaula g
 Digau Israel di nadau madagoaa humalia i golo belee haga mouli ginaadou, gei digaula hagalee kae di maa. Digaula e boiboi gadoo be di tama dela belee haanau mai gei e buhi di ulu mai gi daha mo tinae dono dinana.
 Au hagalee daa mai nia daangada aanei gi daha mo di gowaa o digau mmade, be e duuli digaula gi daha mo di mogobuna o di made. Di made, gaamai au magi huaidu! Tenua o digau mmade nei, gaamai dau mee oho gowaa! Idimaa, Au gu deai dogu aloho i digau aanei ai.
 Au e de hei e Au ma Israel ma ga tomo aga gadoo be nia geinga o lodo henua, gei Au ga haga mmaa goodou gi daha, gadoo be di madangi welengina e gono ia i dua i di anggowaa, e haga maangoo nadau monowai uwa aga mono monowai geli, gei e haga mmaa gi daha nia mee huogodoo ala e hagalabagau.
+Samaria le e hai loo gii kae di hagaduadua, i mee dela gu hai baahi mai gi di Au. Ana daangada le e mmade hua i lodo tauwa, gei nadau dama ga kilikili go nadau hagadaumee gi hongo di gelegele, gei nia ahina hai dama ga hahaahi nadau dinae.”
 Goodou go digau Israel, huli gi muli, lloomoi gi Dimaadua go di godou God. Godou huaidu la guu hai goodou gi dugidugi godou wae gi hingahinga.
 Lloomoi gi muli gi Dimaadua, tigidaumaha gi Mee i talodalo deenei: “Meenei Dimaadua, dumaalia mai gi gimaadou i madau huaidu, hagalongo gi di madau dalodalo, gei gimaadou ga hagaamu do ingoo be di madau hagababa dela guu hai.
 Assyria e deemee loo di benebene gimaadou, gei nia hoodo o tauwa le e deemee di duuli gimaadou. Gimaadou ga hagalee helekai labelaa gi nia balu god bolo digaula la go madau god. Meenei Dimaadua, haga gila ina aga do manawa aloho mai gi gimaadou, ala e hai be nia dama nadau damana ai.”
@@ -22357,7 +22358,6 @@ Digaula ga mouli i di mouli hoou, ga madamada gadoo be nia laagau olib. 
 Gei digaula gaa noho labelaa i lala ogu madamada humalia. Digaula gaa dogi nadau haga dili, gaa huwa logo gadoo be di gowaa dogi waini. Digaula gaa tomo, gaa dele ono longo gadoo be nia waini o Lebanon.
 Digau Israel ga hagalee hai hegau labelaa gi nia balu god, gei Au ga hagagila nadau dalodalo ga benebene digaula. Au ga haga malu digaula, gadoo be di laagau ‘pine’ tomo e hai ono lau laagau humalia. Ma ko Au dela e hidi mai iei nadau maluagina huogodoo.”
 Digau kabemee le e hai gi iloo ginaadou nia mee aanei e hihi i ginei, mo di hagalabagau ina nia maa. Nia ala o Dimaadua le e donu, e hula ai digau ala e hai di tonu, gei digau huaidu le e hingahinga i nia maa gaa too gi lala, idimaa, digaula hagalee e daudali nia maa.
-
 Deenei telekai Dimaadua ne hai gi Joel, tama a Pethuel.
 Goodou go digau gu mmaadua, goodou hagalongo. Goodou go digau huogodoo ala i lodo Judah, goodou hagalongo. E hai behee, ma di hai beenei guu hai i godou madagoaa be di madagoaa o godou maadua mmaadua?
 Haga modongoohia ina gi godou dama i di hai deenei, gei ogo digaula ga haga modongoohia di maa gi nadau dama ala ga haga modongoohia gi di hagadili gi muli.
@@ -22405,32 +22405,32 @@ Nia gowaa haga madammaa huwa laagau la ga hontula i nia huwa laagau!
 Au ga gowadu gi goodou labelaa nia mee ala ne hagalee i godou baahi i nia ngadau ala ne gai godou huwa laagau go nia ‘locust’, idimaa, ma ko Au dela ne hagau adu di buini deenei e hai baahi adu gi goodou.
 Dolomeenei, gei di godou haga ngudu la guu dohu, gei goodou ga maaluu. Goodou ga hagaamu Dimaadua di godou God dela ne hai ana mogobuna haga goboina adu gi goodou. Agu daangada hagalee hai gi langaadia labelaa.
 “Goodou, go digau Israel, goodou ga iloo laa bolo Au dela e noho i godou mehanga, gei Au, go Dimaadua, dela go di godou God, ge deai di god i golo ai. Agu daangada hagalee hai gi langaadia labelaa.
+“I muli nia mee aanei, gei Au ga llingi iha dogu Hagataalunga gi hongo nia daangada huogodoo. Godou dama daane mono dama ahina ga hagadele agu helekai. Godou gau mmaadua gaa hai nadau midi, ge godou dama daane mo dama ahina gaa hai nadau moe.
+Di madagoaa hua deelaa, gei Au ga llingi iha dogu Hagataalunga labelaa gi hongo digau hai hegau, nia daane mo nia ahina.
+“Au gaa hai agu hagailongo haga goboina i di langi i nua mo i hongo henuailala. Nia dodo mo di ahi, mo di huiahi damanaiee gadoo be nia gololangi ga kila aga.
+Di laa ga bouli dongoeho, ge di malama gaa huli gaa mmee be nia dodo i mua di dau mai o di laangi aamua ge hagamadagudagu dangada o Dimaadua.
+Gei digau huogodoo ala ma ga tangi anga i di ingoo o Dimaadua le e haga mouli. Gii hai be nia helekai a Dimaadua ala ne hai boloo, ‘Hunu gau i hongo di Gonduu Zion mo i lodo o Jerusalem ga dagaloaha, go digau ala e hili ko Au le e haga mouli.’”
 Dimaadua ga helekai, “Di madagoaa deelaa, gei Au gaa wanga gi muli di haadanga lamalia a Judah mo Jerusalem.
 Au ga haga dagabuli mai nia henua ala i golo huogodoo, gaa lahi digaula gi di Gowaa Baba o di Hagi aga. Au ga hagi aga digaula i di gowaa deelaa i nadau hai huogodoo ala ne hai gi agu daangada. Digaula gu hagabagi digau Israel gi nia gowaa digau tuadimee, gaa duwwe nia gowaa o Israel, dela go dogu henua.
 Digaula gu hilihili gi nadau bilei ‘dice’ be di ma koai dela ga hai mee gi digau ala ne kumi. Digaula guu hui gi daha nia dama daane mo dama ahina, belee hui nia hegau o nia ahina huaidu mo nia waini.
 “Goodou go digau Tyre, Sidon, mo Philistia huogodoo, goodou belee hai di godou aha mai gi di Au? Goodou belee tala di hui mai gi di Au? Ma e hai beenei, malaa, Au ga limalima hua di tala di hui adu gi goodou.
 Goodou guu kae agu silber, mono goolo, mo agu maluagina hagalabagau, gaa kae gi lodo godou gowaa hai daumaha.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Goodou guu lahi digau Judah mo Jerusalem, guu lahi gi di gowaa mogowaa loo mo nadau henua donu, guu hui digaula gi digau Greece.
+Dolomeenei, gei Au ga laha mai digaula gi daha mo nadau gowaa ala ne hui ai go goodou. Gei Au gaa hai adu gi goodou di godou mee dela ne hai gi digaula.
+Au ga dumaalia gi digau Judah gii hui godou dama daane mo dama ahina. Digaula gaa hui labelaa godou dama gi digau Sabea, gaa lahi digaula gi nadau henua mogowaa loo. Au go Dimaadua dela gu helekai.
+“Goodou haga iloo ina di haga iloo deenei i lodo nia henua ala i golo, ‘Goodou hagatogomaalia gi tauwa. Goodou gahigahia mai godou gau dauwa, haga dagabuli ina digaula gii hula gii dagi!
+Goodou tuugia nia mada godou mee hai gelegele, gi huluhia gii hai nia hulumanu dauwa. Heia godou hulumanu hai hadagee gi huluhia gii hai nia daalo. Digau ala e paagege le e hai gi heebagi.
+Goodou go nia henua huogodoo ala e haganiga i di gili o Judah, goodou lloomoi haga limalima, goodou dagabuli mai gi di gowaa baba.’” Meenei Dimaadua, Goe hagau ia dau buini dauwa di langi belee heebagi gi digaula!
+“Nia henua huogodoo ala i golo gi hagatogomaalia, lloomoi gi di Gowaa Baba o di Hagi aga. Deenei dagu gowaa dela ga hagi aga ko Au, go Dimaadua, nia henua huogodoo ala e haganiga i di gili o Judah.
+Digaula la digau huaidu huoloo. Goodou duduudia digaula gi lala gadoo be nia huwa laagau ala ma gaa dau gi dono laangi e hagi ai. Dagadagahi ina digaula gii hai be nia ‘grape’ ala ma ga dagadagahi i lodo di gowaa dagadagahi waini dela e hontula, gaa dae loo gi nia waini ga honu aga laa nua.”
+Nia daangada dogologowaahee huoloo guu noho i di Gowaa Baba o di Hagi aga. Deenei di gowaa dela ga hanimoi haga limalima ginai di Laangi Hagi aga o Dimaadua.
+Di laa mo di malama ga bouli dongoeho, gei nia heduu gu deai nadau maahina ai.
+Dimaadua ga ngoloolo ia i tomo di Gonduu Zion. Dono lee le e hanimoi i Jerusalem gadoo be di lee atili. Henuailala mo lala di langi i nua gu ngalungalua. Gei Mee ga duuli ana daangada.
+“Goodou go digau Israel, goodou ga iloo laa bolo ma ko Au go Dimaadua di godou God. Au e noho i tomo dagu gonduu dabu go Zion. Gei ogo Jerusalem gaa hai di waahale dabu. Digau mai i daha ga deemee labelaa di nadau haga magedaa a mee.
+Di madagoaa deelaa, gei nia hadagee waini gaa gahu nia gonduu. Nia kau gaa logo labelaa i hongo nia gonduu huogodoo. Nia wai gaa dohu ang gi digau Judah huogodoo. Di monowai gaa hali mai i di Hale Daumaha o Dimaadua, di monowai deelaa ga haga magalillili laa di Gowaa Baba go Acacia.
+“Egypt gaa hai di anggowaa, gei Edom ga mooho, idimaa, digaula gu heebagi gi Judah, ga daaligi nia daangada ala nadau ihala ai.
+Au gaa tala di hui digau ala gu daaligi. Au hagalee dumaalia gi digau ala e huaidu. Judah mo Jerusalem gaa honu daangada gaa hana hua beelaa, gei Au go Dimaadua gaa noho i tomo di Gonduu Zion!”
+<range>
 Aanei go nnelekai Amos, tangada hagaloohi siibi mai tama waahale go Tekoa. Nia ngadau e lua i mua tenua deelaa ne ngalungalua i di madagoaa Uzziah nogo king i Judah, gei Jeroboam, tama daane Joash, nogo king i Israel, gei God gu haga honu Amos gi nnelekai aanei mai di gili digau Israel.
 Amos ga helekai, “Dimaadua e ngoloolo gi nua mai i di Gonduu Zion, gei dono lee e haluihalulu mai Jerusalem. Nia gowaa haangai siibi guu mae, gei nia geinga tolo ala i hongo di Gonduu Carmel guu pobo.”
 Dimaadua e helekai, “Digau Damascus gu haihai nadau huaidu e logowaahee, gei Au ga hagaduadua digaula. Digaula gu dadaaligi hagahuaidu digau Gilead,
@@ -22614,6 +22614,7 @@ Gei ogo digau di wagabaalii gu hagamahi belee aalo gi hoohoo gi tongo 
 Gei digaula ga dangidangi gi Dimaadua, ga helekai, “Meenei Dimaadua, gimaadou e dangidangi adu bolo gi hudee hagaduadua ina gimaadou gii mmade i di madau daaligi taane deenei gii made! Ma Kooe hua, meenei Dimaadua, dela ne gaamai gi gimaadou di haingadaa deenei, ma Kooe dela ne hai nia hagadilinga mee aanei.”
 Malaa, digaula ga taiaga a Jonah gaa hudu gi lodo tai, malaa, i di madagoaa hua deelaa, di tai gu limalima hua, gu bapaba.
 Di mee deenei ne hai gaa hidi ai digau di wagabaalii gu mmaadagu huoloo i Dimaadua, gaa hai di nadau tigidaumaha, e hai di nadau hagababa bolo ginaadou ga hai hegau gi Mee.
+Gei ogo Dimaadua ga hagau mai dana iga damanaiee, gaa holo a Jonah. Gei ogo Jonah guu noho i lodo tinae o di iga deelaa i nia laangi e dolu ge dolu boo.
 Jonah ga dalodalo ang gi Dimaadua go dono God mai i lodo tinae o di iga deelaa, ga helekai:
 “Meenei Dimaadua! Mai i lodo dogu haingadaa, au gu gahigahi adu Goe, gei Goe gu helekai mai gi di au. Au gu gahigahi adu Goe mai i lodo di gowaa o digau mmade, e dangidangi i dogu hagamaamaa, gei Goe gu longono e Goe au.
 Goe guu hudu au gi lodo di gowaa llala i taluiha di moana, di gowaa dela e haganiga iei au go di moana mo au beau llauehaa gu haga holi i ogu nua.
@@ -22624,7 +22625,6 @@ Dogu hagalongo ia i di au bolo dogu mouli la gu ngudu mai, meenei Di
 Digau ala e daumaha gi nia balu ieidu gu diiagi nadau manawa dahi adu gi di Goe.
 Gei au ga daahili adu gi di Goe i taahili hagaamu. Au gaa hai dagu tigidaumaha adu gi di Goe, ga haga gila aga dagu mee dela ne hagababa adu gi di Goe. Meenei Dimaadua, di hagamouli le e hanimoi i doo baahi!”
 Malaa, Dimaadua ga helekai gi di iga bolo gi buia aga a Jonah, gei di iga deelaa gaa bui aga a Jonah gi tongotai.
-
 Dimaadua ga helekai labelaa ang gi Jonah, ga helekai,
 “Hana gi di waahale damana go Nineveh. Hagi anga ina gi digaula agu helekai ala ne hai adu gi di goe.”
 Gei Jonah gu haga gila aga di manawa o Dimaadua, guu hana gi Nineveh. Nineveh la di waahale damanaiee. Nia daangada ma ga taele e waalooloo i nia laangi e dolu gaa dau laa i di baahi gi golo di waahale.
@@ -22700,7 +22700,6 @@ Goodou go digau Jerusalem, goodou hagapiga ina goodou, gadoo be di ahina del
 Nia henua llauehe e logo gu dagabuli, e heebagi adu gi di goe. Digaula e helekai, “Jerusalem le e hai gi mooho! Gidaadou e hai loo gii mmada gi di waahale deenei e mooho!”
 Nia henua llauehe aanei le e de iloo ginaadou di maanadu a Dimaadua. Digaula e de iloo ginaadou bolo ginaadou la ne laha mai gi di gowaa e dahi belee hagahuaidu, gadoo be nia lii ala ma ga hagabudu e hole ono gili.
 Dimaadua e helekai, “Goodou go digau Jerusalem, hula hagaduadua ina godou hagadaumee! Au gaa hai goodou gi maaloo, gadoo be di kau daane dela ono madaagoo baalanga mo ono wae baalanga mmee. Goodou ga daaligi godou henua llauehe e logo, gei nia maluagina ala ne kumi go digaula i nadau heheebagi, e gaamai go goodou gi di Au, di Tagi o henuailala hagatau.”
-
 Digau Jerusalem, goodou haga dagabuli ina mai godou gau dauwa. Tadau hagadaumee gu duuli di waahale! Digaula ga heebagi gi di tagi o Israel!
 Dimaadua ga helekai, “Goe go Bethlehem Ephrathah, kooe dela e kaedahi e dulii loo i lodo nia waahale o Judah. Au ga dahi aga dahi Dangada mai i doo baahi e dagi Israel. Tangada deelaa dono hagadili ne daamada mai i namua loo.”
 Malaa, Dimaadua ga diiagi ana dama i baahi o nadau hagadaumee gaa dae loo gi di ahina dela belee haanau dana dama ga haanau mai dana dama daane deelaa. Deenei di madagoaa o digau Israel ala ne lahi galabudi la ga loomoi labelaa gi muli gi baahi nadau daangada donu.
@@ -22715,6 +22714,7 @@ Au gaa oho nia waahale o di godou henua, gaa oho gi lala godou duuli.
 Au gaa oho godou goloo hai buubuu, gaa hai goodou gi deai godou gau hai buubuu ai.
 Au gaa oho godou ada god mo nia duludulu hadu haga madagu ala e daumaha ginai goodou, gei goodou ga hagalee dadaumaha labelaa gi nia mee ala ne hai go goodou gi godou lima.
 Au ga hudi iha gi lala nia ada o di god ahina go Asherah i godou baahi, gaa oho godou waahale.
+I lodo dogu hagawelewele huoloo, Au gaa tala di hui ang gi nia henua llauehe huogodoo ala nogo hagalee hagalongo mai gi di Au.”
 Hagalongo gi di hai o Dimaadua dela ga haga donu a Israel. Meenei Dimaadua, duu gi nua, haga modongoohia ina dau hai dela ga haga donu a Israel. Nia gonduu llauehe mo nia gonduu lligi la gi hagalongo gi au mee ala ga helekai ai.
 Goodou go nia gonduu, go di hagamau dee odi o henuailala, hagalongo gi di haga donu a Dimaadua! Dimaadua e hai baahi ang gi ana dama. Mee gaa hai dana hagahuaidu gi digau Israel.
 Dimaadua e helekai, “Agu dama, Au guu hai dagu aha adu gi goodou? Dehee dagu hai ne haga uda gi goodou di hagaduadua? Helekai malaa gi agu heeu!
@@ -22765,6 +22765,7 @@ Tangada e honu nia hagamamaanadu huaidu e hai baahi ang gi Dimaadua, la�
 Deenei di mee a Dimaadua e helekai gi ana daangada Israel, “Ma e aha digau Assyria le e maaloo ge dogologowaahee, digaula ga daaligi ga hagalee. Au gu hagaduadua agu daangada, gei Au hagalee hai di maa labelaa.
 Au ga hagalawa nia mogobuna dagi digau Assyria i hongo goodou, gaa tuu gi daha nia daula baalanga ala e lawalawa goodou.”
 Deenei telekai a Dimaadua i di hai o digau Assyria, “Digaula ga de hagadili, ga deemee di daahi nadau ingoo. Au gaa oho nia balu ada i lodo nia hale daumaha o nadau balu god. Au e hagatogomaalia dagu luwa daalunga gi digau Assyria: digaula e hagalee tau gi mouli!”
+Mmada, tangada kae hegau e hanimoi i hongo nia gonduu mo dana longo humalia! Mee e hanimoi e haga iloo di hagamagedaa! Nia daangada Israel, budu ina godou laangi hagamiami, wanga ina gi Dimaadua godou mee ne hagababa gi Mee. Digau huaidu ga hagalee loo e kae godou henua labelaa. Digaula gu daaligi hagatau!
 Nineveh, goe ga heebagi ginai! Di mahi dela e oho goe la gu hanimoi. Hagatogomaalia ina doo duuli! Loohia di ala! Hagatogomaalia gi tauwa! (
 Dimaadua gu togomaalia e hagagila aga labelaa di madamada o Israel, dela nogo hai mee ginai i mua ono hagadaumee ne lahi haga huaidu a mee.)
 Digau dauwa hagadaumee e dagidagi nadau duuli mmee, gei e ulu nia gahu mmee be di mee e dahi. Digaula gu togomaalia e heebagi! Nadau waga dauwa e dabadaba be di ahi! Nadau hoodo gu togomaalia!
@@ -22778,7 +22779,6 @@ Nineveh gu oho gi daha, gu diiagi, guu dugu modogoia! Nia manawa gu un
 Di gowaa deenei nogo hagaingoo bolo Nineveh, di gowaa nogo noho ai nia laion, nogo haangai ai nia dama laion, di gowaa nogo heehee moholo ai di laion daane mo di laion ahina, nogo hagalee mmaadagu ai nia dama digaula.
 Di laion gu daaligi dana manu, ga hahaahi hagaligiligi gi dono ihoo mo nau dama; gaa haa di nau gowaa e noho ai gi nia goneiga ne hahaahi.
 Dimaadua di Gowaa Aamua ga helekai, “Au go do hagadaumee! Au gaa dudu au waga dauwa. Au gau dauwa gaa mmade i lodo tauwa, gei Au gaa kae au mee huogodoo ala ne kae i baahi digau ala i golo. Di hiihai o au daangada kae hegau la ga deai tangada e longono ai.”
-
 E manawa gee huoloo Nineveh, di waahale daaligi dangada, ge kai tilikai, e honu maluagina ala ne kae gi daha.
 Hagalongo gi di lee daaligi o di hali hagamamaawa, di lee mamaawa o nia wae waga dauwa e llele, nia lee nia hoodo ma gaa hobo, mo nia haluihalulu o nia waga dauwa!
 Nia daangada hongo hoodo gu llele adu, nia hulumanu dauwa gu dabadaba, nia daalo gu dingidingia! Nnuaidina digau mmade gu hagabae gi nua, e de iloo be e dogohia, nia daangada e tingatinga i hongo digaula!
@@ -22962,6 +22962,10 @@ gei tangada di langi ga hai mai gi di au bolo gi haga gila ina n
 Au e hagawelewele huoloo gi nia henua ala e noho i di aumaalia. Idimaa dogu madagoaa nogo hagakono dogu hagawelewele nogo hai baahi gi agu daangada, gei nia henua aalaa gu hagaduadua kono huoloo agu daangada.
 Malaa, Au gu hanimoi labelaa gi Jerusalem e hagamodongoohia dogu dumaalia dehuia gi di waahale. Dogu Hale Daumaha ga haga hoou, gei di waahale gaa hau labelaa.”
 Tangada di langi gu hai mai labelaa bolo gi hagamodongoohia aga ina boloo, “Dimaadua di Gowaa Aamua e helekai bolo ono waahale ga humalia labelaa, gei Mee ga hagamaamaa labelaa Jerusalem ga hagaingoo di waahale bolo ni aana.”
+I lodo tuai midi au guu mmada gi nia madaagoo kau e haa.
+Au ga heeu gi tangada di langi dela nogo leelee mai gi di au, “Tadinga o nia madaagoo aanei le e hai bolo aha?” Mee ga helekai gi dagu heeu, “Nia maa le e hai di hagamodongoohia bolo nia mogobuna o henuailala ala ne hai nia daangada o Judah, Israel, mo Jerusalem gi modoho.”
+Dimaadua ga hagagidee au nia daane ngalua dogohaa mo nadau haamaa.
+Au ga heeu, “Nia daane aanei ne lloomoi belee hai nadau aha?” Mee ga helekai, “Digaula ne lloomoi belee hagamadagudagu ge daa gi daha nia henua ala ne hagahuaidu di guongo go Judah hagatau guu hai nia daangada gi modoho gi daha.”
 I lodo tuai midi au guu mmada gi taane e daahi dana uga hagatau mee i lodo dono lima.
 Au ga heeu, “Goe hana gi hee?” Mee ga helekai gi dagu heeu, “E hagatau Jerusalem, gi iloo di palaha mo di looloo di maa.”
 Nomuli gei au gaa mmada gi tangada di langi dela nogo leelee mai gi di au nomua, gaa duu gi mua, ge tuai dangada di langi ga hanimoi gi baahi o mee.
@@ -22975,10 +22979,6 @@ Dimaadua ga helekai, “Nia daangada Jerusalem, daahili tenetene! Au gaa noh
 I di madagoaa deelaa, nia henua e logo ga lloomoi gi Dimaadua gaa hai nia daangada ni Mee. Mee gaa noho i godou baahi, gei goodou ga iloo bolo Mee ne hagau mai au gi goodou.
 Judah gaa hai tenua hagalabagau labelaa ni Dimaadua i lodo dono henua dabu, gei Jerusalem gaa hai di waahale dela e kaedahi e aloho iei Mee.
 Noho deemuu huogodoo i mua o Dimaadua, idimaa Mee e haneia i dono Gowaa Dabuaahia.
-
-
-
-
 I lodo tuai midi, Dimaadua e haga gidee mai tagi hai mee dabu go Joshua e duu i mua tangada di langi o Dimaadua. I baahi Joshua, Setan e duu i golo gu togomaalia e hagahuaidu a mee.
 Tangada di langi o Dimaadua ga helekai gi Setan, “Dimaadua gi hagahuaidu ina goe, Setan! Dimaadua dela e aloho i Jerusalem gi hagahuaidu ina goe. Taane deenei le e hai gadoo be di laagau dela ne daa gi daha mo di ahi.”
 Joshua nogo duu i golo, e ulu ono gahu dogolia.
@@ -23205,12 +23205,12 @@ Tadau hai e mmada gi digau ala e hagapuu, aanei go digau ala e manawa lama
 Gei ogo digau ala e mmaadagu i Dimaadua e hagadau leelee i nadau mehanga, gei Dimaadua gu hagalongo mo di hila anga gi nadau helekai. Nia ingoo o digau ala e mmaadagu i Dimaadua mo di hagalaamua di ingoo o Maa la guu hihi gi lodo di beebaa i mua nia golomada o Maa.
 Dimaadua Koia e Aamua ga helekai, “Digau aanei gaa hai agu daangada. Di laangi ma ga ngalua iei Au, gei digaula gaa hai nia daangada donu ni aagu. Gei Au ga manawa dumaalia anga gi digaula, gadoo be tamana dela e manawa dumaalia ang gi dana dama dela e hai hegau ang gi deia.
 Goodou gaa mmada labelaa gi di hai geegee o digau ala e donu mo digau ala e huaidu, digau ala e hai hegau mai gi di Au, mo digau ala hagalee hai hegau mai gi di Au.”
-
-
-
-
-
-
+Dimaadua Koia e Aamua ga helekai, “Dahi laangi ga hanimoi, gei ogo nia daangada huogodoo ala e hagamuamua mo di haihai huaidu gaa dudu gadoo be nia geinga maangoo. Di laangi deelaa digaula huogodoo gaa wwele, deai tangada e dubu i digaula ai.
+Gei goodou ala e hagalongo mai gi di Au, goodou gaa noho i lala agu mogobuna haga mouli, dela e hai gadoo be di laa dela e hobo i godou nua, dela e hagahumalia godou mouli. Goodou ga maahede mo di tenetene, gadoo be tamaa kau dela ma gaa ulu gi daha mo di abaaba.
+Dogu laangi ma ga ngalua, goodou ga aali i digau huaidu, gei digaula gaa hai gadoo be nia gelegele dogolia ala i lala godou babaawae.
+“Goodou gi langahia nnaganoho dagu dangada hai hegau go Moses, nia haganoho mono mee ne haga noho ala ne wanga ko Au gi mee i hongo di Gonduu Sinai, bolo digau Israel huogodoo gi hagalongo ginai.
+“Gei Au ga hagau adu gi goodou dagu soukohp Elijah i mua di laangi aamua ge haga madagudia o Dimaadua dela gaa dae mai.
+Mee ga hagabudu mai labelaa ga hagahumalia mehanga nia damana mo nadau dama. Maa deeai, ko Au hua ga hanadu ga hagahuaidu di godou henua.”
 Deenei di hagatau o nia maadua mmaadua o Jesus Christ, di hagadili o David, di hagadili mai Abraham.
 Deenei di hagatau o nia maadua mmaadua mai Abraham, gaa dae gi King David: Abraham tamana o Isaac, Isaac tamana o Jacob, Jacob tamana o Judah mo ono duaahina daane,
 Judah tamana o Perez mo Zerah (di nau dinana go Tamar), Perez tamana o Hezron, Hezron tamana o Ram,
@@ -27691,7 +27691,7 @@ Deai tangada e haga tilikai nia mee aanei ai. Goodou gii noho i di aumaa
 Goodou ne laha mai nia daane aanei gi kinei, gei meemaa digi gaiaa nia hale daumaha, be digi leelee huaidu i tadau god ahina deelaa.
 Maa Demetrius mo ana gau ngalua bolo ginaadou e hagahuaidu dahi dangada, ma iai digau aamua mono laangi gabunga i golo. Nia gabunga e mee di hai i golo.
 Maa nia mee labelaa i golo e hiihai ginai goodou, nia mee aanei e mee di haga noho i lodo tagabuli hai gabunga ma gaa hai go digau o di guongo deenei.
-I muli hua nia mee aanei ne hai dangi nei, e hagalliga gi de hagi aga hua gidaadou i di haga hinihini deenei. Gidaadou e deemee di helekai dahi hadinga humalia i di mee dela ne hai.”
+I muli hua nia mee aanei ne hai dangi nei, e hagalliga gi de hagi aga hua gidaadou i di haga hinihini deenei. Gidaadou e deemee di helekai dahi hadinga humalia i di mee dela ne hai.” I muli hua dana helekai nia mee aanei, gei mee ga haga maaheu digaula.
 I muli hua di hinihini ne lawa, Paul ga gahi mai digau hagadonu gi di gowaa e dahi, ga helekai hagamaaloo aga nadau manawa, gaa hai dana hagaaloho gi digaula. Gei mee gaa hana gi Macedonia.
 Mee gaa hana laa lodo nia guongo, gaa hai ana agoago e logo e hagamaaloo aga nia manawa o nia daangada. Nomuli, gei mee gaa dau i Achaia,
 gaa noho i golo nia malama e dolu. Mee gu hagatogomaalia belee hana gi Syria, gei di madagoaa hua deelaa, mee gu modongoohia bolo digau o Jew belee lawalawa ia, mee gu maanadu bolo ia gaa hana gi muli laa lodo Macedonia.

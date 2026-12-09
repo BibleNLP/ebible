@@ -926,6 +926,7 @@ A řekl ještě Lában Jákobovi: Aj, hromada tato, a aj, sloup, kterýž jsem p
 Svědkem ať jest hromada tato, svědkem také sloup tento, já že nepůjdu dále k tobě za hromadu tuto, a ty tolikéž že nepůjdeš dále ke mně za hromadu tuto a sloup tento, k činění zlého.
 Bůh Abrahamův, a Bůh Náchorův, Bůh otce jejich nechť soudí mezi námi. Přisáhl tedy Jákob skrze strach otce svého Izáka.
 Nabil také Jákob hovad na té hoře, a pozval bratří svých, aby hodovali; i hodovali a zůstali přes noc na též hoře.
+I vstal Lában velmi ráno, a políbiv synů svých a dcer svých, požehnal jich; i odšel a navrátil se k místu svému.
 Jákob pak odšel cestou svou, a potkali se s ním andělé Boží.
 I řekl Jákob, když je viděl: Vojsko Boží jest toto. A nazval jméno místa toho Mahanaim.
 Poslal pak Jákob posly před sebou k bratru svému Ezau, do země Seir, do kraje Idumejského.
@@ -958,7 +959,6 @@ I otázal se Jákob, řka: Oznam, prosím, jméno své. Kterýžto odpověděl: 
 Tedy nazval Jákob jméno místa toho Fanuel; nebo jsem prý viděl Boha tváří v tvář, a zachována jest duše má.
 I vzešlo mu slunce, když pominul místa toho Fanuel, a kulhal na nohu svou.
 Protož nejedí synové Izraelští až do tohoto dne té žily krátké, kteráž jest v vrchním příhbí stehna, proto že obrazil příhbí stehna Jákobova na žile krátké.
-
 Pozdvih pak očí svých Jákob, uzřel, an Ezau jde, a čtyři sta mužů s ním; i rozdělil syny Líe zvlášť a Ráchele zvlášť, a obou děvek zvlášť.
 Postavil, pravím, děvky s syny jejich napřed, potom Líu s syny jejími za nimi, Ráchel pak a Jozefa nejzáze.
 A sám šel před nimi, a poklonil se až k zemi po sedmkrát, až právě přišel k bratru svému.
@@ -1709,10 +1709,6 @@ To též učinili i čarodějníci Egyptští skrze čáry své. I zsililo se sr
 A odvrátiv se Farao, přišel do domu svého; a ani k tomu nepřiložil srdce svého.
 Kopali pak všickni Egyptští vůkol řeky, hledajíce vody ku pití; nebo nemohli píti vody z řeky.
 A vyplnilo se dní sedm, jakž ranil Hospodin řeku.
-
-
-
-
 I mluvil Hospodin k Mojžíšovi: Vejdi k Faraonovi a rci jemu: Takto praví Hospodin: Propusť lid můj, ať mi slouží.
 Pakli nebudeš chtíti propustiti, aj, já raním všecky krajiny tvé žabami.
 A vydá řeka množství žab, kteréž vystoupí a polezou do domu tvého a do pokoje, v němž líháš, a na ložce tvé, a do domů služebníků tvých i lidu tvého, a do pecí tvých a do těsta tvého.
@@ -1741,6 +1737,10 @@ Povolal pak Farao Mojžíše a Arona, a řekl: Jděte, obětujte Bohu svému tu 
 I řekl Mojžíš: Nenáleží nám tak činiti; nebo ohavnost Egyptských obětovali bychom Hospodinu Bohu našemu. A jestliže bychom obětovali to, což jest ohavnost před očima Egyptských, zdaž by nás neukamenovali?
 Cestou tří dnů půjdeme na poušť, a obětovati budeme Hospodinu Bohu našemu, jakž nám rozkázal.
 I řekl Farao: Já propustím vás, abyste obětovali Hospodinu Bohu svému na poušti, však dále abyste nikoli neodcházeli. Modltež se za mne.
+Odpověděl Mojžíš: Aj, já vycházím od tebe, a modliti se budu Hospodinu, aby odešla ta směsice od tebe, od služebníků tvých i od lidu tvého zítra; avšak ať Farao více nezklamává, nepropouštěje lidu, aby obětovali Hospodinu.
+A vyšed Mojžíš od Faraona, modlil se Hospodinu.
+I učinil Hospodin podlé slova Mojžíšova, a odjal tu směsici od Faraona, od služebníků jeho i od lidu jeho, tak že ani jedné žížaly nezůstalo.
+Ale Farao ztížil srdce své také i tehdáž, a nepropustil lidu.
 Tedy řekl Hospodin Mojžíšovi: Vejdi k Faraonovi, a mluv k němu: Takto praví Hospodin, Bůh Hebrejský: Propusť lid můj, ať mi slouží.
 Pakli nebudeš chtíti propustiti, než předce držeti je budeš:
 Aj, ruka Hospodinova bude na dobytku tvém, kterýž jest na poli, na koních, na oslích, na velbloudích, na volích a na ovcech, mor těžký velmi.
@@ -2112,7 +2112,6 @@ Kdyby kdo odhradil studnici, a neb vykopal někdo studnici, a zase jí nepřikry
 Pán té studnice nahradí to, a peníze položí pánu jeho, a což se zabilo, to sobě míti bude.
 A ustrčil-li by vůl něčí vola sousedova, že byl umřel: tedy prodadí vola toho živého, a podělí se penězi jeho; i s zabitým volem také se rozdělí.
 Pakli vědíno bylo, že vůl byl trkavý prvé, a nezavřel ho pán jeho: bez výmluvy ať dá vola za vola, a zabitý ať mu zůstane.
-
 Jestliže by kdo ukradl vola aneb dobytče, a zabil by je neb prodal: pět volů navrátí za toho vola, a čtvero dobytčat za to dobytče.
 (Jestliže by zloděj zastižen byl při podkopávání a ubit jsa, umřel by: ten, kdo ho ranil, nebude vinen smrtí.
 Pakli by to ve dne učinil, smrtí vinen bude.) Bez prodlévání ať navrátí; pakli nemá co, prodán bude pro zlodějství své.
@@ -2143,6 +2142,7 @@ Nebo ten jediný má oděv, to jest roucho, jímž přikrývá tělo své, a na 
 Soudcům nebudeš utrhati, a knížeti lidu svého zlořečiti nebudeš.
 Z hojnosti obilí, a tekutých věcí svých neobmeškáš prvotin obětovati. Prvorozeného z synů svých mně dáš.
 Tak učiníš s volem svým a s dobytkem svým: Sedm dní bude s matkou svou, dne pak osmého mně je dáš.
+Lid svatý budete mi, a nebudete jísti masa z udáveného na poli; psu je vržete.
 Nebudeš vynášeti pověsti lživé. Neklaď s bezbožným ruky své, abys měl býti s ním svědek nepravý.
 Nepostoupíš po množství ke zlému, a nebudeš se přimlouvati k rozepři, tak abys se uchýlil po větším počtu k převrácení soudu.
 Ani chudého šanovati nebudeš v při jeho.
@@ -2848,13 +2848,6 @@ A tak, což zhřešil, ujímaje posvěcených věcí, nahradí, a pátý díl na
 Jestliže by pak člověk zhřešil, a učinil by proti některému ze všech přikázaní Hospodinových, čehož by nemělo býti, neznaje toho, a byl by vinen, rovně též ponese nepravost svou.
 A přivede skopce bez poškvrny z drobného dobytka vedlé ceny tvé v obět za vinu k knězi. I očistí jej kněz od poblouzení jeho, kterýmž pobloudil a o němž nevěděl, a bude mu odpuštěno.
 Obět za provinění jest, nebo zavinil Hospodinu.
-
-
-
-
-
-
-
 Mluvil opět Hospodin k Mojžíšovi, řka:
 Kdyby člověk zhřešil a přestoupením přestoupil proti Hospodinu, buď že by oklamal bližního svého v věci sobě svěřené, aneb v spolku nějakém, aneb mocí by vzal něco, aneb lstivě podvedl bližního svého,
 Buď že nalezna ztracenou věc, za přelby mu ji, buď že by přisáhl falešně, kteroukoli věcí z těch, kterouž přihází se člověku učiniti a zhřešiti jí,
@@ -2878,6 +2871,13 @@ Tato jest obět Aronova a synů jeho, kterouž obětovati budou Hospodinu v den 
 Na pánvici s olejem strojena bude; smaženou přineseš ji, a pečené kusy oběti suché obětovati budeš u vůni spokojující Hospodina.
 A kněz, kterýž z synů jeho po něm pomazán bude, ať ji obětuje právem věčným. Hospodinu všecko to páleno bude.
 A všeliká suchá obět kněžská celá spálena bude; nebudeť jedena.
+Mluvil pak Hospodin k Mojžíšovi, řka:
+Mluv Aronovi a synům jeho a rci: Tento bude řád oběti za hřích: Na místě, kdež se zabijí obět zápalná, zabita bude obět za hřích před Hospodinem; svatá svatých jest.
+Kněz obětující tu obět za hřích budeť jísti ji; na místě svatém jedena bude v síni stánku úmluvy.
+Což by se koli dotklo masa jejího, svaté bude; a jestliže by krví její šaty skropeny byly, to, což skropeno jest, obmyješ na místě svatém.
+A nádoba hliněná, v níž by vařeno bylo, rozražena bude; pakli by v nádobě měděné vařeno bylo, vytřena a vymyta bude vodou.
+Všeliký pohlaví mužského mezi kněžími jísti to bude; svaté svatých jest.
+Ale žádná obět za hřích, (z jejížto krve něco vneseno bylo by do stánku úmluvy k očištění v svatyni), nebude jedena; ohněm spálena bude.
 Tento pak bude řád oběti za provinění; svatá svatých jest.
 Na kterémž místě zabijí se obět zápalná, na témž zabijí i obět za vinu, a pokropí krví její oltáře svrchu vůkol.
 Všecken pak tuk její obětovati bude z ní, ocas i tuk střeva přikrývající.
@@ -4229,6 +4229,21 @@ A tak sstoupili oni se vším, což měli, za živa do pekla, a přikryla je zem
 Všickni pak Izraelští, kteříž byli vůkol nich, utíkali, slyšíce křik jejich; nebo řekli: Utecme, aby i nás nesehltila země.
 Vyšel také oheň od Hospodina, a spálil těch dvě stě a padesáte mužů, kteříž kadili.
 Tedy mluvil Hospodin k Mojžíšovi, řka:
+Rci Eleazarovi, synu Arona kněze, ať sbéře kadidlnice z toho spáleniště, a uhlí z nich pryč rozmece, nebo posvěceny jsou,
+Kadidlnice totiž těch, kteříž proti svým dušem hřešili, a ať je rozkuje na plechy k obložení oltáře; nebo kadili jimi před Hospodinem, protož posvěceny jsou, a budou na znamení synům Izraelským.
+I sebral Eleazar kněz kadidlnice měděné, jimiž kadili ti, kteříž spáleni jsou, a rozkovali je k obložení oltáře,
+Pro budoucí pamět synům Izraelským, aby nepřistupoval žádný jiný, kdož by nebyl z rodu Aronova, k kadění před Hospodinem, aby se mu nestalo jako Chóre a jako rotě jeho, jakož byl mluvil jemu Hospodin skrze Mojžíše.
+Nazejtří pak reptalo všecko množství synů Izraelských na Mojžíše a na Arona, řkouce: Vy jste příčinou smrti lidu Hospodinova.
+I stalo se, když se opět sbíral lid proti Mojžíšovi a proti Aronovi, že se ohlédli k stánku úmluvy, a aj, přikryl jej oblak, a ukázala se sláva Hospodinova.
+Přišel také Mojžíš s Aronem před stánek úmluvy.
+I mluvil Hospodin k Mojžíšovi, řka:
+Vyjděte z prostředku množství tohoto, a zahladím je v okamžení. I padli na tváři své.
+Tedy řekl Mojžíš Aronovi: Vezma kadidlnici, dej do ní uhlí z oltáře, a vlož kadidla, a běž rychle k množství a očisť je; nebo vyšla prchlivost od tváři Hospodinovy, a již rána se začala.
+I vzav Aron kadidlnici, jakž rozkázal Mojžíš, běžel do prostřed shromáždění, (a aj, rána již se byla začala v lidu,) a zakadiv, očistil lid.
+A stál mezi mrtvými a živými; i zastavena jest rána.
+Bylo pak těch, kteříž od té rány zemřeli, čtrnácte tisíců a sedm set, kromě těch, jenž zemřeli příčinou Chóre.
+I navrátil se Aron k Mojžíšovi, ke dveřím stánku úmluvy, když ta rána přetržena byla.
+Tedy mluvil Hospodin k Mojžíšovi, řka:
 Mluv k synům Izraelským, a vezmi od nich po jednom prutu z každého domu otců, totiž ode všech knížat jejich, vedlé domů otců jich dvanácte prutů, a jednoho každého jméno napíšeš na prutu jeho.
 Jméno pak Aronovo napíšeš na prutu Léví; nebo jeden každý prut bude místo jednoho předního z domu otců jejich.
 I necháš jich v stánku úmluvy před svědectvím, kdež přicházím k vám.
@@ -4241,21 +4256,6 @@ I vynesl Mojžíš všecky ty pruty od tváři Hospodinovy ke všechněm synům 
 I učinil tak Mojžíš; jakž byl přikázal jemu Hospodin, tak učinil.
 Tedy mluvili synové Izraelští k Mojžíšovi, řkouce: Hle, již mřeme, mizíme a všickni my hyneme.
 Kdožkoli blízko přistoupá k příbytku Hospodinovu, umírá. Všickni-liž smrtí zhyneme?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 A protož řekl Hospodin Aronovi: Ty a synové tvoji i dům otce tvého s tebou ponesete nepravost svatyně; ty také i synové tvoji s tebou ponesete nepravost kněžství svého.
 Bratří také své, pokolení Léví, čeled otce svého připoj k sobě, ať jsou při tobě a posluhují tobě; ty pak a synové tvoji s tebou před stánkem svědectví sloužiti budete.
 A pilně ostříhati budou rozkázaní tvého, bedlivi jsouce při všem stánku; a však ať k nádobám svatyně a k oltáři nepřistupují, aby nezemřeli i oni i vy.
@@ -4647,6 +4647,7 @@ A obětovati budete obět zápalnou, v obět ohnivou vůně spokojující Hospod
 S obětí suchou i s obětmi mokrými jejich při volku, skopci i beráncích, vedlé počtu jejich, jakž jest obyčej;
 A kozla jednoho v obět za hřích, mimo obět zápalnou ustavičnou s obětí její suchou i mokrou.
 Ty věci vykonávati budete Hospodinu při slavnostech vašich, kromě toho, což byste z slibu aneb z dobré vůle své obětovali, buď zápalné, aneb suché, aneb mokré, aneb pokojné oběti vaše.
+
 I oznámil Mojžíš synům Izraelským všecky ty věci, kteréž přikázal jemu Hospodin.
 Mluvil také Mojžíš knížatům pokolení synů Izraelských, řka: Totoť jest, což přikázal Hospodin:
 Jestliže by muž slib aneb přísahu učinil Hospodinu, závazkem zavazuje duši svou, nezruší slova svého; podlé všeho, což vyšlo z úst jeho, učiní.
@@ -4662,8 +4663,7 @@ A slyše to muž její, mlčel k tomu a neodepřel: tedy stálí budou všickni 
 Pakli docela odepřel muž její toho dne, jakž uslyšel, všeliký slib, kterýž vyšel z úst jejích, a závazek, jímž zavázala se, nebude stálý; muž její zrušil to, a Hospodin jí odpustí.
 Všelikého slibu a každého závazku s přísahou učiněného o trápení života jejího, muž její potvrdí jeho, a muž její zruší jej.
 Pakli by muž její den po dni mlčel, tedy potvrdí všech slibů jejích, a všech závazků jejích, kteréž na sobě má; potvrdilť jest jich, nebo neodepřel jí v den ten, když to uslyšel.
-Jestliže by pak slyše, potom teprv zrušiti to chtěl, tedy on ponese nepravost její.
-Ta jsou ustanovení, kteráž přikázal Hospodin Mojžíšovi, mezi mužem a ženou jeho, mezi otcem a dcerou jeho v mladosti její, dokudž jest v domě otce svého.
+Jestliže by pak slyše, potom teprv zrušiti to chtěl, tedy on ponese nepravost její. Ta jsou ustanovení, kteráž přikázal Hospodin Mojžíšovi, mezi mužem a ženou jeho, mezi otcem a dcerou jeho v mladosti její, dokudž jest v domě otce svého.
 Mluvil opět Hospodin k Mojžíšovi, řka:
 Pomsti prvé synů Izraelských nad Madianskými, a potom připojen budeš k lidu svému.
 Mluvil tedy Mojžíš k lidu, řka: Vypravte některé z sebe k boji, aby šli proti Madianským a vykonali pomstu Hospodinovu nad nimi.
@@ -5271,6 +5271,7 @@ Ostříhej a poslouchej všech slov těchto, kteráž já přikazuji tobě, aby 
 Když by pak vyplénil Hospodin Bůh tvůj od tváři tvé národy ty, k nimž ty tudíž vejdeš, abys dědičně vládl jimi, a dědičně je opanoval, a bydlil v zemi jejich,
 Vystříhej se, abys neuvázl v osídle, jda za nimi, když by již vyhlazeni byli od tváři tvé. Nevyptávej se na bohy jejich, říkaje: Jak jsou sloužili národové ti bohům svým, tak i já učiním.
 Neučiníš tak Hospodinu Bohu svému, nebo všecko, což v ohavnosti má Hospodin, a čehož nenávidí, činili bohům svým; také i syny své a dcery své ohněm pálili ke cti bohům svým.
+Cožkoli já přikazuji vám, ostříhati budete, činíce to; nepřidáte k tomu, aniž co z toho ujmete.
 Povstal-li by u prostřed tebe prorok, aneb někdo, ješto by míval sny, a ukázal by tobě znamení aneb zázrak,
 Byť se pak i stalo to znamení aneb zázrak, a mluvil by tobě, řka: Poďme, následujme bohů cizích, (kterýchž neznáš,) a služme jim:
 Neuposlechneš slov proroka toho, ani snáře, nebo zkušuje vás Hospodin Bůh váš, aby známé bylo, milujete-li Hospodina Boha svého z celého srdce svého a z celé duše své.
@@ -5289,7 +5290,6 @@ Zbiješ obyvatele města toho mečem, a jako věc proklatou zkazíš je i všeck
 A všecky kořisti jeho shromáždíš u prostřed ulice jeho, a spálíš ohněm to město i všecky kořisti jeho docela Hospodinu Bohu svému, aby byla hromada rumu věčná; a nebude více staveno.
 A nevezmeš ničehož z věcí proklatých, aby Hospodin odvrátil se od hněvu prchlivosti své, a učinil tobě milosrdenství svá, a smiloval se nad tebou, i rozmnožil tě, jakož s přísahou zaslíbil otcům tvým.
 Protož poslouchati budeš hlasu Hospodina Boha svého, ostříhaje všech přikázaní jeho, kteráž já dnes přikazuji tobě, abys činil, což pravého jest, před očima Hospodina Boha svého.
-
 Synové jste Hospodina Boha vašeho, protož nebudete se řezati, aniž sobě uděláte lysiny mezi očima vašima nad mrtvým.
 Nebo lid svatý jsi Hospodinu Bohu svému, a tebe vyvolil Hospodin, abys jemu byl za lid zvláštní ze všech národů, kteříž jsou na tváři země.
 Nebudeš jísti žádné věci ohavné.
@@ -5499,6 +5499,7 @@ Děvečce pak nic neučiníš. Nedopustila se hříchu hodného smrti; nebo jako
 Na poli zajisté nalezl ji; křičela děvečka zasnoubená, a žádný tu nebyl, kdo by ji vysvobodil.
 Jestliže by nalezl někdo děvečku pannu, kteráž by zasnoubena nebyla, a vezma ji, obýval by s ní, a byli by postiženi:
 Tedy dá muž ten, kterýž by obýval s ní, otci děvečky padesáte stříbrných, a bude jeho manželka, protože ponížil jí; nebude moci jí propustiti po všecky dny své.
+Nevezme žádný manželky otce svého, a neodkryje podolka otce svého.
 Nevejde do shromáždění Hospodinova, kdož by měl stlučené aneb odňaté lůno.
 Aniž vejde do shromáždění Hospodinova syn postranní; také i desáté koleno jeho nevejde do shromáždění Hospodinova.
 Ammonitský tolikéž ani Moábský nevejde do shromáždění Hospodinova, ani desáté koleno jejich nevejde do shromáždění Hospodinova až na věky.
@@ -5524,7 +5525,6 @@ Pakli nebudeš slibovati, nebude na tobě hříchu.
 Což jednou vyšlo z úst tvých, to splníš, a učiníš, jakž jsi slíbil Hospodinu Bohu svému dobrovolně, což jsi vynesl ústy svými.
 Všel-li bys do vinice bližního svého, jísti budeš hrozny podlé žádosti své do sytosti své, ale do nádoby své nevložíš.
 Všel-li bys do obilí bližního svého, natrháš sobě klasů rukou svou, ale srpem nebudeš žíti obilí bližního svého.
-
 Pojal-li by muž ženu a byl by manželem jejím, přihodilo by se pak, že by nenašla milosti před očima jeho pro nějakou mrzkost, kterouž by nalezl na ní, i napsal by jí lístek zapuzení a dal v ruku její, a vyhnal by ji z domu svého;
 A vyjduci z domu jeho, odešla by a vdala se za druhého muže;
 A ten také muž poslední v nenávisti maje ji, napsal by lístek zapuzení a dal v ruce její, a vyhnal by ji z domu svého; aneb umřel by muž její poslední, kterýž vzal ji sobě za manželku:
@@ -5679,7 +5679,6 @@ A mezi národy těmi neoddechneš, aniž bude míti odpočinutí spodek nohy tv�
 I bude život tvůj nejistý před tebou, a strašiti se budeš v noci i ve dne, a nikdež nebudeš jist svým životem.
 Ráno díš: Ó by již byl večer! a večer díš: Ó by již bylo jitro! pro strach srdce svého, jímž se lekáš, a pro ty věci, na něž očima svýma hleděti musíš.
 A zavede tě Hospodin do Egypta na lodech, cestou, o níž jsem řekl tobě: Nebudeš jí viděti více; a tam prodávati se budete nepřátelům svým za služebníky a děvky, a nebude, kdo by koupil.
-
 Tato jsou slova smlouvy, kteráž přikázal Hospodin Mojžíšovi učiniti s syny Izraelskými v zemi Moábské, mimo onu smlouvu, kterouž učinil s nimi na Orébě.
 I svolav Mojžíš všecken lid Izraelský, řekl jim: Vy sami viděli jste všecky věci, kteréž učinil Hospodin před očima vašima v zemi Egyptské, Faraonovi, i všechněm služebníkům jeho, i vší zemi jeho,
 Zkušování veliká, kteráž viděly oči tvé, znamení i zázraky ty veliké.
@@ -5708,6 +5707,7 @@ A bude odpovědíno: Proto že opustili smlouvu Hospodina Boha otců svých, kte
 Nebo odcházejíce, sloužili bohům cizím a klaněli se jim, bohům, kterýchž neznali, kteříž se s nimi také ničímž dobrým nezdělili.
 I rozhněvala se prchlivost Hospodinova na tu zemi, tak že uvedl na ni všecko zlořečení zapsané v knize této.
 Protož vyplénil je Hospodin z země jejich v hněvě, v rozpálení a v prchlivosti veliké, a vyvrhl je do země jiné, jakž to ukazuje dnešní den.
+Věci skryté jsou Hospodina Boha našeho, věci pak zjevené ty jsou naše a synů našich, abychom plnili všecka slova zákona tohoto.
 Když pak přijdou na tě všecka slova tato, požehnání i zlořečenství, kterážť jsem předložil, a rozpomeneš se v srdci svém, kdež bys koli byl mezi národy, do kterýchž by tě rozehnal Hospodin Bůh tvůj,
 A obrátě se k Hospodinu Bohu svému, poslouchal bys hlasu jeho ve všem, jakž já přikazuji tobě dnes, ty i synové tvoji, z celého srdce svého a ze vší duše své:
 Tehdy přivede zase Hospodin Bůh tvůj zajaté tvé a smiluje se nad tebou, a obrátě se, shromáždí tě ze všech národů, mezi něž rozptýlil tě Hospodin Bůh tvůj.
@@ -7771,6 +7771,7 @@ Opět volal Jonata za pacholetem: Rychle pospěš, nestůj. A tak sebravši pach
 (Pachole pak nic nevědělo, toliko Jonata a David věděli, co se jedná.)
 I dal Jonata braň svou pacholeti, kteréž s ním bylo, a řekl jemu: Jdi, dones do města.
 A když odešlo pachole, vstal David s strany polední, a padna na tvář svou k zemi, poklonil se třikrát; a políbivše jeden druhého plakali oba, až Jonata Davida pozdvihl.
+
 I řekl Jonata Davidovi: Jdiž u pokoji, a což jsme sobě oba přisáhli ve jménu Hospodinovu, řkouce: Hospodin budiž svědkem mezi mnou a tebou, i mezi semenem mým a mezi semenem tvým, nechť trvá až na věky.
 Tedy přišel David do Nobe k Achimelechovi knězi. I ulek se Achimelech, vyšel vstříc Davidovi a řekl jemu: Cože to, že jsi sám, a není žádného s tebou?
 Odpověděl David Achimelechovi knězi: Král mi poručil nějakou věc, a řekl mi: Ať žádný nezvídá toho, proč tě posílám, a coť jsem poručil. Služebníkům pak uložil jsem jisté místo.
@@ -7787,7 +7788,6 @@ I složil David ta slova v srdci svém, a bál se velmi Achisa krále Gát.
 Protož změnil způsob svůj před očima jejich, a bláznem se dělal, jsa v rukou jejich; psal také po vratech u brány, a pouštěl sliny po bradě své.
 Tedy řekl Achis služebníkům svým: Hle, viděvše člověka blázna, pročež jste ho ke mně přivedli?
 Nedostává-liž se mi bláznů, že jste uvedli tohoto, aby bláznil přede mnou? Ten-liž má vjíti do mého domu?
-
 A tak odšel odtud David, skryl se v jeskyni Adulam. To když uslyšeli bratří jeho i všecken dům otce jeho, sešli se tam k němu.
 A shromáždili se k němu, kteřížkoli byli v ssoužení, a kteřížkoli byli zadlužilí, a kteřížkoli byli v hořkosti ducha, a byl nad nimi knížetem, tak že jich bylo s ním okolo čtyř set mužů.
 Potom odšel odtud David do Masfa Moábského a řekl králi Moábskému: Prosím, nechť vcházejí k vám i vycházejí otec můj a matka má, dokudž nezvím, co se mnou učiní Bůh.
@@ -7839,6 +7839,7 @@ Nebo jakž vytáhl Saul s lidem svým hledati ho, oznámeno bylo to Davidovi, kt
 A tak Saul táhl s jedné strany hory, David pak a muži jeho po druhé straně hory. A pospíšil David, aby mohl utéci od tváři Saulovy; nebo Saul s lidem svým obkličovali Davida i muže jeho, aby je zjímali.
 V tom přišel posel k Saulovi, řka: Pospěš a přiď, nebo Filistinští vtrhli do země.
 A protož navrátil se Saul od honění Davida, táhl proti Filistinským. Pročež nazvali to místo: Skála rozdělující.
+
 Odšed pak David odtud, bydlil v místech bezpečných Engadi.
 I stalo se, že když se navrátil Saul od honění Filistinských, oznámili jemu, řkouce: Hle, David jest na poušti Engadi.
 Tedy vzav Saul tři tisíce mužů vybraných ze všeho Izraele, odšel hledati Davida a mužů jeho na skalách kamsíků.
@@ -7860,8 +7861,7 @@ A řekl Davidovi: Spravedlivější jsi nežli já; nebo ty jsi mi odplatil se d
 Ty zajisté ukázal jsi dnes, že mi činíš dobře; nebo ačkoli mne byl Hospodin zavřel v ruce tvé, však jsi mne nezabil.
 Zdali kdo nalezna nepřítele svého, propustí ho po cestě dobré? Ale Hospodin odplatiž tobě dobrým za to, co jsi mi dnešního dne učinil.
 Protož nyní, (vím, že jistotně kralovati budeš, a že stálé bude v ruce tvé království Izraelské),
-Nyní, pravím, přisáhni mi skrze Hospodina, že nevypléníš semene mého po mně, a nevyhladíš jména mého z domu otce mého.
-A tak přisáhl David Saulovi. I odšel Saul do domu svého, David pak a muži jeho vstoupili na bezpečné místo.
+Nyní, pravím, přisáhni mi skrze Hospodina, že nevypléníš semene mého po mně, a nevyhladíš jména mého z domu otce mého. A tak přisáhl David Saulovi. I odšel Saul do domu svého, David pak a muži jeho vstoupili na bezpečné místo.
 Mezi tím umřel Samuel. A shromáždil se všecken Izrael, i plakali ho, a pochovali jej v domě jeho v Ráma. Ale David vstav, šel na poušť Fáran.
 Èlověk pak nějaký byl v Maon, kterýž statek svůj měl na Karmeli. A byl člověk ten možný velmi, nebo měl tři tisíce ovec a tisíc koz, a tehdáž rovně střihl ovce své na Karmeli.
 Muže pak toho jméno Nábal, a jméno ženy jeho Abigail. A byla žena ta opatrná a krásné tváři, ale muž její byl tvrdý a zlých povah, a byl z rodu Kálefova.
@@ -8511,6 +8511,7 @@ I řekl král: Dobře-li se má syn můj Absolon? Odpověděl Achimaas: Viděl j
 Jemuž řekl král: Odstup a stůj tamto. I odstoupil a stál.
 A v tom Chuzi přišed, řekl: Zvěstuje se pánu mému králi, že vysvobodil tě dnes Hospodin z ruky všech povstávajících proti tobě.
 Ale král řekl k Chuzi: Jest-liž živ syn můj Absolon? Odpověděl Chuzi: Nechť jsou tak, jako syn králův, nepřátelé pána mého krále, i všickni, kteříž povstávají proti tobě ke zlému.
+I zarmoutil se král, a vstoupiv do horního pokoje na bráně, plakal a jda, mluvil takto: Synu můj Absolone, synu můj, synu můj Absolone! Ó kdybych byl umřel za tebe, Absolone synu můj, synu můj!
 I oznámeno jest Joábovi: Aj, král pláče a naříká pro Absolona.
 Pročež obrátilo se to vysvobození toho dne v kvílení všemu lidu; nebo slyšel lid v ten den, že bylo praveno: Zámutek má král pro syna svého.
 A tak kradl se lid toho dne, vcházeje do města, jako se krade lid, když se stydí, utíkaje z boje.
@@ -8554,7 +8555,6 @@ A tak bral se král do Galgala a Chimham s ním; všecken také lid Judský prov
 A aj, všickni muži Izraelští přišedše k králi, řekli jemu: Proč jsou tě ukradli bratří naši, muži Juda, a převedli krále a čeled jeho přes Jordán, i všecky muže Davidovy s ním?
 I odpověděli všickni muži Judští mužům Izraelským: Proto že král jest příbuzný náš. A proč se hněváte o to? Zdaliž nás za to král pokrmy opatroval? Zdaliž nám jaké dary dal?
 Odpovídajíce pak muži Izraelští mužům Judským, řekli: Deset dílů máme v králi, a protož i v Davidovi máme více nežli vy. Pročež tedy málo jste nás sobě vážili? Zdaliž jsme my prvé o to nemluvili, abychom zase přivedli krále svého? Ale tvrdší byla řeč mužů Judských nad řeč mužů Izraelských.
-
 Přišel pak tu náhodou člověk nešlechetný, jehož jméno bylo Seba, syn Bichri, muž Jemini. Ten zatroubil v troubu a řekl: Nemámeť my dílu v Davidovi, ani dědictví v synu Izai; obrať se jeden každý k stanům svým, ó Izraeli.
 A tak všickni muži Izraelští odstoupili od Davida za Sebou synem Bichri, ale muži Judští přídrželi se krále svého od Jordánu až do Jeruzaléma.
 David pak přišel do domu svého do Jeruzaléma. A vzal král deset ženin, kterýchž byl nechal, aby hlídaly doma, a dal je pod stráž, a choval je, ale nevcházel k nim. A zůstaly zavřené až do dne smrti své v vdovství.
@@ -8865,6 +8865,20 @@ Jozafat syn Paruach v Izachar;
 Semei syn Ela v Beniamin;
 Geber syn Uri v zemi Galád, v zemi Seona, krále Amorejského, a Oga krále Bázan; ten sám vládařem jedním představen byl té zemi.
 Tehdáž Juda a Izrael rozmnoženi jsouce jako písek při moři v množství, jedli a pili, a veselili se.
+Nebo Šalomoun panoval nade všemi královstvími od řeky až k zemi Filistinské, a až k končinám Egyptským. I přinášeli dary a sloužili Šalomounovi po všecky dny života jeho.
+Vycházelo pak ku potravě Šalomounovi na každý den třidceti měr běli, a šedesáte měr mouky obecné,
+Deset volů krmných a dvadceti volů pastevných, a sto ovec, kromě jelenů, srn, bůvolů a ptactva vykrmeného.
+On zajisté panoval všudy s této strany řeky od Tipsach až do Gázy nade všemi králi, kteříž byli před řekou, a měl pokoj se všech stran vůkol.
+I bydlil Juda a Izrael bezpečně, jeden každý pod svým vinným kmenem a pod svým fíkem, od Dan až do Bersabé, po všecky dny Šalomounovy.
+Měl také Šalomoun čtyřidceti tisíc koní na stání k vozům svým, a dvanácte tisíc jízdných.
+A tak opatrovali ti úředníci krále Šalomouna i všecky, kteříž přicházeli k stolu krále Šalomouna, jeden každý za měsíc svůj, nedopouštějíce, aby v čem nedostatek býti měl.
+Ječmene také a slámy pro koně a pro mezky dodávali k tomu místu, kdež byl král, jeden každý, jakž mu uloženo bylo.
+Nadto dal Bůh moudrost Šalomounovi a prozřetelnost velikou náramně, a širokost mysli, jako jest písku na břehu mořském.
+Nebo větší byla moudrost Šalomounova, než moudrost všech národů východních, a než všeliká moudrost Egyptských.
+Nýbrž moudřejší byl nad všecky lidi, až i nad Etana Ezrachitského, též nad Hémana, a Kalkole i Darda, syny Máchol, a rozneslo se jméno jeho po všech národech vůkol.
+Složil také tři tisíce přísloví, a písniček jeho bylo tisíc a pět.
+Vypsal též i o stromích, počna od cedru, kterýž jest na Libánu, až do mchu, kterýž roste na zdi; psal i o hovadech a o ptácích, a zeměplazích a o rybách.
+Protož přicházeli ze všech národů poslouchati moudrosti Šalomounovy, i ode všech králů země, kteříž slyšeli o moudrosti jeho.
 Poslal pak Chíram král Tyrský služebníky své k Šalomounovi, uslyšav, že ho pomazali za krále na místo otce jeho; nebo miloval Chíram Davida po všecky dny.
 Zase poslal Šalomoun k Chíramovi, řka:
 Ty víš, že David otec můj nemohl vystavěti domu jménu Hospodina Boha svého pro války, kteréž jej obkličovaly, dokudž Hospodin nepodložil nepřátel pod nohy jeho.
@@ -8883,20 +8897,6 @@ Měl také Šalomoun sedmdesáte tisíc nosičů, a osmdesáte tisíc těch, kte
 Kromě předních vládařů Šalomounových, kterýchž bylo nad dílem tři tisíce a tři sta. Ti představeni byli lidem, kteříž dělali.
 I přikázal král, aby navozili kamení velikého, kamení nákladného k založení toho domu, a kamení tesaného,
 Kteréž tesali kameníci Šalomounovi a kameníci Chíramovi a Gibličtí. A tak připravovali dříví i kamení k stavení domu toho.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 I stalo se léta čtyřstého osmdesátého po vyjití synů Izraelských z země Egyptské, že Šalomoun měsíce Ziv, (jenž jest měsíc druhý), čtvrtého léta kralování svého nad Izraelem, počal stavěti domu Hospodinova.
 Dům pak, kterýž stavěl král Šalomoun Hospodinu, byl zdélí šedesáti loktů, a zšíří dvadcíti, a zvýší třidcíti loktů.
 Síňce také byla před chrámem dvadcíti loktů zdélí vedlé širokosti domu, a desíti loktů zšíří před domem.
@@ -9524,6 +9524,7 @@ A tak usnul Achab s otci svými, a kraloval Ochoziáš syn jeho místo něho.
 Jozafat pak syn Azy počal kralovati nad Judou léta čtvrtého Achaba, krále Izraelského.
 A byl Jozafat ve třidcíti pěti letech, když počal kralovati, a dvadceti pět let kraloval nad Jeruzalémem, jehož matky jméno bylo Azuba, dcera Silchi.
 I chodil po vší cestě Azy otce svého, aniž se od ní uchýlil, čině, což dobrého bylo před oblíčejem Hospodinovým.
+I chodil po vší cestě Azy otce svého, aniž se od ní uchýlil, čině, což dobrého bylo před oblíčejem Hospodinovým.
 Toliko poněvadž výsostí nezkazili, ještě lid obětoval a kadil na těch výsostech.
 Všel také v pokoj král Jozafat s králem Izraelským.
 Jiné pak věci Jozafatovy, i síla jeho, kterouž prokazoval a kterouž bojoval, zapsány jsou v knize o králích Judských.
@@ -9533,8 +9534,7 @@ I nadělal Jozafat lodí mořských, aby jeli do Ofir pro zlato. Ale nejeli, neb
 Řekl byl také Ochoziáš syn Achabův Jozafatovi: Nechť jedou služebníci moji s služebníky tvými na lodech. Ale Jozafat nechtěl.
 I usnul Jozafat s otci svými, a pochován jest s otci svými v městě Davida otce svého; kraloval pak Joram syn jeho místo něho.
 Ochoziáš syn Achabův počal kralovati nad Izraelem v Samaří, léta sedmnáctého Jozafata krále Judského, a kraloval nad Izraelem dvě létě.
-Nebo činil zlé věci před oblíčejem Hospodinovým, a chodil po cestě otce svého a po cestě matky své, i po cestě Jeroboáma syna Nebatova, kterýž přivodil k hřešení lid Izraelský.
-Sloužil také Bálovi a klaněl se jemu, čímž popudil k hněvu Hospodina Boha Izraelského vedlé toho všeho, což činil otec jeho.
+Nebo činil zlé věci před oblíčejem Hospodinovým, a chodil po cestě otce svého a po cestě matky své, i po cestě Jeroboáma syna Nebatova, kterýž přivodil k hřešení lid Izraelský. Sloužil také Bálovi a klaněl se jemu, čímž popudil k hněvu Hospodina Boha Izraelského vedlé toho všeho, což činil otec jeho.
 V tom zprotivil se Moáb Izraelovi po smrti Achabově.
 A Ochoziáš spadl skrze mříži paláce svého letního, kterýž byl v Samaří, a stonal. I poslal posly, řka jim: Jděte, pilně se ptejte Belzebuba, boha Akaron, povstanu-li z nemoci této?
 Ale anděl Hospodinův řekl Eliášovi Tesbitskému: Vstana, jdi vstříc poslům krále Samařského a mluv k nim: Zdali není Boha v Izraeli, že jdete dotazovati se Belzebuba, boha Akaron?
@@ -9851,6 +9851,7 @@ Tedy učinil Joiada smlouvu mezi Hospodinem a mezi králem, i mezi lidem, aby by
 Potom šel všecken lid země do domu Bálova, a zbořili jej, i oltáře jeho a obrazy jeho v kusy stroskotali; Matana také kněze Bálova zabili před oltáři. Kněz pak znovu nařídil přisluhující v domě Hospodinově.
 A pojav ty setníky a hejtmany, i drabanty se vším lidem země, provázeli krále z domu Hospodinova, a přišli cestou k bráně drabantů do domu královského. Kdežto posadil se na stolici královské.
 I veselil se všecken lid země, a město se upokojilo. Atalii pak zabili mečem u domu královského.
+A byl Joas v sedmi letech, když počal kralovati.
 Léta sedmého Jéhu počal kralovati Joas, a kraloval čtyřidceti let v Jeruzalémě. Jméno matky jeho bylo Sebia z Bersabé.
 I činil Joas, což dobrého jest před očima Hospodinovýma po všecky dny své, pokudž ho vyučoval Joiada kněz.
 A však výsosti nebyly zkaženy, ještě lid obětoval a kadil na těch výsostech.
@@ -9872,7 +9873,6 @@ Protož pobral Joas král Judský všecky věci svaté, kterýchž byli nadali J
 O jiných pak činech Joasových, a cožkoli činil, psáno jest v knize o králích Judských.
 Potom povstavše služebníci jeho, spikli se spolu, a zabili Joasa v Betmillo, kudy se chodí do Silla,
 Totiž Jozachar syn Simatův, a Jozabad syn Somerův. Ti služebníci jeho zabili ho, a umřel. I pochovali jej s otci jeho v městě Davidově, a kraloval Amaziáš syn jeho místo něho.
-
 Léta třimecítmého Joasa syna Ochoziáše, krále Judského, kraloval Joachaz syn Jéhu nad Izraelem v Samaří sedmnácte let.
 A činil to, což jest zlého před očima Hospodinovýma; nebo následoval hříchů Jeroboáma syna Nebatova, kterýž přivedl k hřešení Izraele, a neuchýlil se od nich.
 I rozhněvala se prchlivost Hospodinova na Izraele, a vydal je v ruku Hazaele krále Syrského, a v ruku Benadada syna Hazaelova po všecky ty dny.
@@ -10456,21 +10456,6 @@ Synové pak polovice pokolení Manassesova bydlili v té zemi od Bázanu až do 
 Tato pak byla knížata v domě otců jejich: Efer, Jesi, Eliel, Azriel, Jeremiáš, Hodaviáš a Jachdiel, muži udatní a silní, muži slovoutní, knížata domu otců svých.
 Ale když přestoupili proti Bohu otců svých, a smilnili, následujíce bohů národů země té, kteréž shladil Bůh od tváři jejich:
 Vzbudil Bůh Izraelský ducha Fule krále Assyrského, a ducha Tiglatfalazara krále Assyrského, kterýž přenesl pokolení Rubenovo a Gádovo a polovici pokolení Manassesova, a dovedl je do Chelach a do Chabor, až do Hara a k řece Gozan až do dnešního dne.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Synové Léví: Gerson, Kahat a Merari.
 Synové pak Kahat: Amram, Izar, Hebron a Uziel.
 Synové pak Amramovi: Aron, Mojžíš, a Maria. Synové pak Aronovi: Nádab, Abiu, Eleazar a Itamar.
@@ -10537,6 +10522,21 @@ Synům Merari po čeledech jejich v pokolení Ruben, a v pokolení Gád, a v pok
 Dali synové Izraelští Levítům ta města a předměstí jejich.
 A dali je losem v pokolení synů Judových, a v pokolení synů Simeonových, a v pokolení synů Beniaminových, města ta, kteráž jmenovali ze jména.
 A kteříž byli z čeledi synů Kahat, (byla pak města a hranice jejich v pokolení Efraimovu),
+Těm dali města útočišťná: Sichem a předměstí jeho na hoře Efraim, a Gázer a předměstí jeho,
+A Jekmaam i předměstí jeho, a Betoron i předměstí jeho,
+Též i Aialon a předměstí jeho, a Getremmon s předměstím jeho.
+A v polovici pokolení Manassesova: Aner a předměstí jeho, Balám a předměstí jeho, čeledem synů Kahat ostatním.
+Synům pak Gersonovým v čeledi polovice pokolení Manassesova dali Golan v Bázan s předměstím jeho, a Astarot i předměstí jeho.
+V pokolení pak Izachar: Kádes s předměstím jeho, Daberet a předměstí jeho,
+Rámot také s předměstím jeho, a Anem i předměstí jeho.
+V pokolení pak Asser: Masal s předměstím jeho, a Abdon i předměstí jeho,
+Též Hukok s předměstím jeho, Rohob také i předměstí jeho.
+V pokolení pak Neftalímovu: Kádes v Galilei a předměstí jeho, Hamon a předměstí jeho, a Kariataim i předměstí jeho.
+Synům Merari ostatním v pokolení Zabulonovu dali Remmon s předměstím jeho, Tábor a předměstí jeho.
+A za Jordánem u Jericha, k východní straně Jordánu, v pokolení Rubenovu: Bozor na poušti s předměstím jeho, a Jasa i předměstí jeho.
+Kedemot také s předměstím jeho, a Mefat i předměstí jeho.
+V pokolení pak Gád: Rámot v Galád s předměstím jeho, a Mahanaim i předměstí jeho,
+I Ezebon s předměstím jeho, a Jazer i předměstí jeho.
 Synové pak Izacharovi: Tola, Fua, Jasub a Simron, čtyři.
 Synové pak Tolovi: Uzi, Refaia, Jeriel, Jachmai, Jipsam, Samuel, knížata po domích otců jejich, pošlí od Toly, muži udatní v pokoleních svých. Počet jejich ve dnech Davidových byl dvamecítma tisíců a šest set.
 Synové Uzovi: Izrachiáš. Synové pak Izrachiášovi: Michael, Abdiáš, Joel a Isia, všech pět knížat.
@@ -10726,6 +10726,7 @@ Tito pak jsou, kteříž přišli k Davidovi do Sicelechu, když se ještě kryl
 Nosíce lučiště, a bojujíce pravicí i levicí kamením i střelami z lučiště, a byli z bratří Saulových, z pokolení Beniaminova:
 Kníže Achiezer a Joas, synové Semmaa Gabatského, a Jeziel a Felet, synové Azmavetovi, Beracha, a Jéhu Anatotský,
 A Ismaiáš Gabaonitský, silný mezi třidcíti, kterýž byl nad třidcíti, Jeremiáš, Jachaziel, Jochanan a Jozabad Gederatský,
+A Ismaiáš Gabaonitský, silný mezi třidcíti, kterýž byl nad třidcíti, Jeremiáš, Jachaziel, Jochanan a Jozabad Gederatský,
 A Eluzai, Jerimot, Bealiáš, Semariáš, a Sefatiáš Charufský,
 Elkána, Isiáš, Azareel, Joezer a Jasobam, Chorejští,
 A Joela a Zebadiáš synové Jerochamovi z Gedor.
@@ -10762,7 +10763,6 @@ A z Zajordání, totiž z Rubenských a Gádských, a z polovice pokolení Manas
 Všickni ti muži bojovní, umělí v šiku, úmyslem upřímým přišli do Hebronu, aby ustanovili Davida za krále nade vším lidem Izraelským. Nýbrž i všickni ostatní Izraelští srdce jednoho byli, aby za krále ustanovili Davida.
 I byli tu s Davidem tři dni, jedouce a pijíce, nebo jim byli připravili bratří jejich.
 Ano i ti, kteříž jim blízcí byli až k Izachar a Zabulon a Neftalím, přinášeli chleba na oslích a na velbloudích, i na mezcích a na volích, potravy, mouky, fíků a hroznů sušených, vína, oleje, volů, a ovcí v hojnosti. Nebo radost byla v lidu Izraelském.
-
 David pak poradil se s hejtmany nad tisíci, s setníky a se všemi vývodami.
 A řekl David všemu shromáždění Izraelskému: Jestliže se vám líbí, a jestli to od Hospodina Boha našeho, rozešleme posly k bratřím našim pozůstalým do všech zemí Izraelských, a též kněžím a Levítům do měst a předměstí jejich, a nechť se shromáždí k nám,
 Abychom zase k nám přivezli truhlu Boha našeho; nebo jsme jí nehledali ve dnech Saulových.
@@ -11214,7 +11214,6 @@ Nashromáždil pak Šalomoun vozů a jezdců, a měl tisíc a čtyři sta vozů,
 I složil král stříbra a zlata v Jeruzalémě jako kamení, a dříví cedrového jako planého fíkoví, kteréž roste v údolí u velikém množství.
 Přivodili také Šalomounovi koně z Egypta a koupě rozličné; nebo kupci královští brávali koupě rozličné za slušnou mzdu.
 A vycházejíce, vodívali spřež vozníků z Egypta za šest set lotů stříbra, koně pak za půl druhého sta. A tak všechněm králům Hetejským i králům Syrským oni dodávali.
-
 A umíniv Šalomoun stavěti dům jménu Hospodinovu, a dům svůj královský,
 Odečtl Šalomoun sedmdesát tisíc nosičů a osmdesát tisíc těch, kteříž tesali na hoře, a úředníků nad nimi tři tisíce a šest set.
 Poslal také Šalomoun k Chíramovi králi Tyrskému, řka: Jakž jsi se choval k Davidovi otci mému, posílaje mu dříví cedrové, aby sobě stavěl dům k bydlení, tak čiň i mně.
@@ -11232,6 +11231,7 @@ Syna jedné ženy ze dcer Dan, otce pak měl Tyrského, kterýž umí dělati na
 Pšenice však toliko a ječmene, oleje a vína, což řekl pán můj, nechť pošle služebníkům svým.
 My pak nasekáme dříví z Libánu, což ho koli bude potřebí tobě, a připlavíme je tobě v vořích po moři k Joppe, a ty dáš je voziti do Jeruzaléma.
 A tak sečtl Šalomoun všecky cizozemce, kteříž byli v zemi Izraelské po sečtení tom, kterýmž sečtl je David otec jeho, a nalezeno jich sto a padesát tisíc, tři tisíce a šest set.
+I vybral z nich sedmdesát tisíc nosičů, a osmdesát tisíc těch, kteříž sekali na hoře, tři pak tisíce a šest set úředníků, kteříž lid k dílu přídrželi.
 I začal stavěti Šalomoun domu Hospodinova v Jeruzalémě na hoře Moria, kteráž byla ukázána Davidovi otci jeho, na místě, kteréž byl připravil David, na humně Ornana Jebuzejského.
 A počal stavěti druhého měsíce, dne druhého, království svého léta čtvrtého.
 A toto jest vyměření Šalomounovo při stavení domu Božího: Dlouhost loktů podlé první míry bylo šedesáti loket, a šíř dvadcíti loket.
@@ -11478,7 +11478,6 @@ I honil Abiáš Jeroboáma, a vzal mu města, Bethel i vsi jeho, Jesana i vsi je
 Aniž se mohl zase zsiliti více Jeroboám po všecky dny Abiášovy. I ranil jej Hospodin, tak že umřel.
 Ale Abiáš zmocnil se, kterýž byl sobě pojal žen čtrnáct, a zplodil dvamecítma synů a šestnácte dcer.
 Ostatek pak činů Abiášových, a života jeho i řečí jeho, sepsáno jest v knize proroka Iddo.
-
 Když pak usnul Abiáš s otci svými, a pochovali jej v městě Davidově, kraloval Aza syn jeho místo něho. Za jeho dnů v pokoji byla země deset let.
 I činil Aza to, což se dobře líbilo Hospodinu Bohu jeho.
 Nebo zbořil oltáře cizí i výsosti, a stroskotal obrazy jejich, a posekal háje jejich.
@@ -11493,6 +11492,7 @@ Tedy volal Aza k Hospodinu Bohu svému, a řekl: Hospodine, neníť potřebí to
 I ranil Hospodin Mouřeníny před Azou a před lidem Judským, tak že utíkali Mouřenínové.
 A honil je Aza i lid, kterýž byl s ním, až do Gerar. I padli Mouřenínové, že se nijakž otaviti nemohli; nebo potříni jsou před Hospodinem a před vojskem jeho. I odnesli onino kořistí velmi mnoho.
 Pohubili také všecka města vůkol Gerar; strach zajisté Hospodinův připadl na ně. I vzebrali všecka města; nebo mnoho kořistí v nich bylo.
+Též i obyvatele v staních při dobytcích zbili, a zajavše ovec velmi mnoho a velbloudů, navrátili se do Jeruzaléma.
 Tehdy na Azariáše syna Odedova sstoupil duch Boží.
 Pročež vyšed vstříc Azovi, řekl jemu: Slyšte mne, Azo i všecko pokolení Judovo a Beniaminovo. Hospodin byl s vámi, dokudž jste byli s ním, a budete-li ho hledati, najdete ho; pakli ho opustíte, opustíť vás.
 Po mnohé zajisté dny Izrael jest bez pravého Boha a bez kněží, učitelů i bez zákona,
@@ -12362,12 +12362,6 @@ Za tím opravoval Sádoch syn Immerův naproti domu svému. Za ním pak opravova
 Za ním opravoval Chananiáš syn Selemiášův, a Chanun syn Zalafův šestý, díl druhý. Za ním opravoval Mesullam syn Berechiášův proti pokoji svému.
 Za ním opravoval Malkiáš syn zlatníkův až k domu Netinejských a kupců, naproti bráně Mifkad, až do paláce úhlového.
 A mezi palácem úhlovým až do brány bravné opravovali zlatníci a kupci.
-
-
-
-
-
-
 I stalo se, když uslyšel Sanballat, že stavíme zed, rozpálil se hněvem, a rozzlobiv se velmi, posmíval se Židům.
 Nebo mluvil před bratřími svými a před vojskem Samařským, řka: Co ti bídní Židé berou před sebe? Tak-liž mají býti zanecháni? Což budou obětovati? Za jeden-liž den to dodělati mají? Také-liž i kamení z hromad rumu křísiti budou, kteréž spáleno jest?
 Tobiáš pak Ammonitský podlé něho řekl: Nechať stavějí, však liška přiběhna, prorazí zed jejich kamennou.
@@ -12385,6 +12379,12 @@ A když jsem to spatřil, vstana, řekl jsem k přednějším a knížatům i k 
 I stalo se, když uslyšeli nepřátelé naši, že jest nám to oznámeno, tožť Bůh rozptýlil radu jejich, a my navrátili jsme se všickni ke zdem, každý k dílu svému.
 Ale však od toho dne polovice služebníků mých dělali, a polovice jich držela kopí, pavézy a lučiště, a pancíře, a knížata stála za vší čeledí Judskou.
 Ti také, kteříž dělali na zdi, i nosiči břemen, i nakladači, každý jednou rukou dělal, a v druhé držel braň.
+Z těch pak, kteříž stavěli, měl jeden každý meč svůj připásaný na bedrách svých, a tak stavěli, a trubač stál podlé mne.
+Nebo jsem řekl k přednějším a knížatům i k jinému lidu: Dílo veliké a široké jest, a my porůznu jsme na zdi, podál jeden od druhého.
+Na kterém byste koli místě uslyšeli hlas trouby, tu se shromažďte k nám. Bůh náš bude bojovati za nás.
+A tak my dělali jsme dílo, a polovice jich držela kopí od svitání až do soumraku.
+Tehdáž také řekl jsem lidu: Každý s služebníkem svým nocuj u prostřed Jeruzaléma, ať je máme k stráži v noci, a ve dne k dílu.
+Pročež i já, i bratří moji, i služebníci moji, i strážní, kteříž chodí za mnou, nebudeme svláčeti oděvu svého. Žádný ho nesloží, leč u vody.
 Byl pak pokřik veliký lidu i žen jejich na bratří jich Židy.
 Nebo někteří pravili: Synů a dcer máme tak mnoho, že za ně obilé jednáme, abychom jísti a živi býti mohli.
 Jiní opět pravili: Pole svá i vinice své, a domy své zzastavovati musíme, abychom obilé jednati mohli v hladu tomto.
@@ -12490,11 +12490,11 @@ Ti vyhledávali jeden každý zapsání o sobě, chtíce prokázati rod svůj, a
 A zapověděl jim Tirsata, aby nejedli z věcí svatosvatých, dokudž by nestál kněz s urim a tumim.
 Všeho toho shromáždění pospolu čtyřidceti a dva tisíce, tři sta a šedesát,
 Kromě služebníků jejich a děvek jejich, jichž bylo sedm tisíc, tři sta třidceti sedm. A mezi nimi bylo zpěváků a zpěvakyní dvě stě čtyřidceti pět.
-Koní jejich sedm set třidceti šest, mezků jejich dvě stě čtyřidceti pět,
-Velbloudů čtyři sta třidceti pět, oslů šest tisíc, sedm set a dvadceti.
+Koní jejich sedm set třidceti šest, mezků jejich dvě stě čtyřidceti pět, Velbloudů čtyři sta třidceti pět, oslů šest tisíc, sedm set a dvadceti.
 Tehdy někteří z knížat čeledí otcovských dávali ku potřebám. Tirsata dal na poklad tisíc drachem zlata, bání padesát, sukní kněžských pět set a třidceti.
 Knížata také čeledí otcovských dali na poklad ku potřebám dvadceti tisíc drachem zlata, a stříbra liber dva tisíce a dvě stě.
 Což pak dali jiní z lidu, bylo zlata dvadcet tisíc drachem, a stříbra dva tisíce liber, a sukní kněžských šedesát sedm.
+A tak osadili se kněží a Levítové, a vrátní i zpěváci, lid a Netinejští, i všecken Izrael v městech svých. I nastal měsíc sedmý, a synové Izraelští byli v městech svých.
 I shromáždil se všecken lid jednomyslně do ulice, kteráž jest proti bráně vodné, a řekli Ezdrášovi učiteli, aby přinesl knihu zákona Mojžíšova, kterýž vydal Hospodin lidu Izraelskému.
 Tedy přinesl Ezdráš kněz zákon před to shromáždění mužů i žen i všech, kteříž by rozumně poslouchati mohli, prvního dne měsíce sedmého.
 I četl v něm na té ulici, kteráž jest proti bráně vodné, od jitra až do poledne, při přítomnosti mužů i žen, i kteřížkoli rozuměti mohli. A uši všeho lidu obráceny byly k knize zákona.
@@ -12550,6 +12550,7 @@ I králové naši, knížata naše, kněží naši i otcové naši neplnili zák
 Nebo oni v království svém a v dobrodiní tvém hojném, kteréž jsi jim ukazoval, a v zemi široké a úrodné, kterouž jsi jim dal, nesloužili tobě, aniž se odvrátili od činů svých zlých.
 Aj, my jsme dnes manové, a to v zemi, kterouž jsi dal otcům našim, aby jedli ovoce její a dobré věci její, aj, jsme v ní manové.
 Jižť úrody své vydává v hojnosti králům, kteréž jsi postavil nad námi pro hříchy naše, a oniť i nad těly našimi se potřásají, i nad hovady našimi podlé vůle své, tak že jsme u veliké úzkosti.
+Se vším však tím činíme smlouvu nepohnutelnou, i zapisujeme, kteréž potvrzují knížata naše, Levítové naši, i kněží naši.
 Kteříž pak potvrzovali, byli tito: Nehemiáš Tirsata, syn Chachaliášův, a Sedechiáš,
 Saraiáš, Azariáš, Jeremiáš,
 Paschur, Amariáš, Malkiáš,
@@ -12589,7 +12590,6 @@ K tomu i prvorozené syny své, i hovádka svá, (jakož psáno jest v zákoně)
 A prvotiny těsta svého i obětí svých, i ovoce všelijakého stromu, mstu i oleje nového, aby přinášeli kněžím do pokojů domu Boha našeho, a desátky země naší Levítům. A Levítové desátky ty vybírati budou po všech městech, v nichž pracovati budeme.
 Bude pak při tom kněz, syn Aronův, s Levíty, když Levítové ty desátky vyberou, a Levítové sami vnesou desátek z desátků do domu Boha našeho, do pokojů v domě skladu.
 Nebo do těch pokojů donášeti budou synové Izraelští i synové Léví oběti obilé, mstu a oleje nového, (kdež jsou nádoby svatyně), i kněží přisluhující, vrátní i zpěváci, abychom neopouštěli domu Boha svého.
-
 I přebývala knížata lidu v Jeruzalémě. Jiný pak lid metali losy, aby vzali desátého člověka k bydlení v Jeruzalémě městě svatém, ale devět dílů v jiných městech,
 Ačkoli dobrořečil lid všechněm mužům těm, kteříž se sami dobrovolně podali k bydlení v Jeruzalémě.
 A tito jsou přednější té krajiny, kteříž se osadili v Jeruzalémě. (V jiných pak městech Judských bydlili jeden každý v vládařství svém, po městech svých, lid Izraelský, kněží a Levítové, i Netinejští, též i synové služebníků Šalomounových.)
@@ -13890,14 +13890,6 @@ Zdali dáš kroužek na chřípě jeho, aneb hákem probodneš čelist jeho?
 Zdaž se obrátí k tobě s prosbami, aneb mluviti bude tobě lahodně?
 Učiní-liž smlouvu s tebou? Přijmeš-liž jej za služebníka věčného?
 Zdaž budeš s ním hráti jako s ptáčkem, aneb přivážeš jej dětem svým?
-Přistrojí-liž sobě hody z něho společníci, a rozdělí-liž jej mezi kupce?
-Zdaž naplníš háky kůži jeho, a vidlicemi rybářskými hlavu jeho?
-Vztáhni jen na něj ruku svou, a neučiníš zmínky o boji.
-Aj, naděje o polapení jeho mylná jest. Zdaž i k spatření jeho člověk nebývá poražen?
-
-
-
-
 Není žádného tak smělého, kdo by jej zbudil, kdož tedy postaví se přede mnou?
 Kdo mne čím předšel, abych se jemu odplacel? Cožkoli jest pode vším nebem, mé jest.
 Nebudu mlčeti o údech jeho, a o síle výborného sformování jeho.
@@ -13923,6 +13915,14 @@ Působí, aby vřelo v hlubině jako v kotle, a kormoutilo se moře jako v možd
 Za sebou patrnou činí stezku, až sezdá, že propast má šediny.
 Žádného není na zemi jemu podobného, aby tak učiněn byl bez strachu.
 Cokoli vysokého jest, za nic pokládá, jest králem nade všemi šelmami.
+
+
+
+
+
+
+
+
 
 Tedy odpovídaje Job Hospodinu, řekl:
 Vím, že všecko můžeš, a že nemůže překaženo býti tvému myšlení.
@@ -13959,6 +13959,7 @@ Roztlučeš je prutem železným, a jako nádobu hrnčířskou roztříštíš j
 A protož, králové, nyní srozumějte, vyučujte se, soudcové zemští.
 Služte Hospodinu v bázni, a veselte se s třesením.
 Líbejte syna, aby se nerozhněval, a zhynuli byste na cestě, jakž by se jen málo zapálil hněv jeho. Blahoslavení jsou všickni, kteříž doufají v něho.
+
 Žalm Davidův, když utíkal před Absolonem synem svým.
 Hospodine, jakť jsou mnozí nepřátelé moji! Mnozí povstávají proti mně.
 Mnozí mluví o duši mé: Nemáť tento žádné pomoci v Bohu.
@@ -13966,8 +13967,8 @@ Ale ty, Hospodine, jsi štítem vůkol mne, slávou mou, a kterýž povyšuješ 
 Hlasem svým volal jsem k Hospodinu, a vyslyšel mne s hory svaté své. Sélah.
 Já jsem lehl, a spal jsem, i zas procítil; nebo mne zdržoval Hospodin.
 Nebuduť se báti mnoha tisíců lidí, kteříž se vůkol kladou proti mně.
-Povstaniž, Hospodine, zachovej mne, Bože můj, kterýž jsi zbil všech nepřátel mých líce, a zuby bezbožníků zvyrážel.
-Tvéť, ó Hospodine, jest spasení, a nad lidem tvým požehnání tvé. Sélah.
+Povstaniž, Hospodine, zachovej mne, Bože můj, kterýž jsi zbil všech nepřátel mých líce, a zuby bezbožníků zvyrážel. Tvéť, ó Hospodine, jest spasení, a nad lidem tvým požehnání tvé. Sélah.
+
 Přednímu zpěváku na neginot, žalm Davidův.
 Když volám, vyslyš mne, Bože spravedlnosti mé. Ty jsi mi v úzkosti prostranství způsoboval, smiluj se nade mnou, a vyslyš modlitbu mou.
 Synové lidští, dokudž sláva má v potupě bude? Dlouho-liž marnost milovati a lži hledati budete? Sélah.
@@ -13975,8 +13976,8 @@ Vězte, žeť jest oddělil Hospodin sobě milého. Vyslyšíť mne Hospodin, kd
 Uleknětež se a nehřešte, přemyšlujte o tom v srdci svém, na ložci svém, a umlkněte. Sélah.
 Obětujte oběti spravedlnosti, a doufejte v Hospodina.
 Mnozí říkají: Ó bychom viděti mohli dobré věci. Hospodine, pozdvihni nad námi jasného oblíčeje svého,
-I způsobíš radost v srdci mém větší, než oni mívají, když obilé a víno jejich se obrodí.
-Jáť u pokoji i lehnu i spáti budu; nebo ty, Hospodine, sám způsobíš mi bydlení bezpečné.
+I způsobíš radost v srdci mém větší, než oni mívají, když obilé a víno jejich se obrodí. Jáť u pokoji i lehnu i spáti budu; nebo ty, Hospodine, sám způsobíš mi bydlení bezpečné.
+
 Přednímu zpěváku na nechilot, žalm Davidův.
 Slova má slyš, Hospodine, porozuměj tužebnému úpění mému.
 Pozoruj hlasu volání mého, králi můj a Bože můj; nebo se tobě modlím.
@@ -13988,8 +13989,8 @@ Já pak ve množství milosrdenství tvého vejdu do domu tvého, klaněti se bu
 Hospodine, proveď mne v spravedlnosti své, pro ty, jenž mne střehou; spravuj přede mnou cestu svou.
 Neboť není v ústech jejich žádné upřímnosti, vnitřnosti jejich plné nešlechetnosti, hrob otevřený hrdlo jejich, jazykem svým lahodně mluví.
 Zkaz je, ó Bože, nechať padnou od rad svých; pro množství nešlechetností jejich rozptyl je, poněvadž odporní jsou tobě.
-A ať se všickni v tě doufající radují, na věky ať plésají, když je zastírati budeš; ať se v tobě veselí, kteřížkoli milují jméno tvé.
-Nebo ty, Hospodine, požehnáš spravedlivému, a jako štítem přívětivostí svou vůkol zastřeš jej.
+A ať se všickni v tě doufající radují, na věky ať plésají, když je zastírati budeš; ať se v tobě veselí, kteřížkoli milují jméno tvé. Nebo ty, Hospodine, požehnáš spravedlivému, a jako štítem přívětivostí svou vůkol zastřeš jej.
+
 Přednímu kantoru na neginot, k nízkému zpěvu, žalm Davidův.
 Hospodine, netresci mne v hněvě svém, ani v prchlivosti své kárej mne.
 Smiluj se nade mnou, Hospodine, neboť jsem zemdlený; uzdrav mne, Hospodine, nebo ztrnuly kosti mé.
@@ -13999,8 +14000,8 @@ Nebo mrtví nezpomínají na tebe, a v hrobě kdo tě bude oslavovati?
 Ustávám v úpění svém, ložce své každé noci svlažuji, slzami svými postel svou smáčím.
 Sškvrkla se zámutkem tvář má, sstarala se příčinou všech nepřátel mých.
 Odstuptež ode mne všickni činitelé nepravosti; neboť jest vyslyšel Hospodin hlas pláče mého.
-Vyslyšel Hospodin pokornou modlitbu mou, Hospodin modlitbu mou přijal.
-Nechažť se zastydí a předěsí zřejmě všickni nepřátelé moji, nechažť jsou zpět obráceni a rychle zahanbeni.
+Vyslyšel Hospodin pokornou modlitbu mou, Hospodin modlitbu mou přijal. Nechažť se zastydí a předěsí zřejmě všickni nepřátelé moji, nechažť jsou zpět obráceni a rychle zahanbeni.
+
 Osvědčení neviny Davidovy, o čemž zpíval Hospodinu z příčiny slov Chusi syna Jeminova.
 Hospodine Bože můj, v toběť doufám, vysvoboď mne ode všech protivníků mých, a vytrhni mne,
 Aby neuchvátil jako lev duše mé, a neroztrhal, když by nebyl, kdo by vysvobodil.
@@ -14017,8 +14018,8 @@ Neobrátí-li se, naostříť meč svůj; lučiště své natáhl, a naměřil j
 Připravil sobě i zbroj smrtelnou, střely své proti škůdcím přistrojil.
 Aj, rodí nepravost; nebo počav těžkou bolest, urodí lež.
 Jámu kopal, i vykopal ji, ale padne do dolu, kterýž přistrojil.
-Obrátíť se usilování jeho na hlavu jeho, a na vrch hlavy jeho nepravost jeho sstoupí.
-Slaviti budu Hospodina podlé spravedlnosti jeho, a žalmy zpívati jménu Hospodina nejvyššího.
+Obrátíť se usilování jeho na hlavu jeho, a na vrch hlavy jeho nepravost jeho sstoupí. Slaviti budu Hospodina podlé spravedlnosti jeho, a žalmy zpívati jménu Hospodina nejvyššího.
+
 Přednímu zpěváku na gittejský nástroj, žalm Davidův.
 Hospodine Pane náš, jak důstojné jest jméno tvé na vší zemi! Nebo jsi vyvýšil slávu svou nad nebesa.
 Z úst nemluvňátek a těch, jenž prsí požívají, mocně dokazuješ síly z příčiny svých nepřátel, abys přítrž učinil protivníku a vymstívajícímu se.
@@ -14027,8 +14028,8 @@ Co jest člověk, že jsi naň pamětliv, a syn člověka, že jej navštěvuje�
 Nebo učinil jsi ho málo menšího andělů, slávou a ctí korunoval jsi jej.
 Pánem jsi ho učinil nad dílem rukou svých, všecko jsi podložil pod nohy jeho:
 Ovce i voly všecky, také i zvěř polní,
-Ptactvo nebeské, i ryby mořské, a cožkoli chodí stezkami mořskými.
-Hospodine Pane náš, jak důstojné jest jméno tvé na vší zemi!
+Ptactvo nebeské, i ryby mořské, a cožkoli chodí stezkami mořskými. Hospodine Pane náš, jak důstojné jest jméno tvé na vší zemi!
+
 Přednímu zpěváku na al mutlabben, žalm Davidův.
 Oslavovati tě budu, Hospodine, celým srdcem svým, vypravovati budu všecky divné skutky tvé.
 Radovati a veseliti se budu v tobě, žalmy zpívati budu jménu tvému, ó Nejvyšší,
@@ -14048,8 +14049,7 @@ Pohříženiť jsou národové v jámě, kterouž udělali; v osídle, kteréž 
 Přišelť jest v známost Hospodin, pomstu učiniv; v díle rukou svých zapletl se bezbožník. Higgaion Sélah.
 Obráceni buďte bezbožníci do pekla, všickni národové, kteříž se zapomínají nad Bohem.
 Neboť nebude dán chudý u věčné zapomenutí; očekávání ssoužených nezahyneť na věky.
-Povstaniž, Hospodine, ať se nesilí člověk; národové buďte souzeni před tebou.
-Pusť na ně strach, ó Hospodine, ať tomu porozumějí národové, že smrtelní jsou. Sélah.
+Povstaniž, Hospodine, ať se nesilí člověk; národové buďte souzeni před tebou. Pusť na ně strach, ó Hospodine, ať tomu porozumějí národové, že smrtelní jsou. Sélah.
 Proč, ó Hospodine, stojíš zdaleka, a skrýváš se v čas ssoužení?
 Z pychu bezbožník protivenství činí chudému. Ó by jati byli v zlých radách, kteréž vymýšlejí.
 Neboť se honosí bezbožník v líbostech života svého, a lakomý sobě pochlebuje, a Hospodina popouzí.
@@ -14075,6 +14075,7 @@ Hospodin jest v chrámě svatém svém, trůn Hospodinův v nebi jest; oči jeho
 Hospodin zkušuje spravedlivého, bezbožníka pak a milujícího nepravost nenávidí duše jeho.
 Dštíti bude na bezbožníky uhlím řeřavým, ohněm a sirou, a duch vichřice bude částka kalicha jejich.
 Nebo Hospodin spravedlivý jest, spravedlnost miluje, na upřímého oči jeho patří.
+
 Přednímu kantoru k nízkému zpěvu, žalm Davidův.
 Spomoz, ó Hospodine; nebo se již nenalézá milosrdného, a vyhynuli věrní z synů lidských.
 Lež mluví jeden každý s bližním svým, rty úlisnými z srdce dvojitého řeči vynášejí.
@@ -14082,14 +14083,13 @@ Lež mluví jeden každý s bližním svým, rty úlisnými z srdce dvojitého �
 Kteříž říkají: Jazykem svým přemůžeme, mámeť ústa svá s sebou, kdo jest pánem naším?
 Pro zhoubu chudých, pro úpění nuzných jižť povstanu, praví Hospodin, v bezpečnosti postavím toho, na nějž polečeno bylo.
 Výmluvnosti Hospodinovy jsou výmluvnosti čisté, jako stříbro v hliněné peci přehnané a sedmkrát zprubované.
-Ty, Hospodine, jim spomáhati budeš, a ostříhati každého od národu tohoto až na věky.
-Vůkol a vůkol bezbožní se protulují, když takoví ničemní vyvýšeni bývají mezi syny lidskými.
+Ty, Hospodine, jim spomáhati budeš, a ostříhati každého od národu tohoto až na věky. Vůkol a vůkol bezbožní se protulují, když takoví ničemní vyvýšeni bývají mezi syny lidskými.
+
 Přednímu zpěváku, žalm Davidův.
 Až dokud, Hospodine? Což se na věky zapomeneš na mne? Dokudž tvář svou skrývati budeš přede mnou?
 Dokud rady vyhledávati budu v mysli své, a den ode dne svírati se v srdci svém? Až dokud se zpínati bude nepřítel můj nade mnou?
 Vzhlédni, vyslyš mne, Hospodine Bože můj, osvěť oči mé, abych neusnul snem smrti,
-A aby neřekl nepřítel můj: Svítězil jsem nad ním, a nepřátelé moji aby neplésali, jestliže bych se poklesl.
-Jáť zajisté v milosrdenství tvém doufám, plésati bude srdce mé v spasení tvém; zpívati budu Hospodinu, že jest mi tak dobře učinil.
+<range>
 Přednímu zpěváku, píseň Davidova. Říká blázen v srdci svém: Není Boha. Porušeni jsou, a ohavní v snažnostech; není, kdo by činil dobré.
 Hospodin s nebe popatřil na syny lidské, aby viděl, byl-li by kdo rozumný a hledající Boha.
 Všickni se odvrátili, napořád neužiteční učiněni jsou; není, kdo by činil dobré, není ani jednoho.
@@ -14128,6 +14128,7 @@ Každý z nich podoben jest lvu žádostivému loupeže, a lvíčeti sedícímu 
 Povstaniž, Hospodine, předejdi tváři jeho, sehni jej, a vytrhni duši mou od bezbožníka mečem svým,
 Rukou svou od lidí, ó Hospodine, od lidí světských, jichžto oddíl jest v tomto životě, a jejichž břicho ty z špižírny své naplňuješ. Èímž i synové jejich nasyceni bývají, a ostatků zanechávají maličkým svým.
 Já pak v spravedlnosti spatřovati budu tvář tvou; nasycen budu obrazem tvým, když procítím.
+
 Přednímu zpěváku, služebníka Hospodinova Davida, kterýž mluvil Hospodinu slova písně této v ten den, v němž ho vysvobodil Hospodin z ruky všech nepřátel jeho i z ruky Saulovy, a řekl:
 Z vnitřnosti srdce miluji tě, Hospodine, sílo má.
 Hospodin skála má a hrad můj, i vysvoboditel můj, Bůh silný můj, skála má, v němž naději skládám, štít můj a roh spasení mého, mé útočiště.
@@ -14177,8 +14178,8 @@ Cizozemci svadli a třásli se v ohradách svých.
 Živť jest Hospodin, a požehnaná skála má; protož buď vyvyšován Bůh spasení mého,
 Bůh silný, kterýž mi pomsty poroučí, a podmaňuje mi lidi.
 Ty jsi vysvoboditel můj z moci nepřátel mých, také i nad povstávající proti mně vyvýšils mne, a od člověka ukrutného vyprostils mne.
-A protož chváliti tě budu mezi národy, ó Hospodine, a jménu tvému žalmy prozpěvovati,
-Kterýž tak důstojně vysvobozuješ krále svého, a činíš milosrdenství pomazanému svému Davidovi, i semeni jeho až na věky.
+A protož chváliti tě budu mezi národy, ó Hospodine, a jménu tvému žalmy prozpěvovati, Kterýž tak důstojně vysvobozuješ krále svého, a činíš milosrdenství pomazanému svému Davidovi, i semeni jeho až na věky.
+
 Přednímu z kantorů, žalm Davidův.
 Nebesa vypravují slávu Boha silného, a dílo rukou jeho obloha zvěstuje.
 Den po dni vynáší řeč, a noc po noci ukazuje umění.
@@ -14192,8 +14193,8 @@ Bázeň Hospodinova čistá, zůstávající na věky, soudové Hospodinovi prav
 Mnohem žádostivější jsou než zlato, a než mnoho ryzího zlata, sladší než med a stred z plástů.
 Služebník tvůj zajisté jimi osvěcován bývá, a kdož jich ostříhá, užitek hojný má.
 Ale poblouzením kdo vyrozumí? Protož i od tajných očisť mne.
-I od zúmyslných zdržuj služebníka svého, aby nade mnou nepanovali, a tehdyť dokonalý budu, a očištěný od přestoupení velikého.
-Ó ať jsou slova úst mých tobě příjemná, i přemyšlování srdce mého před tebou, Hospodine skálo má, a vykupiteli můj.
+I od zúmyslných zdržuj služebníka svého, aby nade mnou nepanovali, a tehdyť dokonalý budu, a očištěný od přestoupení velikého. Ó ať jsou slova úst mých tobě příjemná, i přemyšlování srdce mého před tebou, Hospodine skálo má, a vykupiteli můj.
+
 Přednímu zpěváku, žalm Davidův.
 Vyslyšiž tě Hospodin v den ssoužení, k zvýšení tě přiveď jméno Boha Jákobova.
 Sešliž tobě pomoc z svatyně, a z Siona utvrzuj tě.
@@ -14202,8 +14203,8 @@ Dejž tobě vše podlé srdce tvého, a všelikou radu tvou vyplň.
 I budeme prozpěvovati o spasení tvém, a ve jménu Boha našeho korouhve vyzdvihneme; naplniž Hospodin všecky prosby tvé.
 Nyníť jsme poznali, že Hospodin zachoval svého pomazaného, a že jej vyslyšel s nebe svatého svého; nebo v jeho přesilné pravici jest spasení.
 Tito v vozích, jiní v koních doufají, ale my jméno Hospodina Boha našeho sobě připomínáme.
-A protož oni sehnuti jsou, a padli, ale my povstali jsme, a zmužile stojíme.
-Hospodine, zachovávejž nás, i král ať slyší nás, když k němu volati budeme.
+A protož oni sehnuti jsou, a padli, ale my povstali jsme, a zmužile stojíme. Hospodine, zachovávejž nás, i král ať slyší nás, když k němu volati budeme.
+
 Přednímu z kantorů, žalm Davidův.
 Hospodine, v síle tvé raduje se král, a v spasení tvém veselí se přenáramně.
 Žádost srdce jeho dal jsi jemu, a prosbě rtů jeho neodepřel jsi. Sélah.
@@ -14216,8 +14217,8 @@ Najdeť ruka tvá všecky nepřátely své, dosáhne pravice tvá těch, kteří
 Uvržeš je jako do peci ohnivé v čas rozhněvání svého; Hospodin v prchlivosti své sehltí je, a oheň sžíře je.
 Plémě jejich z země vyhladíš, a símě jejich z synů lidských,
 Nebo jsou proti tobě ukládali zlost, myslili na nešlechetnost, ač ji dovesti nemohli.
-Protož je vystavíš za cíl, na tětiva svá přikládati budeš proti tváři jejich.
-Zjeviž se, ó Hospodine, v síle své, a budemeť zpívati a oslavovati udatnost tvou.
+Protož je vystavíš za cíl, na tětiva svá přikládati budeš proti tváři jejich. Zjeviž se, ó Hospodine, v síle své, a budemeť zpívati a oslavovati udatnost tvou.
+
 Přednímu zpěváku k času jitřnímu, žalm Davidův.
 Bože můj, Bože můj, pročež jsi mne opustil? Vzdálils se od spasení mého a od slov naříkání mého.
 Bože můj, přes celý den volám, a neslyšíš, i v noci, a nemohu se utajiti.
@@ -14248,8 +14249,7 @@ Jísti budou tiší a nasyceni budou, chváliti budou Hospodina ti, kteříž ho
 Rozpomenou a obrátí se k Hospodinu všecky končiny země, a skláněti se budou před ním všecky čeledi národů.
 Nebo Hospodinovo jest království, a onť panuje nad národy.
 Jísti budou a skláněti se před ním všickni tuční země, jemu se klaněti budou všickni sstupující do prachu, a kteříž duše své nemohou při životu zachovati.
-Símě jejich sloužiti mu bude, a přičteno bude ku Pánu v každém věku.
-Přijdouť, a lidu, kterýž z nich vyjde, vypravovati budou spravedlnost jeho; nebo ji skutkem vykonal.
+Símě jejich sloužiti mu bude, a přičteno bude ku Pánu v každém věku. Přijdouť, a lidu, kterýž z nich vyjde, vypravovati budou spravedlnost jeho; nebo ji skutkem vykonal.
 Žalm Davidův. Hospodin jest můj pastýř, nebudu míti nedostatku.
 Na pastvách zelených pase mne, k vodám tichým mne přivodí.
 Duši mou očerstvuje, vodí mne po stezkách spravedlnosti pro jméno své.
@@ -14334,6 +14334,7 @@ Hlas Hospodinův k bolesti přivodí poušť, k bolesti přivodí Hospodin pouš
 Hlas Hospodinův to činí, že laně plodu pozbývají, obnažuje i lesy, ale v chrámě svém všecku svou slávu vypravuje.
 Hospodin nad potopou seděl, a budeť seděti Hospodin, jsa králem i na věky.
 Hospodin silou lid svůj daří, Hospodin požehná lidu svému v pokoji.
+
 Žalm písně, při posvěcení domu Davidova.
 Vyvyšovati tě budu, Hospodine, nebo jsi vyvýšil mne, aniž jsi obradoval nepřátel mých nade mnou.
 Hospodine Bože můj, k toběť jsem volal, a uzdravil jsi mne.
@@ -14345,8 +14346,8 @@ Nebo ty, Hospodine, podlé dobře líbezné vůle své silou upevnil jsi horu mo
 I volal jsem k tobě, Hospodine, Pánu pokorně jsem se modlil, řka:
 Jaký bude užitek z mé krve, jestliže sstoupím do jámy? Zdaliž tě prach oslavovati bude? Zdaliž zvěstovati bude pravdu tvou?
 Vyslyšiž, Hospodine, a smiluj se nade mnou, Hospodine, budiž můj spomocník.
-I obrátil jsi mi pláč můj v plésání, odvázal jsi pytel můj, a přepásals mne veselím.
-Protož tobě žalmy zpívati bude jazyk můj, a nebude mlčeti. Hospodine Bože můj, na věky tě oslavovati budu.
+I obrátil jsi mi pláč můj v plésání, odvázal jsi pytel můj, a přepásals mne veselím. Protož tobě žalmy zpívati bude jazyk můj, a nebude mlčeti. Hospodine Bože můj, na věky tě oslavovati budu.
+
 Přednímu zpěváku, žalm Davidův.
 V tebe, Hospodine, doufám, nedejž mi zahanbenu býti na věky, pro spravedlnost svou vysvoboď mne.
 Nakloň ke mně ucha svého, rychle vytrhni mne; budiž mi pevnou skalou a domem ohraženým, abys mne zachoval.
@@ -14370,8 +14371,7 @@ Oněmějte rtové lživí, kteříž mluví proti spravedlivému tvrdě, pyšně
 Ty je skrýváš v skrýši oblíčeje svého před vysokomyslností člověka, skrýváš je jako v stanu před jazyky svárlivými.
 Požehnaný buď Hospodin, nebo prokázal ke mně divné milosrdenství své jako v městě ohraženém.
 Já zajisté když jsem pospíchal, řekl jsem: Zavrženť jsem od očí tvých, ale ty jsi vyslyšel hlas pokorných modliteb mých, když jsem k tobě volal.
-Milujtež Hospodina všickni svatí jeho, neboť ostříhá věřících Hospodin, a též odplací vrchovatě tomu, kdož pýchu provodí.
-Zmužile sobě čiňte, (a posilní Bůh srdce vašeho), všickni, kteříž naději máte v Hospodinu.
+Milujtež Hospodina všickni svatí jeho, neboť ostříhá věřících Hospodin, a též odplací vrchovatě tomu, kdož pýchu provodí. Zmužile sobě čiňte, (a posilní Bůh srdce vašeho), všickni, kteříž naději máte v Hospodinu.
 Žalm Davidův vyučující. Blahoslavený jest ten, jemuž odpuštěno přestoupení, a jehož hřích přikryt jest.
 Blahoslavený člověk, jemuž nepočítá Hospodin nepravosti, a v jehož duchu lsti není.
 Já když jsem mlčel, prahly kosti mé v úpění mém každého dne.
@@ -14405,6 +14405,7 @@ Aby vyprostil od smrti duše jejich, a živil je v čas hladu.
 Duše naše očekává na Hospodina, on jest spomožení naše, a pavéza naše.
 V něm zajisté rozveselí se srdce naše, nebo ve jménu jeho svatém naději skládáme.
 Budiž milosrdenství tvé nad námi, Hospodine, jakož naději máme v tobě.
+
 Davidův, když proměnil oblíčej svůj před Abimelechem; pročež jsa od něho vyhnán, odšel.
 Dobrořečiti budu Hospodinu každého času, vždycky chvála jeho v ústech mých.
 V Hospodinu chlubiti se bude duše má, což uslyšíc tiší, budou se veseliti.
@@ -14426,8 +14427,7 @@ Volají-li spravedliví, Hospodin vyslýchá, a ze všech jejich úzkostí je vy
 Nebo blízko jest Hospodin těm, kteříž jsou srdce skroušeného, a potřeným v duchu spomáhá.
 Mnohé úzkosti jsou spravedlivého, ale Hospodin ze všech jej vytrhuje.
 Onť ostříhá všech kostí jeho, žádná z nich nebývá zlámána.
-Bezbožníka zahubí zlost, a ti, kteříž nenávidí spravedlivého, zkaženi budou.
-Služebníků pak svých duše vykoupí Hospodin, a nebudou zkaženi, kteříž doufají v něho.
+Bezbožníka zahubí zlost, a ti, kteříž nenávidí spravedlivého, zkaženi budou. Služebníků pak svých duše vykoupí Hospodin, a nebudou zkaženi, kteříž doufají v něho.
 Žalm Davidův. Suď se, Hospodine, s těmi, kteříž se se mnou soudí; bojuj proti těm, kteříž proti mně bojují.
 Pochyť štít a pavézu, a povstaň mi ku pomoci.
 Vezmi i kopí, a vyjdi vstříc těm, kteříž táhnou proti mně. Rciž duši mé: Spasení tvé jáť jsem.
@@ -14456,6 +14456,7 @@ Ať neříkají v srdci svém: Měhoděk duši naší; ať neříkají: Sehltili
 Ale ať se zahanbí a zapýří všickni radující se mému zlému, v stud a hanbu ať jsou oblečeni ti, kteříž se zpínají proti mně.
 Ti pak, kteříž mi přejí mé spravedlnosti, ať plésají, a radují se, a ať říkají vždycky: Veleslaven budiž Hospodin, kterýž přeje pokoje služebníku svému.
 I můj jazyk ohlašovati bude spravedlnost tvou, a na každý den chválu tvou.
+
 Přednímu z kantorů, služebníka Hospodinova Davida.
 Převrácenost bezbožníka pojišťuje u vnitřnosti srdce mého, že není žádné bázně Boží před očima jeho.
 Nebo mu ona pochlebuje před očima jeho, aby vykonal nepravost svou až do zošklivení.
@@ -14467,8 +14468,7 @@ Jak převelmi drahé jest milosrdenství tvé, Bože, a protož synové lidští
 Tučností domu tvého rozvlažováni bývají, a potokem rozkoší svých napájíš je.
 Nebo u tebe jest studnice života, a v světle tvém světlo vidíme.
 Rozprostři milosrdenství své na ty, kteříž tebe znají, a spravedlnost tvou na upřímé srdcem.
-Nechažť nedotírá na mne noha pyšných, a ruka bezbožníků ať mne nezavozuje.
-Tam, kdež padají činitelé nepravosti, poraženi bývají, a nemohou povstati.
+Nechažť nedotírá na mne noha pyšných, a ruka bezbožníků ať mne nezavozuje. Tam, kdež padají činitelé nepravosti, poraženi bývají, a nemohou povstati.
 Žalm Davidův. Nehněvej se příčinou zlostníků, nechtěj záviděti těm, kteříž páší nepravost.
 Nebo jako tráva v náhle podťati budou, a jako zelená bylina uvadnou.
 Doufej v Hospodina, a
@@ -14509,6 +14509,7 @@ Pozor měj na pobožného, a viz upřímého, žeť takového člověka posledn�
 Přestupníci pak že tolikéž vyhlazeni budou, a bezbožníci naposledy vyťati.
 Ale spasení spravedlivých jest od Hospodina, onť jest síla jejich v času ssoužení.
 Spomáháť jim Hospodin, a je vytrhuje, vytrhuje je od bezbožníků, a zachovává je; nebo doufají v něho.
+
 Žalm Davidův k připomínání.
 Hospodine, v prchlivosti své netresci mne, ani v hněvě svém kárej mne.
 Nebo střely tvé uvázly ve mně, a ruka tvá na mne těžce dolehla.
@@ -14530,8 +14531,8 @@ Poněvadž k snášení bíd hotov jsem, anobrž bolest má vždycky jest přede
 A že nepravosti své vyznávám, a pro hřích svůj tesklím.
 Pročež nepřátelé moji veseli jsouce, silí se, a rozmnožují se ti, kteříž mne bez příčiny nenávidí.
 A zlým za dobré mi se odplacujíce, činí mi protivenství, proto že dobrého následuji.
-Neopouštějž mne, Hospodine Bože můj, nevzdalujž se ode mne.
-Přispěj k spomožení mému, Pane spasení mého.
+Neopouštějž mne, Hospodine Bože můj, nevzdalujž se ode mne. Přispěj k spomožení mému, Pane spasení mého.
+
 Přednímu zpěváku Jedutunovi, žalm Davidův.
 Řekl jsem: Ostříhati budu cest svých, abych nezhřešil jazykem svým; pojmu v uzdu ústa svá, dokudž bude bezbožník přede mnou.
 Mlčením byl jsem k němému podobný, umlčel jsem se i spravedlivého odporu, ale bolest má více zbouřena jest.
@@ -14544,8 +14545,8 @@ A protož ode všech přestoupení mých vysvoboď mne, za posměch bláznu nevy
 Oněměl jsem, a neotevřel úst svých, proto že jsi ty učinil to.
 Odejmi ode mne metlu svou, nebo od švihání ruky tvé docela zhynul jsem.
 Ty, když žehráním pro nepravost tresceš člověka, hned jako mol k zetlení přivodíš zdárnost jeho; marnost zajisté jest všeliký člověk. Sélah.
-Vyslyšiž modlitbu mou, Hospodine, a volání mé přijmi v uši své; neodmlčujž se kvílení mému, nebo jsem příchozí a podruh u tebe, jako i všickni otcové moji.
-Ponechej mne, ať se posilím, prvé než bych se odebral, a již zde více nebyl.
+Vyslyšiž modlitbu mou, Hospodine, a volání mé přijmi v uši své; neodmlčujž se kvílení mému, nebo jsem příchozí a podruh u tebe, jako i všickni otcové moji. Ponechej mne, ať se posilím, prvé než bych se odebral, a již zde více nebyl.
+
 Přednímu zpěváku, Davidův žalm.
 Žádostivě očekával jsem na Hospodina, i naklonil se ke mně, a vyslyšel mé volání.
 A vytáhl mne z čisterny hlučící, i z bláta bahnivého, a postavil na skále nohy mé, a kroky mé utvrdil.
@@ -14562,8 +14563,8 @@ Neboť jsou mne obklíčily zlé věci, jimž počtu není; dostihly mne mé nep
 Račiž ty mne, Hospodine, vysvoboditi; Hospodine, pospěšiž ku pomoci mé.
 Zahanbeni buďte, a zapyřte se všickni, kteříž hledají duše mé, aby ji zahladili; zpět obráceni a v potupu dáni buďte, kteříž líbost mají v neštěstí mém.
 Přijdiž na ně spuštění za to, že mne k hanbě přivésti usilují, říkajíce: Hahá, hahá.
-Ale ať radují a veselí se v tobě všickni hledající tebe, a milující spasení tvé ať říkají vždycky: Veleslaven budiž Hospodin.
-Já pak ačkoli chudý a nuzný jsem, Pán však pečuje o mne. Pomoc má a vysvoboditel můj ty jsi. Bože můj, neprodlévejž.
+Ale ať radují a veselí se v tobě všickni hledající tebe, a milující spasení tvé ať říkají vždycky: Veleslaven budiž Hospodin. Já pak ačkoli chudý a nuzný jsem, Pán však pečuje o mne. Pomoc má a vysvoboditel můj ty jsi. Bože můj, neprodlévejž.
+
 Přednímu zpěváku, žalm Davidův.
 Blahoslavený, kdož prozřetelný soud činí o chudém; v den zlý vysvobodí jej Hospodin.
 Hospodin ho ostřeže, a obživí jej; blažený bude na zemi, aniž ho vydá líbosti nepřátel jeho.
@@ -14576,8 +14577,8 @@ Pomsta pro nešlechetnost přichytila se ho, a kdyžtě se složil nepovstaneť 
 Také i ten, s nímž jsem byl v přátelství, jemuž jsem se dověřoval, a kterýž jídal chléb můj, pozdvihl paty proti mně.
 Ale ty, Hospodine, smiluj se nade mnou, a pozdvihni mne, a odplatím jim;
 Abych odtud poznal, že mne sobě libuješ, když by se neradoval nade mnou nepřítel můj.
-Mne pak v upřímnosti mé zachováš, a postavíš před oblíčejem svým na věky.
-Požehnaný Hospodin Bůh Izraelský, od věků až na věky, Amen i Amen.
+Mne pak v upřímnosti mé zachováš, a postavíš před oblíčejem svým na věky. Požehnaný Hospodin Bůh Izraelský, od věků až na věky, Amen i Amen.
+
 Přednímu zpěváku z synů Chóre, žalm vyučující.
 Jakož jelen řve, dychtě po tekutých vodách, tak duše má řve k tobě, ó Bože.
 Žízní duše má Boha, Boha živého, a říká: Skoro-liž půjdu, a ukáži se před oblíčejem Božím?
@@ -14588,13 +14589,13 @@ Můj Bože, jak tesklí duše má! Protož se na tě rozpomínám v krajině Jor
 Propast propasti se ozývá k hlučení trub tvých, všecka vlnobití tvá a rozvodnění tvá na mne se svalila.
 Věřím však, žeť mi udělí ve dne Hospodin milosrdenství svého, a v noci písnička jeho se mnou, a modlitba má k Bohu života mého.
 Dím k Bohu silnému, skále své: Pročež jsi zapomenul se nade mnou? Proč pro ssoužení od nepřítele v smutku mám choditi?
-Jako rána v kostech mých jest to, když mi utrhají nepřátelé moji, říkajíce mi každého dne: Kdež jest Bůh tvůj?
-Proč jsi smutná, duše má, a proč se kormoutíš ve mně? Posečkej na Boha, neboť ještě vyznávati jej budu; onť jest hojné spasení tváři mé a Bůh můj.
+Jako rána v kostech mých jest to, když mi utrhají nepřátelé moji, říkajíce mi každého dne: Kdež jest Bůh tvůj? Proč jsi smutná, duše má, a proč se kormoutíš ve mně? Posečkej na Boha, neboť ještě vyznávati jej budu; onť jest hojné spasení tváři mé a Bůh můj.
 Suď mne, ó Bože, a zasaď se o mou při; od národu nemilosrdného, a od člověka lstivého a nepravého vytrhni mne.
 Nebo ty jsi Bůh mé síly. Proč jsi mne zapudil? Proč pro ssoužení od nepřítele v smutku mám ustavičně choditi?
 Sešliž světlo své a pravdu svou, to ať mne vodí a zprovodí na horu svatosti tvé a do příbytků tvých,
 Abych přistoupil k oltáři Božímu, k Bohu radostného plésání mého, a budu tě oslavovati na harfě, ó Bože, Bože můj.
 Proč jsi smutná, duše má, a proč se kormoutíš ve mně? Posečkej na Boha, neboť ještě vyznávati jej budu; onť jest hojné spasení tváři mé a Bůh můj.
+
 Přednímu zpěváku z synů Chóre, vyučující.
 Bože, ušima svýma slýchali jsme, a otcové naši vypravovali nám o skutcích, kteréž jsi činíval za dnů jejich, za dnů starodávních.
 Tys sám rukou svou vyhnal pohany, a vštípil jsi je; potřel jsi lidi, a je jsi rozplodil.
@@ -14620,8 +14621,8 @@ Zdaliž by toho Bůh byl nevyhledával? Nebo on zná skrytosti srdce.
 Anobrž pro tebe mordováni býváme každého dne, jmíni jsme jako ovce k zabití oddané.
 Procitiž, proč spíš, ó Pane? Probudiž se, a nezaháněj nás na věky.
 I pročež tvář svou skrýváš, a zapomínáš se na trápení a ssoužení naše?
-Nebotě se již sklonila až k prachu duše naše, přilnul k zemi život náš.
-Povstaniž k našemu spomožení, a vykup nás pro své milosrdenství.
+Nebotě se již sklonila až k prachu duše naše, přilnul k zemi život náš. Povstaniž k našemu spomožení, a vykup nás pro své milosrdenství.
+
 Přednímu kantoru z synů Chóre, na šošannim, vyučující. Píseň o lásce.
 Vyneslo srdce mé slovo dobré, vypravovati budu písně své o králi, jazyk můj jako péro hbitého písaře.
 Krásnější jsi nad všecky syny lidské, rozlita jest i milost ve rtech tvých, proto že jest tobě požehnal Bůh až na věky.
@@ -14638,8 +14639,8 @@ Tuť i Tyrští s dary, před oblíčejem tvým kořiti se budou bohatí národo
 Všecka slavná jest dcera královská u vnitřku, roucho zlatem vytkávané jest oděv její.
 V rouše krumpovaném přivedena bude králi, i panny za ní, družičky její, přivedeny budou k tobě.
 Přivedeny budou s radostí velikou a plésáním, a vejdou na palác královský.
-Místo otců svých budeš míti syny své, kteréž postavíš za knížata po vší zemi.
-V pamět uvoditi budu jméno tvé po všecky věky, pročež oslavovati tě budou národové na věky věků.
+Místo otců svých budeš míti syny své, kteréž postavíš za knížata po vší zemi. V pamět uvoditi budu jméno tvé po všecky věky, pročež oslavovati tě budou národové na věky věků.
+
 Přednímu kantoru z synů Chóre, píseň na alamot.
 Bůh jest naše útočiště i síla, ve všelikém ssoužení pomoc vždycky hotová.
 A protož nebudeme se báti, byť se pak i země podvrátila, a zpřevracely se hory do prostřed moře.
@@ -14650,8 +14651,8 @@ Když hlučeli národové, a pohnula se království, vydal hlas svůj, a rozply
 Hospodin zástupů jest s námi, hradem vysokým jest nám Bůh Jákobův. Sélah.
 Poďte, vizte skutky Hospodinovy, jakýchť jest pustin nadělal na zemi.
 Přítrž činí bojům až do končin země, lučiště láme, kopí posekává, a vozy spaluje ohněm,
-Mluvě: Upokojtež se, a vězte, žeť jsem já Bůh, kterýž vyvýšen budu mezi národy, vyvýšen budu na zemi.
-Hospodin zástupů jest s námi, hradem vysokým jest nám Bůh Jákobův. Sélah.
+Mluvě: Upokojtež se, a vězte, žeť jsem já Bůh, kterýž vyvýšen budu mezi národy, vyvýšen budu na zemi. Hospodin zástupů jest s námi, hradem vysokým jest nám Bůh Jákobův. Sélah.
+
 Přednímu zpěváku z synů Chóre, žalm.
 Všickni národové plésejte rukama, trubte Bohu s hlasitým prozpěvováním.
 Nebo Hospodin nejvyšší, hrozný, jest král veliký nade vší zemi.
@@ -14660,8 +14661,8 @@ Oddělil nám za dědictví naše slávu Jákobovu, kteréhož miloval. Sélah.
 Vstoupil Bůh s troubením, Hospodin s zvukem trouby.
 Žalmy zpívejte Bohu, zpívejte; zpívejte žalmy králi našemu, zpívejte.
 Nebo král vší země Bůh jest, zpívejte žalmy rozumně.
-Kralujeť Bůh nad národy, Bůh sedí na trůnu svém svatém.
-Knížata národů připojili se k lidu Boha Abrahamova; nebo pavézy země Boží jsou, pročež on náramně vyvýšen jest.
+Kralujeť Bůh nad národy, Bůh sedí na trůnu svém svatém. Knížata národů připojili se k lidu Boha Abrahamova; nebo pavézy země Boží jsou, pročež on náramně vyvýšen jest.
+
 Píseň žalmu synů Chóre.
 Veliký jest Hospodin, a převelmi chvalitebný v městě Boha našeho, na hoře svatosti své.
 Ozdoba krajiny, útěcha vší země jestiť hora Sion, k straně půlnoční, město krále velikého.
@@ -14675,8 +14676,8 @@ Rozjímáme, ó Bože, milosrdenství tvé u prostřed chrámu tvého.
 Jakož jméno tvé, Bože, tak i chvála tvá až do končin země; pravice tvá zajisté plná jest spravedlnosti.
 Raduj se, horo Sione, plésejte, dcery Judské, z příčiny soudů Božích.
 Obejděte Sion, a obstupte jej, sečtěte věže jeho.
-Přiložte mysl svou k ohradě, popatřte na paláce jeho, abyste uměli vypravovati věku potomnímu,
-Že tento Bůh jest Bůh náš na věčné věky, a že on vůdce náš bude až do smrti.
+Přiložte mysl svou k ohradě, popatřte na paláce jeho, abyste uměli vypravovati věku potomnímu, Že tento Bůh jest Bůh náš na věčné věky, a že on vůdce náš bude až do smrti.
+
 Přednímu kantoru z synů Chóre, žalm.
 Slyšte to všickni národové, pozorujte všickni obyvatelé zemští.
 Tak z lidu obecného, jako z povýšených, tak bohatý, jako chudý.
@@ -14696,8 +14697,7 @@ Ale Bůh vykoupí duši mou z moci pekla, když mne přijme. Sélah.
 Neboj se, když by někdo zbohatl, a když by se rozmnožila sláva domu jeho.
 Při smrti zajisté ničeho nevezme, aniž sstoupí za ním sláva jeho.
 Ačťkoli duši své, pokudž jest živ, lahodí; k tomu chválí jej i jiní, když sobě čistě povoluje:
-A však musí se odebrati za věkem otců svých, a na věky světla neuzří.
-Summou: Èlověk jsa ve cti, neusrozumí-li sobě, bývá učiněn podobný hovadům, kteráž hynou.
+A však musí se odebrati za věkem otců svých, a na věky světla neuzří. Summou: Èlověk jsa ve cti, neusrozumí-li sobě, bývá učiněn podobný hovadům, kteráž hynou.
 Žalm Azafovi. Bůh silný, Bůh Hospodin mluvil, a přivolal zemi od východu slunce i od západu jeho.
 Z Siona v dokonalé kráse Bůh zastkvěl se.
 Béřeť se Bůh náš, a nebude mlčeti; oheň před ním vše zžírati bude, a vůkol něho vichřice náramná.
@@ -14721,6 +14721,8 @@ Usazuješ se, a mluvíš proti bratru svému, a na syna matky své lehkost uvod�
 To jsi činil, a já mlčel jsem. Měl-liž jsi ty se domnívati, že já tobě podobný budu? Nýbrž trestati tě budu, a představímť to před oči tvé.
 Srozumějtež tomu již aspoň vy, kteříž se zapomínáte na Boha, abych snad nepochytil, a nebyl by, kdo by vytrhl.
 Kdož obětuje obět chvály, tenť mne uctí, a tomu, kdož napravuje cestu svou, ukáži spasení Boží.
+
+
 Přednímu z kantorů, žalm Davidův,
 Když k němu přišel Nátan prorok, po jeho vjití k Betsabé.
 Smiluj se nade mnou, Bože, podlé milosrdenství svého, podlé množství slitování svých shlaď přestoupení má.
@@ -14738,10 +14740,10 @@ Navrať mi radost spasení svého, a duchem dobrovolným utvrď mne.
 I budu vyučovati přestupníky cestám tvým, aby hříšníci k tobě se obraceli.
 Vytrhni mne z pomsty pro vylití krve, ó Bože, Bože spasiteli můj, a budeť s veselím prozpěvovati jazyk můj o spravedlnosti tvé.
 Pane, rty mé otevři, i budou ústa má zvěstovati chválu tvou.
-Nebo neoblíbil bys oběti, bychť ji i dal, aniž bys zápalu přijal.
-Oběti Boží duch skroušený; srdcem skroušeným a potřebným, Bože, nezhrzíš.
-Dobrotivě nakládej z milosti své s Sionem, vzdělej zdi Jeruzalémské.
-A tehdáž sobě zalíbíš oběti spravedlnosti, zápaly a pálení celých obětí, tehdážť voly na oltáři tvém obětovati budou.
+Nebo neoblíbil bys oběti, bychť ji i dal, aniž bys zápalu přijal. Dobrotivě nakládej z milosti své s Sionem, vzdělej zdi Jeruzalémské.
+Oběti Boží duch skroušený; srdcem skroušeným a potřebným, Bože, nezhrzíš. A tehdáž sobě zalíbíš oběti spravedlnosti, zápaly a pálení celých obětí, tehdážť voly na oltáři tvém obětovati budou.
+
+
 Přednímu z kantorů, vyučující žalm Davidův.
 Když přišel Doeg Idumejský, a zvěstoval Saulovi, a pověděl mu, že David všel do domu Achimelechova.
 Proč se chlubíš nešlechetností, ty mocný? Milosrdenstvíť Boha silného trvá každého dne.
@@ -14749,26 +14751,25 @@ Těžkosti obmýšlí jazyk tvůj, tak jako břitva nabroušená lest provodí.
 Miluješ zlé více než dobré, raději lež mluvíš než spravedlnost. Sélah.
 Miluješ všelijaké řeči k sehlcení, a jazyk ošemetný.
 I tebeť Bůh silný zkazí na věky, pochytí tě, a vytrhne tě z stánku, a vykoření z země živých. Sélah.
-Což spravedliví vidouce, budou se báti a jemu posmívati:
-Aj, toť jest ten člověk, kterýž neskládal v Bohu síly své, ale doufaje ve množství bohatství svých, zmocňoval se v zlosti své.
-Já pak budu jako oliva zelenající se v domě Božím; neboť jsem naději složil v milosrdenství Božím na věky věků.
-Oslavovati tě budu, Pane, na věky, že jsi to učinil, a poshovím na jméno tvé, neboť jest vzácné před oblíčejem svatých tvých.
+Což spravedliví vidouce, budou se báti a jemu posmívati: Já pak budu jako oliva zelenající se v domě Božím; neboť jsem naději složil v milosrdenství Božím na věky věků.
+Aj, toť jest ten člověk, kterýž neskládal v Bohu síly své, ale doufaje ve množství bohatství svých, zmocňoval se v zlosti své. Oslavovati tě budu, Pane, na věky, že jsi to učinil, a poshovím na jméno tvé, neboť jest vzácné před oblíčejem svatých tvých.
+
 Přednímu z kantorů na machalat, vyučující žalm Davidův.
 Říká blázen v srdci svém: Není Boha. Porušeni jsou, a ohavnou páší nepravost; není, kdo by činil dobré.
 Bůh s nebe popatřil na syny lidské, aby viděl, byl-li by kdo rozumný a hledající Boha.
 Aj, každý z nich nazpět odšel, napořád neužiteční učiněni jsou; není, kdo by činil dobré, není ani jednoho.
 Zdaliž nevědí všickni činitelé nepravosti, lid můj sžírajíce, jako by chléb jedli? Boha pak nevzývají.
-Tuť se náramně strašiti budou, kdež není strachu. Bůh zajisté rozptýlí kosti těch, kteříž tě vojensky oblehli; zahanbíš je, nebo Bůh pohrdl jimi.
-Ó by z Siona dáno bylo spasení Izraelovi. Když Bůh zase přivede zajaté lidu svého, plésati bude Jákob, a veseliti se Izrael.
+Tuť se náramně strašiti budou, kdež není strachu. Bůh zajisté rozptýlí kosti těch, kteříž tě vojensky oblehli; zahanbíš je, nebo Bůh pohrdl jimi. Ó by z Siona dáno bylo spasení Izraelovi. Když Bůh zase přivede zajaté lidu svého, plésati bude Jákob, a veseliti se Izrael.
+
+
 Přednímu z kantorů na neginot, vyučující žalm Davidův,
 Když přišli Zifejští, a řekli Saulovi: Nevíš-liž, že se David pokrývá u nás?
 Bože, spasena mne učiň pro jméno své, a v moci své veď při mou.
 Bože, slyš modlitbu mou, pozoruj řeči úst mých.
 Neboť jsou cizí povstali proti mně, a ukrutníci hledají duše mé, nepředstavujíce sobě Boha před oblíčej svůj. Sélah.
-Aj, Bůhť jest spomocník můj; Pán s těmi jest, kteříž jsou podpůrcové života mého.
-Odplať zlým nepřátelům mým, v pravdě své vypleň je, ó Pane.
-I buduť dobrovolně oběti obětovati, slaviti budu jméno tvé, Hospodine, proto že jest dobré.
-Nebo z ssoužení všelikého vytrhl mne Bůh, nýbrž i pomstu nad nepřátely mými vidělo oko mé.
+Aj, Bůhť jest spomocník můj; Pán s těmi jest, kteříž jsou podpůrcové života mého. I buduť dobrovolně oběti obětovati, slaviti budu jméno tvé, Hospodine, proto že jest dobré.
+Odplať zlým nepřátelům mým, v pravdě své vypleň je, ó Pane. Nebo z ssoužení všelikého vytrhl mne Bůh, nýbrž i pomstu nad nepřátely mými vidělo oko mé.
+
 Přednímu kantoru na neginot, vyučující žalm Davidův.
 Slyš, ó Bože, modlitbu mou, a neskrývej se před prosbou mou.
 Pozoruj a vyslyš mne, neboť naříkám v úpění svém, a kormoutím se,
@@ -14791,8 +14792,8 @@ Vykoupíť duši mou, tak aby v pokoji byla před válkou proti mně; nebo velik
 Vyslyšíť Bůh silný, a je ssouží, (neboť sedí od věčnosti, Sélah), proto že nenapravují, aniž se bojí Boha.
 Vztáhl ruce své na ty, kteříž s ním pokoj měli, a zrušil smlouvu svou.
 Libější než máslo byla slova úst jeho, ale v srdci boj; měkčejší nad olej řeči jeho, a však byly jako mečové.
-Uvrz na Hospodina břímě své, a onť opatrovati tě bude, aniž dopustí, aby na věky pohnut byl spravedlivý.
-Ale onyno, ty Bože, svedeš do jámy zatracení; lidé zajisté vražedlní a lstiví nedojdou polovice dnů svých, já pak v tebe doufati budu.
+Uvrz na Hospodina břímě své, a onť opatrovati tě bude, aniž dopustí, aby na věky pohnut byl spravedlivý. Ale onyno, ty Bože, svedeš do jámy zatracení; lidé zajisté vražedlní a lstiví nedojdou polovice dnů svých, já pak v tebe doufati budu.
+
 Přednímu z kantorů, o němé holubici v místech vzdálených, zlatý žalm Davidův, když ho jali Filistinští v Gát.
 Smiluj se nade mnou, ó Bože, nebo mne sehltiti chce člověk; každého dne boj veda, ssužuje mne.
 Sehltiti mne usilují na každý den moji nepřátelé; jistě žeť jest mnoho válčících proti mně, ó Nejvyšší.
@@ -14805,8 +14806,8 @@ Ty má utíkání v počtu máš, schovej slzy mé do láhvice své, a což bys 
 A tehdyť obráceni budou zpět nepřátelé moji v ten den, když volati budu; toť vím, že Bůh při mně stojí.
 Jáť budu Boha chváliti z slova, Hospodina oslavovati budu z slova jeho.
 V Boha doufám, nebudu se báti, aby mi co učiniti mohl člověk.
-Tobě jsem, Bože, učinil sliby, a protož tobě vzdám chvály.
-Nebo jsi vytrhl z smrti duši mou, a nohy mé od poklesnutí, tak abych stále chodil před Bohem v světle živých.
+Tobě jsem, Bože, učinil sliby, a protož tobě vzdám chvály. Nebo jsi vytrhl z smrti duši mou, a nohy mé od poklesnutí, tak abych stále chodil před Bohem v světle živých.
+
 Přednímu kantoru, jako: Nevyhlazuj, zlatý žalm Davidův, když utekl před Saulem do jeskyně.
 Smiluj se nade mnou, ó Bože, smiluj se nade mnou; neboť v tebe doufá duše má, a v stínu křídel tvých schráním se, až přejde ssoužení.
 Volati budu k Bohu nejvyššímu, k Bohu silnému, kterýž dokonává za mne.
@@ -14817,8 +14818,8 @@ Tenata roztáhli nohám mým, sklíčili duši mou, vykopali přede mnou jámu, 
 Hotovo jest srdce mé, Bože, hotovo jest srdce mé, zpívati a oslavovati tě budu.
 Probuď se, slávo má, probuď se, loutno a harfo, když v svitání povstávám.
 Slaviti tě budu mezi lidmi, Pane, žalmy prozpěvovati tobě budu mezi národy.
-Nebo veliké jest až k nebi milosrdenství tvé, a až k nejvyšším oblakům pravda tvá.
-Vyvyšiž se nad nebesa, ó Bože, a nade všecku zemi sláva tvá.
+Nebo veliké jest až k nebi milosrdenství tvé, a až k nejvyšším oblakům pravda tvá. Vyvyšiž se nad nebesa, ó Bože, a nade všecku zemi sláva tvá.
+
 Přednímu z kantorů, jako: Nevyhlazuj, Davidův žalm zlatý.
 Právě-liž vy, ó shromáždění, spravedlnost vypovídáte? Upřímě-liž soudy činíte, vy synové lidští?
 Anobrž raději nepravosti v srdci ukládáte, a násilí rukou svých v zemi této odvažujete.
@@ -14829,8 +14830,8 @@ Aby neslyšel hlasu zaklinačů, a čarodějníka v čářích vycvičeného.
 Nechť se rozplynou jako voda, a zmizejí; ať jsou jako ten, kterýž napíná luk, jehož však střely se lámí,
 Jako hlemejžď, kterýž tratí se a mizí, jako nedochůdče ženy, ješto nespatřilo slunce.
 Prvé než lidé pocítí trní jejich a bodláku, hned za živa zapálením jako vichřicí zachváceni budou.
-I bude se veseliti spravedlivý, když uzří pomstu, nohy své umyje ve krvi bezbožníka.
-Ano dí každý: V pravdě, žeť má užitek spravedlivý, jistě, žeť jest Bůh soudce na zemi.
+I bude se veseliti spravedlivý, když uzří pomstu, nohy své umyje ve krvi bezbožníka. Ano dí každý: V pravdě, žeť má užitek spravedlivý, jistě, žeť jest Bůh soudce na zemi.
+
 Přednímu z kantorů, jako: Nevyhlazujž, Davidův žalm zlatý, když poslal Saul, aby střehouc domu, zabili ho.
 Vytrhni mne od nepřátel mých, Bože můj; před těmi, kteříž povstávají proti mně, bezpečna mne učiň.
 Vytrhni mne od těch, kteříž páší nepravost, a od mužů vražedlných zachovej mne.
@@ -14847,8 +14848,9 @@ Hřích úst svých, slova rtů svých, (postiženi jsouce v pýše své, pro pr
 Zahlaď v prchlivosti, zahlaď je, ať jich není, ať poznají, že Bůh panuje v Jákobovi i do končin země. Sélah.
 I nechažť se pak zase navracejí k večerou, štěkají jako psi, a běhají okolo města.
 Nechať těkají, a potravy hledají, však hladovití jsouce, uložiti se musejí.
-Já pak zpívati budu o síle tvé, hned z jitra hlasitě slaviti budu milosrdenství tvé, nebo jsi byl hrad můj vysoký, a útočiště v den ssoužení mého.
-A posilen jsa, žalmy tobě zpívati budu; nebo jsi Bůh, vysoký hrad můj, Bůh mně milosrdný.
+Já pak zpívati budu o síle tvé, hned z jitra hlasitě slaviti budu milosrdenství tvé, nebo jsi byl hrad můj vysoký, a útočiště v den ssoužení mého. A posilen jsa, žalmy tobě zpívati budu; nebo jsi Bůh, vysoký hrad můj, Bůh mně milosrdný.
+
+
 Přednímu z kantorů na šušan eduth, zlatý žalm Davidův, k vyučování,
 Když válku vedl proti Syrii Naharaim, a proti Syrii Soba, kdyžto navrátil se Joáb, pobiv Idumejských v údolí slaném dvanácte tisíců.
 Bože, zavrhl jsi byl nás, roztrhls nás a hněvals se, navratiž se zase k nám.
@@ -14859,10 +14861,9 @@ Ať jsou vysvobozeni milí tvoji, zachovávejž jich pravicí svou, a vyslyš mn
 Bůh mluvil skrze svatost svou, veseliti se budu, budu děliti Sichem, a údolí Sochot rozměřím.
 Můjť jest Galád, můj i Manasses, a Efraim síla hlavy mé, Juda učitel můj.
 Moáb medenice k umývání mému, na Edoma uvrhu obuv svou, proti mně, Palestino, trub.
-Kdo mne uvede do města ohraženého? Kdo mne zprovodí až do Idumee?
-Zdali ne ty, ó Bože, kterýž jsi nás byl zavrhl, a nevycházels, Bože, s vojsky našimi?
-Uděliž nám pomoci před nepřítelem, nebo marná jest pomoc lidská.
-V Bohu udatně sobě počínati budeme, a onť pošlapá nepřátely naše.
+Kdo mne uvede do města ohraženého? Kdo mne zprovodí až do Idumee? Uděliž nám pomoci před nepřítelem, nebo marná jest pomoc lidská.
+Zdali ne ty, ó Bože, kterýž jsi nás byl zavrhl, a nevycházels, Bože, s vojsky našimi? V Bohu udatně sobě počínati budeme, a onť pošlapá nepřátely naše.
+
 Přednímu z kantorů na neginot, Davidův.
 Slyš, ó Bože, volání mé, pozoruj modlitby mé.
 Od konce země v sevření srdce svého k tobě volám, na skálu nade mne vyšší uvediž mne.
@@ -14870,8 +14871,8 @@ Nebo jsi býval mé útočiště, a pevná věže před tváří nepřítele.
 Buduť bydliti v stánku tvém na věky, schráním se v skrýši křídel tvých. Sélah.
 Ty jsi zajisté, Bože, vyslyšel žádosti mé, dal jsi dědictví bojícím se jména tvého.
 Ke dnům krále více dnů přidej, ať jsou léta jeho od národu do pronárodu,
-Ať bydlí na věky před tváří Boží; milosrdenství a pravdu nastroj, ať ho ostříhají.
-A tak žalmy zpívati budu jménu tvému na věky, a sliby své plniti budu den po dni.
+Ať bydlí na věky před tváří Boží; milosrdenství a pravdu nastroj, ať ho ostříhají. A tak žalmy zpívati budu jménu tvému na věky, a sliby své plniti budu den po dni.
+
 Přednímu z kantorů Jedutunovi, žalm Davidův.
 Vždy předce k Bohu má se mlčelivě duše má, od něhoť jest spasení mé.
 Vždyť předce on jest skála má, mé spasení, vysoký hrad můj, nepohnuť se škodlivě.
@@ -14883,8 +14884,8 @@ V Bohu jest spasení mé a sláva má; skála síly mé, doufání mé v Bohu je
 Naději v něm skládejte všelikého času, ó lidé, vylévejte před oblíčejem jeho srdce vaše, Bůh útočiště naše. Sélah.
 Jistě žeť jsou marnost synové lidští, a synové mocných lživí. Budou-li spolu na váhu vloženi, lehčejší budou nežli marnost.
 Nedoufejtež v utiskování, ani v loupeži, a nebývejte marní; statku přibývalo-li by, nepřikládejte srdce.
-Jednou mluvil Bůh, dvakrát jsem to slyšel, že Boží jest moc,
-A že tvé, Pane, jest milosrdenství, a že ty odplatíš jednomu každému podlé skutků jeho.
+Jednou mluvil Bůh, dvakrát jsem to slyšel, že Boží jest moc, A že tvé, Pane, jest milosrdenství, a že ty odplatíš jednomu každému podlé skutků jeho.
+
 Žalm Davidův, když byl na poušti Judské.
 Bože, Bůh silný můj ty jsi, tebeť hned v jitře hledám, tebe žízní duše má, po tobě touží tělo mé, v zemi žíznivé a vyprahlé, v níž není vody,
 Abych tě v svatyni tvé spatřoval, a viděl sílu tvou a slávu tvou,
@@ -14895,8 +14896,8 @@ Jistě žeť na tě pamětliv jsem i na ložci svém, každého bdění nočníh
 Nebo jsi mi býval ku pomoci, protož v stínu křídel tvých prozpěvovati budu.
 Přilnula duše má k tobě, pravice tvá zdržuje mne.
 Pročež ti, kteříž hledají pádu duše mé, sami vejdou do největší hlubokosti země.
-Zabijí každého z nich ostrostí meče, i budou liškám za podíl.
-Král pak veseliti se bude v Bohu, i každý, kdož skrze něho přisahá, chlubiti se bude; nebo ústa mluvících lež zacpána budou.
+Zabijí každého z nich ostrostí meče, i budou liškám za podíl. Král pak veseliti se bude v Bohu, i každý, kdož skrze něho přisahá, chlubiti se bude; nebo ústa mluvících lež zacpána budou.
+
 Přednímu z kantorů, žalm Davidův.
 Slyš, ó Bože, hlas můj, když naříkám, před hrůzou nepřítele ostříhej života mého.
 Skrej mne před úklady zlostníků, před zbouřením těch, kteříž páší nepravost,
@@ -14906,8 +14907,8 @@ Zatvrzují se ve zlém, smlouvají se, jak by poléci mohli osídla, a říkají
 Vyhledávají snažně nešlechetnosti, hyneme od ran přelstivých; takť vnitřnost a srdce člověka hluboké jest.
 Ale jakž Bůh vystřelí na ně prudkou střelu, poraženi budou.
 A ku pádu je přivede vlastní jazyk jejich; vzdálí se jich každý, kdož by je viděl.
-I budou se báti všickni lidé, a ohlašovati skutek Boží, a k srozumívání dílu jeho příčinu dadí.
-Spravedlivý pak veseliti se bude v Hospodinu, a v něm doufati, anobrž chlubiti se budou všickni, kteříž jsou upřímého srdce.
+I budou se báti všickni lidé, a ohlašovati skutek Boží, a k srozumívání dílu jeho příčinu dadí. Spravedlivý pak veseliti se bude v Hospodinu, a v něm doufati, anobrž chlubiti se budou všickni, kteříž jsou upřímého srdce.
+
 Přednímu z kantorů žalm, Davidova píseň.
 Na tobě přestávati sluší, ó Bože, tebe na Sionu chváliti, a tu tobě slib vyplňovati.
 Tu k tobě modlitbu vyslýchajícímu všeliké tělo přicházeti bude.
@@ -14920,8 +14921,7 @@ Tak že se báti musejí obyvatelé končin zázraků tvých, kteréž nastává
 Navštěvuješ zemi a svlažuješ ji, hojně ji obohacuješ. Potok Boží naplňován bývá vodami, i nastrojuješ obilé jejich, když ji tak spravuješ.
 Záhony její svlažuješ, brázdy její snižuješ, dešti ji obměkčuješ, a zrostlinám jejím požehnání dáváš.
 Korunuješ rok dobrotivostí svou, a šlepěje tvé kropí tučností;
-Skropují pastviště po pustinách, tak že i pahrbkové plésáním přepasováni bývají.
-Přiodíny bývají roviny dobytkem, a údolí přistřína obilím, tak že radostí prokřikují, a prozpěvují.
+Skropují pastviště po pustinách, tak že i pahrbkové plésáním přepasováni bývají. Přiodíny bývají roviny dobytkem, a údolí přistřína obilím, tak že radostí prokřikují, a prozpěvují.
 Přednímu z kantorů, píseň žalmu. Plésej Bohu všecka země.
 Zpívejte žalmy k slávě jména jeho, ohlašujte slávu a chválu jeho.
 Rcete Bohu: Jak hrozný jsi v skutcích svých! Pro velikost síly tvé lháti budou tobě nepřátelé tvoji.
@@ -14942,14 +14942,15 @@ Poďte, slyšte, a vypravovati budu, kteříž se koli bojíte Boha, co jest uč
 Bychť byl patřil k nepravosti srdcem svým, nebyl by vyslyšel Pán.
 Ale vyslyšelť Bůh, a pozoroval hlasu modlitby mé.
 Požehnaný Bůh, kterýž neodstrčil modlitby mé, a milosrdenství svého ode mne neodjal.
+
 Přednějšímu z kantorů na neginot, žalm k zpívání.
 Bože, smiluj se nad námi, a požehnej nám, zasvěť oblíčej svůj nad námi, Sélah,
 Tak aby poznali na zemi cestu tvou, mezi všemi národy spasení tvé.
 I budou tě oslavovati národové, ó Bože, oslavovati tě budou všickni lidé.
 Veseliti se a prozpěvovati budou národové; nebo ty souditi budeš lidi v pravosti, a národy spravovati budeš na zemi. Sélah.
 I budou tě oslavovati národové, ó Bože, oslavovati tě budou všickni lidé.
-Země také vydá úrodu svou. Požehnání svého uděliž nám Bůh, Bůh náš;
-Požehnej nás Bůh, a bojtež se jeho všecky končiny země.
+Země také vydá úrodu svou. Požehnání svého uděliž nám Bůh, Bůh náš; Požehnej nás Bůh, a bojtež se jeho všecky končiny země.
+
 Přednímu z kantorů, Davidův žalm k zpívání.
 Povstane Bůh, a rozprchnou se nepřátelé jeho, a utekou od tváři jeho ti, kteříž ho mají v nenávisti.
 Jakož rozehnán bývá dým, tak je rozženeš; jakož se rozplývá vosk před ohněm, tak bezbožní zahynou před tváří Boží.
@@ -14984,8 +14985,8 @@ Zahub zástup kopidlníků, sebrání mocných vůdců i lidu bujného, pyšně 
 Přijdouť nejvzácnější z Egypta, Mouřenínská země rychle vztáhne ruku svou k Bohu.
 Království země zpívejte Bohu, žalmy zpívejte Pánu, Sélah,
 Tomu, kterýž se vznáší nad nebem nebes starodávních; aj, vydává hlas svůj, hlas přemocný.
-Dejte čest síly Bohu, jehož důstojnost nad Izraelem, a velikomocnost jeho na oblacích.
-Přehrozný jsi, ó Bože, z svatých příbytků svých. Bůh silný Izraelský, onť dává moc a sílu lidu svému, Bůh požehnaný.
+Dejte čest síly Bohu, jehož důstojnost nad Izraelem, a velikomocnost jeho na oblacích. Přehrozný jsi, ó Bože, z svatých příbytků svých. Bůh silný Izraelský, onť dává moc a sílu lidu svému, Bůh požehnaný.
+
 Přednímu z kantorů na šošannim, žalm Davidův.
 Vysvoboď mne, ó Bože, neboť jsou dosáhly vody až k duši mé.
 Pohřížen jsem v hlubokém bahně, v němž dna není; všel jsem do hlubokosti vod, jejichž proud zachvátil mne.
@@ -15021,14 +15022,13 @@ A bude to příjemnější Hospodinu nežli vůl, neb volek rohatý s rozdělen�
 To když uhlédají tiší, radovati se budou, hledajíce Boha, a ožive srdce jejich.
 Neboť vyslýchá chudé Hospodin, a vězni svými nezhrzí.
 Chvaltež ho nebesa a země, moře i všeliký hmyz jejich.
-Bůhť zajisté zachová Sion, a vzdělá města Judská, i budou tu bydliti, a zemi tu dědičně obdrží.
-Tolikéž i símě služebníků jeho dědičně jí vládnouti budou, a milující jméno jeho v ní přebývati.
+Bůhť zajisté zachová Sion, a vzdělá města Judská, i budou tu bydliti, a zemi tu dědičně obdrží. Tolikéž i símě služebníků jeho dědičně jí vládnouti budou, a milující jméno jeho v ní přebývati.
+
 Přednímu z kantorů, žalm Davidův, k připomínání.
 Bože, abys mne vytrhl, Hospodine, abys mi spomohl, pospěš.
 Zahanbeni buďte, a zapyřte se, kteříž hledají duše mé; zpět obráceni a v potupu dáni buďte, kteříž se kochají v neštěstí mém.
 Zpět obráceni buďte za to, že mne k hanbě přivesti usilují ti, kteříž na mne povolávají: Hahá, hahá.
-Ale ať se radují a veselí v tobě všickni ti, kteříž tě hledají, a ti, kteříž milují spasení tvé, ať říkají vždycky: Veleslaven budiž Bůh náš.
-Já pak chudý a nuzný jsem, ó Bože, pospěšiž ke mně; pomoc má, a vysvoboditel můj ty jsi, neprodlévejž, Hospodine.
+Ale ať se radují a veselí v tobě všickni ti, kteříž tě hledají, a ti, kteříž milují spasení tvé, ať říkají vždycky: Veleslaven budiž Bůh náš. Já pak chudý a nuzný jsem, ó Bože, pospěšiž ke mně; pomoc má, a vysvoboditel můj ty jsi, neprodlévejž, Hospodine.
 V tebeť, Hospodine, doufám, nechť nejsem zahanben na věky.
 Vedlé spravedlnosti své vytrhni mne, a vyprosť mne; nakloň ke mně ucha svého, a spas mne.
 Budiž mi skalou obydlí, na niž bych ustavičně utíkal; přikázal jsi ostříhati mne, nebo skála má i pevnost má ty jsi.
@@ -15124,6 +15124,7 @@ Ohlédni se na smlouvu; nebo plní jsou i nejtmavější koutové země peleší
 Nechažť bídní neodcházejí s hanbou, chudý a nuzný ať chválí jméno tvé.
 Povstaniž, ó Bože, a veď při svou, rozpomeň se na pohanění, kteréžť se děje od nesmyslných na každý den.
 Nezapomínej se na vykřikování svých nepřátel, a na hluk proti tobě povstávajících, kterýž se silí ustavičně.
+
 Přednímu z kantorů, jako: Nezahlazuj, žalm Azafův, a píseň.
 Oslavujeme tě, Bože, oslavujeme; nebo že jest blízké jméno tvé, vypravují to předivní skutkové tvoji.
 Když přijde čas uložený, já právě souditi budu.
@@ -15133,8 +15134,8 @@ Nevyzdvihujte proti Nejvyššímu rohů svých, aniž mluvte tvrdošijně.
 Nebo ne od východu, ani západu, ani od pouště přichází zvýšení;
 Ale Bůh soudce jednoho ponižuje, a druhého povyšuje.
 Kalich zajisté jest v rukou Hospodinových, a to vína kalného plný nalitý, z něhož nalévati bude, tak že i kvasnice jeho vyváží, a vypijí všickni bezbožníci země.
-Já pak zvěstovati budu skutky Páně na věčnost, žalmy zpívati budu Bohu Jákobovu.
-A všecky rohy bezbožníků srážím, rohové pak spravedlivého vyvýšeni budou.
+Já pak zvěstovati budu skutky Páně na věčnost, žalmy zpívati budu Bohu Jákobovu. A všecky rohy bezbožníků srážím, rohové pak spravedlivého vyvýšeni budou.
+
 Přednímu z kantorů na neginot, žalm Azafův a píseň.
 Znám jest Bůh v Judstvu, a v Izraeli veliké jméno jeho.
 V Sálem jest stánek jeho, a obydlé jeho na Sionu.
@@ -15146,8 +15147,8 @@ Ty jsi, ty velmi hrozný, a kdo jest, ješto by před tebou ostál v rozhněván
 Když s nebe dáváš slyšeti výpověd svou, země se bojí a tichne,
 Když povstává k soudu Bůh, aby zachoval všecky pokorné na zemi. Sélah.
 Zajisté i hněv člověka chváliti tě musí, a ostatek zůřivosti skrotíš.
-Sliby čiňte a plňte Hospodinu Bohu vašemu; kteřížkoli jste vůkol něho, přinášejte dary Přehroznému.
-Onť odjímá ducha knížatům, a k hrůze jest králům zemským.
+Sliby čiňte a plňte Hospodinu Bohu vašemu; kteřížkoli jste vůkol něho, přinášejte dary Přehroznému. Onť odjímá ducha knížatům, a k hrůze jest králům zemským.
+
 Přednímu kantoru z potomků Jedutunových, s Azafem, žalm.
 Hlas můj k Bohu, když volám, hlas můj k Bohu, aby ucha naklonil ke mně.
 V den ssoužení svého Pána hledal jsem, v noci ruce své rozprostíral jsem bez přestání, a nedala se potěšiti duše má.
@@ -15167,8 +15168,7 @@ Vysvobodil jsi ramenem lid svůj, syny Jákobovy a Jozefovy. Sélah.
 Vidělyť jsou tě vody, Bože, viděly tě vody, a zstrašily se; pohnuly se také i hlubiny.
 Vydali povodně oblakové, vydala hřmot nebesa, ano i kameníčko tvé skákalo.
 Vznělo hřímání tvé po obloze, blýskání osvěcovalo okršlek zemský, pohybovala se a třásla země.
-Skrze moře byla cesta tvá, a stezky tvé skrze vody veliké, a však šlepějí tvých nebylo znáti.
-Vedl jsi jako stádo lid svůj skrze Mojžíše a Arona.
+Skrze moře byla cesta tvá, a stezky tvé skrze vody veliké, a však šlepějí tvých nebylo znáti. Vedl jsi jako stádo lid svůj skrze Mojžíše a Arona.
 Vyučující, Azafovi. Pozoruj, lide můj, zákona mého, nakloňte uší svých k slovům úst mých.
 Otevru v podobenství ústa svá, vypravovati budu přípovídky starobylé.
 Co jsme slýchali i poznali, a co nám otcové naši vypravovali,
@@ -15254,6 +15254,7 @@ Proč mají říkati pohané: Kdež jest Bůh jejich? Budiž znám mezi pohany, 
 Vstupiž před oblíčej tvůj lkání vězňů, a podlé velikosti síly své zanechej ostatků k smrti oddaných.
 A odplať sousedům našim sedmernásobně do lůna jejich za pohanění, kteréž jsou tobě činili, ó Pane.
 My pak, lid tvůj a ovce pastvy tvé, slaviti tě budeme na věky; od národu do pronárodu vypravovati budeme chválu tvou.
+
 Přednímu z kantorů na šošannim, žalm svědectví, Azafovi.
 Ó pastýři Izraelský, pozoruj, kterýž vodíš Jozefa jako stádo, kterýž sedíš nad cherubíny, ó zastkvějž se.
 Před Efraimem, Beniaminem a Manasse vzbuď moc svou, a přispěj k spasení našemu.
@@ -15272,8 +15273,8 @@ Vepř divoký zryl ji, a zvěř polní spásla ji.
 Vinici tu, kterouž štípila pravice tvá, a mladistvé réví, kteréž jsi zmocnil sobě.
 Popálenať jest ohněm a poroubána, od žehrání oblíčeje tvého hyne.
 Budiž ruka tvá nad mužem pravice tvé, nad synem člověka, kteréhož jsi zmocnil sobě,
-A neodstoupímeť od tebe; zachovej nás při životu, ať jméno tvé vzýváme.
-Hospodine Bože zástupů, navratiž nás zase, a dej, ať nám svítí oblíčej tvůj, a spaseni budeme.
+A neodstoupímeť od tebe; zachovej nás při životu, ať jméno tvé vzýváme. Hospodine Bože zástupů, navratiž nás zase, a dej, ať nám svítí oblíčej tvůj, a spaseni budeme.
+
 Přednímu z kantorů na gittit, Azafovi.
 Plésejte Bohu, síle naší, prokřikujte Bohu Jákobovu.
 Vezměte žaltář, přidejte buben, harfu libou a loutnu.
@@ -15289,8 +15290,7 @@ Ale neuposlechl lid můj hlasu mého, a Izrael nepřestal na mně,
 A protož pustil jsem je v žádost srdce jejich, i chodili po radách svých.
 Ó byť mne byl lid můj poslouchal, a Izrael po cestách mých chodil,
 Tudíž bych já byl nepřátely jejich snížil, a na protivníky jejich obrátil ruku svou.
-A ti, kteříž v nenávisti mají Hospodina, úlisně by se jim poddávati musili, i byl by čas jejich až na věky.
-A krmil bych je byl jádrem pšenice, a medem z skály sytil bych je.
+A ti, kteříž v nenávisti mají Hospodina, úlisně by se jim poddávati musili, i byl by čas jejich až na věky. A krmil bych je byl jádrem pšenice, a medem z skály sytil bych je.
 Žalm Azafův. Bůh stojí v shromáždění Božím, u prostřed bohů soud čině, a dí:
 Dokudž souditi budete nespravedlivě, a osoby nešlechetných přijímati? Sélah.
 Zastávejte bídného a sirotka, utištěného a chudého spravedliva vyhlašujte.
@@ -15299,6 +15299,7 @@ Ale nevědí nic, nerozumějí nic; ve tmách ustavně chodí, až se proto vši
 Řeklť jsem já byl: Bohové jste, a synové Nejvyššího vy všickni;
 A však jako i jiní lidé zemřete, a jako jeden z knížat padnete.
 Povstaniž, ó Bože, suď zemi; nebo ty dědičně vládneš všemi národy.
+
 Píseň a žalm Azafův.
 Bože, neodmlčujž se, nečiň se neslyše, aniž se upokojuj, ó Bože silný.
 Nebo aj, nepřátelé tvoji se bouří, a ti, kteříž tě v nenávisti mají, pozdvihují hlavy.
@@ -15316,8 +15317,8 @@ Můj Bože, učiň to, ať jsou jako chumelice, a jako stéblo před větrem.
 Jakož oheň spaluje les, a jako plamen zapaluje hory,
 Tak ty je vichřicí svou stihej, a bouří svou ohrom je.
 Naplň tváře jejich zahanbením, tak aby hledali jména tvého, Hospodine.
-Nechať se hanbí a děsí na věčné časy, a ať potupu nesou a zahynou.
-A tak ať poznají, že ty, kterýž sám jméno máš Hospodin, jsi nejvyšší nade vší zemí.
+Nechať se hanbí a děsí na věčné časy, a ať potupu nesou a zahynou. A tak ať poznají, že ty, kterýž sám jméno máš Hospodin, jsi nejvyšší nade vší zemí.
+
 Přednímu z kantorů na gittit, synů Chóre, žalm.
 Jak jsou milí příbytkové tvoji, Hospodine zástupů!
 Žádostiva jest a velice touží duše má po síňcích Hospodinových; srdce mé, i tělo mé pléše k Bohu živému.
@@ -15329,8 +15330,8 @@ Berou se houf za houfem, a ukazují se před Bohem na Sionu.
 Hospodine Bože zástupů, vyslyš modlitbu mou, pozoruj, ó Bože Jákobův. Sélah.
 Pavézo naše, popatř, ó Bože, a viz tvář pomazaného svého.
 Nebo lepší jest den v síňcích tvých, než jinde tisíc; zvolil jsem sobě raději u prahu seděti v domě Boha svého, nežli přebývati v stáncích bezbožníků.
-Nebo Hospodin Bůh jest slunce a pavéza; tuť milosti i slávy udílí Hospodin, aniž odepře čeho dobrého chodícím v upřímnosti.
-Hospodine zástupů, blahoslavený člověk, kterýž naději skládá v tobě.
+Nebo Hospodin Bůh jest slunce a pavéza; tuť milosti i slávy udílí Hospodin, aniž odepře čeho dobrého chodícím v upřímnosti. Hospodine zástupů, blahoslavený člověk, kterýž naději skládá v tobě.
+
 Přednímu z kantorů, synů Chóre, žalm.
 Laskavěs se, Hospodine, někdy ukazoval k zemi své, přivedls zase z vězení Jákoba.
 Odpustil jsi nepravost lidu svého, přikryls všeliký hřích jejich. Sélah.
@@ -15343,8 +15344,7 @@ Ale poslechnu, co říká Bůh ten silný, Hospodin. Jistě žeť mluví pokoj k
 Zajisté žeť jest blízké těm, kteříž se ho bojí, spasení jeho, a přebývati bude sláva v zemi naší.
 Milosrdenství a víra potkají se spolu, spravedlnost a pokoj dadí sobě políbení.
 Víra z země pučiti se bude, a spravedlnost s nebe vyhlédati.
-Dáť také Hospodin i časné dobré, tak že země naše vydá úrody své.
-Způsobí to, aby spravedlnost před ním šla, když obrátí k cestě nohy své.
+Dáť také Hospodin i časné dobré, tak že země naše vydá úrody své. Způsobí to, aby spravedlnost před ním šla, když obrátí k cestě nohy své.
 Modlitba Davidova. Nakloň, Hospodine, ucha svého, a vyslyš mne, neboť jsem chudý a nuzný.
 Ostříhejž duše mé, neboť jsem ten, jehož miluješ; zachovej služebníka svého, ty Bože můj, v tobě naději majícího.
 Smiluj se nade mnou, Hospodine, k toběť zajisté každého dne volám.
@@ -15369,6 +15369,7 @@ Připomínati budu Egypt a Babylon před svými známými, ano i Filistinské a 
 An i o Sionu praveno bude: Ten i onen jest rodem z něho, sám pak Nejvyšší utvrdí jej.
 Sečteť Hospodin při popisu národy, a dí, že tento se tu narodil. Sélah.
 Tou příčinou zpívají s plésáním o tobě všecky moci života mého.
+
 Píseň a žalm synů Chóre, přednímu zpěváku na machalat k zpívání, vyučující, složený od Hémana Ezrachitského.
 Hospodine, Bože spasení mého, ve dne i v noci k tobě volám.
 Vstupiž před oblíčej tvůj modlitba má, nakloň ucha svého k volání mému.
@@ -15386,8 +15387,8 @@ Já pak, Hospodine, k tobě volám, a každého jitra předchází tě modlitba 
 Pročež, ó Hospodine, zamítáš mne, a tvář svou skrýváš přede mnou?
 Ztrápený jsem, jako hned maje umříti od násilí; snáším hrůzy tvé, a děsím se.
 Hněv tvůj přísný na mne se obořil, a hrůzy tvé krutě sevřely mne.
-Obkličují mne jako voda, na každý den obstupují mne hromadně.
-Vzdálil jsi ode mne přítele a tovaryše, a známým svým jsem ve tmě.
+Obkličují mne jako voda, na každý den obstupují mne hromadně. Vzdálil jsi ode mne přítele a tovaryše, a známým svým jsem ve tmě.
+
 Vyučující, složený od Etana Ezrachitského.
 O milosrdenstvích Hospodinových na věky zpívati budu, od národu do pronárodu zvěstovati budu pravdu tvou ústy svými.
 Nebo jsem řekl: Na věky milosrdenství vzdělávati se bude, na nebi utvrdíš pravdu svou, o nížs řekl:
@@ -15439,8 +15440,7 @@ Rozpomeniž se na mne, jak kratičký jest věk můj. Zdaliž jsi pak nadarmo st
 Kdo z lidí může tak živ býti, aby neokusil smrti? Kdo vytrhne život svůj z hrobu? Sélah.
 Kdež jsou milosrdenství tvá první, ó Pane? Přísahuť jsi učinil Davidovi, v pravdě své.
 Pamatuj, Pane, na útržky činěné služebníkům tvým, a jak jsem já nosil v lůně svém potupu ode všech nejmocnějších národů,
-Jak jsou utrhali nepřátelé tvoji, Hospodine, jak jsou utrhali šlepějím pomazaného tvého.
-Budiž pochválen Hospodin na věky, Amen i Amen.
+Jak jsou utrhali nepřátelé tvoji, Hospodine, jak jsou utrhali šlepějím pomazaného tvého. Budiž pochválen Hospodin na věky, Amen i Amen.
 Modlitba Mojžíše, muže Božího. Pane, ty jsi býval příbytek náš od národu do pronárodu.
 Prvé, než hory stvořeny byly, nežlis sformoval zemi, a okršlek světa, ano hned od věků a až na věky, ty jsi Bůh silný.
 Ty přivodíš člověka na to, aby setřín byl, říkaje: Navraťtež se zase, synové lidští.
@@ -15474,6 +15474,7 @@ Po lvu a bazališku choditi budeš, a pošlapáš lvíče i draka.
 Poněvadž mne, dí Bůh, zamiloval, vysvobodím jej, a vyvýším; nebo poznal jméno mé.
 Vzývati mne bude, a vyslyším jej; já s ním budu v ssoužení, vytrhnu a oslavím jej.
 Dlouhostí dnů jej nasytím, a ukáži jemu spasení své.
+
 Žalm a píseň, ke dni sobotnímu.
 Dobré jest oslavovati Hospodina, a žalmy zpívati jménu tvému, ó Nejvyšší,
 Zvěstovati každé jitro milosrdenství tvé, a pravdu tvou každé noci,
@@ -15488,8 +15489,7 @@ Můj pak roh vyzdvihneš jako jednorožcův, pokropen budu olejem novým.
 I podívá se oko mé na ty, jenž mne špehují, a o těch nešlechetnících, jenž proti mně povstávají, ušima svýma uslyším.
 Spravedlivý jako palma kvésti bude, a jako cedr na Libánu rozloží se.
 Štípení v domě Hospodinově v síňcích Boha našeho kvésti budou.
-Ještě i v šedinách ovoce ponesou, spanilí a zelení budou,
-Aby to zvěstováno bylo, že přímý jest Hospodin, skála má, a že nepravosti žádné při něm není.
+Ještě i v šedinách ovoce ponesou, spanilí a zelení budou, Aby to zvěstováno bylo, že přímý jest Hospodin, skála má, a že nepravosti žádné při něm není.
 Hospodin kraluje, v důstojnost se oblékl, oblékl se Hospodin v sílu, a přepásal se; také okršlek země upevnil, aby se nepohnul.
 Utvrzenť jest trůn tvůj přede všemi časy, od věčnosti ty jsi.
 Pozdvihují se řeky, ó Hospodine, pozdvihují řeky zvuku svého, pozdvihují řeky vlnobití svých.
@@ -15585,6 +15585,7 @@ Srdce převrácené odstoupí ode mne, zlého nebudu oblibovati.
 Oči mé na pravdomluvné v zemi, aby sedali se mnou; kdož chodí po cestě upřímé, tenť mi sloužiti bude.
 Nebude bydliti v domě mém činící lest, a mluvící lež nebude míti místa u mne.
 Každého jitra pléniti budu všecky nešlechetné z země, abych tak vyplénil z města Hospodinova všecky, kdož páší nepravost.
+
 Modlitba chudého, když sevřín jsa, před Hospodinem vylévá žádosti své.
 Hospodine, slyš modlitbu mou, a volání mé přijdiž k tobě.
 Neskrývej tváři své přede mnou, v den ssoužení mého nakloň ke mně ucha svého; když k tobě volám, rychle vyslyš mne.
@@ -15612,8 +15613,7 @@ Ztrápilť jest na cestě sílu mou, ukrátil dnů mých,
 Až jsem řekl: Můj Bože, nebeř mne u prostřed dnů mých; od národu zajisté až do pronárodu jsou léta tvá,
 I prvé nežlis založil zemi, a dílo rukou svých, nebesa.
 Onať pominou, ty pak zůstáváš; všecky ty věci jako roucho zvetšejí, jako oděv změníš je, a změněny budou.
-Ty pak jsi tentýž, a léta tvá nikdy nepřestanou.
-Synové služebníků tvých bydliti budou, a símě jejich zmocní se před tebou.
+Ty pak jsi tentýž, a léta tvá nikdy nepřestanou. Synové služebníků tvých bydliti budou, a símě jejich zmocní se před tebou.
 Davidův. Dobrořeč duše má Hospodinu, a všecky vnitřnosti mé jménu svatému jeho.
 Dobrořeč duše má Hospodinu, a nezapomínej se na všecka dobrodiní jeho,
 Kterýž odpouští tobě všecky nepravosti, kterýž uzdravuje všecky nemoci tvé,
@@ -15807,6 +15807,7 @@ Když vylévá pohrdání na knížata, dopouštěje, aby bloudili po poušti be
 Onť vyzdvihuje nuzného z trápení, a rozmnožuje rodinu jako stádo.
 Nechť to spatřují upřímí, a rozveselí se, ale všeliká nepravost ať zacpá ústa svá.
 Ale kdo jest tak moudrý, aby toho šetřil, a vyrozumíval mnohému milosrdenství Hospodinovu?
+
 Píseň a žalm Davidův.
 Hotovo jest srdce mé, Bože, zpívati a oslavovati tě budu, také i sláva má.
 Probuď se loutno a harfo, když v svitání povstávám.
@@ -15819,8 +15820,7 @@ Můjť jest Galád, můj i Manasses, a Efraim síla hlavy mé, Juda učitel můj
 Moáb medenice k umývání mému, na Edoma uvrhu obuv svou, proti Palestině troubiti budu.
 Kdo mne uvede do města hrazeného? Kdo mne zprovodí až do Idumejské země?
 Zdali ne ty, ó Bože, kterýž jsi nás byl zavrhl, a nevycházels, ó Bože, s vojsky našimi?
-Uděliž nám pomoci proti nepříteli, nebo marná jest pomoc lidská.
-V Bohu udatně sobě počínati budeme, a on pošlapá nepřátely naše.
+Uděliž nám pomoci proti nepříteli, nebo marná jest pomoc lidská. V Bohu udatně sobě počínati budeme, a on pošlapá nepřátely naše.
 Přednímu zpěváku, žalm Davidův. Ó Bože chvály mé, nečiň se neslyše.
 Nebo ústa nešlechetného a ústa lstivá proti mně se otevřela, mluvili proti mně jazykem lživým.
 A slovy jizlivými osočili mne, válčí proti mně beze vší příčiny.
@@ -16329,6 +16329,7 @@ Zdaliž těch, kteříž tě v nenávisti mají, ó Hospodine, v nenávisti nem�
 Úhlavní nenávistí jich nenávidím, a mám je za nepřátely.
 Vyzpytuj mne, Bože silný, a poznej srdce mé; zkus mne, a poznej myšlení má.
 A popatř, chodím-liť já cestou odpornou tobě, a veď mne cestou věčnou.
+
 Přednímu z kantorů, žalm Davidův.
 Vysvoboď mne, Hospodine, od člověka zlého, a od muže ukrutného ostříhej mne,
 Kteříž myslí zlé věci v srdci, a na každý den sbírají se k válce.
@@ -16341,8 +16342,7 @@ Nedávej, Hospodine, bezbožnému, čehož žádostiv jest, ani předsevzetí zl
 Vůdce těch, jenž obkličují mne, nepravost rtů jejich ať přikryje.
 Padej na ně uhlé řeřavé, a na oheň uvrz je, do jam hlubokých, aby nemohli povstati.
 Èlověk utrhač nebude upevněn na zemi, a muž ukrutný, zlostí polapen jsa, padne.
-Vím, žeť se Hospodin zasadí o při chudého, a pomstí nuzných.
-A tak spravedliví slaviti budou jméno tvé, a upřímí přebývati před oblíčejem tvým.
+Vím, žeť se Hospodin zasadí o při chudého, a pomstí nuzných. A tak spravedliví slaviti budou jméno tvé, a upřímí přebývati před oblíčejem tvým.
 Žalm Davidův. Hospodine, k toběť volám, pospěš ke mně; pozoruj hlasu mého, když tebe vzývám.
 Budiž příjemná modlitba má, jako kadění před oblíčejem tvým, pozdvižení rukou mých, jako obět večerní.
 Polož, Hospodine, stráž ústům mým, ostříhej dveří rtů mých.
@@ -16353,14 +16353,14 @@ Jako když někdo roubá a štípá dříví na zemi, tak se rozletují kosti na
 Ale k toběť, Hospodine Pane, oči mé; v tebe doufám, nevylévej duše mé.
 Zachovej mne od osídla, kteréž mi roztáhli, a od sítek činících nepravost.
 Nechť padnou hromadně do sítek svých bezbožní, a já zatím přejdu.
+
 Vyučující Davidův, když byl v jeskyni, modlitba jeho.
 Hlasem svým k Hospodinu volám, hlasem svým Hospodinu pokorně se modlím.
 Vylévám před oblíčejem jeho žádost svou, a ssoužení své před ním oznamuji.
 Když se úzkostmi svírá ve mně duch můj, ty znáš stezku mou; na cestě, po kteréžkoli chodím, osídlo mi ukryli.
 Ohlédám-li se na pravo, a patřím, není, kdo by mne znáti chtěl; zhynulo útočiště mé, není, kdo by se ujal o život můj.
 K tobě volám, Hospodine, říkaje: Ty jsi doufání mé a díl můj v zemi živých.
-Pozorujž volání mého, neboť jsem zemdlen přenáramně; vysvoboď mne od těch, jenž stihají mne, nebo jsou silnější nežli já.
-Vyveď z žaláře duši mou, abych oslavoval jméno tvé; obstoupí mne spravedliví, když mi dobrodiní učiníš.
+Pozorujž volání mého, neboť jsem zemdlen přenáramně; vysvoboď mne od těch, jenž stihají mne, nebo jsou silnější nežli já. Vyveď z žaláře duši mou, abych oslavoval jméno tvé; obstoupí mne spravedliví, když mi dobrodiní učiníš.
 Žalm Davidův. Hospodine, slyš modlitbu mou, pozoruj pokorné prosby mé; pro pravdu svou vyslyš mne, i pro spravedlnost svou.
 A nevcházej v soud s služebníkem svým, neboť by nebyl spravedliv před tebou nižádný živý.
 Nebo stihá nepřítel duši mou, potírá až k zemi život můj; na to mne přivodí, abych bydlil v mrákotě, jako ti, kteříž již dávno zemřeli,
@@ -17465,7 +17465,6 @@ Lepší jest dítě chudé a moudré, než král starý a blázen, kterýž neum
 Ačkoli z žaláře vychází, aby kraloval, nýbrž i v království svém může na chudobu přijíti.
 Viděl jsem všecky živé, kteříž chodí pod sluncem, ani se přídrželi pacholete, potomka onoho, kterýž měl kralovati místo něho.
 Nebývalo konce té vrtkosti všeho lidu, jakž toho, kterýž byl před nimi, takž ani potomci nebudou se těšiti z něho. Protož i to jest marnost a trápení ducha.
-
 Ostříhej nohy své, když jdeš do domu Božího, a buď hotovější k slyšení nežli k dávání obětí bláznů; nebo oni neznají toho, že zle činí.
 Nebývej rychlý k mluvení, ani srdce tvé kvapné k vynášení slova před oblíčejem Božím, poněvadž Bůh jest na nebi, a ty na zemi; protož nechť jsou slova tvá nemnohá.
 Nebo jakož přichází sen z velikého pracování, tak hlas blázna z množství slov.
@@ -17485,6 +17484,7 @@ A toť jest také přebídná věc, že rovně, jakž přišel, tak odjíti mus�
 K tomu, že po všecky dny své v temnostech jídal, s mnohým zůřením, nemocí a hněvem?
 Aj, toť jsem já spatřil, že dobrá a čistá jest věc jísti a píti a užívati pohodlí ze vší práce své, kterouž kdo vede pod sluncem v počtu dnů života svého, kteréž dal jemu Bůh, nebo to jest podíl jeho;
 A že kterémukoli člověku dal Bůh bohatství a zboží, a dopustil, aby užíval jich, a bral díl svůj, a veselil se z práce své, to jest dar Boží.
+Nebo nebude mnoho pamatovati na dny života svého, proto že Bůh jemu přeje veselí srdce jeho.
 Jest bídná věc, kterouž jsem viděl pod sluncem, a lidem obyčejná:
 Kterému člověku dal Bůh bohatství a zboží i slávu, tak že nemá nedostatku duše jeho v ničemž, čehokoli žádá, a však nedopouští mu Bůh užívati těch věcí, ale jiný leckdos sžíře to, a toť jest marnost a bídná věc.
 Zplodil-li by kdo sto synů, a byl by živ mnoho let, jakkoli rozmnoženi jsou dnové let jeho, nebyl-li život jeho nasycen dobrými věcmi, a neměl by ani pohřbu, pravím, že šťastnější jest nedochůdče nežli on.
@@ -17694,6 +17694,7 @@ Která jest to, kterouž viděti jako dennici, krásná jako měsíc, čistá ja
 Do zahrady vypravené sstoupila jsem, abych spatřila ovoce údolí, abych viděla, kvete-li vinný kmen, a pučí-li se jabloně zrnaté.
 Nezvěděla jsem, a žádost má ponukla mne na vůz přednějších z lidu mého.
 Navrať se, navrať, ó Sulamitská, navrať se, navrať, ať na tě patříme. Co uzříte na Sulamitské? Jako zástup vojenský.
+
 Jak jsou krásné nohy tvé v střevících, dcero knížecí! Okolek bedr tvých jako zápony, dílo ruku výborného řemeslníka.
 Pupek tvůj koflík okrouhlý, ne bez nápoje; břicho tvé jako stoh pšenice obrostlý kvítím.
 Oba tvé prsy jako dvé telátek bliženců srních.
@@ -17707,7 +17708,6 @@ Já jsem milého svého, a ke mně jest žádost jeho.
 Poď, milý můj, vyjděme na pole, přenocujme ve vsech.
 Ráno přivstaneme, na vinice pohledíme, kvete-li vinný kmen, již-li se ukázal začátek hroznů, kvetou-li jablka zrnatá, a tuť dám tobě milosti své.
 Pěkná jablečka vydala vůni, a na dveřech našich všecky rozkoše nové i staré, milý můj, zachovala jsem tobě.
-
 Ó bys byl jako bratr můj požívající prsí matky mé, abych tě naleznuc vně, políbila, a nebyla zahanbena.
 Vedla bych tě, a uvedla do domu matky své, a tu bys mne vyučoval; a jáť bych dala píti vína strojeného, a mstu z jablek zrnatých.
 Levice jeho pod hlavou mou, a pravicí svou objímá mne.
@@ -17897,7 +17897,6 @@ Jestliže by vám pak řekli: Dotazujte se na hadačích a věšťcích, kteří
 K zákonu a svědectví! Pakli nechtí, nechať mluví vedlé slova toho, v němž není žádné záře,
 Až by každý toulati se musil, zbědovaný jsa a hladovitý. I stane se, že se bude, hladovitý jsa, sám v sobě zlobiti, a zlořečiti králi svému a Bohu svému, buď že zhůru pohledí,
 Buď že na zemi popatří, a aj, všudy ssoužení a tma, mrákota, bída i nátisk v temnostech.
-
 A však ne tak obklíčí mrákota té země, kteráž ssoužena bude, jako když se ponejprv nepřítel dotkl země Zabulon a země Neftalím, ani jako potom, když více obtíží, naproti moři, při Jordánu Galilei lidnou.
 Nebo lid tento chodě v temnostech, uzří světlo veliké, a bydlícím v zemi stínu smrti světlo zastkví se.
 Rozmnožil jsi tento národ, ale nezveličils veselé. A však veseliti se budou před tebou, tak jako se veselí ve žni, jako se radují, když dělí kořisti,
@@ -17918,6 +17917,7 @@ Protož z mládenců jeho nepotěší se Pán, a nad sirotky a vdovami jeho nesl
 Nebo roznícena jsouc jako oheň bezbožnost, bodláčí a trní pálí, potom zapálí i houště lesu; pročež rozptýleni budou jako dým u povětří.
 Pro hněv Hospodina zástupů zatmí se země, a ten lid bude jako pokrm ohně. Žádný ani bratra svého šanovati nebude,
 Ale krájeje sobě po pravé straně, však lačněti bude, a zžíraje po levé, však nenasytí se. Jeden každý maso ramene svého žráti bude,
+Manasses Efraima a Efraim Manessesa, oba pak spolu proti Judovi budou. Ve všem tom však neodvrátí se prchlivost jeho, ale předce ruka jeho bude vztažená.
 Běda těm, kteříž ustanovují práva nepravá, a spisovatelům, kteříž těžkosti spisují,
 Aby odstrkovali nuzné od soudu, a vydírali spravedlnost chudých lidu mého, vdovy aby byly kořist jejich, a sirotky aby loupili.
 I což učiníte v den navštívení a zpuštění, kteréž zdaleka přijde? K komu se o pomoc utečete? A kde zanecháte slávy své,
@@ -18953,8 +18953,7 @@ Ty jsi zajisté otec náš; nebo Abraham nic neví o nás, a Izrael nezná nás.
 Pročež jsi nám dal zblouditi, Hospodine, od cest svých, zatvrdil jsi srdce naše, abychom se nebáli tebe? Navratiž se zase pro služebníky své, pokolení dědictví svého.
 Nejšpatnější vládne lidem svatosti tvé, nepřátelé naši pošlapali svatyni tvou.
 My tvoji jsme od věků; nad nimi jsi nikdy nepanoval, aniž nad nimi jméno tvé vzýváno jest.
-Ó bys protrhl nebesa a sstoupil, aby se od přítomnosti tvé hory rozplynouti musily,
-(Jako od rozníceného ohně rozpouštějícího voda vře), abys v známost uvedl jméno své nepřátelům svým, a aby se před tváří tvou národové třásli;
+Ó bys protrhl nebesa a sstoupil, aby se od přítomnosti tvé hory rozplynouti musily, (Jako od rozníceného ohně rozpouštějícího voda vře), abys v známost uvedl jméno své nepřátelům svým, a aby se před tváří tvou národové třásli;
 Jako když jsi činil hrozné věci, jichž jsme se nenadáli, sstoupil jsi, před oblíčejem tvým hory se rozplývaly;
 Èehož se od věků neslýchalo, a ušima nepochopilo, oko nevídalo Boha kromě tebe, aby tak činil tomu, kterýž naň očekává.
 Vyšel jsi vstříc tomu, kdož ochotně činí spravedlnost, a na cestách tvých na tě se rozpomínali. Aj, ty rozhněvals se, proto že jsme hřešili na nich ustavičně, a však zachováni budeme,
@@ -18964,6 +18963,7 @@ Ale již, ó Hospodine, ty jsi otec náš, my hlina, ty pak učinitel náš, a t
 Nehněvejž se tak velmi, Hospodine, aniž se na věky rozpomínej na nepravost. Ó vzhlédniž, prosíme, všickni my lid tvůj jsme.
 Města svatosti tvé obrácena jsou v poušť, Sion v poušť, i Jeruzalém v pustinu obrácen.
 Dům svatosti naší a okrasy naší, v kterémž tě chválívali otcové naši, ohněm zkažen, a cožkoli jsme měli nejvzácnějšího, jest popléněno.
+I zdaliž pro ty věci, Hospodine, se zdržíš? Mlčeti a nás tak velmi trápiti budeš?
 Dal jsem se najíti těm, kteříž se na mne neptávali, nalezen jsem od těch, kteříž mne nehledali, a národu, kterýž se nenazýval jménem mým, řekl jsem: Teď jsem, teď jsem.
 Rozprostíral jsem ruce své na každý den k lidu zpurnému, kteříž chodí cestou nedobrou za myšlénkami svými,
 K lidu, kteříž zjevně popouzejí mne ustavičně, obětujíce v zahradách, a kadíce na cihlách,
@@ -19242,7 +19242,6 @@ Aj, hlas křiku dcery lidu mého z země velmi daleké: Zdali Hospodina není na
 Pominula žeň, dokonalo se léto, a my nejsme vyproštěni.
 Pro potření dcery lidu mého potřín jsem, smutek nesu, užasnutí podjalo mne.
 Což není žádného lékařství v Galád? Což není žádného lékaře tam? Proč tedy není zhojena dcera lidu mého?
-
 Ó kdo mi to dá, aby hlava má byla vodou, a oči mé pramenem slzí, abych dnem i nocí oplakati mohl zmordovaných dcerky lidu svého.
 Ó kdo mne postaví na poušti v hospodě pocestných, abych opustil lid svůj, a odešel od nich; nebo všickni jsou cizoložníci, zběř zpronevěřilých,
 A natahují jazyka svého ke lži jako lučiště své. Zmocnili se na zemi, ale ne k pravdě; nebo ze zlého ve zlé jdou, a mne neznají, praví Hospodin.
@@ -19268,6 +19267,7 @@ Nebo vlezla smrt okny našimi, vešla na paláce naše, aby vyhubila děti z ryn
 Takto praví Hospodin: Nechlub se moudrý v moudrosti své, ani se chlub silný v síle své, aniž se chlub bohatý v bohatství svém.
 Ale v tom nechť se chlubí, kdo se chlubí, že rozumí a zná mne, že já jsem Hospodin, kterýž činím milosrdenství, soud i spravedlnost na zemi; nebo v těch věcech líbost mám, dí Hospodin.
 Aj, dnové jdou, praví Hospodin, v nichž navštívím každého, obřezaného i neobřezaného,
+Egyptské i Judské, a Idumejské i Ammonitské, a Moábské, i všecky, kteříž v nejzadnějším koutě bydlí na poušti. Nebo ti všickni národové jsou neobřezaní, tolikéž všecken dům Izraelský jest neobřezaného srdce.
 Slyšte slovo toto, kteréž mluví k vám Hospodin, ó dome Izraelský.
 Takto praví Hospodin: Cestě pohanů neučte se, aniž se znamení nebeských děste, neboť se jich děsí pohané.
 Ustanovení zajisté těch národů jsou pouhá marnost. Nebo setna dřevo sekerou v lese, dílo rukou řemeslníka,
@@ -21006,6 +21006,11 @@ S vůní libou laskavě vás přijmu, když vás vyvedu z národů, a shromážd
 I poznáte, že já jsem Hospodin, když vás uvedu do země Izraelské, do země té, o kteréž jsem přisáhl, že ji dám otcům vašim.
 A tu se rozpomenete na cesty své a na všecky činy své, jimiž jste se poškvrňovali, tak že sami se býti hodné ošklivosti uznáte, pro všecky nešlechetnosti vaše, kteréž jste činívali.
 Tu poznáte, že já jsem Hospodin, když vám to učiním pro jméno své, ne podlé cest vašich zlých, ani podlé činů vašich porušených, dome Izraelský, praví Panovník Hospodin.
+I stalo se slovo Hospodinovo ke mně, řkoucí:
+Synu člověčí, obrať tvář svou k straně polední, a vypusť jako rosu na poledne, a prorokuj proti lesu toho pole, kteréž jest na poledne.
+A rci lesu polednímu: Slyš slovo Hospodinovo: Takto praví Panovník Hospodin: Aj, já zanítím v tobě oheň, kterýž sežere v tobě každé dřevo zelené i každé dřevo suché; nezhasneť plamen přeprudký, a budou jím opáleny všecky tváře od poledne až na půlnoci.
+I uzří všeliké tělo, že jsem já Hospodin zapálil jej; nezhasneť.
+I řekl jsem: Ach, Panovníče Hospodine, oni mi říkají: Však tento v přísloví nám toliko mluví.
 Opět stalo se slovo Hospodinovo ke mně, řkoucí:
 Synu člověčí, obrať tvář svou k Jeruzalému, a vypusť jako rosu proti místům svatým, a prorokuj proti zemi Izraelské.
 A rci zemi Izraelské: Takto praví Hospodin: Aj, já jsem proti tobě, a vytáhnu meč svůj z pošvy jeho, a vypléním z tebe spravedlivého i bezbožného.
@@ -21038,11 +21043,6 @@ A ačkoli předpovídají tobě marné věci, a hádají tobě lež, aby tě př
 Schovej meč do pošvy jeho. Na místě, na kterémž jsi zplozena, v zemi přebývání tvého, budu tě souditi.
 A vyleji na tě rozhněvání své, ohněm prchlivosti své na tě dmýchati budu, a dám tě v ruku lidí vzteklých, řemeslníků všecko kazících.
 Budeš ohni k sežrání, krev tvá bude u prostřed země, nebudeš připomínána; neboť jsem já Hospodin mluvil.
-
-
-
-
-
 Opět stalo se slovo Hospodinovo ke mně, řkoucí:
 Ty pak synu člověčí, zastával-li bys, zastával-liž bys toho města vražedlného? Raději mu oznam všecky ohavnosti jeho,
 A rci: Takto praví Panovník Hospodin: Přicházíť čas města toho, jenž prolévá krev u prostřed sebe, a dělá ukydané bohy proti sobě, aby se poškvrňovalo.
@@ -21904,9 +21904,6 @@ Shromáždivše se pak knížata, vývodové a vůdcové a hejtmané královšt�
 I mluvil Nabuchodonozor a řekl: Požehnaný Bůh jejich, totiž Sidrachův, Mizachův a Abdenágův, kterýž poslal anděla svého, a vytrhl služebníky své, kteříž doufali v něho, až i rozkazu královského neuposlechli, ale těla svá vydali, aby nesloužili a neklaněli se žádnému bohu, kromě Bohu svému.
 A protož toto já přikazuji, aby každý ze všelikého lidu, národu a jazyku, kdož by koli co rouhavého řekl proti Bohu Sidrachovu, Mizachovu a Abdenágovu, na kusy rozsekán byl, a dům jeho v záchod obrácen, proto že není Boha jiného, kterýž by mohl vytrhovati, jako tento.
 Tedy zvelebil zase král Sidracha, Mizacha a Abdenága v krajině Babylonské.
-Nabuchodonozor král všechněm lidem, národům i jazykům, kteříž bydlí na vší zemi: Pokoj váš rozmnožen buď.
-Znamení a divy, kteréž učinil při mně Bůh nejvyšší, vidělo mi se za slušné, abych vypravoval.
-Znamení jeho jak veliká jsou, a divové jeho jak mocní jsou, království jeho království věčné, a panování jeho od národu do pronárodu.
 Já Nabuchodonozor, užívaje pokoje v domě svém, a kveta na palácu svém,
 Měl jsem sen, kterýž mne zhrozil, a myšlení na ložci svém, a to, což jsem viděl, znepokojilo mne.
 A protož vyšla ode mne ta výpověd, aby uvedeni byli přede mne mudrci Babylonští, kteříž by mi výklad toho snu oznámili.
@@ -21941,6 +21938,9 @@ Při skonání pak těch dnů já Nabuchodonozor pozdvihl jsem očí svých k ne
 A všickni obyvatelé země jako za nic počteni jsou, a podlé vůle své činí mezi vojskem nebeským i obyvateli země, aniž jest kdo, ješto by mu přes ruku dáti mohl, a říci jemu: Co to děláš?
 Téhož času rozum můj navrátil se ke mně, a k slávě království mého ozdoba má, i důstojnost má navrátila se ke mně; nadto i hejtmané moji a knížata má hledali mne, a zmocněn jsem v království svém, a velebnost větší jest mi přidána.
 Nyní tedy já Nabuchodonozor chválím, vyvyšuji a oslavuji krále nebeského, jehož všickni skutkové jsou pravda, a stezky jeho soud, a kterýž chodící v pýše může snižovati.
+
+
+
 Balsazar král učinil hody veliké tisíci knížatům svým, a před nimi víno pil.
 A když pil víno Balsazar, rozkázal přinésti nádobí zlaté a stříbrné, kteréž vynesl Nabuchodonozor otec jeho z chrámu Jeruzalémského, aby z něho pili král i knížata jeho, ženy jeho i ženiny jeho.
 I přineseno jest nádobí zlaté, kteréž vynesli z chrámu domu Božího, kterýž byl v Jeruzalémě, a pili z něho král i knížata jeho, ženy jeho i ženiny jeho.
@@ -21971,6 +21971,7 @@ Tekel, zvážen jsi na váze, a nalezen jsi lehký.
 Peres, rozděleno jest království tvé, a dáno jest Médským a Perským.
 Tedy z rozkazu Balsazarova oblékli Daniele v šarlat, a řetěz zlatý dali na hrdlo jeho, a rozhlašovali o něm, že má býti pánem třetím v království.
 V touž noc zabit jest Balsazar král Kaldejský.
+Darius pak Médský ujal království v letech okolo šedesáti a dvou.
 Líbilo se pak Dariovi, aby ustanovil nad královstvím úředníků sto a dvadceti, kteříž by byli po všem království.
 Nad těmi pak hejtmany tři, z nichžto Daniel přední byl, kterýmž by úředníci onino vydávali počet, aby se králi škoda nedála.
 Tedy Daniel převyšoval ty hejtmany a úředníky, proto že duch znamenitější v něm byl. Pročež král myslil ustanoviti jej nade vším královstvím.
@@ -21999,7 +22000,6 @@ Tedy Darius král napsal všechněm lidem, národům a jazykům, kteříž bydli
 Ode mne vyšlo nařízení toto, aby na všem panství království mého třásli a báli se před Bohem Danielovým; nebo on jest Bůh živý a zůstávající na věky, a království jeho nebude zrušeno, ani panování jeho až do konce.
 Vysvobozuje a vytrhuje, a činí znamení a divy na nebi i na zemi, kterýž vysvobodil Daniele z moci lvů.
 Danielovi pak šťastně se vedlo v království Dariovu, a v království Cýra Perského.
-
 Léta prvního Balsazara krále Babylonského Daniel měl sen a vidění svá na ložci svém, i napsal ten sen krátkými slovy.
 Mluvil Daniel a řekl? Viděl jsem u vidění svém v noci, a aj, čtyři větrové nebeští bojovali na moři velikém.
 A čtyři šelmy veliké vystupovaly z moře, jedna od druhé rozdílná.
@@ -22170,6 +22170,8 @@ Opět počala znovu a porodila dceru. I řekl jemu: Nazov jméno její Loruchám
 Ale nad domem Judským se slituji, a vysvobodím je skrze Hospodina Boha jejich; nebo nevysvobodím jich lučištěm a mečem, ani bojem, koňmi neb jezdci.
 Potom ostavivši Loruchámu, opět počala a porodila syna.
 I řekl: Nazov jméno jeho Loammi; nebo vy nejste lid můj, a já také nebudu váš.
+A však bude počet synů Izraelských jako písku mořského, kterýž ani změřen, ani sečten býti nemůže. A stane se, že místo toho, kdež řečeno jim bylo: Nejste vy lid můj, řečeno jim bude: Synové Boha silného a živého jste.
+I budou shromážděni synové Judští a synové Izraelští spolu, a ustanovíce nad sebou hlavu jednu, vyjdou z této země, ačkoli veliký bude den Jezreel.
 Rcete bratřím vašim: Ó lide můj, a sestrám vašim: Ó milosrdenství došlá.
 Odpor veďte proti matce vaší, dokažte, že ona není manželka má, a že já nejsem muž její, leč odvaruje smilství svých od tváři své, a cizoložství svých z prostřed prsí svých,
 Abych jí nesvlékl do naha, a nepostavil jí tak, jakž byla v den narození svého, a učině ji podobnou poušti, a obrátě ji jako v zemi vyprahlou, umořil bych ji žízní.
@@ -22193,8 +22195,6 @@ Zasnoubím tě sobě také u víře, abys poznala Hospodina.
 I stane se v ten den, že vyslýchati budu, dí Hospodin, vyslýchati budu nebesa, a ona vyslyší zemi.
 Země pak vyslyší obilé, i mest, i olej, a ty věci vyslyší Jezreele.
 Nebo ji rozseji sobě na zemi, a smiluji se nad Loruchámou, Loammi pak řeknu: Lid můj jsi ty, a on dí: Bože můj.
-
-
 Opět řekl mi Hospodin: Ještě jdi, a zamiluj ženu, milou frejíři a cizoložnou, tak jako miluje Hospodin syny Izraelské, ačkoli oni hledí k bohům cizím, a milují kádě vína.
 Tedy zjednal jsem ji sobě z patnácti stříbrných a z půldruhého chomeru ječmene.
 A řekl jsem jí: Za mnoho dnů seď mi, nesmilni, aniž se vdávej za muže, a já také příčinou tvou.
@@ -22318,6 +22318,7 @@ Jakž bych tě vydal, ó Efraime? Jakž bych tě vydal, ó Izraeli? Kterak bych 
 Nevykonámť prchlivosti hněvu svého, nezkazím více Efraima; nebo jsem já Bůh silný, a ne člověk, u prostřed tebe svatý, aniž přitáhnu na město.
 I půjdou za Hospodinem řvoucím jako lev; on zajisté řváti bude, tak že s strachem přiběhnou synové od moře.
 S strachem poběhnou jako ptactvo z Egypta, a jako holubice z země Assyrské, i osadím je v domích jejich, dí Hospodin.
+Obklíčili mne Efraimští lží, a dům Izraelský lstí, když ještě Juda panoval s Bohem silným, a s svatými věrný byl.
 Efraim se větrem pase, a vítr východní honí, každého dne lež a zhoubu množí; nebo smlouvu s Assurem činí, a masti do Egypta donášejí se.
 I s Judou má soud Hospodin; pročež navštívě Jákoba podlé cest jeho, podlé snažností jeho odplatí jemu.
 V životě za patu držel bratra svého, a silou svou knížetsky se potýkal s Bohem.
@@ -22332,7 +22333,6 @@ Zdali toliko v Gálád byla nepravost a marnost? I v Galgala voly obětují, př
 Tamto utekl byl Jákob z krajiny Syrské, kdež sloužil Izrael pro ženu, a pro ženu byl pastýřem;
 Sem pak skrze proroka přivedl Hospodin Izraele z Egypta, též skrze proroka ostříhán jest.
 Vzbudilť Efraim hněv přehořký, a protož krev jeho na něj se vztáhne, a potupu svou vrátí jemu Pán jeho.
-
 Když mluvíval Efraim, býval strach; vznešený byl v Izraeli, ale prohřešiv při Bálovi, tožť umřel.
 A i nyní ještě předce hřeší. Nebo dělají sobě a slévají z stříbra svého podlé rozumu svého strašidla, ješto všecko to není než dílo řemeslníků, o čemž říkají: Lidé, kteříž obětují, telata ať líbají.
 Protož budou jako oblak ranní a jako rosa jitřní, kteráž odchází, jako plevy vichřicí zachvácené z humna, a jako dým z komínu,
@@ -22348,6 +22348,7 @@ Svázánať jest nepravost Efraimova, schován jest hřích jeho.
 Bolesti rodičky přijdou na něj; jest syn nemoudrý, sic jinak nezůstával by tak dlouho v životě matky.
 Z ruky hrobu vyplatím je, od smrti vykoupím je; budu zhoubcím tvým, ó smrti, budu zkažením tvým, ó hrobe, želení skryto bude od očí mých.
 Nebo on mezi bratřími ovoce ponese, ač prv přijde vítr východní, vítr Hospodinův od pouště vstupující, a vysuší studnice jeho, osuší i vrchoviště jeho; onenno rozchvátá poklad všech nejdražších klénotů.
+Zpuštěna bude Samaří, proto že se protivila Bohu svému; od meče padnou, dítky jejich zrozrážíny budou, a těhotné ženy jejich zroztínány.
 Obratiž se, ó Izraeli, cele k Hospodinu Bohu svému, nebo jsi padl příčinou nepravosti své.
 Vezměte s sebou slova, a obraťte se k Hospodinu, a rcete jemu: Sejmi všelikou nepravost, a dej to, což dobrého jest, a budemeť se odplaceti volky rtů našich.
 Assurť nemůže zachovati nás, na koních nepojedeme, aniž díme více dílu rukou našich: Bůh náš; nebo v tobě smilování nalézá sirotek.
@@ -22357,7 +22358,6 @@ Rozloží se ratoléstky jeho, a bude jako oliva okrasa jeho, a vůně jeho jako
 Ti, kteříž by seděli pod stínem jeho, navrátí se, oživou jako obilé, a pučiti se budou jako kmen vinný, jehož památka bude jako vína Libánského.
 Efraime, což jest mi již do modl? Já vyslýchati, a patřiti budu na tě; já jsem jako jedle zelenající se, ze mneť ovoce tvé jest.
 Kdo jest moudrý, porozuměj těmto věcem, a rozumný poznej je; nebo přímé jsou cesty Hospodinovy, a spravedliví choditi budou po nich, přestupníci pak na nich padnou.
-
 Slovo Hospodinovo, kteréž se stalo k Joelovi synu Petuelovu:
 Slyšte to starší, a pozorujte všickni obyvatelé této země, stalo-li se to za dnů vašich, aneb za dnů otců vašich?
 Vypravujte o tom synům svým, a synové vaši synům svým, synové pak jejich rodině potomní.
@@ -22405,32 +22405,32 @@ I budou naplněny stodoly obilím, a oplývati budou presové mstem a olejem.
 A tak nahradím vám léta, kteráž sežraly kobylky, brouci, chroustové a housenky, vojsko mé veliké, kteréž jsem posílal na vás.
 Budete zajisté míti co jísti, a nasyceni jsouce, chváliti budete jméno Hospodina Boha svého, kterýž učinil s vámi divné věci, aniž zahanben bude lid můj na věky.
 A poznáte, že já jsem u prostřed Izraele, a že já Hospodin jsem Bohem vaším, a že není žádného jiného; neboť nebude zahanben lid můj na věky.
+I stane se potom, že vyleji Ducha svého na všeliké tělo, a budou prorokovati synové vaši i dcery vaše; starci vaši sny mívati budou, mládenci vaši vidění vídati budou.
+Nýbrž i na služebníky a na služebnice v těch dnech vyleji Ducha svého,
+A ukáži zázraky na nebi i na zemi, krev a oheň a sloupy dymové.
+Slunce obrátí se v tmu a měsíc v krev, prvé než přijde den Hospodinův veliký a hrozný,
+A však stane se, že kdož by koli vzýval jméno Hospodinovo, vysvobozen bude; nebo na hoře Sion a v Jeruzalémě bude vysvobození, jakož pověděl Hospodin, totiž v ostatcích, kterýchž povolá Hospodin.
 Nebo aj, v těch dnech a v ten čas, když zase přivedu zajatý lid Judský a Jeruzalémský,
 Shromáždím také všecky národy, a svedu je do údolí Jozafat, abych se tam soudil s nimi o lid svůj a dědictví své, Izraele, jejž rozptýlili mezi pohany a zemi mou rozdělili.
 Také o lid můj metali los, a dávali mládence za nevěstku, mladice pak prodávali za víno, aby pili.
 Anobrž, co vy máte proti mně, ó Tyrští a Sidonští, i všecky končiny Filistinské? Zdaliž se mi odplacujete? Jestliže mi se odplacujete, snadněť a vnáhleť i já obrátím odplatu vaši na hlavu vaši,
 Kteříž stříbro mé i zlato mé béřete, a klénoty mé výborné vnášíte do chrámů svých,
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+A syny Judské i syny Jeruzalémské prodáváte synům Javanovým, aby je pryč zavodili od pomezí jejich.
+Aj, já vzbudím je z toho místa, kamž jste je prodali, a obrátím odplatu vaši na hlavu vaši.
+Prodám zajisté syny i dcery vaše v moc synů Judských, i prodadí je Sabejským, do národu dalekého; neboť jest Hospodin mluvil.
+Provolejte to mezi národy, vyhlaste boj, probuďte reků, nechť přitáhnou, a dadí se najíti všickni muži váleční.
+Skujte motyky své v meče, a srpy své v oštípy; ten, kterýž jest mdlý, nechť řekne: Udatný jsem.
+Shromažďte se a přitáhněte všickni národové okolní, a shlukněte se; způsobiž to, ať tam sstoupí, ó Hospodine, rekové tvoji.
+Probudíť se a přitáhnou národové ti do údolé Jozafat; nebo tam se posadím, abych soudil všecky ty národy okolní.
+Přičiňte srp, nebo uzralo obilé; poďte, sstupte, nebo plný jest pres, oplývají kádě; mnohá zajisté jest zlost jejich.
+Ale více hromad, hromad v údolí posekání; nebo blízký jest den Hospodinův, v údolí posekání.
+Slunce a měsíc zatmí se, a hvězdy potratí blesk svůj.
+A Hospodin řváti bude z Siona, a z Jeruzaléma vydá hlas svůj, tak že se třásti budou nebesa i země; nebo Hospodin jest útočiště lidu svého, a síla synů Izraelských.
+I zvíte, že já Hospodin jsem Bohem vaším, kterýž bydlím na Sionu, hoře svatosti své, a tak Jeruzalém bude svatý, a cizí nepůjdou přes něj více.
+I stane se v ten čas, že hory dštíti budou mstem, a pahrbkové oplývati mlékem, a všickni potokové Judští budou plní vody, a studnice z domu Hospodinova vyjde, kteráž zapojí údolé Setim.
+Egypt na zpuštění přijde, a země Idumejská hrozně zpuštěna bude pro násilí synům Judským činěné; nebo vylévali krev nevinnou v zemi jejich.
+Juda pak na věky trvati bude, a Jeruzalém od národu do pronárodu.
+A očistím ty, jejichž jsem krve neočistil; nebo Hospodin přebývá na Sionu.
 Slova Amosova, (kterýž byl mezi pastýři) z Tekoa, kteráž viděl o Izraelovi za dnů Uziáše krále Judského, a za dnů Jeroboáma syna Joasova, krále Izraelského, dvě létě před země třesením.
 I řekl: Hospodin řváti bude z Siona, a z Jeruzaléma vydá hlas svůj, i budou kvíliti salášové pastýřů, a vyschnou pole nejvýbornější.
 Takto praví Hospodin: Pro troji nešlechetnost Damašku, ovšem pro čtveru neodpustím jemu, proto že mlátili Galáda cepami okovanými.
@@ -22614,6 +22614,7 @@ Ale muži ti statečně táhli, chtíce k břehu přistati, však nemohli; nebo 
 I zvolali k Hospodinu, řkouce: Prosímeť, ó Hospodine, abychom nezahynuli pro smrt člověka tohoto, aniž na nás vyhledávej krve nevinné; nebo ty, ó Hospodine, jakž chceš, tak činíš.
 Tedy vzavše Jonáše, uvrhli ho do moře. I přestalo moře bouřiti se.
 Pročež báli se muži ti bázní velikou Hospodina, a obětovali obět Hospodinu, a sliby činili.
+
 Nastrojil pak byl Hospodin rybu velikou, aby požřela Jonáše. I byl Jonáš v střevách té ryby tři dni a tři noci.
 I modlil se Jonáš Hospodinu Bohu svému v střevách té ryby,
 A řekl: Z ssoužení svého volal jsem k Hospodinu, a ozval se mi; z břicha hrobu křičel jsem, a vyslyšel jsi hlas můj.
@@ -22623,8 +22624,7 @@ Obklíčily mne vody až k duši, propast obklíčila mne, lekno otočilo se oko
 Až k spodkům hor dostal jsem se, země závorami svými zalehla mi na věčnost, ty jsi však vysvobodil od porušení život můj, ó Hospodine Bože můj.
 Když se svírala ve mně duše má, na Hospodina jsem se rozpomínal, i přišla k tobě modlitba má do chrámu svatého tvého.
 Kteříž ostříhají marností pouhých, dobroty Boží se zbavují.
-Já pak s hlasem díkčinění obětovati budu tobě; což jsem slíbil, splním. Hojné vysvobození jest u Hospodina.
-Rozkázal pak byl Hospodin rybě té, i vyvrátila Jonáše na břeh.
+Já pak s hlasem díkčinění obětovati budu tobě; což jsem slíbil, splním. Hojné vysvobození jest u Hospodina. Rozkázal pak byl Hospodin rybě té, i vyvrátila Jonáše na břeh.
 I stalo se slovo Hospodinovo k Jonášovi podruhé, řkoucí:
 Vstaň, jdi do Ninive města toho velikého, a kaž proti němu to, což já poroučím tobě.
 Tedy vstav Jonáš, šel do Ninive podlé slova Hospodinova. (Bylo pak Ninive město velmi veliké, cesty tří dnů.)
@@ -22700,7 +22700,6 @@ Pracujž ku porodu a úpěj, dcero Sionská, jako rodička; nebo již vyjdeš z 
 Sbírajíť se nyní sic proti tobě národové mnozí, říkající: Nechť jest poškvrněn Sion, a nechť se podívají na to oči naše.
 Však oni neznají myšlení Hospodinových, aniž rozumějí radě jeho, že je shromažďuje jako snopy na humno.
 Vstaniž a mlať, dcero Sionská; nebo rok tvůj učiním železný, a kopyta tvá učiním ocelivá. I zetřeš národy mnohé, a posvětím Hospodinu jmění jejich, a zboží jejich Pánu vší země.
-
 Sbeřiž se nyní po houfích, ó záškodnice, oblehni nás, nechať bijí holí v líce soudce Izraelského.
 A ty Betléme Efrata, jakžkoli jsi nejmenší mezi tisíci Judskými, z tebe mi vyjde ten, kterýž má býti Panovníkem v Izraeli, a jehož východové jsou od starodávna, ode dnů věčných.
 Protož, ač je vydá v rozptýlení, ažby ta, kteráž rodí, porodila, však ostatek bratří jeho navrátí se s syny Izraelskými.
@@ -22715,6 +22714,7 @@ A vypléním města země tvé, a rozbořím všecky pevnosti tvé.
 Vypléním též kouzly z tebe, a planetářů nebude v tobě.
 Zahladím i rytiny tvé, i obrazy tvé z prostředku tvého, a nebudeš se klaněti více dílu rukou svých.
 Vykořením i háje tvé z prostředku tvého, a zkazím nepřátely tvé.
+A tak v hněvu a v prchlivosti vykonám pomstu nad těmi národy, kteříž nebyli poslušni.
 Slyštež nyní, co praví Hospodin: Vstaň, suď se s těmito horami, a nechť slyší pahrbkové hlas tvůj.
 Slyštež hory rozepři Hospodinovu, i nejpevnější základové země; nebo má rozepři Hospodin s lidem svým, a proti Izraelovi odpor povede.
 Lide můj, cožť jsem učinil? A čím jsem tě obtěžoval? Vydej svědectví proti mně.
@@ -22765,6 +22765,7 @@ Z tebeť vyšel ten, kterýž myslí proti Hospodinu zlé, rádce nešlechetný.
 Takto dí Hospodin: Byť se byli pokojně měli, byliť by tak v rozšíření zůstali aneb by toliko přemrštěni byli; i bylo by to pominulo, a netrápil bych jich více, tak jako jsem trápil.
 Nyní pak polámi jho jeho, aby neleželo na tobě, a to, čímž jsi svázán, roztrhám.
 Nebo přikázaní vydal proti tobě Hospodin, nebudeť rozsíváno ze jména tvého více; z domu Boha tvého vyhladím rytinu i slitinu, a když zlehčen budeš, způsobímť hrob.
+Aj hle na horách těchto nohy potěšené věci zvěstujícího, ohlašujícího pokoj. Slaviž, o Judo, slavnosti své, plň sliby své. Neboť nepokusí se více ani mimo tebe choditi nešlechetný, docelať jest vyhlazen.
 Táhneť zhoubce na tebe, ostříhejž pevnosti, vyhlídej na cestu, posilň bedr, dobře se silou opatř.
 Neboť jest odjal Hospodin pýchu Jákobovu jako pýchu Izraelovu, proto že vyprázdnili je zhoubcové, a réví jejich pokazili.
 Pavéza udatných jeho červená, bojovníci červcem odění, vozové jako pochodně hořící jiskřiti budou v den mustruňku jeho, a jedle hrozně třásti se budou.
@@ -22778,7 +22779,6 @@ Prázdné a vyprázdněné, nýbrž docela zpuštěné bude, a srdce se rozplyne
 Kdež jest peleš lvů a to pastviště lvíčat, kamž chodíval lev, lev i lvíče, a nebylo žádného, kdo by přestrašil.
 Lev, kterýž hojně lovíval mladým svým, a dávíval lvicím svým, kterýž naplňoval loupeží jeskyně své, a peleše své tím, což nahonil?
 Aj, já proti tobě, praví Hospodin zástupů, a popálím na prach vozy tvé, a lvíčata tvá sžíře meč; i vypléním z země loupež tvou, a nebude slyšán více hlas poslů tvých.
-
 Běda městu vražednému, kteréž všecko lži a ukrutenství plné jest, neodchází z něho loupež.
 Praskání bičů a hřmot kol, a dusání koní, a vozů skákání bude.
 Jezdec vyzdvihne třpytící se meč, a blýskající se kopí, i bude množství zbitých, a veliké hromady těl mrtvých, tak že nebude žádného počtu těl mrtvých, až i padati budou přes těla jejich,
@@ -22962,6 +22962,10 @@ Tedy řekl mi anděl, kterýž mluvil ke mně: Volej a rci: Takto praví Hospodi
 A hněvám se náramně na ty národy, kteříž mají pokoj; nebo když jsem já se málo rozhněval, oni pomáhali k zlému.
 Protož takto praví Hospodin: Navrátil jsem se k Jeruzalému milosrdenstvím, dům můj staven bude v něm, praví Hospodin zástupů, a pravidlo vztaženo bude na Jeruzalém.
 Ještě volej a rci: Takto praví Hospodin zástupů: Ještěť se rozsadí města má pro hojnost dobrého; neboť utěší ještě Hospodin Sion, a vyvolí ještě Jeruzalém.
+Tedy pozdvihl jsem očí svých, a uzřel jsem, a aj, čtyři rohové.
+I řekl jsem andělu, kterýž mluvil se mnou: Co jest toto? I řekl mi: To jsou ti rohové, kteříž zmítali Judou, Izraelem a Jeruzalémem.
+Ukázal mi také Hospodin čtyři kováře.
+I řekl jsem: Co jdou dělati tito? I mluvil, řka: Tito jsou rohové, kteříž zmítali Judou, tak že žádný nemohl pozdvihnouti hlavy své. Protož přišli tito, aby je přestrašili, a srazili rohy těch národů, kteříž pozdvihli rohu proti zemi Judské, aby ní zmítali.
 Opět pozdvihl jsem očí svých, a uzřel jsem, a aj muž, v jehož ruce byla šnůra míry.
 I řekl jsem: Kam jdeš? I řekl mi: Měřiti Jeruzaléma, abych viděl, jak veliká širokost jeho, a jak veliká dlouhost jeho.
 A aj, když anděl ten, kterýž mluvil se mnou, vycházel, jiný anděl vycházel jemu vstříc.
@@ -22975,10 +22979,6 @@ Prozpěvuj a vesel se, dcero Sionská; nebo aj, já přijdu a budu bydliti u pro
 I připojí se národové mnozí k Hospodinu v ten den, a budou mým lidem, a budu bydliti u prostřed tebe, i zvíš, že Hospodin zástupů poslal mne k tobě.
 Tehdy dědičně ujme Hospodin Judu, díl svůj, v zemi svaté, a vyvolí zase Jeruzalém.
 Umlkniž všeliké tělo před oblíčejem Hospodinovým, neboť procítí z příbytku svatosti své.
-
-
-
-
 Potom mi ukázal Jozue kněze nejvyššího, stojícího před andělem Hospodinovým, a satana stojícího po pravici jeho, aby se mu protivil.
 Ale Hospodin řekl satanu: Potresciž tě Hospodin, satane, potresciž tě, pravím, Hospodin, kterýž vyvoluje Jeruzalém. Zdaliž tento není jako hlavně vychvácená z ohně?
 Jozue pak oblečen byl v roucha zmazaná, a stál před andělem.
@@ -23205,12 +23205,12 @@ Nýbrž nyní blahoslavíme pyšné. Ti, kteříž páší bezbožnost, vzdělá
 Tehdy ti, kteříž se bojí Hospodina, tytýž mluvili jeden k druhému. I pozoroval Hospodin a slyšel, a psána jest kniha pamětná před ním pro ty, kteříž se bojí Hospodina, a myslí na jméno jeho.
 Tiť budou, praví Hospodin zástupů, v den, kterýž já učiním, mým klínotem, a slituji se nad nimi, jako se slitovává otec nad synem svým, kterýž mu slouží.
 Tehdy obrátíte se, a uzříte rozdíl mezi spravedlivým a bezbožným, mezi tím, kdo slouží Bohu, a tím, kdo jemu neslouží.
-
-
-
-
-
-
+Nebo aj, den ten přichází hořící jako pec, v němž budou všickni pyšní, a všickni pášící bezbožnost jako strniště. I zažhne je ten den, kterýž přijíti má, praví Hospodin zástupů, tak že neostaví jim ani kořene ani ratolesti.
+Vám pak, kteříž se bojíte jména mého, vzejde slunce spravedlnosti, a zdraví bude na paprslcích jeho. Tedy vycházeti budete, a porostete jako telata vykrmená.
+A pošlapáte bezbožné, tak že budou jako popel pod nohami vašimi v den, kterýž já učiním, praví Hospodin zástupů.
+Pamatujtež na zákon Mojžíše služebníka mého, jemuž jsem přikázal na Orébě přednesti všemu Izraeli ustanovení a soudy.
+Aj, já pošli vám Eliáše proroka, prvé nežli přijde den Hospodinův veliký a hrozný,
+Aby obrátil srdce otců k synům, a srdce synů k otcům jejich, abych přijda, neranil země prokletím.
 Kniha (o) rodu Ježíše Krista syna Davidova, syna Abrahamova.
 Abraham zplodil Izáka. Izák pak zplodil Jákoba. Jákob zplodil Judu a bratří jeho.
 Judas pak zplodil Fáresa a Záru z Támar. Fáres pak zplodil Ezroma. Ezrom zplodil Arama.

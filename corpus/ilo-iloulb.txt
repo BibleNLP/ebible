@@ -926,6 +926,7 @@ Kinuna ni Laban kenni Jacob, “Kitaem daytoy a bunton, ken kitaem ti adigi nga 
 Daytoy a bunton ket saksi, ken ti adigi ket saksi a saanakto a lumabes kenka iti daytoy a bunton ken saanka a lumabes kaniak iti daytoy a bunton ken daytoy nga adigi, tapno agaramid iti pakadangran.
 Ti Dios koma ni Abraham, ken ti Dios ni Nahor, ti Dios dagiti ama da, ti mangukom kadata. Nagsapata ni Jacob iti nagan ti Dios, kenkuana a pagbutbutngan ti amana a ni Isaac.
 Nangidaton ni Jacob iti daton iti dayta a bantay ket inayabanna dagiti kakabagianna a mangan. Nanganda ken pinalabasda ti rabii iti bantay.
+Nariing ni Laban a nasapa iti kabigatanna, inagkanna dagiti appokona ken dagiti putotna a babbai ket binendisionanna ida. Kalpasanna, pimmanaw ni Laban ket nagsubli iti pagtaenganna.
 Intuloy met ni Jacob ti panagdaliasatna, ket sinabat isuna dagiti anghel ti Dios.
 Idi nakita ida ni Jacob, kinunana, “Daytoy ket kampo ti Dios”, isu nga inawaganna dayta a lugar iti Mahanaim.
 Nangibaon ni Jacob kadagiti mensahero nga umun-una ngem isuna a mapan iti kabsatna a ni Esau, iti daga ti Seir, iti rehion ti Edom.
@@ -958,7 +959,6 @@ Sinaludsod ni Jacob kenkuana, “Pangngaasim ta ibagam kaniak ti naganmo.” Kin
 Pinanaganan ni Jacob ti lugar a Peniel ta kinunana, “Nakitak ti Dios iti rupan-rupa, ket naisalakan ti biagko.”
 Lumgaken ti init idi pumanaw ni Jacob idiay Peniel. Agpilaypilay isuna gapu iti patongna.
 Dayta ti makagapu no apay nga agingga iti daytoy nga aldaw ket saan a kankanen dagiti tattao ti Israel ti pennet iti patong nga adda iti nagsuopan iti patong, gapu ta dinangran ti lalaki dagidiay a pennet bayat iti panaglagisi ti patong ni Jacob.
-
 Timmangad ni Jacob ket, adtoy, sumungsungad ni Esau, ken kadwana iti 400 a lallaki. Biningay ni Jacob dagiti ubbing kada Lea, Raquel ken kadagiti dua nga adipen a babbai.
 Ket impasangona dagiti adipen a babbai ken dagiti annakda, simmaruno ni Lea ken dagiti annakna, ken simmaruno ni Raquel kenni Jose a kauddian iti amin.
 Immun-una isuna ngem kadakuada. Nagpakleb isuna iti naminpito a daras agingga a nakaasideg isuna iti kabsatna.
@@ -1709,10 +1709,6 @@ Ngem inaramid dagiti salamangkero ti Egipto ti isu met laeng a banag babaen iti 
 Kalpasanna, timmalikod ni Faraon ket napan iti balayna. Saanna pay nga impangag daytoy.
 Nagkali dagiti amin nga Egipcio iti aglawlaw ti karayan para iti danum a mainum, ngem saanda a mainum ti mismo a danum ti karayan.
 Pito nga aldaw ti naglabas kalpasan a dinidigra ni Yahweh ti karayan.
-
-
-
-
 Kalpasanna, nakisao ni Yahweh kenni Moises, “Mapanka kenni Faraon ket ibagam kenkuana, 'Kinuna ni Yahweh daytoy: “Palubosam a pumanaw dagiti tattaok tapno makapagdayawda kaniak.
 No agkedkedka a mangpalubos kadakuada, parigatekto amin a pagiliam babaen kadagiti tukak.
 Mapunnonto kadagiti tukak ti karayan. Sumrek ken umulidanto iti balaymo, iti silidmo, ken iti pagiddaam. Mapandanto kadagiti balay dagiti adipenmo. Mapandanto kadagiti tattaom, kadagiti paglutoam, ken kadagiti pagmasaam.
@@ -1741,6 +1737,10 @@ Pinaayaban ni Faraon da Moises ken Aaron ket kinuna, “Mapankayo, agidatonkayo 
 Kinuna ni Moises, “Saan a rumbeng nga aramidenmi dayta, ta dagiti daton nga aramidenmi para kenni Yahweh ket makarimon kadagiti Egipcio. No agidatonkami iti sangoananda iti makarimon kadagiti Egipcio, saandakami kadi a batoen?
 Saan, tallo nga aldaw a panagdaliasat iti let-ang ti masapul nga aramidenmi tapno agidaton kenni Yahweh a Diosmi, kas imbilinna kadakami.”
 Kinuna ni Faraon, “Palubosankayo a mapan ken agidaton kenni Yahweh a Diosyo idiay let-ang. Saankayo laeng nga umadayo unay. Ken ikararagandak.”
+Kinuna ni Moises, “Apaman a rumuarak ditoy, Agkararagakto kenni Yahweh a panawannaka dagiti pangen dagiti ngilaw, sika Faraon, ken dagiti adipenmo ken tattaom inton bigat. Ngem masapul a saannakami manen nga allilawen babaen iti saanmo a panangpalubos kadagiti tattaomi a mapan agidaton kenni Yahweh.”
+Rimmuar ni Moises iti ayan ni Faraon ket nagkararag kenni Yahweh.
+Inaramid ni Yahweh daytoy kas dinawat ni Moises: inikkatna dagiti pangen dagiti ngilaw manipud kenni Faraon, kadagiti adipenna, ken kadagiti tattaona. Awan ti uray maysa a nabati.
+Ngem iti daytoy a tiempo pinatangken manen ni Faraon ti pusona, ket saanna a pinalubosan dagiti tattao a mapan.
 Kalpasanna, kinuna ni Yahweh kenni Moises, “Mapanka kenni Faraon ket ibagam kenkuana, ‘Ibagbaga daytoy ni Yahweh, ti Dios dagiti Hebreo: “Palubosam dagiti tattaok a mapan tapno dayawendak.”
 Ngem no saanmo ida a palubosan, no pagtalinaedem latta ida,
 ket iyunnatto ni Yahweh ti imana kadagiti tarakenmo nga ayup idiay kataltalonan, kas kadagiti kabalio, kadagiti asno, kadagiti kamelio, kadagiti pangen ken arbanmo ket mangiyeg daytoy iti nakaro a sakit.
@@ -2112,7 +2112,6 @@ No lukatan ti maysa a tao ti abot, wenno agkali ti maysa a tao iti abot ken saan
 rumbeng a bayadan ti akinkukua iti abot ti napukaw. Rumbeng a mangted isuna iti kuarta iti akinkukua iti natay nga ayup, ket baginanto ti natay nga ayup.
 No madangran ti baka ti maysa a tao ti baka ti sabali a tao a pakaigapuan ti pannakatay ti baka, ket masapul nga ilakoda ti nabiag a baka ket paggudduaanda ti bayadna, ken masapul a paggudduaanda pay ti natay a baka.
 Ngem no nalataken nga ugali ti baka ti mangsangdo iti napalabas a panawen, ken saan nga impupok ti akinkukua daytoy, rumbeng a bayadanna ti baka iti baka, ken kukuananto ti natay nga ayup.
-
 No agtakaw ti maysa a tao ti maysa a baka wenno karnero ket patayenna wenno ilakona daytoy, ket masapul nga agbayad isuna iti lima a baka para iti maysa a baka, ken uppat a karnero para iti maysa a karnero.
 No adda mannanakaw a natiliw nga umun-uneg iti maysa a balay, ken no nadangran isuna ket matay, awan ti siasinoman a mapabasol iti pammapatay gapu kenkuana iti dayta a pasamak.
 Ngem no simmingisingen ti init sakbay nga agtakaw isuna, mapabasolto iti pammapatay ti tao a mangpatay kenkuana. Masapul a bayadan ti mannanakaw ti tinakawna. No awanan isuna, rumbeng ngarud a mailako isuna gapu iti panagtakawna.
@@ -2143,6 +2142,7 @@ ta dayta laeng ti pangkalubna; daytoy ket kawesna para iti bagina. Ania pay ngar
 Didak tabtabbaawan, a Dios, wenno ilunod ti mangiturturay kadagiti tattaoyo.
 Masapul a saanyo nga ipaidam dagiti datonyo manipud kadagiti apityo wenno ti pagpespesan ti ubasyo. Masapul nga idatonyo kaniak ti inauna nga anakyo a lalaki.
 Masapul nga aramidenyo met laeng daytoy kadagiti baka wenno karneroyo. Iti pito nga aldaw ket agtalinaedda kadagiti inada, ngem iti maikawalo nga aldaw, masapul nga idatonyo ida kaniak.
+Agbalinkayonto a tattao a nailasin para kaniak. Isu a masapul a saankayo a mangan iti aniaman a karne a rinangrangkay dagiti ayup idiay taltalon. Ngem ketdi, masapul nga ipuruakyo dagitoy kadagiti aso.
 Masapul a saankayo nga agipadamag iti palso maipanggep iti siasinoman. Saankayo a makikaddua iti nadangkes a tao tapno agbalinkayo nga ulbod a saksi.
 Masapul a saankayo a sumurot iti kaadduan nga agaramid iti dakes wenno agsaksi kabayatan nga ay-ayunanyo ti kaaduan tapno mangballikug iti hustisia.
 Masapul a saanyo nga ayunan ti nakurapay a tao iti kasona.
@@ -2848,13 +2848,6 @@ Masapul a maay-ayona ni Yahweh gapu ti naaramidna a saan a nasayaat maipanggep i
 No agbasol ti siasinoman ken agaramid iti aniaman a banag nga imbilin ni Yahweh a saan a rumbeng nga aramiden, uray no saanna nga ammo daytoy, nagbiddut latta isuna ket masapul a baklayenna ti nagbiddutanna.
 Masapul a mangiyeg isuna iti ayan ti padi iti kalakian a karnero nga awan mulitna manipud iti arban, a magatadan iti agdama a gatad, a kas daton a pangsupapak iti biddut. Ket mangaramidto ti padi iti pangabbong para kenkuana maipapan iti basol a naaramidna, a saanna nga ammo, ket mapakawanto isuna.
 Daytoy ket daton a pangsupapak iti biddut, ken pudno a nagbiddut isuna iti sangoanan ni Yahweh.”
-
-
-
-
-
-
-
 Nagsao ni Yahweh kenni Moises, a kunana,
 “No agbasol ti siasinoman ken aglabsing iti linteg a maibusor kenni Yahweh, kas iti panaglibak iti kaarubana maipapan iti maysa a banag a naitalek kenkuana, wenno no kaurenna wenno takawanna isuna, wenno indadanesna ti kaarubana,
 wenno nakabirok iti maysa a banag a napukaw ti kaarubana ken ilibakna ti maipanggep iti daytoy, ket pagsapataanna ti inuulbod, wenno kadagiti kastoy a banbanag a pagbasolan dagiti tattao,
@@ -2878,6 +2871,13 @@ Isu a nagsao manen ni Yahweh kenni Moises, a kunana,
 Mailutonto daytoy iti pariok nga adda ti lanana. Inton naan-anayen a nabasa daytoy, ipanmonto daytoy iti uneg. Iti napidapidaso a naluto a daton a bukbukel ket idantonmonto daytoy tapno mangparnuay ti nabanglo nga ayamuom a para kenni Yahweh.
 Ti anak a lalaki ti kangatoan a padi nga agbalinto a barbaro a kangatoan a padi manipud kadagiti putotna a lallaki ti mangidatonto iti daytoy. Kas naibilin iti agnanayon, amin dagitoy ket mapuoranto a maipaay kenni Yahweh.
 Ti tunggal daton a bukbukel iti padi ket mapuoranto a naan-anay. Masapul a saan a kanen daytoy.”
+Nagsao manen ni Yahweh kenni Moises, a kunana,
+“Agsaoka kenni Aaron ken kadagiti annakna a lallaki, a kunaem, “Daytoy ti linteg iti daton a gapu iti basol. Masapul a mapapatay ti daton a gapu iti basol iti lugar a pangpatpatayan ti daton a mapuoran iti sangoanan ni Yahweh. Daytoy ket kasasantoan.
+Ti padi a mangidaton iti daytoy a para iti basol ket kanennanto daytoy. Masapul a makan daytoy iti nasantoan a disso iti paraangan ti tabernakulo.
+Aniaman a maisagid iti karnena ket agbalinto a nasantoan, ken no maiparsiak ti dara iti aniaman a lupot, masapul a labaanyo daytoy, ti paset a naparsiakan, iti nasantoan a disso.
+Ngem ti dinamili a banga a nakaipaburekanna ket masapul a maburak. No naipaburek daytoy iti bronse a banga, masapul a marasrasan ken mabuggoan daytoy iti nadalus a danum.
+Siasinoman a lalaki kadagiti papadi ket mabalin a mangan iti daytoy gapu ta daytoy ket kasasantoan.
+Ken awan ti daton a gapu iti basol ti mabalin a kanen a ti darana ket naiserrek iti tabernakulo a mangaramid iti seremonia ti pannakadalus iti nasantoan a disso. Masapul a mapuoran daytoy.
 Daytoy ti linteg iti daton a pangsupapak iti biddut. Kasasantoan daytoy.
 Masapul a papatayenda ti daton a pangsupapak ti biddut iti disso a pangpatpatayanda iti daytoy, ken masapul nga iwarsida ti darana iti tunggal sikigan ti altar.
 Amin a taba iti daytoy ket maidatonto; ti nalukmeg nga ipus, ti taba a nangbalkot kadagiti lalaem,
@@ -4228,6 +4228,21 @@ Nagungap ti daga ket inalun-onna ida, agraman dagiti pamiliada ken dagiti amin a
 Isuda ken amin a pamiliada ket nagpababa a sibibiag idiay sheol. Nagkaem ti daga a nangalun-on kadakuada ket iti kastoy a wagas, nagpukawda iti nagtetengngaan dagiti tattao.
 Nagtataray amin nga Israel nga adda iti aglawlawda nga agiikkis. Impukpukkawda, “Amangan no alun-unennatayo met ti daga!”
 Kalpasanna, simgiab ti apuy manipud kenni Yahweh ket inuramna ti 250 a lallaki a nagidaton kadagiti insenso.
+Nagsao manen ni Yahweh kenni Moses ket kinunana,
+“Kasaritam ni Eleazar nga anak ni Aaron a padi ket ibagam kenkuana nga alaenna dagiti insenserio iti ayan dagiti agbegbeggang a bangkay, ta naidaton kaniak dagiti insenserio. Ket masapul nga iwarawarada dagiti beggang.
+Alaenyo dagiti insenserio dagiti natay gapu kadagiti basolda. Maaramid koma dagitoy a napitpit a pangkalub iti altar. Indaton idi dagiti lallaki dagitoy iti sangoanak, isu a naidaton dagitoy kaniak. Pagilasinanto dagitoy iti presensiak kadagiti tattao ti Israel.”
+-
+Innala ni Eleazar a padi ti tanso nga insenserio nga inaramat dagiti lallaki a nauram. Pinitpitna dagitoy a kas pangkalub iti altar, a kas imbaga ni Yahweh kenkuana babaen kenni Moses. Agbalinto dagitoy a palagip kadagiti tattao ti Israel, tapno awan ti tao a saan a nagtaud iti kaputotan ni Aaron ti umay tapno mangipuor iti insenso iti sangoanan ni Yahweh. Iti kastoy a wagas, awanto ti tao nga agbalin a kasla kenni Kora ken kadagiti bunggoyna.
+Ngem iti sumaruno nga agsapa, nagsasao iti maibusor kada Moises ken Aaron dagiti amin a tattao ti Israel. Kinunada, “Pinatayyo dagiti tattao ni Yahweh.”
+Ket napasamak daytoy, idi naguummong dagiti tattao a bimmusor kada Moses ken Aaron, idi kimmitada iti tabernakulo ket pagammoan, naimatanganda a salsallukuban ti ulep daytoy. Nagparang ti dayag ni Yahweh
+ket napan da Moises ken Aaron iti sangoanan ti tabernakulo.
+Kalpasanna, nagsao ni Yahweh kenni Moises, Kinunana,
+“Umadayokayo iti sangoanan dagitoy a tattao tapno maibusko ida iti apagdarikmat. Ket nagpakleb da Moises ken Aaron.
+Kinuna ni Moises kenni Aaron, “Alaem ti insenserio, kargaam daytoy iti beggang manipud iti altar, kargaam daytoy iti insenso, iyapuram dagitoy nga ipan iti ayan dagiti tattao ket mangaramidka iti pakapakawanan dagiti basolda, gapu ta umayen ti pungtot ni Yahweh. Nangrugin ti didigra.”
+Inaramid ngarud ni Aaron ti imbilin ni Moises. Nagtaray isuna iti tengnga dagiti tattao. Nagwarasen a dagus ti didigra kadagiti tattao, isu nga ingkargana ti insenso ket inaramidna ti seremonia a pakapakawanan ti basol dagiti tattao.
+Nagtakder ni Aaron iti nagbaetan dagiti natay ken dagiti sibibiag; iti kastoy a wagas napasardeng ti didigra.
+Agdagup iti 14, 700 ti bilang dagiti natay iti didigra, malaksid kadagiti natay a kadua ni Kora.
+Nagsubli ni Aaron iti ayan ni Moises iti pagserkan ti tabernakulo ket nagsardengen ti didigra.
 Nagsao ni Yahweh kenni Moises. Kinunana,
 “Agsaoka kadagiti tattao ti Israel. Mangalaka kadagiti sarukod manipud kadakuada, maysa iti tunggal tribu dagiti kapuonan. Mangalaka iti sangapulo ket dua a sarukod, maysa iti tunggal mangidadaulo iti tunggal tribu. Isuratmo ti nagan ti tunggal tao iti sarukodna.
 Masapul nga isuratmo ti nagan ni Aaron iti sarukod ni Levi. Masapul nga adda maysa a sarukod iti tunggal mangidadaulo manipud iti tribu ti kapuonanna.
@@ -4241,21 +4256,6 @@ Kinuna ni Yahweh kenni Moises, “Ikabilmo ti sarukod ni Aaron iti sangoanan ti 
 Inaramid ni Moises ti imbilin ni Yahweh kenkuana.
 Nagsao dagiti tattao ti Israel kenni Moises ket kinunada, “Mataykaminto ditoy. Mapukawkaminto amin!
 Amin nga umay, matayto amin nga umasideg iti tabernakulo ni Yahweh. Rumbeng kadi a mapukawtayo amin?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Kinuna ni Yahweh kenni Aaron, “Sika, dagiti annakmo a lallaki, ken dagiti puli ti kapuonam ti mangsagaba iti amin a basol a naaramid a maibusor iti santuario. Ngem sika laeng ken dagiti annakmo a lallaki a kaduam ti mangsagaba iti amin a basol nga inaramid ti siasinoman nga adda iti kinapadi.
 No maipapan kadagiti padam a kameng iti tribu ni Levi, ti tribu dagiti kapuonam, nasken nga ikuyogmo ida tapno makitiponda kenka ken matulongandaka inton agserbika ken dagiti annakmo a lallaki iti sango ti nasagradoan a tolda ti pammaneknek iti tulag.
 Nasken nga agserbida kenka ken iti entero a tolda. Nupay kasta, masapul a saanda nga umasideg iti aniaman a banag nga adda iti nasantoan a disso wenno iti aniaman nga adda pakainaiganna iti altar, ta no saan ket mataykayonto met.
@@ -4647,6 +4647,7 @@ Masapul a saankayo nga agtrabaho. Masapul a mangidatagkayo iti daton a maipuor a
 Masapul nga idatagyo dagiti daton a bukel ken datonda a mainom a maipakuyog iti kalakian a baka, iti kalakian a karnero, ken kadagiti karnero, adu a daton a kas naibilin kadakami.
 Masapul a mangidatagkayo iti kalakian a kalding a kas daton gapu iti basol a mainayon kadagiti inaldaw a daton a maipuor, kadagiti daton a bukelna, ken kadagiti datonda a mainom.
 Dagitoy ti masapul nga idatagyo kenni Yahweh iti kaaldawan ti fiestayo. Mainayon dagitoy kadagiti sapatayo ken daton a nagtaud iti kaungganyo. Masapul nga idatagyo dagitoy a kas daton a maipuor, daton a bukel, daton a mainom, ken daton a panagkakadua.”
+Imbaga ni Moises kadagiti tattao ti Israel dagiti amin nga imbilin ni Yahweh nga ibagana.
 Nagsao ni Moises kadagiti panguloen dagiti tribu dagiti tattao ti Israel. Kinunana, “Daytoy ti imbilin ni Yahweh.
 No agsapata ti siasinoman kenni Yahweh, wenno agkari nga aramidenna ti maysa a banag, masapul a saanna a labsingen ti saona. Masapul a salimetmetanna ti karina nga aramidenna amin a rummuar iti ngiwatna.
 No agsapata ti maysa a balasang nga agnanaed iti balay ti amana ken agkari kenni Yahweh ken ikarina nga aramidenna ti maysa a banag,
@@ -4663,7 +4664,6 @@ Tunggal isapata wenno ikari ti maysa a babai ket mabalin a pasingkedan wenno was
 Ngem no awan ti ibaga ti lalaki kenkuana iti inaldaw, pasingkedanna ngarud dagiti amin nga insapatana wenno inkarina. Pinasingkedanna dagitoy gapu ta awan pulos ti imbagana kenkuana iti tiempo a nangngeganna dagitoy.
 Ket no padasen ti lalaki a waswasen dagiti insapata ti asawana iti nabayagen a tiempo kalpasan a nangngeganna daytoy, ket isuna ti agsagaba kadagiti basol ti asawana.”
 Dagitoy dagiti alagaden nga imbilin ni Yahweh kenni Moises nga iwaragawagna—dagiti alagaden para iti nagbaetan ti lalaki ken ti asawana ken ti nagbaetan ti ama ken ti anakna a babai no adda isuna iti kinaagtutubona iti pamilia ti amana.
-
 Nagsao ni Yahweh kenni Moises ket kinunana,
 “Ibalsam dagiti tattao ti Israel a maibusor kadagiti Medianita. Kalpasan a maaramidmo dayta, matayka ket maitiponkanto kadagiti tattaom.”
 Isu a nagsao ni Moises kadagiti tattao. Kinunana, “Armasanyo dagiti sumagmamano a lallakiyo para iti gubat tapno mabalinda a makiranget iti Median ket ipatungpalda ti panangibales ni Yahweh iti daytoy.
@@ -5271,6 +5271,7 @@ Ngilinenyo ken denggenyo amin dagitoy a sasao nga ibilinko kadakayo, tapno sumay
 No dadaelen ni Yahweh a Diosyo dagiti nasion iti sangoananyo, inton serrekenyo tapno tagikuaen dagitoy, ket matagikuayo dagitoy, ket agnaedkayo iti dagada,
 Agannadkayo tapno saankayo a mapalab-ogan iti panangsursurotyo kadakuada, kalpasan a nadadaelda iti sangoananyo—mapalab-ogankayo iti panangammo kadagiti diosda, iti panagdamdamag, ''Kasano ti panagdaydayaw dagitoy a nasion kadigiti diosda? Kastanto met ti aramidek.''
 Saanyonto nga aramiden dayta kas panangraemyo kenni Yahweh a Diosyo, ta amin a banag a makarimon ken kagurgura ni Yahweh, ket inaramidda kadagiti diosda; puoranda pay dagiti annakda a lallaki ken babbai para kadagiti diosda.
+Aniaman nga ibilinko kadakayo, ngilinenyo daytoy. Saanyo a kissayan wenno nayunan daytoy.
 No adda iti tumakder kadakayo a maysa a profeta wenno mangilawlawag kadagiti tagtagainep, ken no ikkannakayo iti maysa a pagilasinan wenno nakaskasdaaw,
 ket no mapasamak ti pagilasinan wenno nakaskasdaaw, nga insaona kadakayo ket kunaenna, 'Intayo sumurot kadagiti sabali a dios, a saanyo pay a naam-ammo, ket agdayawtayo kadakuada,'
 saanyo a denggen dagiti sasao dayta a profeta, wenno dayta a mangilawlawag kadagiti tagtagainep; ta susuotennakayo ni Yahweh a Diosyo tapno maammoanna no ay-ayatenyo isuna iti isu-amin a puso ken kararuayo.
@@ -5289,7 +5290,6 @@ ket awan duadua a rautenyonto dagiti agnanaed iti dayta a siudad babaen iti tade
 Urnongenyo amin dagiti nasamsam iti tengnga iti dalanda ken puoranyo ti siudad, kasta met dagiti amin a nasamsamna—para kenni Yahweh a Diosyo. Agbalinto a gabsuon ti pannadadael ti siudad iti agnanayon, masapul a saanen a pulos a maipatakder manen.
 Masapul nga awan ti dumket iti imayo kadagiti banbanag a nailasin a madadael. Masapul a daytoy ti mapasamak, tapno ibabawinto ni Yahweh ti kinauyong ti ungetna, kaasiannakayo, makipagrikna kadakayo, ken paadoenna ti bilangyo, kas insapatana kadagiti ammayo.
 Aramidennanto daytoy gapu ta dumdumngegkayo iti timek ni Yahweh a Diosyo, tapno salimetmetanyo amin dagiti bilinna nga ibilbilinko kadakayo ita nga aldaw, nga aramidenyo ti umno kadagiti mata ni Yahweh a Diosyo.
-
 Dakayo dagiti tattao ni Yahweh a Diosyo. Saanyo a sugaten dagiti bagbagiyo, wenno kiskisan ti aniaman a paset ti rupayo para iti natay.
 Ta maysakayo a nasion a nailasin para kenni Yahweh a Diosyo, ken pinilinakayo ni Yahweh nga agbalin a tattaona para iti bukodna a sanikua, nga ad-adda ngem kadagiti amin a tattao nga adda iti rabaw ti daga.
 Masapul a saankayo a mangan iti aniaman a banag a makarimon.
@@ -5499,6 +5499,7 @@ Ngem awan ti masapul nga aramidem iti babai; awan ti basol a maikari iti pannaka
 Ta nasarakanna isuna idiay talon; nagpukkaw ti babai a naitulag a maiyasawa, ngem awan ti mangisalakan kenkuana.
 No masarakan ti maysa a lalaki ti maysa a birhen a babai a saan a naitulag a maiyasawa, ket no gammatanna isuna ket kaiddaenna isuna, ket no nasukalan ida,
 masapul ngarud a mangted ti lalaki a nangkaidda kenkuana iti lima pulo a siklo ti pirak iti ama ti babai, ket masapul nga agbalin isuna nga asawana, gapu ta imbabainna isuna. Saanna a mabalin a papanawen isuna bayat ti amin nga al-aldawna.
+Masapul a saan nga alaen ti maysa a lalaki ti asawa ti amana a kas kukuana; masapul a saanna nga alaen dagiti karbengan ti panagasawa ti amana.
 Saan a maibilang iti gimong ni Yahweh ti siasinoman a lalaki a nadadael wenno naputed ti mabagbagina.
 Awan iti bastardo nga anak iti maibilang iti gimong ni Yahweh; agingga iti maikasangapulo a henerasion dagiti kaputotanna, awan kadakuada iti maibilang iti gimong ni Yahweh.
 Saan a maibilang iti gimong ni Yahweh iti Ammonita wenno Moabita; agingga iti maikasangapulo a henerasion dagiti kaputotanna, awan kadakuada iti maibilang iti gimong ni Yahweh.
@@ -5524,7 +5525,6 @@ Ngem no saankayo nga agsapata, saan nga agbalin a basolyo daytoy.
 Nasken a tungpalen ken aramidenyo ti imbalikas dagiti bibigyo; segun iti insapatayo kenni Yahweh a Diosyo, aniaman a banag a siwayawaya nga inkari ti ngiwatyo.
 No mapankayo iti kaubasan ti kaarrubayo, mabalinyo ti mangan kadagiti ubas iti kaykayatyo, ngem saankayo a mangikabil iti aniaman iti labbayo.
 No mapankayo iti katrigoan ti kaarrubayo, mabalinyo ti agpuros kadagiti bukel, ngem saankayo nga agaramat iti kumpay iti katrigoan ti kaarrubayo.
-
 No mangasawa iti lalaki ket pakasaranna ti babai, no awan masarakanna a pabor iti imatangna gapu ta adda natakuatanna a saan a maitutup a banag iti babai, ket nasken a suratanna ti babai iti panangisina, ikabilna daytoy iti imana, ket papanawenna isuna iti balayna.
 Inton nakapanawen ti babai iti balayna, mabalinnan ti mapan ket agbalin nga asawa iti sabali a lalaki.
 No guraen iti maikadua nga asawa a lalaki ti babai ket suratanna iti pammaneknek ti panangisina, ikabilna daytoy iti ima ti babai, ket papanawenna isuna iti balayna; wenno no matay ti maikadua nga asawa ti babai, ti lalaki a nangala kenkuana nga agbalin nga asawana—
@@ -5679,7 +5679,6 @@ Saankayonto a makasarak iti nam-ay kadagitoy a nasion, ken awanto ti panaginana 
 Nakabitinto ti biagyo iti panagdua-dua iti sangoananyo; mabutbutengkayonto iti tunggal rabii ken aldaw ket awanankayonto iti talged iti amin a biagyo.
 Ibagayonto iti bigat, 'Rabii koman!' ken iti rabii ibagayo, 'Bigat koman!' gapu iti buteng iti pusoyo ken kadagiti banbanag a makitkitanto dagiti matayo.
 Ipannakayonto manen ni Yahweh idiay Egipto babaen kadagiti bangka, iti dalan nga imbagak kadakayo, 'Saanyonto a makita manen ti Egipto ni kaanoman.' Ilakoyonto ti bagiyo sadiay kadagiti kabusoryo kas tagabu a lalaki ken babai, ngem awanto ti gumatang kadakayo.”
-
 Dagitoy dagiti sasao nga imbilin ni Yahweh kenni Moises nga ibagana kadagiti tattao ti Israel idiay daga ti Moab, dagiti sasao a nainayon iti tulag nga inaramidna kadakuada idiay Horeb.
 Inayaban ni Moises dagiti amin nga Israelita ket kinunana kadakuada. “Nakitayo amin a banag nga inaramid ni Yahweh iti sangoanan dagiti matayo idiay daga ti Egipto kenni Paraon, kadagiti amin nga adipenna, ken kadagiti amin a dagana—
 dagiti napalalo a panagsagaba a nakita dagiti matayo, dagiti pagilasinan, ken dagitoy kasta unay a nakakaskasdaaw.
@@ -5708,6 +5707,7 @@ Ket ibaganto dagiti tattao, “ Daytoy ket gapu ta sinalungasingda ti katulagand
 ken gapu ta napan ken nagdaydayawda kadagiti sabali a dios ken nagrukbabda kadakuada, dagiti dios a saanda nga am-ammo ken saanna nga inted kadakuada.
 Simged ngarud ti unget ni Yahweh maibusor ti daytoy a daga, tapno iyegna iti daytoy dagiti amin a lunod a naisurat iti daytoy a libro.
 Pinarut ida ni Yahweh manipud iti dagada gapu iti unget, pungtot ken iti napalalo a luksaw, ken imbellengna ida iti sabali a daga agingga ita nga aldaw.'
+Kukua laeng ni Yahweh a Diostayo dagiti palimed a banbanag, ngem dagiti banbanag a naipakaammo ket kukuatayo ken dagiti kaputotantayo iti agnanayon, tapno maaramidtayo amin a sasao daytoy a linteg.
 Inton umay kadakayo amin dagitoy a banbanag, dagiti bendision ken dagiti lunod nga inkabilko iti sangoananyo, ket no lagipenyo dagitoy kadagiti amin a dadduma a nasion a nangiturongan ni Yahweh a Diosyo kadakayo,
 ken inton agsublikayo kenni Yahweh a Diosyo ken agtulnogkayo iti timekna, surotenyo amin dagiti ibilbilinko kadakayo ita nga aldaw— dakayo ken dagiti annakyo — iti isu-amin a pusoyo ken iti isu-amin a kararuayo,
 ket ibabawinto ni Yahweh ti pannakaibaludyo ken maasi isuna kadakayo; agsublinto isuna ken ummongennakayonto manipud kadagiti amin a tattao a nangiwarasan ni Yahweh a Diosyo kadakayo.
@@ -7772,6 +7772,7 @@ Ngem awan ammo ti agtutubo a lalaki. Da laeng Jonatan ken David ti makaammo iti 
 Inted ni Jonatan dagiti igamna iti agtutubona a lalaki ket kinunana kenkuana, “Mapankan, ipanmo dagitoy iti siudad.”
 Apaman a nakapanaw ti agtutubo a lalaki, timmakder ni David manipud iti abagatan a paset, nagpakleb iti daga, ket namitlo a daras a nagpakleb isuna iti daga. Naginnagekda iti maysa ken maysa ken nagsinnangitda, ngem nakarkaro ti panagsangsangit ni David.
 Kinuna ni Jonatan kenni David, “Mapanka a natalna, gapu ta nagkinnarita iti nagan ni Yahweh a kinunata, 'Adda koma ni Yahweh iti agnanayon iti nagbaetanta ken iti nagbaetan dagiti kaputotak ken kaputotam.” Ket timmakder ni David sa pimmanaw, ket nagsubli ni Jonatan iti siudad.
+Kinuna ni Jonatan kenni David, “Mapanka a natalna, gapu ta nagkinnarita iti nagan ni Yahweh a kinunata, 'Adda koma ni Yahweh iti agnanayon iti nagbaetanta ken iti nagbaetan dagiti kaputotak ken kaputotam.” Ket timmakder ni David sa pimmanaw, ket nagsubli ni Jonatan iti siudad.
 Kalpasanna, dimteng ni David idiay Nob tapno sarakenna ni Ahimelec a padi. Agtigtigerger ni Ahimelec a nangsabat kenni David ket kinunana kenkuana, “Apay nga agmaymaysaka ken apay nga awan ti kaduam?”
 Kinuna ni David kenni Ahimelec a padi, “Imbaonnak ti ari iti maysa a panggep ket kinunana kaniak, 'Awan koma ti makaammo maipapan iti pangibabaonak kenka, ken ti maipapan iti imbilinko kenka.' Imbaonko dagiti agtutubo a lallaki iti maysa lugar.
 Ita ngarud, ania ti adda kenka dita? Ikkannak koma iti lima a pidaso a tinapay, wenno uray ania nga adda ditoy.”
@@ -7787,7 +7788,6 @@ Naimula iti puso ni David dagitoy a sasao ket kasta unay ti butengna kenni Akis 
 Binaliwannna ti panagtigtignayna ket nagpammarang nga agbagtit iti imatangda; sinuratsuratanna dagiti ruangan ti pagserkan ken baybay-anna nga agayus ti katayna iti barbasna.
 Ket kinuna ni Akis kadagiti adipenna, “Kitaenyo, agbagtit met gayam daytoy a tao. Apay nga inyegyo isuna kaniak?
 Agkurangak kadi pay aya iti agbagtit, isu nga inyegyo daytoy a tao nga agaramid iti kas iti dayta iti imatangko? Pudno kadi nga umay daytoy a tao iti balayko?”
-
 Pimmanaw ngarud ni David sadiay ket napan naglemmeng iti maysa a rukib idiay Adullam. Idi nangngeg daytoy dagiti kakabsatna ken amin nga adda iti balay ti amana, simmalogda iti ayanna.
 Amin a marirriribukan, amin a nakautang ken amin a saan a mapmapnek- naummongda amin iti ayanna. Ni David ti nagbalin a panguloda. Adda agarup uppat a gasut a lallaki a kaduana.
 Kalpasanna, pimmanaw ni David sadiay ket napan iti Mizpa idiay Moab. Kinunana iti ari ti Moab, “Ipalubosmo koma a makipagnaed kenka ti amak ken ti inak agingga a maammoak no ania ti aramiden ti Dios para kaniak.”
@@ -7839,6 +7839,7 @@ Napan ni Saul ken dagiti tattaona sadiay a mangbirok kenkuana. Ket naibaga dayto
 Napan ni Saul iti maysa a paset ti bantay, ket ni David ken dagiti tattaona, agturongda iti sabali a paset ti bantay. Nagdardaras ni David nga immadayo manipud kenni Saul. Bayat a palpalikmutan ni Saul ken dagiti tattaona ni David ken dagiti tattaona tapno tiliwenda ida,
 maysa a mensahero ti immay kenni Saul ket kinunana, “Darasenyo, umaykayon, rinaut dagiti Filisteo ti daga.”
 Isu a saanen nga intuloy ni Saul ti panangkamkamatna kenni David ket napanda nakiranget kadagiti Filisteo. Isu a naawagan dayta a lugar iti Bato a Naglibasan.
+Simmang-at ni David manipud sadiay ket nagtalinaed iti paglemlemmenganda idiay Engedi.
 Idi nagsubli ni Saul manipud iti panangkamkamatna kadagiti Filisteo, naibaga kenkuana, “Adda ni David iti let-ang ti Engedi.”
 Inkuyog ngarud ni Saul ti tallo ribu a napili a lallaki a naggapu iti entero nga Israel ket napanda binirok ni David ken dagiti tattaona idiay Kabatoan nga ayan dagiti Atap a Kalding.
 Nakagteng isuna kadagiti pagaponan dagiti karnero iti igid ti dalan, nga ayan ti kueba. Immuneg ni Saul tapno umibleng. Ita, agtugtugaw ni David ken dagiti tattaona iti akin un-uneg a paset ti kueba.
@@ -7861,7 +7862,6 @@ Ta no masarakan ti maysa a tao ti kabusorna, saanna a palubosan a pumanaw daytoy
 Ita, ammok nga awan duadua nga agbalinkanto nga ari ken mapatalgedto iti imam ti pagarian ti Israel.
 Isapatam kaniak iti nagan ni Yahweh a saanmonto a pukawen dagiti kaputotak a sumaruno kaniak, ken saanmonto a dadaelen ti naganko manipud iti balay ni amak.”
 Nagsapata ngarud ni David kenni Saul. Kalpasanna, nagawid ni Saul, ngem simmang-at ni David ken dagiti tattaona a nagturong iti natalged a disso.
-
 Ita, natayen ni Samuel. Naguummong amin nga Israelita ket nagladingitda para kenkuana, ket intabonda isuna iti balayna idiay Rama. Kalpasanna, nagrubwat ni David ket simmalog a nagturong iti let-ang ti Paran.
 Adda maysa a lalaki idiay Maon, a dagiti sanikuana ket adda idiay Carmel. Nakabakbaknang daytoy a lalaki. Addaan isuna iti tallo ribu a karnero ken sangaribu a kalding. Pukpukisanna dagiti karnerona idiay Carmel.
 Nabal ti nagan ti lalaki, ket Abigail ti nagan ti asawana. Nalaing ken napintas daytoy a babai. Ngem ti lalaki ket naranggas ken dakes ti pannakilangenna. Kaputotan isuna ni Caleb.
@@ -8511,6 +8511,7 @@ Isu a simmungbat ti ari, “Nasayaat kadi ti kasasaad ti agtutubo a ni Absalom?�
 Ket kinuna ti ari, “Agpaigidka ket agtakderka ditoy.” Isu a nagpaigid ni Ahimaas, ket nagtakder a saan nga immal-alis.
 Kasangsangpet la unay ti Cusita ket kinunana, “Adda ti naimbag a damag para iti apok nga ari, ta imbalesnaka ni Yahweh ita manipud kadagiti amin nga immalsa a maibusor kenka.”
 Ket kinuna ti ari iti Cusita, “Naimbag kadi ti sasaaden ti agtutubo a ni Absalom?” Insungbat ti Cusita, “Rumbeng koma a lak-amen dagiti kabusor ti apok nga ari, ken dagiti amin nga immalsa a maibusor kenka a mangdangran kenka, iti kas iti linak-am ti agtutubo.”
+Ket kasta unay ti panagpulkok ti ari, ket immuli isuna iti siled iti ngatoen ti pagserkan ket nagsangit. Iti ipapanna ket nagladingit, “Anakko nga Absalom, anakko, anakko nga Absalom! Siak la koman iti natay a saan a sika, Absalom, anakko, anakko!”
 Naibaga kenni Joab, “Kitaem, agsangsangit ken agladladingit ti ari gapu kenni Absalom.”
 Isu a nagbalin a ladingit ti balligi iti dayta nga aldaw kadagiti amin nga armada, gapu ta nangngeg ti armada a naibaga iti dayta nga aldaw, “Agladladingit ti ari para iti anakna.”
 Siuulimek a nagarudok dagiti soldado a nagturong iti siudad iti dayta nga aldaw, kas iti panagarudok nga umadayo dagiti mababain a tattao no tumarayda manipud iti gubatan.
@@ -8554,7 +8555,6 @@ Isu a bimmallasiw ti ari a nagturong idiay Gilgal, ket nakipagballasiw ni Kimham
 Dagus a rinugian dagiti amin a tattao ti Israel ti napan iti ari ket kinunada, “Apay nga inlibasdakayo dagiti kakabsatmi, dagiti tattao ti Juda, ket imballasiwda ti ari ken ti pamiliana iti Jordan, ken kasta met dagiti tattao ni David a kakaduana?”
 Sinungbatan ngarud dagiti tattao ti Juda dagiti tattao ti Israel, “Gapu ta as-asideg a kabagianmi ti ari. Apay ngarud ta makaungetkayo gapu iti daytoy? Nangankami kadi iti aniaman a binayadan ti ari? Inikkannakami kadi iti aniaman a sagsagut?”
 Sinungbatan dagiti tattao ti Israel dagiti tattao ti Juda, “Addaankami iti sangapulo a tribu a kabagian ti ari, isu a dakdakkel ti karbenganmi kenni David ngem dakayo. Apay ngarud nga inumsidakami? Saankadi a ti dawatmi a maisubli ti ari ti immuna a nangngeg?” Ngem nagubgubsang dagiti sao dagiti tattao ti Juda ngem dagiti sao dagiti tattao ti Israel.
-
 Nakapasamak iti isu met laeng a lugar nga adda iti maysa a manangriribok a managan iti Siba a putot ni Bikri, a Benjaminita. Pinuyotanna ti trumpeta ket kinunana, “Awan ti bingaytayo kenni David, kasta met nga awan ti tawidtayo iti putot ni Jesse. Agawid ketdin ti tunggal maysa iti pagtaenganna diay Israel.”
 Isu a pinanawan amin dagiti Israelita ni David ket sinurotda ni Siba a putot ni Bikri. Ngem sinurot dagiti tattao ti Juda ti ari, manipud iti Jordan agingga idiay Jerusalem.
 Idi dimteng ni David iti palasiona idiay Jerusalem, innalana dagiti sangapulo nga adipen nga assawana nga imbatina a mangtaripato iti palasio, ket pinagnaedna ida iti balay a nainget ti pannakabantayna. Impaayna dagiti masapsapulda, ngem saannan a kinaidda pay ida. Isu a naiserraanda agingga iti aldaw nga ipapatayda, nagbibiagda a kasda la balo.
@@ -8865,6 +8865,20 @@ Ni Jehosafat a putot a lalaki ni Parua, iti Issacar;
 Ni Simei a putot a lalaki ni Ela, iti Benjamin;
 ken ni Geber a putot a lalaki ni Uri, iti daga ti Galaad, ti pagilian ni Sihon nga ari dagiti Amorreo ken ni Og nga ari ti Basan, ket isuna laeng ti opisial iti dayta a daga.
 Nagadu unay dagiti tattao iti Juda ken Israel a kas iti kaadu ti darat iti igid ti baybay. Mangmangan ken umin-inomda ket nagragsakda.
+Inturayan ni Solomon ti entero a pagarian manipud iti Karayan agingga iti daga dagiti Filisteo ken agingga iti nagbeddengan ti Egipto. Nangyeg dagitoy iti sagut ken pinagserbianda ni Solomon iti unos ti panagbiagna.
+Ti kasapulan ni Solomon para iti maysa nga aldaw ket tallopulo a kor iti napino nga arina ken innem a pulo a kor iti taraon,
+sangapulo a nalulukmeg a baka, duapulo a baka manipud kadagiti pagaraban, ken sangagasut a karnero, malaksid pay kadagitii ugsa, gasela, korso, ken napalukmeg a dadakkel a billit.
+Ta inturayanna amin dagiti rehion iti daytoy a paset ti Karayan, manipud idiay Tifsa agingga iti Gaza, inturayanna amin dagiti ari iti daytoy a paset ti Karayan, ket addaan isuna ti kapia iti amin a lugar iti aglawlawna.
+Nagbiag a sitatalged ti Juda ken ti Israel, manipud Dan agingga idiay Beersheba, iti amin nga aldaw ni Solomon. Tunggal pamilya ket addaan iti bukodna a pagmulaan iti ubas ken igos.
+Ni Solomon ket adda uppat a pulo a kuadra a kabalio para kadagiti karwahena, ken duapulo a ribo a kumakabalio.
+Ipapaay dagiti opisial ti taraon para kenni Ari Solomon ken para kadagiti amin nga umay iti lamisaan ni Ari Solomon, tunggal opisial iti tunggal bulan a batangna. Saanda nga ipalubos nga adda agkurang.
+Ipanda met dagiti sebada ken garami iti umiso a pagikabilan a para kadagiti kabalio a mangguyguyod kadagiti karwahe ken para kadagiti masaksakayan a kabalio; mangmangyeg ti tunggal maysa no ania iti kabaelanna.
+Inikkan ti Dios ni Solomon iti naisangsangayan a kinasirib ken pannakaawat, ken nalawa a pannakaawat a kas iti kadaratan iti igid ti baybay.
+Naartapan ti kinasirib ni Solomon ti kinasirib dagiti amin a tattao iti daya ken amin a kinasirib iti Egipto.
+Nasirsirib isuna ngem kadagiti amin a lallaki—nasirsirib pay ngem ni Etan nga Ezrahita, ni Heman, ni Calcol, ken ni Darda a putot a lallaki ni Mahol—ket nagdinamag ti kinalatakna kadagiti amin a nasion iti aglawlaw.
+Nangisao isuna iti tallo a ribu a proberbio, ken agdagup sangaribu ket lima dagiti kantana.
+Inladawanna dagiti mulmula, manipud iti kayo a sedro nga adda idiay Lebanon agingga iti hisopo nga agtubtubo kadagiti pader. Inlawlawagna pay ti maipanggep kadagiti atap nga ayup, bilbillit, agkarkarayam a parsua, ken lames.
+Immay dagiti amin a tattao manipud kadagiti amin a nasion tapno dumngegda iti kinasirib ni Solomon, imbaon ida dagiti ar-ari iti daga a nakangngeg iti kinasiribna.
 Nangibaon ni Hiram nga ari ti Tiro kadagiti adipenna a mapan kenni Solomon, ta nangngegna a pinulutanda isuna nga ari kasukat ti amana; ta impatpateg ni Hiram ni David.
 Nangipatulod ni Solomon iti mensahena kenni Hiram, a kunana,
 “Ammom a ni David nga amak ket saan a makaipatakder iti balay a para iti nagan ni Yahweh a Diosna gapu kadagiti gubat iti aglawlawna, ta iti unos iti panagbiagna, tinultulungan isuna ni Yahweh tapno maparmekna dagiti kabusorna.
@@ -8883,20 +8897,6 @@ Addaan ni Solomon iti pitupulo a ribu a para bagkat kadagiti nadadagsen ken walo
 malaksid pay kadagiti 3, 300 a panguloen nga opisial ni Solomon a mangimatmaton iti trabaho ken mangidadaulo kadagiti trabahador.
 Iti bilin ti ari, nangtapiasda kadagiti dadakkel ken napipintas a bato a pakaipasdekan ti pundasion ti templo.
 Nagtikap ngarud dagiti trabahador ni Solomon ken dagiti trabahador ni Hiram ken dagiti taga-Gebal ken insaganada dagiti troso ken dagiti bato tapno maipatakder ti templo.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Inrugi ngarud ni Solomon nga impatakder ti templo ni Yahweh. Napasamak daytoy iti maika-480 a tawen kalpasan a rimuar dagiti tattao ti Israel idiay daga ti Egipto, iti maikauppat a tawen a panagturay ni Solomon iti entero nga Israel, iti bulan ti Ziv, nga isu ti maikadua a bulan.
 Ti templo nga impatakder ni Ari Solomon para kenni Yahweh ket innem a pulo a kubit ti kaatiddogna, duapulo a kubit ti kaakabana, ken tallopulo a kubit ti kangatona.
 Ti portiko iti sangoanan ti mismo a masungad a siled ti templo ket duapulo a kubit ti kaatiddogna, a maipada iti kaakaba ti templo, ken sangapulo a kubit ti kaunegna iti sangoanan ti templo.
@@ -9524,6 +9524,7 @@ Pimmusay ngarud ni Ahab, ket ni Ahazias nga anakna a lalaki ti nagbalin nga ari 
 Ket nangrugi a nagturay idiay Juda ni Jehosafat nga anak ni Asa idi maikapat a tawen a panagturay ni Ahab nga ari ti Israel.
 Tallopulo ket lima ti tawen ni Jehosafat idi nagturay isuna, ket nagturay isuna iti duapulo ket lima a tawen idiay Jerusalem. Ti nagan ti inana ket Azuba, nga anak a babai ni Silhi.
 Nagbiag isuna iti wagas ni Asa nga amana; saanna a tinallikudan dagitoy; inaramidna no ania ti nasayaat iti imatang ni Yahweh. Nupay kasta, saan pay a naikkat dagiti disso a pagdaydayawan. Agidatdaton ken agpupuor latta iti insenso dagiti tattao kadagiti disso a pagdaydayawan.
+Nagbiag isuna iti wagas ni Asa nga amana; saanna a tinallikudan dagitoy; inaramidna no ania ti nasayaat iti imatang ni Yahweh. Nupay kasta, saan pay a naikkat dagiti disso a pagdaydayawan. Agidatdaton ken agpupuor latta iti insenso dagiti tattao kadagiti disso a pagdaydayawan.
 Nakipagkapia ni Jehosafat iti ari ti Israel.
 Maipapan kadagiti dadduma a banbanag maipangep kenni Jehosafat, ken ti kinabileg nga impakitana ken no kasano a nangabak isuna iti gubat, saan kadi a naisurat dagitoy iti Libro dagiti Pakasaritaan dagiti Ar-ari ti Juda?
 Pinapanawna manipud iti daga dagiti nabatbati a balangkantis a natda kadagiti al-aldaw ti amana a ni Asa.
@@ -9534,7 +9535,6 @@ Pimmusay ni Jehosafat ket naitabon a kaduada iti siudad ni David, a kapuonanna; 
 Nagturay ni Ahazias nga anak ni Ahab iti Israel idiay Samaria idi maikasangapulo ket pito a tawen a panagturay ni Jehoshafat nga ari ti Juda, ket nagturay isuna iti dua a tawen iti Israel.
 Dakes ti inaramidna iti imatang ni Yahweh ken nagbiag iti wagas ti amana, ken iti wagas ti inana, ken iti wagas ni Jeroboam nga anak ni Nabat, ket iti kasta insungsongna ti Israel nga agbasol.
 Nagserbi isuna kenni Baal ken dinayawna isuna, isu a pinagpungtotna ni Yahweh, a Dios ti Israel, a kas iti inaramid ti amana.
-
 Bimmusor ti Moab iti Israel kalpasan iti ipapatay ni Ahab.
 Ket natnag ni Ahazias iti balkon iti akingato a siledna idiay Samaria, ket nasugatan. Isu a nangibaon isuna kadagiti mensahero ket kinunana kadakuada, “Mapankayo, makiuman kenni Baal Zebub, a dios ti Ekron, no umimbagak pay manipud iti daytoy a pannakadangran.”
 Ngem kinuna ti anghel ni Yahweh kenni Elias a Tesbita, “Agrubuatka, mapanmo sabtem dagiti mensahero ti ari ti Samaria, ket damagem kadakuada, 'Gapu kadi ta awan ti Dios ti Israel isu a mapankayo makiuman kenni Baal Zebub, a dios ti Ekron?
@@ -9851,6 +9851,7 @@ Ket nakitulag ni Jehoyada kenni Yahweh ken kada Ari Joas ken dagiti tattao, a ru
 Isu a napan dagiti amin a tattao iti daga idiay balay ni Baal ket dinadaelda daytoy. Binurak-burakda dagiti amin nga altar ni Baal ken dagiti ladawan ti didiosenna, ket pinapatayda ni Mattan a padi ni Baal iti sangoanan a mismo dagiti altar. Kalpasanna, nangisaad dagiti papadi kadagiti guardia a mangaywan iti templo ni Yahweh.
 Innala ni Jehoyada dagiti pangulo dagiti ginasut-gasut, dagiti Cariteo, ti guardia, ken dagiti amin a tattao iti Israel. Inyulogda ti ari manipud idiay balay ni Yahweh ket rimmuarda iti ruangan dagiti guardia nga agturong iti balay ti ari. Ket nagtugaw ni Joas iti trono dagiti ari.
 Isu a nagragragsak dagiti amin a tattao iti daga, ken naulimek ti siudad. No maipapan met kenni Atalia, pinatayda isuna babaen iti kampilan iti palasio ti ari.
+Pito ti tawen ni Joas idi nangrugi isuna a nagturay.
 Idi maikapito a tawen ni Jehu, nangrugi ti panagturay ni Joas; nagturay isuna iti las-ud ti uppat a pulo a tawen idiay Jerusalem. Ti nagan ti inana ket Zibia iti Beerseba.
 Inaramid ni Joas ti nalinteg iti mata ni Yahweh iti amin a tiempo, gapu ta bilbilinen isuna ni Jehoyada a padi.
 Ngem saan a naikkat dagiti disso a pagdaydayawan. Nagidaton pay laeng ken nangpuor iti insenso dagiti tattao kadagitoy.
@@ -9872,7 +9873,6 @@ Innala ni Joas nga ari ti Juda dagiti amin a banbanag a kukua ni Yahweh nga inda
 Dagiti met dadduma a banbanag a maipapan kenni Joas, dagiti amin nga inaramidna, saanda kadi a naisurat iti Libro dagiti Paspasamak kadagiti Ari ti Juda?
 Nagtutulag dagiti adipenna ket nagpanggepda iti dakes; dinarupda ni Joas idiay Millo, iti dalan nga agpababa iti Silla.
 Dinarup isuna da Josacar nga anak ni Simeat, Jozabad nga anak ni Somer ken dagiti adipenna, ket natay isuna. Intabonda ni Joas iti ayan dagiti kapuonanna iti siudad ni David. Ket ni Amazias nga anakna ti simmukat kenkuana nga ari.
-
 Iti maika-duapulo ket tallo a tawen ni Joas nga anak ni Ahazias kas ari ti Juda, rinugian ni Joacaz nga anak ni Jehu nga agturay iti Israel idiay Samaria; nagturay isuna iti sangapulo ket pito a tawen.
 Inaramidna ti dakes iti imatang ni Yahweh ken sinurotna dagiti basol ni Jeroboam nga anak a lalaki ni Nebat, a nangisungsong kadagiti Israel nga agbasol; ket saan a tinallikudan dagitoy ni Joacaz.
 Immapuy ti pungtot ni Yahweh a maibusor iti Israel, ken namin-anona ida nga inyawat kada Hazael nga ari ti Aram, ken Ben Hadad nga anak a lalaki ni Hazael.
@@ -10456,21 +10456,6 @@ Nagnaed iti daga ti Basan dagiti kaguddua iti tribu ti Manases agingga iti Baal 
 Dagitoy dagiti mangidadaulo kadagiti familiada: da Efer, Isi, Eliel, Azriel, Jeremias, Hodavias, ken Jadiel. Napipigsa ken natuturedda a lallaki, nalalatak a lallaki a mangidadaulo kadagiti pamiliada.
 Ngem saanda a napudno iti Dios dagiti kapuonanda. Ngem ketdi nagdaydayawda, kadagiti didiosen dagiti tattao iti daga, a dinadael ti Dios iti sangoananda.
 Pinagpungtot ti Dios ti Israel ni Pul nga ari ti Asiria (a maawagan met iti Tiglat Pileser, ari ti Assiria). Innalana a kas balud dagiti Rubenita, Gadita ken ti kaguddua a tribu ti Manases. Impanna ida idiay Hala, Habor, Hara, ken idiay karayan iti Gozan, a nagtalinaedanda agingga iti daytoy nga aldaw.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Dagiti putot a lallaki ni Levi ket da Gerson, Kohat, ken Merari.
 Dagiti putot a lallaki ni Kohat ket da Amram, Izar, Hebron, ken Uzziel.
 Dagiti annak ni Amram ket da Aaron, Moises, ken Miriam. Dagiti putot a lallaki ni Aaron ket da Nadab, Abihu, Eleazar, ken Itamar.
@@ -10537,6 +10522,21 @@ Dagiti kaputotan ni Merari ket naikkanda iti sangapulo ket dua a siudad manipud 
 Isu nga inted dagiti tattao iti Israel dagitoy a siudad kadagiti Levita agraman dagiti pagpaarabanda.
 Naisaadda babaen iti binnunotan kadagiti ili nga immun-una a naibaga manipud kadagiti tribu ti Juda, Simeon, ken Benjamin.
 Dagiti dadduma kadagiti puli ti Kohatita ket naikkanda kadagiti siudad manipud iti tribu ti Efraim.
+Naited kadakuada ti Sekem (maysa a siudad a pagkamangan) agraman dagiti pagpaaraban daytoy, iti katurturodan a pagilian ti Efraim, ti Gezer agraman dagiti pagpaarabanna,
+ti Jokmeam agraman dagiti pagpaarabanna, ti Bet Horon agraman dagiti pagpaarabanna,
+ti Aijalon agraman dagiti pagpaarabanna, ken ti Gat Rimmon agraman dagiti pagpaarabanna.
+Manipud iti kaguddua a tribu ti Manasses ket naited iti Aner agraman dagiti pagpaaraban daytoy ken ti Bileam agraman dagiti pagpaaraban daytoy. Dagitoy dagiti nagbalin a sanikua dagiti dadduma a puli ti Kohatita.
+Manipud kadagiti puli iti kagudua a tribu ti Manases, naited kadagiti kaputotan ni Gersom ti Golan idiay Basan agraman dagiti pagpaaraban daytoy ken ti Astarot agraman dagiti pagpaarabanna.
+Manipud iti tribu ti Issacar, naited kadagiti kaputotan ni Gersom ti Kedes agraman dagiti pagpaaraban daytoy, ti Daberat agraman dagiti pagpaaraban daytoy,
+ti Ramot agraman dagiti pagpaaraban daytoy, ken ti Anem agraman dagiti pagpaarabanna daytoy.
+Manipud iti tribu ti Aser inawatda ti Masal agraman dagiti pagpaaraban daytoy, ti Abdon agraman dagiti pagpaaraban daytoy,
+ti Hukok agraman dagiti pagpaaraban daytoy, ken ti Rehob agraman dagiti pagpaaraban daytoy.
+Manipud iti tribu ti Naftali naawatda ti Kedes idiay Galilea agraman dagiti pagpaaraban daytoy, ti Hammon agraman dagiti pagpaaraban daytoy, ken ti Kiriataim agraman dagiti pagpaaraban daytoy.
+Kadagiti dadduma a Levita, dagiti kaputotan ni Merari, ket naited manipud iti tribu ni Zebulun, ti Rimmono agraman dagiti pagpaaraban daytoy ken ti Tabor agraman dagiti pagpaaraban daytoy.
+Naited pay kadakuada ti ballasiw ti Jordan idiay Jerico, iti daya a paset ti karayan, ti Bezer iti let-ang agraman dagiti pagpaaraban daytoy, ti Jahza agraman dagiti pagpaaraban daytoy, ti Kedemot agraman dagiti pagpaaraban daytoy, ken ti Mefaat agraman dagiti pagpaaraban daytoy. Naited dagitoy manipud iti tribu ti Ruben.
+<range>
+Manipud iti tribu ti Gad naited kadakuada ti Ramot idiay Galaad agraman dagiti pagpaaraban daytoy, ti Mahanaim agraman dagiti pagpaaraban daytoy,
+ti Hesbon agraman dagiti pagpaaraban daytoy, ken ti Jazer agraman dagiti pagpaaraban daytoy.
 Dagiti uppat a putot a lallaki ni Issacar ket da Tola, Pua, Jasub, ken Simron.
 Dagiti putot a lallaki ni Tola ket da Uzzi, Rafaias, Jeriel, Jamai, Ibsam ken Semuel. Dagitoy dagiti nagtaudan dagiti puli manipud kadagiti kapuonanda, nga isu dagiti puli ni Tola. Napipigsa ken natuturedda a lallaki. Ti bilangda ket 22, 600 idi tiempo ni David, sigun kadagiti listaanda.
 Ti putot a lalaki ni Uzzi ket ni Izrahias. Dagiti putotna a lallaki ket da Micael, Obadias, Joel, Isshias, lima amin iti mangidadaulo kadagiti pulida.
@@ -10726,6 +10726,7 @@ Dagitoy dagiti lallaki a napan kenni David idiay Siklag, kabayatan iti kaawanna 
 Nakaarmasda kadagiti pana ken kabaelanda ti mangipallatibong kadagiti batbato babaen iti kannawan ken kannigid nga imada ken mangibiat kadagiti pana manipud iti bai. Isuda dagiti Benjaminita a katribuan ni Saul.
 Ti panguloen ket ni Ahi Ezer; a sarunoen ni Joas- a putot a lallaki ni Semaa a taga-Gabaa. Dagitoy dagiti kakadduada: Da Jeziel ken Pelet a putot a lallaki ni Asmabet. Adda pay da Beraca ken Jehu a taga-Anatot, ni
 Ismaias a taga-Gabaon — maysa a soldado kadagiti tallopulo ken mangidaulo kadagiti tallopulo— ni Jeremias, ni Jahaziel, ni Johanan, ni Jozabad a taga-Gedera,
+Ismaias a taga-Gabaon — maysa a soldado kadagiti tallopulo ken mangidaulo kadagiti tallopulo— ni Jeremias, ni Jahaziel, ni Johanan, ni Jozabad a taga-Gedera,
 ni Eluzai, ni Jerimot, ni Bealias, ni Semarias, ni Sefatias a taga- Harif,
 dagiti Korahita a da Elkana, ni Issias, ni Azarel, ni Joezer, ni Jasobeam ken
 da Joela ken Zebadias a putot a lalaki ni Jeroham a taga-Gedor.
@@ -10762,7 +10763,6 @@ Manipud iti bangir a paset ti Jordan, manipud kadagiti tribu ti Ruben, Gad, ken 
 Amin dagitoy a soldado nga addaan kadagiti igam a pakigubat ket dimtengda idiay Hebron nga addaan iti natibker a panggep a mangisaad kenni David a kas ari iti entero nga Israel. Nagnunummoan ti entero nga Israel nga isaadda met ni David a kas ari.
 Addada sadiay iti tallo nga aldaw a kaduada ni David a nagkakaan ken nagiinom, gapu ta pinabalunan ida dagiti kakabagianda kadagiti taraon ken mainum.
 Kanayunanna pay, nagitugot dagiti asideg kadakuada, kasta met dagiti adayo a kas iti tribu ti Issacar, Zabulon ken Naftali kadagiti tinapay nga inkargada kadagiti bukot dagiti asno, kamelio, molo, ken baka. Nagitugotda pay kadagiti tinapay a naaramid iti igos, rinaraay dagiti pasas, arak, lana, baka ken karnero a pinartida ta nagramrambak ti Israel.
-
 Nakiuman ni David kadagiti pangulo dagiti rinibu, ken ginasut, agraman ti tunggal mangidadaulo.
 Kinuna ni David kadagiti amin a gimong ti Israel, “No ipagarupyo a naimbag daytoy kadakayo, ken no naggapu daytoy kenni Yahweh a Diostayo, mangibaontayo kadagiti mensahero iti sadinoman a disso kadagiti kakabsattayo a agtaltalinaed kadagiti amin a rehion ti Israel, ken kadagiti papadi ken dagiti Levita nga adda kadagiti siudadda. Mabagaanda koma a makitiponda kadatayo.
 Isublitayo ti lakasa ti Diostayo kadatayo, ta saantayo a sinapul ti pagayatanna kadagiti aldaw ti panagturay ni Saul.”
@@ -11214,7 +11214,6 @@ Inummong ni Solomon dagiti karuahe ken kumakabalio: ket addaan isuna iti 1, 400 
 Pinagbalin ti ari dagiti pirak ken balitok a gagangay laeng idiay Jerusalem a kas iti bato, ken pinagbalinna dagiti kayo a sedro a gagangay laeng a kas kadagiti kayo ti sikamoro nga adda kadagiti nababa a daga.
 Maipanggep iti panagangkat kadagiti kabalio manipud iti Egipto ken Kue para kenni Solomon, gatgatangen dagitoy dagiti agtagtagilakona manipud iti Kue iti nangina a gatad.
 Innem a gasut a siklo a pirak ti panaggatangda iti maysa a karuahe manipud iti Egipto, ken 150 a siklo met ti panaggatangda iti maysa a kabalio. Inlakoda met dagitoy kadagiti ari ti Heteo ken kadagiti Arameo.
-
 Ita, imbilin ni Solomon ti panangipatakder iti maysa a balay nga agpaay iti nagan ni Yahweh ken ti panangipatakder iti maysa a palasio nga agpaay iti pagarianna.
 Nangdutok ni Solomon iti pitopulo a ribu a lallaki a para bagkat, ken walopulo a ribu a lallaki a para puted iti kayo kadagiti bantay, ken 3, 600 a lallaki a mangimaton kadakuada.
 Nangipatulod ni Solomon iti maysa a mensahe kenni Hiram nga ari ti Tiro, a kunana, “Kas iti inaramidmo iti Amak a ni David, ti panangipatpatulodmo kenkuana kadagiti kayo a sedro a mausar iti panangipatakderna iti maysa a balay a pagnaedanna, kasta met ti aramidem kaniak.
@@ -11232,6 +11231,7 @@ nga anak a lalaki ti maysa a babai kadagiti putot a babbai ni Dan. Ti amana ket 
 Ita ngarud, dagiti trigo ken sebada, ti lana ken arak, nga imbaga ti apok, ipatulodna koman dagitoy kadakami nga adipenna.
 Agpukankaminto kadagiti kayo manipud iti Libanon, a kas kaadu ti kasapulam. Iyegminto dagitoy kenka a kas balsa a maipaanud iti baybay agingga iti Joppe, ket isang-atmonto iti Jerusalem.”
 Binilang ni Solomon dagiti amin a ganggannaet nga adda iti daga ti Israel, a kas iti wagas a panangbilang kadakuada ni David, nga amana. Ket 153, 600 amin ti bilangda.
+Nangdutok isuna iti pitopulo a ribu kadakuada a kas paraibunag, walopulo a ribu kadakuada a para pukan iti kaykayo kadagiti banbantay, ken 3, 600 a mangimaton kadagiti tattao nga agtrabaho.
 Kalpasanna, rinugian ni Solomon nga ipatakder ti balay ni Yahweh idiay Jerusalem iti Bantay Moria, a nagparangan ni Yahweh kenni David nga amana. Insaganana ti disso a pinanggep ni David para iti daytoy, iti pagir-irikan ni Ornan a Jebuseo.
 Nangrugi ti panangipatakderna iti maikadua nga aldaw iti maikadua a bulan, iti maikapat a tawen ti panagturayna.
 Ita, dagitoy dagiti rukod ti pundasion nga inkabil ni Solomon para iti balay ti Dios. Iti panangusar ti daan nga estilo ti kubit, innem a pulo a kubit ti kaatiddogna ken duapulo a kubit ti kaakabana.
@@ -11478,7 +11478,6 @@ Kinamat ni Abias ni Jeroboam; sinakupna dagiti siudad ni Jeroboam: ti Betel agra
 Saanen a napasubli ni Jeroboam ti bilegna kabayatan dagiti aldaw ni Abias; dinangran isuna ni Yahweh ket natay.
 Ngem bimmileg ni Abias; nangasawa isuna iti sangapulo ket uppat ken naaddaan iti putot a duapulo ket dua a lallaki ken sangapulo ket innem a babbai.
 Naisurat dagiti dadduma nga aramid ni Abias, ti kagagaladna, ken dagiti sasaona iti pakasaritaan ni profeta Iddo.
-
 Pimmusay ni Abias ket intabonda isuna iti siudad ni David. Ni Asa a putotna ti simmukat kenkuana nga ari. Kadagiti aldawna, adda talna iti daga iti las-ud ti sangapulo a tawen.
 Inaramid ni Asa ti nasayaat ken nalinteg iti imatang ni Yahweh a Diosna,
 ta inikkatna dagiti altar dagiti didiosen ken dagiti pagdaydayawan; rinebbana dagiti nasagradoan nga adigi a bato ken tinumbana dagiti tekken ni Asera.
@@ -11493,6 +11492,7 @@ Immawag ni Asa kenni Yahweh a Diosna, a kunana, “O Yahweh, awanen sabali no di
 Isu a dinangran ni Yahweh dagiti taga-Etiopia iti sangoanan ni Asa ken ti Juda; naglibas dagiti taga-Etiopia.
 Kinamat ida ni Asa ken dagiti soldado a kaduana agingga idiay Gerar. Isu nga adu unay a taga-Etiopia ti napasag ket saandan a makabangon, ta naan-anay a nadadaelda iti sangoanan ni Yahweh ken iti armadana. Nakaad-adu unay ti sinamsam ti armada ni Asa.
 Dinadael ti armada dagiti amin a barrio iti aglawlaw ti Gerar, ta immay kadagiti agnanaed sadiay ti panagbuteng kenni Yahweh. Sinamsaman ti armada dagiti amin a barrio, ket adu unay ti masamsam kadagitoy.
+Dinadael met ti armada dagiti tolda a pagnanaedan dagiti agipaspastor; innalada dagiti adu a karnero, kasta met dagiti kamelio, sada nagsubli idiay Jerusalem.
 Immay ti espiritu ti Dios kenni Azarias a putot ni Obed.
 Napanna sinabat ni Asa ket kinunana kenkuana, “Dumngegka kaniak Asa, ken dagiti amin a tattao ti Juda ken Benjamin: Adda kadakayo ni Yahweh, kabayatan iti kaaddayo kenkuana. No sapulenyo isuna, masarakanyonto isuna; ngem no tallikudanyo isuna, baybay-annakayonto.
 Ita, nabayag a tiempo nga awan iti Israel ti pudno a Dios, ken awan padi a mangisuro, ken awan linteg.
@@ -12362,12 +12362,6 @@ Simmaruno kadakuada, tinarimaan ni Zadok a putot ni Immer ti paset iti batog ti 
 Simmaruno kenkuana, tinarimaan da Hananias a putot ni Selemias ken Hanun a maikainnem a putot ni Zalaf ti sabali pay a paset. Simmaruno kenkuana, tinarimaan ni Mesullam a putot ni Barakias ti batog ti pagnanaedanna.
 Simmaruno kenkuana, tinarimaan ni Malkija a maysa kadagiti mammanday iti balitok, ti paset agingga iti balay dagiti agserserbi iti templo ken dagiti agtagtagilako iti batog ti Ruangan nga Agturong iti Templo ken ti akin-ngato a pagnanaedan a kuarto iti suli.
 Tinarimaan dagiti mammanday iti balitok ken dagiti agtagtagilako ti nagbaetan ti akin-ngato a kuarto iti suli ken ti Ruangan ti Karnero.
-
-
-
-
-
-
 Ita, idi nadamag ni Sanballat a bangbangonenmi ti pader, nangpaluksaw daytoy iti kaungganna, kasta unay ti pungtotna ket linaisna dagiti Judio.
 Iti imatang dagiti kakabsatna ken iti armada ti Samaria, kinunana, “Ania ti ar-aramiden dagitoy nga aglulupoy a Judio? Ipagarupda ngata a bangonenda manen ti siudad; a mangidatagdanto kadagiti daton; a malpasda ti trabaho iti maysa nga aldaw; a maisublida iti sigud dagiti naburak a bato kalpasan a nauram dagitoy?
 Kaduana idi ni Tobias nga Ammonita, ket kinunana, “Uray atap laeng nga aso ti mapan iti rabaw ti bangbangonenda, rebbaenna ti paderda a bato!”
@@ -12385,6 +12379,12 @@ Ket kimmitaak, timmakderak, ket kinunak kadagiti panguloen, kadagiti mangiturtur
 Ket napasamak nga idi nadamag dagiti kabusormi a naammoanmi dagiti panggepda ken saan a pinagballigi ti Dios dagiti panggepda, nagsublikami amin iti pader, tunggal maysa iti trabahona.
 Isu a manipud iti dayta a tiempo, kagudua laeng kadagiti adipenko ti nagtarimaan iti pader, ken nakaiggem ti kagudua kadakuada iti gayang, kalasag, pana, ken sikakabalda kabayatan a nakatakder dagiti pangulo iti likudan dagiti tattao ti Juda.
 Ket dagiti trabahador nga agipatpatakder iti pader ken agaw-awit kadagiti karga ket isu met laeng ti mangbanbantay kadagiti ayanda. Nagtrabaho ti tunggal maysa babaen iti maysa nga ima, ken iggemna ti armasna iti maysa nga imana.
+Imbarikes ti tunggal trabahador ti kampilanna ket kasdiay ti panagtrabahona. Adda iti abayko ti tao a mangpapauni iti trumpeta.
+Kinunak kadagiti panguloen, kadagiti opisial ken kadagiti dadduma pay a tattao, “Dakkel ken atiddog ti trabaho, ken naiwaraswarastayo iti pader, agiinnadayotayo.
+Masapul nga apuraenyo ti agturong iti pakangenganyo iti uni ti trumpeta ket aguummongkayo sadiay. Ti Diostayo ti makiranget para kadatayo.”
+Isu a nagtrabahokami. Kagudua kadakuada ti nakaiggem kadagiti gayang manipud iti panagbannawag iti agsapa agingga iti iruruar dagiti bitbituen.
+Kinunak pay kadagiti tattao iti dayta a tiempo, “Agpatpatnag koma ti tunggal lalaki ken ti adipenna iti tengnga ti Jerusalem, tapno agguardiada kadatayo bayat ti rabii ken trabahadorda iti aldaw.”
+Isu nga uray siak, wenno dagiti kakabsatko, wenno dagiti adipenko, wenno dagiti lallaki a guardia a simmurot kaniak, awan kadakami ti nagsukat iti badona ken iggem ti tunggal maysa kadakami ti armasna, uray pay no mapan isuna agsakdo.
 Ket inyikkis dagiti lallaki ken dagiti assawada ti reklamoda kadagiti padada a Judio.
 Ta adda sumagmamano kadakuada a nangibaga, “Adukami agraman dagiti annakmi a lallaki ken babbai. Isu a makaalakami koma iti trigo a kanenmi ket agbiagkami.”
 Adda pay dadduma kadakuada a nangibaga, “Insaldami dagiti talonmi, dagiti kaubasanmi ken dagiti balaymi tapno makaalakami iti trigo kabayatan ti panagbisin.”
@@ -12490,11 +12490,11 @@ Sinapul dagitoy ti nakailistaanda iti listaan dagiti kapuonan, ngem saanda a nas
 Ket kinuna ti gobernador kadakuada a saanda a mapalubosan a mangan iti taraon a bingay ti padi manipud kadagiti naidaton agingga nga anamungan ti padi nga adaan Urim ken Tummim.
 Ti sibubukel a taripnong ket 42, 360,
 malaksid kadagiti lallaki ken babbai nga adipenda ket 7, 337. Addaanda iti 245 a kumakanta a lallaki ken babbai.
-Dagiti kabalioda ket 736,
-dagiti moloda ket 245, dagiti kamelioda ket 435, ken dagiti asnoda ket 6, 720.
+Dagiti kabalioda ket 736, dagiti moloda ket 245, dagiti kamelioda ket 435, ken dagiti asnoda ket 6, 720.
 Nangted dagiti sumagmamano a panguloen dagiti pamilia kadagiti sagut a mausar iti trabaho. Inkabil ti gobernador ti sangaribu a daric a balitok, 50 a palanggana, ken ti 530 a pagan-anay ti padi iti pagiduldulinan iti gameng.
 Inkabil dagiti sumagmamano a panguloen dagiti pamilia ti 20, 000 a daric a balitok ken 2, 200 a minas a pirak iti pagiduldulinan iti gameng, a mausar iti trabaho.
 Nangted dagiti dadduma a tattao iti 20, 000 a daric a balitok, ken 2, 000 a minas a pirak, ken 67 a kagay nga agpaay kadagiti papadi.
+Isu a dagiti papadi, dagiti Levita, dagiti guardia, dagiti kumakanta, dagiti dadduma a tattao, dagiti agserserbi iti templo, ken amin nga Israel ket nagnaed kadagiti siudadda. Iti maikapito a bulan, nagnaeden dagiti tattao ti Israel kadagiti siudadda.”
 Naguummong dagiti amin a tattao idiay nalawa a disso iti sango ti Ruangan ti Danum para iti maysa a panggep. Kiniddawda kenni Ezra nga eskriba nga iyegna ti Libro ti Linteg ni Moises nga imbilin ni Yahweh iti Israel.
 Iti umuna nga aldaw iti maikapito a bulan, inyeg ni Ezra a padi ti linteg iti sangoanan ti gimong, babbai man wenno lallaki, ken kadagiti amin a makangngeg ken makaawat.
 Sinangona ti nalawa a disso iti sango ti Ruangan ti Danum, ket binasana daytoy manipud iti agsapa agingga iti agmatuon, iti sangoanan dagiti lallaki ken babbai, ken iti siasinoman a makaawat. Ket dimngeg a nasayaat dagiti tattao iti Libro ti Linteg.
@@ -12550,6 +12550,7 @@ Saan a sinalimetmetan dagiti arimi, dagiti panguloenmi, dagiti padi, ken dagiti 
 Uray iti bukodda a pagarian, kabayatan a ragragsakenda ti naindaklan a kinaimbagmo, iti nalawa ken nadam-eg a daga nga intedmo kadakuada, saanda a nagserbi kenka wenno saanda latta a tinallikudan dagiti dakes a wagasda.
 Ita, tagabukamin iti daga nga intedmo a ragragsaken dagiti kapuonanmi, dagiti bunga ken dagiti naiimbag a sagsagut daytoy, ket adtoy, tagabukami!
 Maited ti nawadwad nga apit iti dagami kadagiti ari nga insaadmo kadakami gapu kadagiti basolmi. Iturturayandakami ken dagiti tarakenmi a kas iti pagragsakanda. Napalalo ti pannakaparigatmi.
+Gapu amin kadagitoy, mangaramidkami iti natibker a katulagan nga isuratmi. Nakasurat iti naselioan a kasuratan dagiti nagan dagiti prinsipe, dagiti Levita ken dagiti papadimi.”
 Dagiti nagisurat kadagiti naganda iti kasuratan a naselioan ket: da Nehemias a putot ni Hacalias, a gobernador ken dagiti padi a nagpirma ket da Zedekias,
 Seraias, Azarias, Jeremias,
 Pashur, Amarias, Malkija,
@@ -12589,7 +12590,6 @@ Ket kas naisurat iti linteg, inkarimi nga ipanmi iti balay ti Dios ken kadagiti 
 Ipanmi ti umuna a bellaaymi, dagiti daton a bukbukel, ti bunga ti tunggal kayo, ti baro nga arak ken ti lanami kadagiti padi kadagiti pagiduldulinan iti balay ti Diostayo. Ipanmi kadagiti Levita dagiti apagkapullo ti dagami gapu ta ur-urnongen dagiti Levita dagiti apagkapullo iti amin nga ili a paggub-ubraanmi.
 Maysa a padi a kaputotan ni Aaron ti masapul a kadua dagiti Levita no awatenda dagiti apagkapullo. Masapul nga ipan dagiti Levita ti apagkapullo dagiti apagkapullo iti balay ti Diostayo iti pagiduldulinan iti templo.
 Ta ipan dagiti tattao ti Israel ken dagiti kaputotan ni Levi dagiti maited a trigo, baro nga arak, ken lana kadagiti pagiduldulinan kadagiti alikamen iti santuario ken iti paggigyanan dagiti padi a madama nga agserserbi, dagiti guardia iti ruangan ken dagiti kumakanta. Saanminto a baybay-an ti balay ti Diostayo.
-
 Nagnaed idiay Jerusalem dagiti pangulo dagiti tattao, ket nagbibinnunot dagiti nabati a tattao tapno pilienda ti maysa a pamilia iti tunggal sangapulo a pamilia nga agnaed idiay Jerusalem, ti nasatoan a siudad, ket nagtalinaed dagiti siam kadagiti dadduma nga ili.
 Ket binendisionan dagiti tattao dagiti amin a nagdisnudo nga agnaed idiay Jerusalem.
 Dagitoy dagiti opisial ti probinsia a nagnaed idiay Jerusalem. Nupay kasta, nagnaed dagiti tattao iti bukodda a daga idiay Juda, agraman dagiti dadduma nga Israelita, dagiti papadi, dagiti Levita, dagiti agserserbi iti templo, ken dagiti kaputotan dagiti adipen ni Solomon.
@@ -13890,14 +13890,6 @@ Agid-idda isuna iti sirok dagiti mula a lotus iti salinong dagiti runo, kadagiti
 Linlinungan isuna dagiti mula a lotus; adda iti aglawlawna dagiti kayo a karawawe kadagiti waig.
 Kitaem, no layusen dagiti ti karayan ti pantarna, saan isuna nga agbuteng; natalek isuna, uray no dumakkel ti danum ti karayan Jordan aggingga iti sungona.
 Adda kadi makatiliw kenkuana babaen iti kawit, wenno mangtaldeng iti agongna babaen iti silo?
-
-
-
-
-
-
-
-
 Kabaelam kadi a banniitan ti leviatan? Wenno galutan ti sungona?
 Kabaelam kadi a talian ti agongna, wenno duyoken ti pangalna babaen iti banniit?
 Agpakaasi kadi kenka daytoy? Makisao kadi kenka daytoy iti naalumamay?
@@ -13924,6 +13916,14 @@ Nagdidinnekket dagiti paspaset ti lasagna; nakalaglagdada; saanda a makuti.
 Ti pusona ket kas katangken ti bato - pudno, katangtangken ti akinbaba a bato ti paggilingan.
 No tumakder isuna, uray dagiti didiosen ket agbuteng; gapu iti buteng, agsanudda.
 No maiduyok ti kampilan kenkuana, awan mamaayna - ken uray ti gayang ken pana wenno uray ania a natirad nga armas.
+Kasla laeng garami, ti landok kenkuana, ken ti bronse ket kasla laeng narukop a kayo.
+Saan isuna a mapagtaray ti pana; para kenkuana, ti maipalsiit a bato ket kasla laeng taep.
+Dagiti pang-or ket ibilbilangna a kas garami; katkatawaanna dagiti agtatayab a gayang nga agturong kenkuana.
+Dagiti akinbaba a pasetna ket maiyarig kadagiti natatadem a paset ti nabuong a banga; mangibati isuna iti tugot iti kapitakan a kasla maysa isuna a dakkel nga arado.
+Pagburekenna ti nauneg a baybay a kas iti maysa a banga nga adda agburburek a danumna; pagbalinenna ti baybay a kasla banga ti sapsapo.
+Pagraniagenna ti pagnaanna; pagarupen ti makakita a nagbalin a puraw ti nauneg a baybay.
+Iti rabaw ti daga, awan ti umasping kenkuana, a nagbiag nga awan pagbutnganna.
+Makitkitana amin a napalangguad; isuna ti ari kadagiti amin nga annak ti kinapalangguad.”
 Kalpasanna, simmungbat ni Job kenni Yahweh ket kinunana,
 “Ammok a maaramidmo amin a banbanag, nga awan ti panggepmo a mabalin a malapdan.
 Sinaludsodmo kaniak, 'Siasino daytoy nga awanan pannakaammo a nangyeg iti kinasipnget kadagiti panggepko?' Ngarud, nakaibagaak kadagiti banbanag a saanko a maawatan, banbanag a narigatko unay a maawatan, a saanko nga ammo ti kaipapananna.
@@ -13959,6 +13959,7 @@ Burakemto ida babaen iti setro a landok; rumekemto ida a kasla banga ti agdamdam
 Isu nga ita, dakayo nga ari, maballaagankayo; masuroankayo, dakayo a mangiturturay iti daga.
 Dayawenyo ni Yahweh nga addaan panagbuteng ken agrag-okayo nga addaan panagpigerger.
 Agkanyo ti anak amangan no makaungetto isuna kadakayo, ket mataykayo iti dalan inton dagus a sumged ti ungetna. Anian a nagasat dagiti amin nga agkamang kenkuana.
+
 O Yahweh, anian a nagadu dagiti kabusorko! Adu ti timmallikud ken nangraut kaniak.
 Adu dagiti mangibagbaga maipanggep kaniak, “Awan ti tulong a maipaay kenkuana manipud iti Dios.” Selah
 Ngem sika, O Yahweh, ket kalasag iti aglawlawko, dayagko, ken mangparparegta kaniak.
@@ -14049,7 +14050,6 @@ Timmallikud dagiti nadangkes ket naipanda idiay sheol, ti pagtungpalan dagiti am
 Ta saan a kanayon a malipatan dagiti agkasapulan, wenno saan a kanayon a madadael dagiti namnama dagiti maidaddadanes.
 Bumangonka, O Yahweh; saanmo nga ipalubos a parmekennakami ti tao; maukom koma dagiti nasion iti imatangmo.
 Butbutngem ida, O Yahweh; maammoan koma dagiti nasion a tattaoda laeng. Selah
-
 O Yahweh, apay nga umad-adayoka? Apay nga aglemlemmengka iti tiempo ti riribuk?
 Gapu iti kinapalangguadda, kamaten dagiti nadangkes a tattao dagiti maidaddadanes; ngem pangngaasim ta ipalubosmo a mapalab-ogan dagiti nadangkes babaen kadagiti bukodda a panggep nga insaganada.
 Ta ipaspasindayag ti nadangkes a tao ti nalaus a tarigagayna; padpadayawanna dagiti naagum ken lalaisenna ni Yahweh.
@@ -14075,6 +14075,7 @@ Adda ni Yahweh iti nasantoan a templona; kumitkita dagiti matana, suksukimaten d
 Agpada a suksukimaten ni Yahweh dagiti nalinteg ken dagiti nadangkes, ngem kagurgurana dagiti mangay-ayat nga agaramid iti kinaranggas.
 Pagtudoenna iti dumardarang a beggang ken asufre kadagiti nadangkes; maysanto a makasinit nga angin ti pasetda iti kopana!
 Ta nalinteg ni Yahweh, ken ay-ayatenna ti kinalinteg; makitanto dagiti nalinteg ti rupana.
+
 Tumulongka, O Yahweh, ta nagpukaw dagiti nadiosan; awanen dagiti napudno.
 Agibagbaga ti tunggal maysa iti parbo a sasao iti kaarrubana; agsasao ti tunggal maysa nga addaan iti managpasablog a dila ken manangallilaw a puso.
 O Yahweh, putdem dagiti amin a managpasablog a bibig, tunggal dila a mangipabpablaak iti nalabes a banbanag.
@@ -14088,8 +14089,7 @@ Kasano kabayag, O Yahweh, a liplipatem ti maipapan kaniak? Kasano kabayag nga il
 Kasano kabayag nga agdanag ken agladingitak iti pusok iti agmalmalem? Kasano kabayag a pagballigiandak dagiti kabusorko?
 Kumitaka kaniak ket sungbatannak, O Yahweh a Diosko! Lawlawagam dagiti matak, ta no saan ket matayak.
 Saanmo nga ipalubos a kunaen dagiti kabusorko, “Pinarmekko isuna,” tapno saan nga ibaga iti kabusorko “Nagballigiak ti kabusorko”; ta no saan, agrag-o dagiti kabusorko no maipababaak.
-Ngem nagtalekak iti kinapudno ti tulagmo; agragrag-o ti pusok iti panangisalakanmo.
-Agkantaak kenni Yahweh gapu ta nangaramid isuna kaniak kadagiti nasayaat a banbanag.
+<range>
 Kuna ti maag a tao iti pusona, “Awan ti Dios.” Dakesda ken nakaaramidda iti makarimon a basol; awan ti uray maysa nga agar-aramid iti nasayaat.
 Tumantannawag ni Yahweh manipud langit kadagiti annak ti sangkatao-an tapno kitaenna no adda iti siasinoman a makaawat, a mangbiruk kenkuana.
 Simmina ti tunggal maysa; nagbalinda amin a narugit; awan ti uray maysa nga agar-aramid iti naimbag, awan, uray maysa.
@@ -14128,6 +14128,7 @@ Kaslada maysa a leon a magagaran iti biktimaenna, kasla urbon a leon a nakakukot
 Bumangonka, O Yahweh! Rautem ida! Imamegmo ida! Ispalem ti biagko manipud kadagiti nadangkes babaen iti kampilanmo!
 Ispalennak manipud kadagiti tattao babaen iti imam, O Yahweh, manipud kadagiti tattao iti daytoy a lubong a ti kinarang-ayda ket iti daytoy laeng a biag! Bussogemto iti kinabaknang dagiti tian dagiti tattao nga ipatpategmo; maaddaandanto iti adu nga annak ket ibatidanto dagiti kinabaknangda kadagiti annakda.
 No maipapan kaniak, makitakto ti rupam iti kinalinteg; mapnekakto, inton makariingak, iti imatangmo.
+
 Ay-ayatenka, O Yahweh, a pagtaudan iti pigsak.
 Ni Yahweh ti dakkel a batok, ti sarikedkedko, ti mangiyeg kaniak iti pannakasalaknib; isuna ti Diosko, ti dakkel a batok; Agkamangak kenkuana. Isuna ti kalasagko, ti sara ti pannakaisalakanko, ken ti natibker a pagkamangak.
 Umawagak kenni Yahweh a maikari a mapadayawan, ket maisalakanakto manipud kadagiti kabusorko.
@@ -14249,7 +14250,6 @@ Ta kukua ni Yahweh ti pagarian; isuna ti mangituray kadagiti nasion.
 Amin dagiti narang-ay a tattao iti daga ket agpadaya ken agdaydayawdanto; amin dagiti agpababa iti tapuk ket agruknoydanto kenkuana, dagiti saan a makabalin a mangpataginayon kadagiti bukodda a biag.
 Agserbinto kenkuana ti kaputotan nga umay; ibagadanto iti sumaruno a kaputotan ti Apo.
 Umaydanto ken ibagada ti kinalintegna; ibagadanto kadagiti tattao a saan pay a naiyanak dagiti naaramidanna!
-
 Ni Yahweh ti pastorko; awanto ti pagkurangak.
 Ipaiddanak kadagiti nalangto a pagaraban; idalannak iti sibay ti natalinaay a dandanum.
 Insublina ti biagko; iturongnak kadagiti nalinteg a daldalan gapu iti naganna.
@@ -14334,6 +14334,7 @@ Gun-gunen ti timek ni Yahweh ti let-ang; gun-gunen ni Yahweh ti let-ang ti Kades
 Pagsikalen ti timek ni Yahweh ti kabaian nga ugsa; labusanna dagiti kakaykaywan; ngem iti templona kuna ti tunggal maysa, “Nadayag ti Dios!”
 Agturay ni Yahweh a kas ari iti layus; agturay ni Yahweh a kas ari iti agnanayon.
 Mangmangted ni Yahweh iti pigsa kadagiti tattaona; benbendisionan ni Yahweh dagiti tattaona iti kapia.
+
 Itan-okka O Yahweh, ta intag-aynak ken saanmo nga impalubos nga agragsak dagiti kabusorko gapu kaniak.
 O Yahweh a Diosko, immawagak kenka iti tulong, ket inagasannak.
 O Yahweh, inyaonmo ti kararuak manipud sheol; pinagtalinaednak a sibibiag manipud iti pannakaiyulogko iti tanem.
@@ -14371,7 +14372,6 @@ Madaydayaw ni Yahweh, ta impakitana kaniak ti nakakaskasdaaw a kinapudno ti tula
 Numan pay dagdagusko nga imbaga, “Naikkatakon manipud kadagiti matam,” ngem nangngegmo ti pakaasik para iti tulong idi immawagak kenka.
 O, ayatenyo ni Yahweh, dakayo amin a napudno a sumursurot. Salsalakniban ni Yahweh dagiti napudno, ngem dusaenna iti naan-anay dagiti natangsit.
 Pumigsa ken tumuredkayo, dakayo amin nga agtaltalek kenni Yahweh a tumulong.
-
 Nagasat ti tao a napakawan dagiti naglabsinganna, isuna a nakaluban ti basolna.
 Nagasat ti tao nga awan ti ipabasol ni Yahweh kenkuana ken awan panangallilaw iti espirituna.
 Idi nagtalinaedak a naulimek, marunrunot dagiti tulangko iti panagasugko iti agmalmalem.
@@ -14405,6 +14405,7 @@ a mangilapsut kadagiti biagda manipud patay ken mangpatalinaed kadakuada a sibib
 Aguraytayo kenni Yahweh; isuna ti tulong ken kalasagtayo.
 Agrag-o dagiti pusotayo kenkuana, ta agtalektayo iti nasantoan a naganna.
 Ti kinapudno ti tulagmo O Yahweh, makikadua koma kadakami kas mangnamnamakami kenka.
+
 Idaydayawko ni Yahweh iti amin a tiempo; ti panangidayaw kenkuana ket kankanayon nga adda iti ngiwatko.
 Idaydayawko ni Yahweh; denggen koma dagiti maidaddadanes ket agragsakda.
 Kadduaandak a mangidaydayaw kenni Yahweh; agmaymaysatayo a mangitag-ay iti naganna.
@@ -14427,7 +14428,6 @@ Adu dagiti pakariribukan ti nalinteg, ngem pagballigien ni Yahweh isuna kadagito
 Salsalaknibanna amin a tulangna; awan ti uray maysa a matukkol kadagitoy.
 Papatayen dagiti dakes dagiti nadangkes; madusanto dagiti manggurgura kadagiti nalinteg.
 Subboten ni Yahweh dagiti kararua dagiti adipenna; awanto ti madusa kadagiti agkamang kenkuana.
-
 O Yahweh, agtignayka a maibusor kadagiti agtigtignay a maibusor kaniak; gubatem dagiti manggubat kaniak.
 Alaem ti bassit ken dakkel a kalasagmo; tumakderka ket tulongannak.
 Usarem ti gayang ken panggubat a wasaymo a maibusor kadagiti mangkamkamat kaniak; ibagam iti kararuak, “Siak ti salakanmo.”
@@ -14456,6 +14456,7 @@ Saanmo nga ipalubos nga ibagada iti pusoda, “Aha, adda kadakami ti kayatmi.”
 Ibabain ken tikawem dagiti mayat a mangdangran kaniak. Makaluban koma iti pannakaibabain ken pannakadadael iti dayaw dagiti manguy-uyaw kaniak.
 Agpukkaw koma iti rag-o ken agragsak dagiti umanamong iti ikalkalintegak; agtultuloy koma a kunada, “Madaydayaw koma ni Yahweh, isuna a maragsakan iti pagsayaatan ti adipenna.”
 Ket ibagak ti hustisiam ken agmalmalem nga idaydayawka.
+
 Agsasao ti basol a kasla mammadles iti puso ti nadangkes a tao; awan ti panagbuteng iti Dios kadagiti matana.
 Ta liwliwaenna ti bagina, panpanunotenna a saan a masukalan ken magura ti basolna.
 Managbasol ken manangallilaw dagiti sasaona; saanna a kayat a sumirib ken agaramid iti naimbag.
@@ -14468,7 +14469,6 @@ Agsipud ta adda kenka ti ubbog ti biag; iti silawmo, makitami ti lawag.
 Pagpautem a naan-anay ti kinapudnom iti tulagmo kadagiti makaam-ammo kenka, ti panangikanawam kadagiti nalinteg ti panagpuspusoda.
 Saanmo nga ipalubos nga umasideg kaniak ti saka ti natangsit a tao. Saanmo nga ipalubos a papanawennak ti ima ti nadangkes.
 Sadiay, natuang dagiti managdakdakes; napasagda ket saanda a kabaelan ti bumangon.
-
 Saanka a masikoran gapu kadagiti managdakdakes; saanmo nga apalan dagiti saan a nalinteg nga agtigtignay.
 Ta magangudanto iti mabiit a kas iti ruot ken malaylay a kas kadagiti nalangto a mulmula.
 Agtalekka kenni Yahweh ket aramidem ti umno; agnaedka iti daga ket pagbiagam ti kinapudno.
@@ -14509,6 +14509,7 @@ Paliiwem ti napudno a tao, ken matmatam ti nalinteg; adda ti nasayaat a masakbay
 Naan-anay a madadaelto dagiti managbasol; maisina ti masakbayan ti nadangkes a tao.
 Aggapu kenni Yahweh ti pannakaisalakan dagiti nalinteg; salsalaknibanna ida kadagiti tiempo ti riribuk.
 Tulongan ken ispalen ida ni Yahweh. Ispalenna ida manipud kadagiti dakes a tattao ken isalakanna ida gapu ta nagkamangda kenkuana.
+
 O Yahweh, saannak a tubngaren iti ungetmo; saannak a dusaen iti pungtotmo.
 Ta sinugatnak dagiti panam; ken italtalmegnak dagiti imam.
 Masakit ti entero a bagik gapu iti ungetmo, saan a nasalun-at dagiti tulangko gapu iti basolko.
@@ -14589,12 +14590,12 @@ Nupay kasta, bilinento ni Yahweh ti kinapudnona ti tulagna iti aldaw; addanto ka
 Ibagakto iti Dios, a batok, Apay a nalipatannak? Apay nga agtultuloy nga agladladingitak gapu iti panangidadanes dagiti kabusor?”
 A kas kampilan kadagiti tulangko, a tubtubngarendak dagiti kabusorko, kabayatan a kanayon nga ibagbagada kaniak, “Sadino ti ayan ti Diosmo?”
 Apay a nakadumogka, kararuak? Apay a maringgoranka iti kaunggak? Mangnamnamaka iti Dios, ta agdayawak pay kenkuana, nga isu ti tulong iti rupak ken Diosko.
-
 Ukomennak, O Dios, ken ipakaasim ti kalintegak kadagiti saan a nadiosan a nasion;
 Ta sika ti Dios ti pigsak; apay nga imbellengnak? Apay nga agdung-awak iti panangparigat dagiti kabusor?
 O, ibaonmo ti silawmo ken ti kinapudnom; idalandak koma; ipandak koma iti nasantoan a turodmo ken iti tabernakulom.
 Ket mapanakto iti altar ti Dios, iti Dios nga aglaplapusanan a rag-ok; ken iti arpa idaydayawkanto, O Dios, a Diosko.
 Apay a nakadumogka, kararuak? Apay a maringgoranka iti kaunggak? Mangnamnamaka iti Dios; ta agdayawak pay kenkuana, nga isu ti tulong ken Diosko.
+
 Nangngegmi babaen kadagiti lapayagmi, O Dios, imbaga dagiti ammami kadakami dagiti trabaho nga inaramidmo kadagidi aldawda, idi un-unana nga aldaw.
 Pinapanawmo dagiti nasion babaen kadagiti imam ngem inmulam dagiti tattaomi, pinarigatmo dagiti tattao, ngem inwarasmo dagiti tattaomi iti daga.
 Ta saanda a naala ti daga a kas sanikuada babaen iti bukodda a kampilan, wenno insalakan man ida ti bukodda a takkiag; ngem ti makannawan nga imam, ti takkiagmo, ken ti raniag ti rupam, gapu ta immanamongka kadakuada.
@@ -14697,7 +14698,6 @@ ta inton matay isuna awanto iti maitugotna, ti pannakabalinna ket saananto a kad
 Indayawna ti kararuana bayat iti panagbiagna- ken raraemendaka dagiti tattao no agbibiagka a para iti bagim-
 mapanto isuna kadagiti kaputotan dagiti kapuonanna ket saandanton pulos a makita pay ti lawag.
 Ti tao nga adda kinabaknangna ngem awan pannakaawatna ket kasla la kadagiti nauyong nga ayup, nga agpukaw.
-
 Nagsao ni Yahweh a Dios, ti Maysa a Nabileg ken inawaganna ti daga manipud panagsingising ti init agingga iti panaglinnekna.
 Nagraniag ti Dios manipud iti Sion, a naan-anay iti kinapintasna.
 Immay ti Diostayo ken saan isuna a nagulimek; adda gumilgil-ayab nga apuy iti sangoananna, ken kasta unay a bagio iti aglawlawna.
@@ -14721,6 +14721,8 @@ Itugtugawam ken agsasaoka maibusor iti kabsatmo a lalaki; pinerdim ti dayaw ti b
 Inaramidmo dagitoy a banbanag, ngem nagulimekak, ket impagarupmo a maysaak a kas kenka. Ngem, babalawenka ken iparuarko iti imatangmo amin nga inaramidmo.
 Ita, lagipenyo daytoy dakayo a nanglipat iti Dios; ta no saan pisangpisangenkayo iti pidapidaso, ken awanto ti siasinoman nga umay tumulong kadakayo:
 Siasinoman iti mangisagut ti daton ti panagyaman, mangted dayaw kaniak, ken siasinoman a sumurot iti dalanna a nalinteg, ipakitakto ti panangisalakan ti Dios”
+
+
 Kaasianak, O Dios, gapu iti kinapudnom; gapu iti kinawadwad ti kaasim, punasem dagiti nagbasolak.
 Ugasannak a naan-anay manipud iti kinadakesko ken dalusannak iti nagbasolak.
 Ta ammok dagiti nagbasolak, ken adda a kanayon iti sangoanak ti basolko.
@@ -14752,13 +14754,13 @@ Makitanto met daytoy dagiti nalinteg ken agbutengda; katawaandanto isuna ken kun
 Ngem no maipapan kaniak, kaslaak la iti maysa a nalangto a kayo ti olibo iti balay ti Dios; agtalekak iti kinapudno ti tulag ti Dios iti agnanayon nga awan patinggana.
 O Dios agyamanak kenka iti agnanayon, gapu kadagiti banbanag nga inaramidmo. Mangnamnamaak iti naganmo, ta naimbag daytoy, iti sangoanan dagiti napudno kenka.
 
-
 Kuna ti maysa a maag iti pusona, “Awan Dios.” Rinukerda ken dakes unay dagiti aramidda; awan ti uray maysa nga agar-aramid iti naimbag.
 Tannawagan ti Dios manipud langit dagiti annak ti tattao ta kitaenna no adda masirib a mangbirok kenkuana.
 Timallikudda amin; nagbalinda amin a narugit; awan ti uray maysa nga agar-aramid iti naimbag, awan, uray maysa.
 Awan kadi ti ammoda, dagidiay nga agar-aramid iti kinadakes, dagidiay a mangalun-on kadagiti tattaok a kas pannanganda iti tinapay ngem saanda nga umawag iti Dios?
 Mabutengda unay, uray awan ti gapu nga agbutengda; ta iwarawaranto ti Dios dagiti tulang ti sianoman a dumarupto a maibusor kenka; maibabainto dagiti kasta a tattao gapu ta linaksid ida ti Dios.
 Aggapu koma iti Sion ti pannakaisalakan ti Israel! Ket agrag-onto ni Jacob ken agragsakto ti Israel, inton isubli ti Dios dagiti tattaona manipud pannakaibaludda!
+
 
 Isalakannak, O Dios, babaen iti naganmo ket usigennak iti pannakabalinmo,
 Denggem ti kararagko, O Dios; denggem dagiti sao ti ngiwatko.
@@ -14767,7 +14769,6 @@ Kitaem, ti Dios ti katulongak, ti Apo ti mangsaranay kaniak.
 Supapakannanto ti dakes dagiti kabusorko; babaen iti kinapudnom, dadaelem ida!
 Siraragsakakto a mangipaay iti datonko kenka; agyamanakto iti naganmo, O Yahweh, ta naimbagka.
 Ta inispalnak kadagiti amin a parikutko; nakitak ti balligi kadagiti kabusorko.
-
 
 Ipangagmo ti kararagko, O Dios, ken saanmo kadi nga ilemmengan ti ararawko.
 Ipangagnak ket sungbatannak; awan ti inanak kadagiti pakariribukak
@@ -14849,6 +14850,7 @@ Agsursordanto nga agbiruk ti makan ken agpatpatnag nga agurayda no saanda a napn
 Ngem agkantaakto iti maipapan iti bilegmo; ta sika ti nangato a torrek ken pagkamangak iti aldaw ti panagkapsutko.
 Sika ti pigsak, agkantaak kadagiti pagdaydayaw; ta ti Dios ti nangato a torrek, ti Dios a napudno iti tulag.
 
+
 O Dios, impalladawnakami; binuraknakami; nakaungetka; isublinakami manen.
 Pinagkintayegmo ti daga; pinagbirrim daytoy; agasam dagiti ringngatna, ta aggingined daytoy.
 Impakitam kadagiti tattaom dagiti nakaro a banbanag; impainummo kadakami ti arak a mangpadiwerdiwer.
@@ -14861,7 +14863,6 @@ Siasinonto ti mangipan kaniak iti natibker a siudad? Siasino ti mangidalan kania
 Ngem sika, O Dios, saannakami kadi a linaksid? Saanka a kumuykuyog iti dangadang ti armadami.
 Tulongannakami kadagiti kabusormi, ta awan serserbi ti tulong ti tao.
 Agballigikami babaen iti tulong ti Dios; ibaddeknanto dagiti kabusormi.
-
 
 O Dios, denggem ti asugko ken ipangagmo ti kararagko.
 Umawagak kenka manipud iti pagpatingaan ti daga no madagdagsenan ti pusok; iturongnak iti bato a nangatngato ngem siak.
@@ -14921,7 +14922,6 @@ Sibsibugam a sibubuslon dagiti talon a naarado; isubsublim dagiti nagungap a rin
 Kinoronaam ti tawen iti kinaimbagmo; iti sadinoman a papanam, adu iti napipintas nga apit.
 Nagtinnag daytoy iti pagpaspastoran iti let-ang, ken nabarekesan dagiti turturod iti rag-sak.
 Nakawesan dagiti pagpaspastoran kadagiti arban; namulaan met dagiti tanap kadagiti trigo; agpukpukkawda gapu iti ragsak, ken agkankantada.
-
 Ipukkawyo iti panagdaydayawyo iti Dios, iti entero a daga;
 Ikantayo iti dayag ti naganna; pagbalinenyo a nadayag ti pammadayaw kenkuana.
 Ibagayo iti Dios, “Anian a nakakaskasdaaw dagiti aramidmo! Babaen iti nabileg a pannakabalinmo, agtulnog kenka dagiti kabusormo.
@@ -14942,6 +14942,7 @@ Nagsangitak kenkuana, ken indaydayaw iti dilak isuna.
 No saanko nga inkankano dagiti basolko, saannak koma a dinengngeg ti Apo.
 Ngem pudno a nangngeg ti Dios, ken impangagna ti timek ti kararagko.
 Idaydayawko ti Dios, a saan a timmallikod iti kararagko wenno iti kinapudnona iti tulagna kaniak.
+
 Kaassian ken bendissionannatayo koma iti Dios ken pagraniagenna ti rupana kadatayo Selah
 tapno maipakaammo koma dagiti wagasmo iti rabaw ti daga, ti panangisalakanmo kadagiti amin a nasion.
 Idaydayawdaka koma, O Dios; idaydayawdaka koma dagiti amin a tattao.
@@ -15028,7 +15029,6 @@ Mapabainan ken maikuspil koma dagiti mangpadpadas a mangpatay kaniak; maupay ken
 Maupayda koma gapu iti bainda, dagiti mangibagbaga iti “Aha, aha.”
 Agrag-o ken maragsakan koma dagiti mangsapsapul kenka; kanayon koma nga ibaga dagiti mangay-ayat iti panangisalakanmo a, “Maidaydayaw koma ti Dios.”
 Ngem nakurapay ken agkasapulanak; darasem ti umay kaniak, O Dios; sika ti katulongak ken is-ispalennak. O Yahweh, saanmo nga itantan.
-
 Kenka O Yahweh, agkamangak; saanmo koma nga ipalubos a mapabpabainanak.
 Ispalennak ken pagbalinennak a natalged iti kinalintegmo; iyalingagmo ta lapayagmo kaniak ken isalakannak.
 Agbalinka kadi a kasla maysa a dakkel a bato nga agpaay a kamangko a kankanayon a mabalin papanak; nagitedka iti bilin a mangisalakan kaniak, ta sika ti kamang ken salinongko.
@@ -15124,6 +15124,7 @@ Lagipem ti tulagmo, ta dagiti nasipnget a rehion iti daga ket napnoan kadagiti l
 Saanmo nga ipalubos a maibabain dagiti naidadanes; idaydayaw koma dagiti nakurapay ken naidadanes ti naganmo.
 Tumakderka, O Dios; ikalintegam ti dayawmo; lagipem ti agmalmalem a pananglalais dagiti maag kenka.
 Saanmo a liplipatan ti timek dagiti kabusormo wenno ti panagririyaw dagiti saan nga agsarsardeng a mangkarkarit kenka.
+
 Agyamankami kenka, O Dios; agyamankami; ta iparparangarangmo ti presensiam; ibagbaga dagiti tattao dagiti nakakaskasdaaw nga ar-aramidmo.
 “Iti naituding a tiempo, mangukomakto a sililinteg.
 Nupay agtigerger iti buteng iti daga ken amin dagiti agnanaed iti daytoy, tenglekto dagiti adigi ti daga.” Selah
@@ -15168,7 +15169,6 @@ Nangibuyat dagiti ulep iti danum; naggurruod ti tangatang, naggilap dagiti panam
 Ti kasla gurruod a timekmo ket nangngegan iti angin, ti kimat ket sinilnaganna ti lubong; ti daga ket nagkintayeg ken naggungon.
 Ti danam ket limmabas iti baybay ken ti dalanmo kadagiti dadakkel a danum, ngem saan a makita dagiti tugotmo.
 Indauloam a kasla arban dagiti tattaom, babaen kada Moises ken Aaron.
-
 Dumngegkayo iti panursurok, dakayo a tattaok, denggenyo dagiti sasao nga agtaud iti ngiwatko. Agsaoak kadagiti pangngarig;
 Kantaek dagiti nailimed a banbanag maipanggep iti napalabas.
 Dagitoy dagiti banbanag a nangngegan ken nasursurotayo, dagiti banbanag nga imbaga kadatayo dagiti kapuonantayo.
@@ -15254,6 +15254,7 @@ Apay a nasken nga ibaga dagiti nasion, “Sadino iti ayan ti Diosda?” Maibales
 Dumanon koma iti sangoanam dagiti asug dagiti balud; iti kinaindaklan ti pannakabalinmo ket mapagtalined nga agbiag dagiti annak ti patay.
 O Apo, isublim kadagiti saklot dagiti kaarruba a pagilian iti maminpito a daras a kas kaadu dagiti lais a pananglaisda kenka.
 Isu a dakami a tattaom ken karnerom iti pagaraban ket agyamanto kenka iti agnanayon. Ibagaminto dagiti pakaidaydayawam kadagiti amin a kaputotan.
+
 Ipangagnakami, O Pastor iti Israel, sika a mangidadaulo kenni Jose a kasla maysa nga arban; sika nga agtugtugaw iti rabaw ti kerubim, agranniagka kadakami!
 Iti imatang ni Efraim, Benjamin ken Manases, pagtignayem ti pannakabalinmo; umayka ket isalakannakami.
 O Dios, pabaroennakami; pagranniagem ti rupam kadakami, ket maisalakankami.
@@ -15290,7 +15291,6 @@ No koma ta dumngeg kaniak dagiti tattaok; no koma ta magna dagiti tattaok kadagi
 Ket dagus a parmekek dagiti kabusorda ken ibaw-ingko ti imak maibusor kadagiti mangidaddadanes kadakuada.
 Agtigerger koma iti butengda dagiti manggurgura kenni Yahweh iti sangoananna! Maibabainda koma iti agnanayon.
 Taraonakto ti Israel iti kasasayaatan a trigo; pennekenkayonto iti diro a naggapu kadagiti dadakkel a bato.”
-
 Sitatakder ti Dios iti nasantoan a taripnong; iti tengnga dagiti dios, ipaayna ti panangukom.
 Kunana, “Kasano pay kapaut ti nakillo a panangukomyo ken ti panangipakitayo iti panangpaboryo kadagiti nadangkes? Selah
 Ikalinteganyo dagiti napanglaw ken dagiti awanan iti amma; pagtalinaedenyo ti karbengan dagiti nagsagsagaba ken dagiti napanglaw unay.
@@ -15299,6 +15299,7 @@ Saanda nga ammo wenno maawatan; agalla-allada iti kasipngetan; marmarba dagiti a
 Kinunak, “Dakayo ket dios, ken an-annaknakayo amin ti Kangatoan.
 Nupay kasta, mataykayonto a kas kadagiti lallaki ken mapasag a kas iti maysa kadagiti prinsipe.”
 Tumakderka, O Dios, ukomem ti daga, ta tawidem amin dagiti a nasion.
+
 O Dios, saanka nga agulimek! Saannakami a baybay-an a saanka man laeng nga agtignay.
 Kitaem, agar-aramid iti riribuk dagiti kabusormo, ken napangas dagiti manggurgura kenka.
 Nagtutulagda maibusor kadagiti tattaom ken sangsangkamaysada a nagpanggep iti maibusor kadagiti salsalaknibam.
@@ -15344,7 +15345,6 @@ Nagsinnarak ti kinapudno ti tulag ken kinamatalek; naginnagek ti kinalinteg ken 
 Agrusingto ti kinamatalek ditoy daga, ken tumannawagto ti balligi manipud tangatang.
 Wen, itedto ni Yahweh dagiti naimbag a pammendisionna, ket adunto ti apit iti dagatayo.
 Magnanto ti kinalinteg iti sangoananna ket pagbalinennanto a dana dagiti tugotna.
-
 Dumngegka, O Yahweh, ket sungbatannak, ta napanglaw ken maidaddadanesak.
 Salaknibannak, ta napudnoak; O Diosko, isalakanmo ti adipenmo nga agtaltalek kenka.
 Kassiannak O Apo, ta agmalmalem nga umaw-awagak kenka.
@@ -15369,6 +15369,7 @@ Dakamatek ti Rahab ken Babilonia kadagiti pasurotko. Kitaenyo, adda ti Filistia,
 Maibaganto iti Sion, “Naipasngay ti tunggal maysa kadagitoy kenkuana; ken ti mismo a Kangangatoan ti mangipasdek kenkuana.”
 Isurat ni Yahweh kabayatan ti panaglislistana kadagiti tattao, “Naipasngay daytoy sadiay.” Selah
 Isu nga ibaga met dagiti kumakanta ken sumasala nga, “Adda kenka dagiti amin nga ubbogko.”
+
 O Yahweh, Dios a manangisalakanko, umasugak kenka iti aldaw ken rabii.
 Dumngegka iti kararagko; ipangagmo ti ararawko.
 Ta napnoanak kadagiti riribuk, ken dimmanonen ti biagko iti sheol.
@@ -15440,7 +15441,6 @@ O Apo, ayanna ti sigud a kinapudnom iti tulagmo nga insapatam kenni David babaen
 Lagipem, O Apo, ti pannakalalais dagiti adipenmo ken ti panagibturko ditoy pusok kadagiti nakaad-adu a pananguy-uyaw dagiti nasion.
 Batbatoendaka dagiti kabusormo kadagiti panangum-umsi, O Yahweh; lalaisenda dagiti tugot ti pinulotam.
 Madaydayaw ni Yahweh iti agnanayon. Amen ken Amen.
-
 O Apo, sika ti kamangmi kadagiti amin a henerasion.
 Sakbay a naparsua dagiti banbantay, wenno pinarsuam ti daga ken ti lubong, ti agnanayon nga awan inggana, sika ti Dios.
 Isublim ti tao iti tapok, ket kunaem, “Agsublikayo, dakayo a kaputotan ti sangkataoan”
@@ -15474,6 +15474,7 @@ Iridismonto dagti leon ken dagiti nagita nga uleg; ibaddekmonto dagiti urbon a l
 Gapu ta ipangpangrunanak, tulongakto isuna. Salaknibakto isuna gapu ta napudno isuna kaniak.
 Inton umawag kaniak, sungbatakto isuna. Addaakto kenkuana iti pannakariribukna; itedkonto kenkuana ti balligi ken padayawakto isuna.
 Pennekekto isuna iti atiddog a panagbiag ken ipakitakto kenkuana ti panangisalakanko.
+
 Nasayaat iti agyaman kenni Yahweh ken iti agkanta iti pammadayaw iti naganmo, O Kangangatoan,
 ti mangiwaragawag iti kinapudnom ti tulagmo iti agsapa ken iti kinapudnom iti rinabii,
 a mabuyogan iti arpa nga addaan iti sangapulo a kwerdas ken ti makaay-ayo nga uni ti lira.
@@ -15489,7 +15490,6 @@ Lumangto dagiti nalinteg a kas kadagiti kayo ti palma; dumakkelda a kas iti sedr
 Naimulada iti balay ni Yahweh; lumangtoda kadagiti paraangan ti Diostayo.
 Agbungada uray nataengandan; agtalinaedda a nalangto ken maris bulong,
 tapno maiwaragawag a nalinteg ni Yahweh. Kasla dakkel a bato a pakatalgedak, ken awan ti kinakillo kenkuana.
-
 Agar-ari ni Yahweh, nakakagay isuna ti kinadaeg; nakawesan ni Yahweh iti kinabileg; kasla barikes a nakasuot kenkuana iti kinabileg. Sititibker a naipasdek ti lubong; saan a magungon.
 Naipasdek ti tronom manipud pay idi un-unana a tiempo; agnanayon nga addaka.
 Agpangato dagiti baybay, O Yahweh, inngatoda dagiti timekda; maburak dagiti dalluyon ket agdaranudorda.
@@ -15585,6 +15585,7 @@ Dadaelekto ti siasinoman a sililimed a mangpadpadakes iti kaarrubanna. Saanko a 
 Palubosak dagiti napudno iti daga nga agtugaw iti abayko. Mabalinto nga agserbi kaniak dagiti agbibiag iti kinatarnaw.
 Saanto nga agtalinaed iti balayko dagiti manangallilaw a tattao; saanto nga agtalinaed dagiti ulbod iti imatangko.
 Binigatto a dadaelek dagiti amin a nadangkes manipud iti daga; ikkatekto dagiti amin a managdakdakkes manipud iti siudad ni Yahweh.
+
 Denggem ti kararagko, O Yahweh, denggem ti sangitko kenka.
 Saanmo nga ilemmeng ti rupam kaniak iti tiempo ti panakariribukko. Denggennak. Inton umawagak kenka, sungbatannak a dagus.
 Ta kasla asuk nga agpukaw dagiti aldawko, ken mapupuoran a kasla apuy dagiti tulangko.
@@ -15613,7 +15614,6 @@ Idi un-unana a tiempo, insaadmo ti daga; dagiti langit ket aramid dagiti imam.
 Agpukawda ngem agnanayonto nga addaka; dumaanda a kas iti pagan-anay; kas iti kawes, ikkatemto ida ket agpukawdanto.
 Ngem saanka nga agbalbaliw, ken saan nga agpatingga dagiti tawenmo.
 Agtultuloy nga agbiag dagiti annak dagiti adipenmo, ken agbiag iti presensiam dagiti kaputotanda.”
-
 Idaydayawko ni Yahweh iti amin a biagko, ken iti amin nga adda kaniak, idaydayawko ti nasantoan a naganna.
 Idaydayawko ni Yahweh iti amin a biagko, ken laglagipek dagiti amin a naimbag nga aramidna.
 Pakpakawanenna dagiti amin a basbasolmo; agasanna dagiti amin a saksakitmo.
@@ -15807,6 +15807,7 @@ Imbuyatna ti pungtotna kadagiti mangidadaulo a nakaigapuan iti panagalla-allada 
 Ngem salsalaknibanna ti agkasapulan manipud iti panagrigat ken ay-aywananna dagiti pamiliana a kasla iti arban.
 Makita daytoy dagiti nalinteg ket agrag-oda, ket nagulimek dagiti amin a kinadangkes.
 Ti siasinoman a nasirib ket rumbeng a panunotenda dagitoy a banbanag ken utubenna dagiti aramid ni Yahweh iti kinapudnona ti tulagna.
+
 Natalged ti pusok, O Dios, agkantaak, wen, agkantaak met kadagiti pagdaydayaw iti napadayawan a pusok.
 Agriingkayo, salterio ken arpa; riingek ti parbangon.
 Agyamanak kenka, O Yahweh, iti imatang dagiti tattao; agkantaak iti pagdaydayaw iti imatang dagiti nasion.
@@ -15820,7 +15821,6 @@ Siasinonto ti mangiyeg kaniak iti nabileg a siudad? Siasinonto ti mangidalan kan
 O Dios, laklaksidennakami kadi? Saanka a kumuykuyog kadagiti armadami a makigubat.
 Tulongannakami a maibusor kadagiti kabusor, ta awan serserbi ti tulong ti tao.
 Agballigikaminto babaen iti tulong ti Dios; ibaddeknanto dagiti kabusormi.
-
 O Dios a daydayawek, saanka nga agulimek,
 Ta darupendak dagiti nagdadangkes ken manangallilaw; agibagada kadagiti inuulbod a maibusor kaniak.
 Liklikmutendak ken agsasaoda kadagiti makapapungtot a banbanag, ken awan ti gapgapuna a dardarupendak.
@@ -16329,6 +16329,7 @@ Di met kagurgurak, O Yahweh, dagidiay a manggurgura kenka? Di met laklaksidek da
 Kagurgurak ida iti kasta unay; nagbalinda a kabusorko.
 Sukimatennak, O Dios, ken ammoem ti pusok; padasennak ken ammoem dagiti pampanunotko.
 Kitaem no adda ti uray ania a nadangkes a wagas kaniak, ket idalannak iti dalan nga awan patinggana.
+
 Ispalennak, O Yahweh, kadagiti nadangkes; salaknibannak kadagiti naranggas a tattao.
 Mangpangpanggepda iti dakes kadagiti pusoda; inaldaw a mangirugrugida iti riri.
 Makasugat dagiti dilada a kas kadagiti uleg; adda kadagiti bibigda ti gita ti karasaen. Selah
@@ -16342,7 +16343,6 @@ Bay-am a matnag dagiti beggang kadakuada; ipurwakmo ida iti apuy, kadagiti mangl
 Saan koma a mapatalged ditoy lubong ti siasinoman a mangibagbaga kadagiti dakes a banbanag kadagiti sabali; anupen koma iti kinadakes ti naranggas a tao tapno dadaelenna isuna.
 Ammok nga ikaluya ni Yahweh dagiti mairurrurumen, ken ikalinteganna dagiti agkasapulan.
 Awan duadua a pagyamanan dagiti nalinteg a tattao ti naganmo; agnaed dagiti nalinteg a tattao iti presensiam.
-
 O Yahweh, umas-asugak kenka; paspasam nga umay kaniak. Denggennak no umawagak kenka.
 Ti kararagko ket kasla koma insenso iti sangoanam; dagiti nakangato nga imak ket kasla koma iti pangrabii a daton.
 O Yahweh, pabantayam ti ngiwatko; bantayam ti ruangan dagiti bibigko.
@@ -16353,6 +16353,7 @@ Ibagadanto, “Inton adda iti mangarado ken mangkali iti daga, kasta met a maiwa
 Awan duadua a nakaturong dagiti matak kenka, O Yahweh, nga Apo; kenka a kumamangak; saanmo a panawan ti kararuak nga awan gawayna.
 Salaknibannak kadagiti impakatda a pakaipalab-ogak, kadagiti silo dagiti managdakdakes.
 Matnag koma dagiti nadangkes kadagiti bukodda nga iket kabayatan nga agliblibasak.
+
 Iyasugko ti timekko kenni Yahweh; iti napigsa a timek agpakaasiak kenni Yahweh.
 Agdung-awak iti sangoananna; ibagak kenkuana dagiti pakariribukak.
 No agkapoy ti espirituk iti kaunggak, ammom ti dalanko. Iti dalan a pagnaak, nangilemmengda iti pakaipalab-ogak.
@@ -16360,7 +16361,6 @@ Kumitaak iti makannawanko ket nakitak nga awan ti mangikankano kaniak. Awan ti m
 Immawagak kenka, O Yahweh; Kinunak, “Sika ti kamangko, ti kasapulak iti daga dagiti sibibiag.
 Dumngegka iti asugko, ta naibabaak unayen; ispalennak kadagiti mangparparigat kaniak, gapu ta napigpigsada ngem siak.
 Irruarmo ti kararuak manipud iti pagbaludan tapno makapagyamanak ti naganmo. Maummong iti aglawlawko dagiti nalinteg gapu ta nagsayaatka kaniak.”
-
 Denggem ti kararagko, O Yahweh; dumngegka kadagiti panagpakpakaasik. Gapu iti kinapudnom ken kinalintegmo, sungbatannak!
 Saanka a sumrek iti pangukoman a kaduam ti adipenmo, ta awan ti uray maysa a nalinteg iti imatangmo.
 Kinamatdak dagiti kabusor; indumudomnak iti daga; pinagnaednak iti kasipngetan a kasla kadagiti nabayagen a natay.
@@ -17465,7 +17465,6 @@ Nasaysayaat ti agbalin a nakurapay ngem masirib a baro ngem ti nataengan ken maa
 Pudno daytoy uray no ti maysa a baro ket agbalin nga ari manipud iti pagbaludan, wenno uray no naiyanak isuna a marigrigat iti pagarianna.
 Nupay kasta, nakitak ti tunggal maysa a sibibiag ken magmagna iti aglawlaw iti baba ti init a papaiturayanda dagiti bagbagida iti sabali pay a baro a timmakder a kas ari.
 Awan ti pagpatinggaan dagiti amin a tattao a mangayat nga agtulnog iti baro nga ari, ngem saan nga agbayag ket adu kadakuada ti saanen a mangdayaw kenkuana. Pudno, daytoy a kasasaad ket alingasaw, ken panangpadas a mangipastor iti angin.
-
 Bantayam dagiti tigtignaymo no mapanka iti balay ti Dios. Mapanka idiay a dumngeg. Nasaysayaat iti panagdengngeg ngem kadagiti maag nga agidatdaton kabayatan a saanda nga ammo a kinadangkes ti ar-aramidenda iti biag.
 Saanka nga agdarasudos unay nga agsao, ken saanmo a palubosan ti pusom nga agdarasudos unay a mangiyeg iti aniaman a banag iti sangoanan ti Dios. Adda ti Dios idiay langit, ngem addaka iti rabaw ti daga, isu a bassitem laeng koma dagiti sasaom.
 No adda ti adu unay a banag nga aramidem ken pakadanagam, mabalin nga agtagtagainepka iti dakes. Ken no ad-adu dagiti sasasoem, ad-adu ti maibagam a minamaag.
@@ -17485,6 +17484,7 @@ Maysa pay a dakes unay ket kas iti wagas nga immay ti tao, ket kasta met laeng a
 Kabayatan dagiti al-aldawna, mangmangan isuna iti kasipngetan ken kasta unay ti panagrigrigatna gapu iti sakit ken pungtot.
 Kitaem, ti nakitak a nasayaat ken maitutop ket ti mangan, uminom ken ti agragsak kadagiti gunggona manipud kadagiti amin a trabahotayo, kas agbannogtayo iti baba ti init kabayatan dagiti aldaw iti daytoy a biag nga inted kadatayo ti Dios. Ta daytoy ti naited nga aramiden ti tao.
 Siasinoman a nangitedan ti Dios ti kinabaknang ken sanikua ken ti kabaelan a mangawat iti bingay ken rag-o iti trabahona—sagut daytoy manipud iti Dios.
+Ta saanna a masansan a laglagipen dagiti aldaw ti biagna, gapu ta pagtalinaeden ti Dios isuna a makumikoman kadagiti banbanag a ragragsakenna nga ar-aramiden.
 Adda ti kinadakes a nakitak iti baba ti init, ket nakaro daytoy para kadagiti tattao.
 Mabalin nga ipaay ti Dios ti kinabaknang, sanikua ken dayaw iti maysa a tao tapno awan ti pagkurangan iti tartarigagayanna para iti bagina, ngem saan isuna nga ipaayan ti Dios iti kabaelan a mangragsak iti daytoy. Ngem ketdi, usaren ti sabali dagiti banag a kukuana. Kasla alingasaw daytoy, maysa a dakes a panagsagaba.
 No ti maysa a tao ket ama ti sangagasut nga annak ken agbiag iti adu a tawen, tapno umado dagiti aldaw dagiti tawenna, ngem no saan a mapnek ti pusona iti kinasayaat ken saan isuna a maitanem nga addaan iti dayaw, ket ibagak ngarud a nasaysayaat ti maysa a maladaga a naiyanak a natay ngem isuna.
@@ -17694,6 +17694,7 @@ Ti kalapatik, ti saan a narugitan nga ay-ayatek, ket ti kakaisuna; isuna ti nais
 “Siasino daytoy nga aglanglanga a kasla iti parbangon, napintas a kas iti bulan, nalawag a kas ti init, nakaskasdaaw a kas iti armada a nakaiggem iti wagayway?” Kasarsarita ti mangay-ayat iti babai ti bagina
 Simmalogak iti minuyongan dagiti nuekes a mangkita iti karusrusing idiay tanap, a mangkita no nagrusingen dagiti puon ti ubas, ken no nagsabongen dagiti granada.
 Nakaro ti ragsakko ta kaslaak la agluglugan iti karwahe ti prinsipe. Makisarsarita iti babai ti mangay-ayat kenkuana
+Agsublika, agsublika, sika nga awan pagkuranganna a babai; agsublika, agsublika tapno mamatmatanka. Kasarsarita ti balasang ti mangay-ayat kenkuana Apay a matmatannak, ti babai nga awan pagkuranganna, a kaslaak la agsalsala iti nagbaetan dagiti dua a linia dagiti sumasala?
 Anian a nagpintas ti buya dagiti sakam kadagiti sandaliasmo, o anak a babai ti prinsipe! Maiyasping dagiti sukog ti patongmo kadagiti alahas, ti aramid dagiti ima iti nalaing a dumidisenio.
 Maiyasping ti pusegmo iti nagbukel a malukong; sapay koma ta saan daytoy a maibusan iti nagampor nga arak. Maiyasping ti buksitmo iti napenpen a trigo a napalikawkawan kadagiti lirio.
 Kasla iti dua nga urbon a karnero a singin iti korso dagiti dua a susom.
@@ -17707,7 +17708,6 @@ Kukuanak ti ay-ayatek, ken tartarigagayannak.
 Umayka, ay-ayatek, mapanta idiay away; umianta nga agpatpatnag kadagiti barbario.
 Agriingta a masapa tapno mapanta idiay kaubasan; kitaenta no nagrusingen dagiti puon ti ubas, no nagukraden dagiti sabongda, ken no agsabungen dagiti granada. Sadiay nga itedkonto ti ayatko kenka.
 Agayamuom ti angot dagiti mandragoras; iti ridaw a paggigiananta ket adda dagiti amin a kita dagiti kasayaatan a bungbunga ti kayo, baro ken baak, nga indulinko para kenka, ay-ayatek.
-
 Tarigagayak a kaslaka la koma iti kabsatko a lalaki, a nagsuso kenni inangko. Ket no masabatka iti ruar, mabalinka nga agkan, ket awan ti siasinoman ti manguyaw kaniak.
 Idalanka ket iyegka iti balay ni inangko, ket suroannak. Ikkanka iti natimplan nga arak ken sangkabassit a tubbog ti bunga ti granadak. Kasarsarita ti balasang ti bagina.
 Ig-iggaman ti makannigid nga imana ti ulok; ar-arakupennak ti makannawan nga imana. Kasarsarita ti babai dagiti dadduma a babbai
@@ -17897,7 +17897,6 @@ Ibagadanto kadakayo, “Makiumankayo kadagiti makium-uman kadagiti espiritu ken 
 Isu a masapul nga ipangagyo ti linteg ken ti pammaneknek! No saanda nga ibaga dagitti kasta a banbanag, daytoy ket gapu ta awan iti lawag kadakuada.
 Lumasatdanto iti daga a napnoan iti riribuk ken panagbisin. Inton agbisinda, makaungetdanto ken ilunoddanto ti ari ken ti Diosda kabayatan iti panagtangadda.
 Kumitadanto iti daga ket makitada dagiti pannakariribuk, kinasipnget, ken ti saem ti pannakaidadanes. Maiturongdanto iti daga ti kinasipnget.
-
 Maikkatto ti saem nga adda kenkuana nga agsagsagaba. Iti naglabas a tiempo, pinabainanna ti daga ti Zabulun ken ti daga ti Naftali, ngem iti masangoanan a tiempo, pagbalinennanto daytoy a nadayag, ti dalan a mapan iti baybay, iti ballasiw ti Karayan Jordan, Galilea dagiti nasion.
 Dagiti tattao nga agbibiag iti kinasipnget ket nakakita iti naindaklan a lawag; dagiti nagnanaed idi iti daga ti aniniwan ni patay, rinanniagan ida ti lawag.
 Pinaadumon ti nasion, ad-adda pay a pinarag-om ida; agragragsakda iti sangoanam a kas karagsak iti tiempo ti panagapit, a kas iti panagrag-o dagiti tattao no bingayenda dagiti sinamsamda.
@@ -17918,6 +17917,7 @@ Saanto ngarud a maragsakan ti Apo kadagiti agtutuboda, kasta met a saanna a kaas
 Mangur-uram ti kinadangkes a kas iti apuy; uramenna dagiti siit ken sisiitan a ruot; uramenna pay ti napuskol a kabakiran nga uray la umasimbuyok a napuskol nga asok.
 Gapu iti nakaro a pungtot ni Yahweh a Mannakabalin-amin, mauram ti daga, ket kasla sungrod iti apuy dagiti tattao. Awan iti tao a mangispal iti kabsatna.
 Mangiwadanto iti karne kadagiti kannawan nga imada ngem mabisindanto latta; kanendanto ti karne ti kannigid nga imada ngem saandanto a mapnek. Kanento pay ti tunggal maysa ti lasag ti takyagna.
+Alun-onento ti Manases ti Efraim, ket alun-onento met ti Efraim ti Manases; ket agkaduadanto a mangraut iti Juda. Laksidto amin kadagitoy, saanto nga agbaaw ti pungtot ni Yahweh, ngem nakalayatto latta ti imana tapno mangdusa.
 Asi pay dagiti mangipatpatungpal kadagiti nakillo a linteg ken mangar-aramid kadagiti saan a nainkalintegan a paglintegan.
 Papaidamanda dagiti agkasapulan iti hustisia, taktakawenda dagiti karbengan dagiti nakurapay a tattaok, samsamsamanda dagiti balo, ken pagbalbalinenda a taraonda dagiti awanan iti ama!
 Ania ti aramidenyo inton aldaw ti panangukom, inton dumteng ti pannakadadael manipud iti adayo? Siasinnonto ngay ti pagpatulonganyo, ken sadinonto ngay ti pangibatianyo iti kinabaknangyo?
@@ -18953,8 +18953,7 @@ Ta sika ti amami, uray no saannakami nga am-ammo ni Abraham, ken saannakami a ma
 O Yahweh, apay a pinaadayunakami manipud kadagiti wagasmo ken pinatangkenmo ti pusomi, isu't gapuna a saankami nga agtultulnog kenka? Agsublika para iti kadagiti adipenmo, dagiti tribu a tawidmo.
 Tinagikua dagiti tattaom ti nasantoan a lugarmo iti apagbiit a tiempo, ngem kalpasanna pinayatpayatan daytoy dagiti kabusormi.
 Nagbalinkami a kas kadagidiay saanmo a pulos nga inturayan, kasla kadagiti saan a pulos nga immawag iti naganmo.”
-“O, no koma ta ginudwam ti langit ket bimmabaka! Nagkintayeg koma dagiti bantay iti presensiam,
-a kas iti mapasamak no pasgedan ti apuy ti nagango a kayo, wenno pagbureken ti apuy ti danum. Tapno maammoan dagiti kabusormo ti naganmo, ken agpigerger dagiti nasion iti presensiam!
+“O, no koma ta ginudwam ti langit ket bimmabaka! Nagkintayeg koma dagiti bantay iti presensiam, a kas iti mapasamak no pasgedan ti apuy ti nagango a kayo, wenno pagbureken ti apuy ti danum. Tapno maammoan dagiti kabusormo ti naganmo, ken agpigerger dagiti nasion iti presensiam!
 Iti napalabas, idi nagaramidka kadagiti nakaskasdaaw a saanmi a ninamnama, bimmabaka, ket nagpigerger dagiti bantay iti presensiam.
 Sipud pay idi un-una a tiempo, awan ti nakangngeg wenno nakaammo, kasta met nga awan ti mata a nakakita iti aniaman a Dios no di laeng sika, nga agar-aramid kadagiti banbanag a maipaay kenkuana nga agtaltalek kenka.
 Umaymo tultulungan dagiti agragrag-o iti panagar-aramidda iti umno, dagiti manglaglagip kadagiti wagasmo ken agtultulnog kadagitoy. Nakaungetka idi nagbasolkami. Kadagiti wagasmo, kanayon a mais-ispalkami.
@@ -18964,6 +18963,7 @@ Nupay kasta, O Yahweh, sika ti amami; dakami ti pitak. Sika ti agdamdamili kadak
 Saanka kadi unay a makaunget, O Yahweh, saanmo kadi a lagipen a kanayon dagiti basbasolmi. Pangngaasim ta kitaennakami amin, a tattaom.
 Nagbalin a let-ang dagiti nasantoan a siudadmo; nagbalin a let-ang ti Sion, nagbalin a langalang ti Jerusalem.
 Ti nasantoan ken napintas a templomi, a nagdaydayawan kenka dagiti ammami, ket dinadael ti apuy, ken amin a napateg kadakami ket nadadael.
+Kasano a mabaelam pay laeng ti agkedked, O Yahweh? Kasano a mabaelam ti agtalinaed a siuulimek ken itultuloynakami nga ibabain?”
 “Nakasaganaak koma a mabirukand dagiti saan a nangkiddaw; nakasaganaak koma a masapulan dagiti saan a nagbiruk. Kinunak, 'Adtoyak! Adtoyak!' iti nasion a saan nga immawag iti naganko.
 Agmalmalem a nakaukrad dagiti imak kadagiti natangken ti ulona a tattao, nga agbibiag iti wagas a saan a nasayaat, a nagbiag segun kadagiti bukodda a kapanunotan ken panggep!
 Tattaoda a kanayon a mamagpungtot kaniak, agidatdatagda kadagiti daton kadagiti minuyongan, ken mangpupuor iti insenso iti rabaw dagiti ladrillo.
@@ -19242,7 +19242,6 @@ Denggenyo, ti um-umkis a timek dagiti annak a babai dagiti tattaok manipud iti a
 Naglabasen ti panagapit, nalpasen ti panawen iti kalgaw. Ngem saantayo a naisalakan.
 Masakitanak gapu iti pannakapasakit ti anak a babai dagiti tattaok. Maladingitanak kadagiti nakaam-amak a banbanag a napasamak kenkuana; Maupayak.
 Awan kadi iti agas idiay Galaad? Awan kadi iti mangngagas sadiay? Apay a saan a mapaimbag ti anak a babai dagiti tattaok?
-
 No makapaadda laeng koma ti ulok iti danum, ken agbalin dagiti matak a burayok dagiti lulua! Ta kayatko koma nga agsangit iti aldaw ken rabii gapu kadagiti adda iti anak a babai dagiti tattaok, a napapatay.
 No adda laeng koma iti mangted kaniak iti lugar a pagianan dagiti agdaldaliasat idiay let-ang, a mabalinko a papanan tapno panawak dagiti tattaok. No mabalinko laeng koma ida a panawan, agsipud ta mannakikamalalada amin, bunggoy dagiti mangliliput!
 Imbaga ni Yahweh, “Agibagbagada kadagiti palso a banbanag babaen kadagiti dilada, nga isu dagiti manangallilaw a baida, ngem saanda a nabileg iti kinapudno iti rabaw ti daga. Agtultuloy ti panagtignayda iti dinadangkes. Saandak nga am-ammo.”
@@ -19268,6 +19267,7 @@ Ipakaammom daytoy, 'Kastoy ti pakaammo ni Yahweh— dagiti bangkay dagiti lallak
 Kastoy ti kuna ni Yahweh, “Saan koma ipannakkel ti nasirib a tao ti kinasiribna, wenno ti mannakigubat ti bilegna. Saan koma ipannakkel ti nabaknang a tao iti kinabaknangna.
 Ta no ipannakkel ti maysa a tao iti aniaman a banag, daytoy koma ti ipannakkelna, ti pannakaaddana iti kinasaririt ken pannakaammo kaniak. Ta siak ni Yahweh, nga agtigtignay nga addaan iti kinapudno iti tulag, hustisia ken kinalinteg iti daga. Ta daytoy dagiti pakaragsakak— kastoy ti pakaammo ni Yahweh.”
 “Kitaem, umadanin dagiti aldaw— kastoy ti pakaammo ni Yahweh— inton dusaek amin dagiti nakugit nga iti laeng bagida.
+Dusaekto ti Egipto ken ti Juda, ti Edom, dagiti tattao ti Ammon, ti Moab, ken dagiti amin a tattao a mangpukpukis kadagiti buokda, nga agnanaed idiay disierto. Ta amin dagitoy a nasion ket saan a nakugit, ken amin dagiti balay ti Israel ket addaan iti saan a nakugit a puso.”
 Ipangagyo ti sao nga ibagbaga ni Yahweh kadakayo, balay ti Israel.
 Kastoy ti kuna ni Yahweh, 'Saanyo nga sursuroen dagiti wagas dagiti nasion, ken saankayo a maupay gapu kadagiti pagilasinan kadagiti langit, ta naupay dagiti nasion gapu kadagitoy.
 Ta awan serserbina dagiti kaugalian dagiti tattao. Ta adda mangputed iti kayo idiay kabakiran; aramiden daytoy dagiti ima ti kumikitikit babaen iti wasay.
@@ -21006,6 +21006,11 @@ Awatenkayonto a kas iti nabanglo nga insenso inton iruarkayo manipud kadagiti ta
 Kalpasanna, inton ipankayo iti daga ti Israel, iti daga nga insapatak nga ited kadagiti nagannakyo, maammoanyonto a siak ni Yahweh.
 Ket malagipyonto dagiti dakes a wagasyo ken ti amin nga aramidyo a namagbalin kadakayo a narugit, ket kagurayonto dagiti bagbagiyo iti bukodyo met laeng a panagkita gapu kadagiti amin a dakes nga inaramidyo.
 Maammoanyonto ngarud a siak ni Yahweh inton aramidek daytoy kadakayo gapu iti naganko, saan a gapu kadagiti dakes a wagasyo wenno kadagiti narugit nga aramidyo, O balay ti Israel! —kastoy ti pakaammo ni Yahweh nga Apo.'”
+Ket nagsao ni Yahweh kaniak a kunana,
+“Anak ti tao, sumangoka kadagiti akin-abagatan a daga, ket agsaoka maibusor iti abagatan; agipadtoka maibusor iti kabakiran ti Negeb.
+Ibagam iti kabakiran ti Negeb, 'Denggem ti pakaammo ni Yahweh! Kastoy ti kuna ni Yahweh nga Apo: Kitaem, mangpasgedakto iti apuy kenka. Uramento daytoy ti amin a nalangto a kayo ken ti amin a nagango a kayo nga adda kadakayo. Saanto a maiddep ti sumsumged nga apuy; mapuoranto ti tunggal rupa manipud iti abagatan agingga iti amianan.
+Ket makitanto ti amin a lasag a siak ni Yahweh inton pasgedak ti apuy, ken saanto a maiddep daytoy.'”
+Ket kinunak, “O Apo a Yahweh, kunkunada kaniak, 'Saan aya a mannanao laeng isuna kadagiti pangngarig?'”
 Kalpasanna, immay kaniak ti sao ni Yahweh a kunana,
 ”Anak ti tao, sumangoka iti Jerusalem, ken agsaoka a maibusor kadagiti lugar a pagdaydayawanda; agipadtoka iti maibusor iti daga ti Israel.
 Ibagam iti daga ti Israel, ‘Kastoy ti kuna ni Yahweh: Adtoy! Bumusorak kenka! Asutekto ti kampilanko manipud iti kaluban daytoy ket isinak manipud kenka ti nalinteg ken nadangkes a tao!
@@ -21038,11 +21043,6 @@ Bayat a dagiti profeta ket awan masirmatada maipanggep kenka, bayat nga ar-arami
 Isublim ti kampilan iti kaluban daytoy. Iti lugar ti nakaparsuaam, iti daga a naggapuam, okumenkanto!
 Idissuorkonto ti pungtotko kenka! Rubrobak ti pungtotko a maibusor kenka ken iyawatkanto iti ima dagiti naranggas a lallaki, kadagiti lallaki a nalaing iti panagdadael!
 Agbalinkanto a pangparubrob iti apuy! Agsayasayto ti daram iti katengngaan ti daga. Saandakanton a malagip, ta Siak a ni Yahweh, ti nangipakaammo iti daytoy! ”’
-
-
-
-
-
 Kalpasanna, immay kaniak ti sao ni Yahweh a kunana,
 “Ita, sika nga anak ti tao, mangikeddengkanto kadi? Kedngamto kadi ti siudad ti dara? Ipakaammon kenkuana dagiti amin a makarimon nga inar-aramidna.
 Masapul nga ibagam, ‘Kastoy ti kuna ti Apo a ni Yahweh: Daytoy a siudad ket nangpasayasay iti dara iti tengngana isu a dimtengen ti tiempona; maysa a siudad a nangaramid kadagiti didiosen tapno tulawanna ti bagina!
@@ -21904,9 +21904,6 @@ Nakita dagiti naguummong a gobernador ti probinsia, gobernador ti rehion ken dag
 Kinuna ni Nebucadnesar, “Dayawentayo ti Dios da Sedrac, Mesac ken Abednego, a nangibaon iti mensaherona ken intedna ti mensahena kadagiti adipenna. Nagtalekda kenkuana idi saanda a tinungpal ti bilinko, ken inyawatda dagiti bagida ngem ti agdayaw wenno agpakleb iti siasinoman a dios malaksid iti Diosda.
 Ngarud, ibilinko a siasinoman a tao, nasion wenno pagsasao nga agsarita iti maibusor iti Dios da Sedrac, Mesac ken Abednego ket masapul a marangrangkay ken agbalin a gabsuon dagiti rugit dagiti balayda gapu ta awan iti sabali a dios a makabael a mangisalakan a kas iti daytoy.”
 Kalpasanna, impangato ti ari ti saad da Sedrac, Mesac, ken Abednego iti probinsia ti Babilonia.
-
-
-
 Inwaragawag ni Ari Nebucadnesar daytoy a bilin kadagiti amin a tattao, nasion, ken kadagiti pagsasao nga agnananed iti rabaw ti daga: “Adda koma kappia kadakayo.
 Kasla nasayaat kaniak nga ibaga kadakayo ti maipapan kadagiti pagilasinan ken kadagiti nakaskasdaaw nga inaramid ti Kangangatoan kaniak.
 Anian a naindaklan dagiti pagilasinanna, ket anian a nagbileg dagiti nakaskasdaaw nga inaramidna! Ti pagarianna ket agnanayon a pagarian, ken agpaut ti panagturayna manipud iti maysa a henerasion agingga iti sumarsaruno a henerasion.”
@@ -21941,6 +21938,9 @@ Kabayatan nga ibagbaga pay laeng ti ari daytoy, maysa a timek ti nagtaud iti lan
 Mapapanawkanto manipud iti ayan dagiti tattao, ket makipagtaengkanto kadagiti atap nga ayup kadagiti kataltalonan. Mangankanto kadagiti ruot a kasla iti maysa a baka. Pito a tawen ti aglabas agingga a mabigbigmo a ti Kangangatoan ti agturturay kadagiti pagarian dagiti tattao ken iyaw-awatna ida iti siasinoman a tarigagayanna.”
 Naipatungpal a dagus daytoy a bilin a maibusor kenni Nebucadnesar. Napapanaw isuna iti ayan dagiti tattao. Nangan isuna iti ruot a kasla iti maysa baka, ket nabasa ti bagina iti linnaaw manipud kadagiti langit. Immatiddog ti buokna a kas kadagiti dutdot ti agila, ken nagbalin a kasla kuko dagiti billit dagiti kukona.
 Ket iti pagpatinggaan dagiti al-aldaw, Siak, a ni Nebucadnesar, intangadko dagiti matak iti langit ket nagsubli kaniak ti kinalimbong ti panunotko. “Dinaydayawko ti Kangangatoan, ket rinaem ken dinayawko ti agbibiag iti agnanayon. Ta ti panagturayna ket awan patinggana a panagturay, ken agpaut ti pagarianna kadagiti amin a henerasion.
+Imbilangna nga awan serserbi dagiti agnanaed iti daga; ar-aramidenna kadagiti armada ti langit ken kadagiti agnanaed iti daga aniaman a maikari iti pagayatanna. Awan iti siasinoman a makapasardeng kenkuana wenno mangkarit kenkuana. Awan ti siasinoman a makaibaga kenkuana, 'Apay nga inaramidmo daytoy?'”
+Iti isu met laeng a tiempo a nagsubli kaniak ti kinalimbong ti panunotko, naisubli kaniak ti kinatan-ok ken kinadayagko para iti dayag ti pagariak. Binirok dagiti mammagbagak ken dagiti ofisialko ti paborko. Naisubliak iti tronok, ket ad-adda a bimmilegak.
+Ita, siak, a ni Nebucadnesar, dayawek, itan-okko, ken raemek ti Ari ti langit, ta nalinteg dagiti amin nga aramidna, ken nalinteg dagiti wagasna. Kabaelanna nga ipababa dagiti magna iti bukodda a kinatangsit.
 Nangbuangay ni Belsazar nga ari iti dakkel a padaya para iti sangaribu a natakneng a tattaona, ket imminom isuna iti arak iti sangoananda amin a sangaribu.
 Kabayatan a ramramanan ni Belsazar ti arak, pinaalana dagiti tasa a naaramid iti balitok wenno pirak nga innala ni Nebucadnesar nga amana iti templo idiay Jerusalem, a paginumanna, dagiti natakneng a tattaona, ken dagiti assawana ken dagiti inkabbalayna.
 Impan dagiti adipen dagiti balitok a tasa nga innala ni Nebucadnesar iti templo, a balay ti Dios idiay Jerusalem. Imminom manipud kadagitoy ti ari, dagiti natakneng a tattaona, ken dagiti assawana ken inkabbalayna.
@@ -21971,6 +21971,7 @@ TEKEL, ‘natimbangkan’ ket nasarakan a nagkurangka.
 PERES, ‘nabingayen’ ti pagariam ket naited kadagiti taga-Medo ken taga-Persia.”
 Ket imbilin ni Belsazar, ket kinawesanda ni Daniel iti lila a lupot. Nakuentasan isuna iti balitok, ket inwaragawag ti ari iti maipanggep kenkuana nga isuna iti maikatlo a kangangatoan a mangituray iti pagarian.
 Iti dayta a rabii napapatay ni Belsazar nga ari ti Babilonia,
+ket inawat ni Dario a taga-Medes ti pagarian idi agtawen isuna iti innem a pulo ket dua.
 Naay-ayo ni Dario a mangdutok iti 120 a gobernador a mangituray iti entero a pagarian.
 Iti ngatoenda ket adda iti tallo a kangatoan nga administrador, ket ni Daniel ti maysa kadakuada. Nadutokan dagitoy a kangatoan nga administrador tapno mangiwanwan kadagiti gobernador ti probinsia, tapno saan a mapukawan ti ari.
 Ad-adda a mabigbigbig ni Daniel ngem kadagiti dadduma a kangatoan nga administrador ken dagiti gobernador ti probinsia gapu ta addaan isuna iti naisangsangayan nga espiritu. Pangpanggepen ti ari nga isaad isuna a mangimaton iti entero a pagarian.
@@ -21999,7 +22000,6 @@ Ket nagsurat ni ari Dario kadagiti amin a tattao, kadagiti nasion, ken kadagiti 
 Iblibilnko kadagiti amin a maiturayan ti pagariak nga agpigerger ken agbuteng dagiti tattao iti sangoanan ti Dios ni Daniel, ta sibibiag isuna a Dios ken agbiag iti agnanayon, ket saanto a madadael ti pagarianna; ti pagturayanna ket agingga iti panungpalan.
 Ikanawana ken ispalennatayo, ket mangar-aramid isuna kadagiti pagilasinan ken pagsidsiddaawan iti langit ken iti daga; pinagbalinna a natalged ni daniel manipud iti pannakabalin dagiti leon.”
 Isu a rimmang-ay ni Daniel kabayatan ti panagturay ni Dario ken kabayatan ti panagturay ni Ciro a taga-Persia.
-
 Iti umuna a tawen ni Belsazar nga ari ti Babilonia, nagtagtagainep ni Daniel ken nakakita iti maysa a sirmata kabayatan a nakaidda isuna. Ket insuratna ti nakitana iti tagtagainepna. Insuratna dagiti kangrunaan a pasamak:
 Impalawag ni Daniel, “Iti sirmatak iti rabii, nakitak dagiti uppat nga angin ti langit ket kibkiburenda ti nalawa a baybay.
 Rimmuar manipud iti baybay dagiti uppat a dadakkel nga ayup, agduduma ti langa ti tunggal maysa.
@@ -22170,6 +22170,8 @@ Nagsikog manen ni Gomer ket nangipasngay iti maysa a babai. Ket kinuna ni Yahweh
 Ngem, kaasiakto ti balay ti Juda, ket siakto mismo ti mangisalakan kadakuada, Siak ni Yahweh a Diosda. Saankonto ida nga isalakan babaen iti bai, kampilan, gubat, kabalio, wenno kumakabalio.”
 Ket kalpasan a pinusot ni Gomer ni Lo-ruhama, nagsikog isuna ket nangipasngay iti maysa pay a lalaki.
 Ket kinuna ni Yahweh, “Panaganam isuna iti Lo-ammi, gapu ta saan a dakayo dagiti tattaok, ket saan a siak ti Diosyo.
+Ngem maiyarigto ti bilang dagiti tattao ti Israel kadagiti darat iti igid ti baybay, a saan a mabalin a marukod wenno mabilang. Mapasamakto daytoy iti lugar a nakaibagaan daytoy kadakuada, 'Saan a dakayo dagiti tattaok,' maibaganto daytoy kadakuada, 'Tattaonakayo ti sibibiag a Dios.'
+Agtitiponto a sangsangkamaysa dagiti tattao ti Juda ken dagiti tattao ti Israel. Mangdutokdanto iti maysa a panguloda, ket sumang-atdanto manipud iti daga, ta naindaklanto ti aldaw ti Jezreel.
 Ibagayo kadagiti kakabsatyo a lallaki, 'Dagiti tattaok!' ken kadagiti kakabsatyo a babbai, ''Naipakitan kadakayo ti asi.'''
 Idarumyo ti inayo, idarumyo, gapu ta saan nga isuna ti asawak, ken saan met a siak ti asawana. Iwaksina koma ti kinabalangkantisna, ken ti pannakikamalalana iti nagbaetan dagiti susona.
 Ta no saan, labusakto isuna ket ipakitak ti kinalamolamona kas iti aldaw a pannakaipasngayna. Pagbalinekto isuna a kas iti let-ang, kas iti namaga a daga, ket papatayekto isuna gapu iti pannakawaw.
@@ -22193,8 +22195,6 @@ Ikarik nga agbalinakto nga asawam iti kinapudno. Ket maam-ammonakto, siak a ni Y
 Ket iti dayta nga aldaw, sumungbatakto”—daytoy ti pakaammo ni Yahweh. “Sungbatakto dagiti langit, ket sungbatandanto ti daga.
 Sungbatanto ti daga ti bukel, ti baro nga arak ken ti lana, ket sungbatandanto ti Jezreel.
 Imulakto isuna iti daga nga agpaay kaniak, ket kaasiakto ti Lo-ruhama. Ibagakto iti Lo-ammi, 'Dakayo dagiti Ammi-atta,' ket ibagadanto kaniak, 'Sika ti Diosko.”'
-
-
 Kinuna ni Yahweh kaniak, “Mapanka manen, ayatem ti maysa a babai, nga inayat ti asawana, ngem maysa a mannakikammalala. Ayatem isuna kas iti panagayatko, siak a ni Yahweh, kadagiti tattao ti Israel, uray no nagkamangda kadagiti dadduma a dios ken pagay-ayatda dagiti kankanen a naaramid iti pasas.”
 Isu a ginatangko isuna a maipaay kaniak iti sangapulo ket lima a pidaso a pirak ken maysa ket kagudua nga omer ti sebada.
 Kinunak kekuana, “Masapul a makipagbiagka kaniak iti adu nga aldaw. Saankanto a balangkantis wenno kukua ti siasinoman a lalaki. Kastaakto met, addaakto kenka.”
@@ -22318,6 +22318,7 @@ Kasano a baybay-anka, Efraim? Kasano nga iyawatka, Israel? Kasano a pagbalinenka
 Saankon nga ipatungpal ti rungsot ti pungtotko; saankon a dadaelen manen ti Efraim. Ta siak ket Dios a saan ket a tao; siak ti Nasantoan kadakayo, ket saanak nga umay a sipupungtot.
 Magnadanto a sumurot kaniak, a ni Yahweh. Agngerngerakto a kas iti leon. Pudno nga agngerngerakto, ket umayto nga agtigtigerger dagiti tattao manipud iti laud.
 Umaydanto nga agtigtigerger a kas iti billit manipud idiay Egipto, kas iti kalapati manipud iti daga ti Asiria. Pagnaedekto ida kadagiti pagtaenganda.” Daytoy ti pakaammo ni Yahweh.
+“Linikmutnak ti Efraim iti kinaulbod ken ti balay ti Israel iti panangallilaw. Ngem agtaltalinaedto latta ti Juda kaniak, a Dios, ket napudnoda kaniak, a Nasantoan.”
 Mapakpakan ti Efraim iti angin ken sumursurot iti angin ti daya. Agtultuloy a papaaduenna ti kinaulbod ken kinaranggas. Makitulagda iti Asiria ken mangipanda kadagiti lana iti olibo idiay Egipto.
 Adda pay pammabasol ni Yahweh a maibusor iti Juda ken dusaennanto ni Jacob gapu iti inaramidna; singirennanto isuna gapu kadagiti aramidna.
 Iti aanakan, iniggaman ni Jacob ti mukod ti kabsatna, ken iti kinaagtutubona ket nakigubal isuna iti Dios.
@@ -22332,7 +22333,6 @@ No adda ti kinadangkes idiay Galaad, sigurado nga awan serserbi dagiti tattao. I
 Nagkamang ni Jacob iti daga ti Aram; nagtrabaho ni Israel tapno maaddaan iti asawa; ken nagpastor isuna kadagiti arban dagiti karnero tapno maaddaan iti asawa.
 Inruar ni Yahweh ti Israel manipud idiay Egipto babaen iti maysa a profeta, ket babaen iti maysa a profeta, inaywananna ida.
 Sisasaem a pinagpungtot ti Efraim ni Yahweh. Isu nga ibatinto ti Apona kenkuana ti basol ti darana ket pagbayadennanto isuna kadagiti nakababain nga aramidna.
-
 Idi nagsao ti Efraim, adda iti panagtigerger. Intak-okna ti bagina idiay Israel, ngem nagbasol ti Efraim gapu iti panagdaydayawda kenni Baal ket natay isuna.
 Ita, ad-adda pay ti panagbasolda. Nagaramidda kadagiti landok nga imahen manipud kadagiti pirakda, dagiti didiosen a napintas iti pannakaaramidna, amin dagitoy ket aramid dagiti agkitkitikit. Kuna dagiti tattao kadakuada, 'Dagitoy a lallaki nga agidatdaton ket umag-agepda kadagiti sinan-urbon a baka.’
 Isu a maiyarigdanto kadagiti ulep iti agsapa, a kas iti linnaaw a nasapa a mapukaw, kas iti taep a maiyangin manipud iti pagirikan, ken kas iti asuk a rumuar iti simborio.
@@ -22348,6 +22348,7 @@ Naidulin dagiti kinadakes ti Efraim; naidulin dagiti basbasolna.
 Dumtengto kenkuana dagiti ut-ot ti panagpasngay, ngem isuna ket saan a nasirib nga anak, ta inton tiempo a maipasngay, saan isuna a rummuar iti aanakan.
 Ispalekto kadi ida manipud iti bileg ti lubong dagiti natay? Ispalekto kadi ida manipud iti ipapatay? Patay, sadino ti ayan dagiti didigram? Iyegmo ida ditoy. Lubong dagiti natay, sadino ti ayan ti pagdadaelmo? Iyegmo ditoy. Ti kinamanangngaasi ket nailinged manipud kadagiti matak.”
 Uray no narangrang-ay ti Efraim ngem kadagiti kakabsatna, umayto ti angin iti daya; agpuyupoyto ti angin ni Yahweh manipud iti let-ang. Agmaganto ti ubbog ti Efraim, ken matiananto ti bubonna. Samsamento dagiti kabusorna ti pagiduldulinanna kadagiti amin a napapateg a banag.
+Madusanto ti Samaria, ta nagsukir iti Diosna. Matnagdanto babaen iti kampilan; marumrumekto dagiti ubbingda ken maburayrayanto dagiti masikog a babbai.
 Israel, agsublika kenni Yahweh a Diosmo, ta natnagka gapu kadagiti basbasolmo.
 Iyebkasyo ti panagbabawiyo kadagiti basbasolyo ket agsublikayo kenni Yahweh. Ibagayo kenkuana, “Pakawanennakami kadagiti amin a basbasolmi ken awatennakami nga addaan ti pabor, tapno maidatonmi kenka ti pammadayawmi, dagiti sasao ken dagiti kantami a pagdayaw.
 Saannakaminto nga isalakan ti Asiria; saankaminto nga agsakay kadagiti kabalio tapno makigubat. Saanminton nga ibaga ti aramid dagiti imami, 'Dakayo dagiti diosmi,' ta sika ti pakasarakan dagiti ulila iti asi.”
@@ -22357,7 +22358,6 @@ Rumangpayanto dagiti sangana; ti kinapintasna ket kaslanto kadagiti kayo ti olib
 Agsublinto dagiti tattao nga agnaed iti salinongna; lumangtodanto a kas iti trigo ken agsabongda a kas kadagiti pinuon ti ubas. Maiyarigto ti kinalatakna iti arak ti Libano.
 Ibaganto ti Efraim, 'Ania pay la ti aramidek kadagiti didiosen?' Sungbatak ken aywanakto isuna. Maiyarigak iti saleng a kanayon a nalangto dagiti bulbulongna; siak ti pagtataudan dagiti bungayo.”
 Siasino ti masirib a makaawat kadagitoy a banbanag? Siasino ti makaaawat kadagitoy tapno maammoanna dagitoy? Ta nalinteg dagiti wagas ni Yahweh, dagitoy ket suroten dagiti nalinteg, ngem maitibkolto kadagitoy dagiti nasukir.
-
 Daytoy ti sao ni Yahweh nga immay kenni Joel a putot ni Petuel.
 Denggenyo daytoy, dakayo a panglakayen, ken dumngegkayo, dakayo amin nga agnanaed iti daga. Adda kadin kastoy a napasamak iti panawenyo wenno iti panawen dagiti kapuonanyo?
 Ibagayo kadagiti annakyo ti maipapan iti daytoy, ken ibaganto met dagiti annakyo kadagiti annakda, ken ibaganto met dagiti annakda kadagiti sumaruno a henerasion.
@@ -22405,32 +22405,32 @@ Mapnonto iti trigo dagiti pagirikan, ken aglippiasto dagiti pagkargaan iti baro 
 “Isublikto kadakayo dagiti mula nga inay-aywananyo iti adu a tawen a kinnan dagiti nagsasaruno a pangen dagiti dudon, ti nabileg nga armadak nga imbaonko kadakayo.
 Mangankayonto iti adu ket mabsogkayo, ken dayawenyo ti nagan ni Yahweh a Diosyo a nagaramid kadagiti nakaskasdaaw kadakayo. Saankonton nga ibabain dagiti tattaok.
 Maammoanyonto nga addaak iti Israel, ket Siak ni Yahweh a Diosyo, ken awanen ti sabali. Saankonton nga ibabain dagiti tattaok.
+Iti mabiit, ibukbukkonto ti Espirituk kadagiti amin a lasag, ket agipadtonto dagiti annakyo a lallaki ken babbai. Agtagtagainepto dagiti panglakayenyo, makakitanto iti sirmata dagiti agtutuboyo a lallaki.
+Kadagidiay nga aldaw, ibukbukkonto met ti Espirituk kadagiti adipen a lallaki ken babbai.
+Mangipakitaakto kadagiti nakakaskasdaaw iti langit ken iti daga, dara, apuy ken dagiti adigi nga asuk.
+Sumipngetto ti init ken lumabbaganto ti bulan a kasla iti dara, sakbay a dumteng ti nakabutbuteng unay nga aldaw ni Yahweh.
+Iti dayta a tiempo, maisalakanto dagiti amin nga umawag iti nagan ni Yahweh. Ta addanto dagiti makalasat idiay Bantay Sion ken idiay Jerusalem, a kas imbaga ni Yahweh, ket makalasatto dagiti pinili ni Yahweh.
 Pagammoan, iti dayta met laeng a tiempo, inton isublik idiay Juda ken Jerusalem dagiti naitalaw a tattao,
 ummongekto dagiti amin a nasion, ket paapanek ida iti tanap ni Jehosafat. Ukomekto ida sadiay gapu kadagiti tattaok ken iti tawidko nga Israel nga inwarawarasda kadagiti nasion, ken gapu ta biningay-bingayda ti dagak.
 Pinagbibinnunotanda dagiti tattaok, insukatda dagiti lallaki kadagiti balangkantis, ken naglakoda iti babai a kasukat ti arak tapno makainumda.
 Ita, apay a kaungetdak, Tiro, Sidon, ken amin a rehion ti Filistia? Balsendak kadi? Urayno balsendak, ipalak-amkonto a dagus kadakayo ti panangibalesyo.
 Ta innalayo ti pirak ken balitokko, ket impanyo dagiti napapateg a gamengko kadagiti temployo.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Inlakoyo dagiti tattao ti Juda ken Jerusalem kadagiti Griego, tapno maipanawda kadagiti dagada.
+Ngem kitaenyo, dandanik idan ipanaw kadagiti lugar a nangilakoanyo kadakuada, ket supapakankayonto iti maiparbeng kadakayo.
+Ilakokto dagiti annakyo a lallaki ken babbai kadagiti ima dagiti tattao ti Juda. Ilakodanto ida kadagiti taga-Saba, iti adayo a nasion. Ta ni Yahweh ti nagsao iti daytoy.
+Iwaragawagyo daytoy kadagiti nasion: 'Agsaganakayo a makigubat, ummongenyo dagiti nabileg a lallaki, paasitgenyo ida, pagpuestoenyo dagiti amin a mannakigubat.
+Pitpitenyo dagiti aradoyo tapno agbalin a kampilan ken dagiti kumpayyo tapno agbalin a gayang. Kunaen koma dagiti nakapuy, “Napigsaak.”
+Darasenyo ti umay, dakayo amin a kabangibang a nasion, aguummongkayo.' O Yahweh, paapanem sadiay dagiti nabileg a mannakigubatmo.
+Agriing koma dagiti nasion ket mapanda idiay tanap ni Jehosafat. Ta agtugawakto sadiay a mangukom kadagiti amin a kabangibang a nasion.
+Alaenyo dagiti kumpay, ta naluomen ti apit. Umaykayo, pespesenyo dagiti ubas, ta napnon ti pagpespesan ti ubas, agluplupias dagiti pagkargaan, ta kasta unay ti kinadangkesda.”
+Adda iti ariwawa, ariwawa idiay tanap ti Panangukom. Ta asidegen ti aldaw ni Yahweh iti tanap ti Panangukom.
+Sumipnget ti init ken bulan, saanen nga agraniag dagiti bituen.
+Agpukkawto ni Yahweh manipud Sion, ken ipigsananto ti timekna idiay Jerusalem. Agkintayegto ti langit ken daga, ngem agbalinto ni Yahweh a kamang dagiti tattaona, ken sarikedked dagiti tattao ti Israel.
+“Ket maammoanyonto a siak ni Yahweh a Diosyo, nga agnanaed idiay Sion, ti nasantoan a bantayko. Kalpasanna, agbalinto a nasantoan ti Jerusalem, ken awanto ti armada a mangparmek manen kenkuana.
+Iti dayta nga aldaw, agtedtedto ti nasam-it nga arak kadagiti kabanbantayan, agayusto iti gatas kadagiti turturod, agayusto iti danum kadagiti amin a waig ti Juda, ken agtaudto ti burayok iti balay ni Yahweh ket padanumannanto ti tanap ti Acacia.
+Agbalinto a langalang ti Egipto, ken agbalinto a disierto ti Edom, gapu iti kinaranggas nga inaramidda kadagiti tattao ti Juda, gapu ta pinapatayda dagiti inosente a tattao idiay daga dagiti tattao ti Juda.
+Ngem agbiagto ti Juda iti agnanayon, ken agbiagto ti Jerusalem iti tunggal henerasion.
+Ibaleskonto ti pannakatayda a saanko pay a naibales,” ta agnanaed ni Yahweh idiay Sion.
 Dagitoy dagiti banbanag maipapan iti Israel a naawat ni Amos a maysa kadagiti agpaspastor idiay Tekoa babaen iti paltiing. Naawatna dagitoy a banbanag kadagiti aldaw a ni Uzzias ti ari ti Juda ken kadagiti aldaw a ti ari ti Israel ket ni Jereboam a putot a lalaki ni Joas, dua a tawen sakbay ti ginggined.
 Kinunana, “Agungor ni Yahweh idiay Sion; ipigsana ti timekna idiay Jerusalem. Agladingit dagiti pagpapaaraban dagiti agpaspastor, aglaylay ti tuktok ti Carmel.”
 Kastoy ti kuna ni Yahweh: “Gapu iti tallo a basol ti Damasco, wenno gapu iti uppat, saanko nga ibabawi ti pannusa gapu ta inirikda ti Galaad babaen kadagiti landok a maar-aramat a pag-irik.
@@ -22614,6 +22614,7 @@ Nupay kasta, naggaud ti kasta unay dagiti lallaki tapno makasublida iti daga, ng
 Ngarud, immawagda kenni Yahweh ket kinunada, “Agpakpakaasikami kenka Yahweh, agpakpakaasikami kenka, saanmo nga ipalubos a mataykami maigapu iti biag daytoy a lalaki, ken saanmo nga ipabasol kadakami ti ipapatayna, gapu ta sika, Yahweh, inaramidmo laeng ti makaay-ayo kenka.”
 Binagkatda ngarud ni Jonas ket impuruakda iti taaw, ket nagsardeng ti kinadawel ti taaw. Ket kasta unay ti buteng dagiti lallaki kenni Yahweh.
 Nangidatagda iti daton kenni Yahweh ken nagsapatada.
+Ita, nangisagana ni Yahweh iti dakkel nga ikan a mangalun-on kenni Jonas ket adda ni Jonas iti tian ti ikan iti tallo nga aldaw ken tallo a rabii.
 Kalpasanna, nagkararag ni Jonas kenni Yahweh a Diosna iti kaaddana iti tian ti lames.
 Kinunana, “Immawagak kenka O Yahweh maipanggep iti pakariribukak ket sinungbatannak; manipud iti tian ti sheol, nagpatulongak! Nanggegmo ti timekko.
 Intapuaknak iti kaadalman, iti lansad ti taaw, ket nalawlawak iti danum; sinabbuagandak dagiti dalluyonmo.
@@ -22624,7 +22625,6 @@ Idi kimmapuy ti kararuak, nalagipka O Yahweh; ket dimmanon ti kararagko kenka, i
 Dagiti dumdumngeg kadagiti awan serserbina a dios ket inlaksidda ti kinapudnom kadakuada.
 Ngem para kaniak, agidatonak kenka nga addaan panangiyebkas ti panagyaman; Tungpalekto no ania ti insapatak. Aggapu kenni Yahweh ti pannakaisalakan!”
 Ket nagsao ni Yahweh iti lames ket insarruana ni Jonas iti namaga a daga.
-
 Nangngeg ni Jonas ti sao ni Yahweh iti maikadua a gundaway, kinunana,
 “Agrubbuatka, mapanka idiay Nineve, ti dakkel a siudad ket iwaragawagmo sadiay ti mensahe nga imbilinko kenka.”
 Nagrubbuat ngarud ni Jonas ket napan idiay Nineve kas panagtulnog iti sao ni Yahweh. Ita, ti Nineve ket nalawa unay a siudad, maysa a lugar a daliasaten iti tallo nga aldaw.
@@ -22700,7 +22700,6 @@ Agtuok ket agpasngayka, anak a babai ti Sion, a kas iti babai nga agpasikal. Ta 
 Adu a nasion ti naguornong ita a maibusor kenka; ket kunada, 'Matulawan koma isuna; makitatayo koma ti pannakadadael ti Sion.'”
 Kuna dagiti profeta, Saanda nga ammo dagiti pampanunoten ni Yahweh, ken saanda a maawatan dagiti panggepna, ta inurnongna ida a kasla rineppet iti pagir-irikan.
 Kuna ni Yahweh, “Bumangonka ket agirikka, O anak a babai ti Sion, ta aramidekto a landok ti saram, ken aramidekto a gambang ti kukom. Adunto ti maparmekmo a tattao. Siak ni Yahweh ket subliekto dagiti binallikogda a kinabaknang, dagiti sanikuada, subliekto, Siak ti Apo ti sangalubongan.”
-
 Ita, agsaganakayo a makigubat, dakayo a tattao ti Jerusalem. Adda pader a naipalawlaw iti siudadyo, ngem pang-urendanto ti sarukod ti pingping ti mangidadaulo ti Israel.
 Ngem sika, Betlehem Efrata, uray no sika ti kababassitan kadagiti puli ti Juda, maysanto kadakayo ti umay kaniak a mangituray iti Israel, a nagtaud ti kaputonanna ket idi ugma manipud iti agnanayon nga awan patinggana.
 Ngarud, iyawatto isuda ti Dios, agingga iti tiempo nga agpasngay ti agpaspasikal, ket agsubli dagiti dadduma a kakabsatna kadagiti tattao ti Israel.
@@ -22715,6 +22714,7 @@ Parmekekto dagiti siudad iti dagam ken rebbaekto dagiti amin a sarikedkedmo.
 Dadaelekto ti panangkulkulam iti imam, ket awanton a pulos iti aniaman a mammadles.
 Dadaelekto dagiti kinitikitan a ladawam ken dagiti adigim a bato. Saanmonton a dayawen dagiti aramid dagiti imam.
 Parutekto dagiti imahe ni Asera iti tengngayo, ken dadaelekto dagiti siudadyo.
+Iti nakaro nga unget ken pungtotko, balsekto dagiti nasion a saan a dimngeg.”
 Ita, denggem no ania ti kuna ni Yahweh. Kinuna ni Mikias kenkuana, “Bumangonka ket idatagmo ti kasom iti kabanbantayan; bay- am a mangngeg dagiti turod ti timekmo.
 Denggenyo ti darum ni Yahweh, dakayo a kabanbantayan, ken dakayo a naandor a pamuon iti daga. Ta adda darum ni Yahweh kadagiti tattaona, ket ilabanna iti pangukoman a maibusor iti Israel.”
 Tattaok, ania ti inaramidko kadakayo? Kasano koma a binannogkayo? Agsaksikayo a maibusor kaniak!
@@ -22765,6 +22765,7 @@ Maysa a tao ti bimmangon kenka, O Ninive, a nagpanggep iti dakes maibusor kenni 
 Kastoy ti kuna ni Yahweh: “Uray no addaanda iti naan-anay a pigsa ken bilang, maputeddanto met laeng; awanton dagiti tattaoda. Ngem sika, O Juda: Uray no pinagsagabaka, saankanton a pagsagabaen.
 Ita, tukkolek dayta a sangol dagiti tattao manipud kenka; pugsatek dagiti kawarmo.”
 Ket nangted ni Yahweh iti bilin maipanggep kenka, O Nineve: “Awanton ti kaputotan a mangawit iti naganmo. Ikkatekto dagiti nakitikitan a ladawan ken ti ladawan a nasukog iti landok manipud kadagiti balay dagiti diosmo. kaliekto dagiti tanemmo, gapu ta nadangkeska.”
+Kumitaka, kadagiti tapaw dagiti bantay, adda dagiti saka ti maysa a tao a mangmangyeg iti naimbag a damag, a mangiwarwaragawag iti kappia! Rambakam dagiti fiestam, O Juda, ken tungpalem dagiti sapatam, gapu ta saannakanton a rauten ti nadangkes; naikisap isuna a naan-anay.
 Umayen ti tao a mangrebbek kenka. Bantayam dagiti pader ti siudad, guardiaam dagiti dalan, papigsaem ta bagim, ummongem dagiti armadam.
 Ta isubsubli ni Yahweh ti kinatan-ok ni Jacob, kas iti kinatan-ok ti Israel, uray dinadael ida dagiti mangsamsamsam ken dinadaelda dagiti sanga ti ubasda.
 Nalabbaga dagiti kalasag dagiti maingel a tattaona, ken nakakawes iti nalabbaga dagiti natutured a lallaki; agraniag dagiti landok ti karwahe iti aldaw a panagsaganada, ken naiwaradiwad iti tangatang dagiti sipres a gayang.
@@ -22778,7 +22779,6 @@ Langalang ken nadadael ti Nineve. Marunaw ti puso iti tunggal maysa, agtitim-og 
 Sadino ngay itan ti rukib ti leon, ti lugar a pangpanganan dagiti urbon a leon, ti lugar a pagpagnaan ti leon ken ti kabaian a leon, agraman dagiti urbon a leon, no sadino ket awan ti pagbutbutnganda?
 Rinangrangkay ti leon ti natiliwna para kadagiti annakna; Binekkelna dagiti natiliwna a maipaay iti kabaian a leon, ken pinunnona ti rukibna kadagiti natiliwna, ken ti rukibna kadagiti narangrangkay a natay a bagi ti ayup.
 “Kitaem, bimmusorak kenka”—kastoy ti pakaammo ni Yahweh a Mannakabalin-amin. “Uramekto dagiti karwahem iti asuk, ken alun-onento ti kampilan dagiti urbon a leonmo. Pukawekto ti sinamsammo manipud iti dagam, ken saanton a mangngegan pay dagiti timek dagiti mensaherom.”
-
 Asi pay ti siudad a napnoan iti dara! Napnoan daytoy iti kinaulbod ken natakaw a sanikua; adda a kanayon ti dangdangranna.
 Ngem ita, adda dagiti kanabsiit dagiti baut, ken ti daranudor ti karadakad dagiti pilid, ti dalagudog dagiti kabalio ken darison dagiti karwahe.
 Adda dagiti mangdardarup nga agkabkabalio a lallaki, sumilengsileng a kampilan, gumilapgilap a gayang, gabsuon dagiti bangkay, adu a bunton dagiti natay. Awan patingga dagiti natay; dagiti mangdardarup kadakuada ket maitubtublak kadagiti rabawda.
@@ -22962,6 +22962,10 @@ Ket kinuna kaniak ti anghel a nakisarita kaniak, “Ipakaammom daytoy, 'Kastoy t
 Ket napalalo ti pungtotko kadagiti nasion a nanam-ay; ta saanak unay a nakaunget iti Juda, ngem kinarkaro dagitoy a nasion ti panagsagaba ti Juda.”
 Ngarud, kastoy ti kuna ni Yahweh a Mannakabalin-amin: “Nagsubliak iti Jerusalem nga addaan iti asi. Maipatakderto ti balayko iti daytoy”'—daytoy ket pakaammo ni Yahweh a Mannakabalin-amin—”ket maibinnatto ti tali a pagrukod iti entero a Jerusalem!”
 Ipakaammom pay daytoy, 'Kastoy ti kuna ni Yahweh a Mannakabalin- amin: 'Rumang-ayto manen dagiti siudadko, ket liwliwaento manen ni Yahweh ti Sion, ken piliennanto manen ti Jerusalem.”
+Kalpasanna, timmangadak ket nakakitaak iti uppat a sara!
+Kinasaritak ti anghel a nakisarita kaniak, “Ania dagitoy?” Insungbatna kaniak, “Dagitoy dagiti sara a nangiwarawara iti Juda, Israel, ken Jerusalem.”
+Ket nangipakita kaniak ni Yahweh iti uppat a mammanday.
+Kinunak, “Ania ti umay aramiden dagitoy a tattao?” Insungbatna, “Dagitoy dagiti sara a nangiwarawara iti Juda, isu a nagsagabada iti nakaro. Ngem immay dagitoy a tattao tapno pagtalawen dagiti nasion, tapno parmekenda dagiti armada dagiti nasion a nangraut iti daga ti Juda tapno iwarawarada daytoy.”
 Kalpasanna, timmangadak ket nakakitaak iti maysa a lalaki a nakaiggem iti tali a pagrukod. Kinunak,
 “Sadino ti papanam?” Kinunana ngarud kaniak, “Rukodek ti Jerusalem tapno maammoak ti kalawa ken kaatiddogna.”
 Kalpasanna, pimmanaw ti anghel a nakisarita kaniak, ket adda rimmuar a maysa pay nga anghel a nangsabat kenkuana.
@@ -22975,10 +22979,6 @@ Gapu ta kalpasannak a padayawan ni Yahweh a Mannakabalin-amin ket imbaonnak a ma
 Ket iti dayta nga aldaw, makitiponto kenni Yahweh dagiti nabibileg a nasion. Kunana, “Ket agbalinkayonto a tattaok; ta makipagnaedakto kadakayo.” Ket maammoanyonto a ni Yahweh a Mannakabalin-amin ti nangibaon kaniak kadakayo.
 Ta tawidento ni Yahweh ti Juda a kas sanikuana idiay nasantoan a daga ket pilliennanto manen ti Jerusalem a para kenkuana.
 Agulimekkayo, dakayo amin a tattao, iti sangoanan ni Yahweh, gapu ta umayen isuna manipud iti nasantoan a lugarna!
-
-
-
-
 Kalpasanna, impakita kaniak ni Yahweh ni Josue a nangato a padi a nakatakder iti sangoanan ti anghel ni Yahweh, ken nakatakder ni Satanas iti makannawanna tapno pabasolenna isuna.
 Kinuna ti anghel ni Yahweh kenni Satanas, “Tubngarennaka koma ni Yahweh, Satanas; tubngarennaka koma ni Yahweh a nangpili iti Jerusalem! Saan kadi a maiyarig daytoy a tao iti maysa a sungrod a narabsut iti apuy?”
 Nakakawes ni Josue iti nakarugrugit a pagan-anay bayat ti panagtaktakderna iti sangoanan ti anghel.
@@ -23205,12 +23205,12 @@ Ket ita, aw-awagantayo a nagasat dagiti mapagpannakkel. Saan laeng a rumangrang-
 Kalpasanna, nagsasarita dagiti nagbuteng kenni Yahweh; pinaliiw ken dimngeg ni Yahweh, ket iti imatangna, naisurat ti pakalaglagipan a libro para kadagiti nagbuteng kenni Yahweh ken nangraem iti naganna.
 “Kukuakto ida,” kuna ni Yahweh a Mannakabalin amin, “ti napateg a sanikuak, iti aldaw nga agtignayak; ispalekto ida, kas iti panangispal iti maysa a tao iti anakna nga agserserbi kenkuana.
 Ket maminsan pay, mailasinyonto ti nalinteg ken nadangkes, dagiti agdaydayaw ken saan nga agdaydayaw iti Dios.
-
-
-
-
-
-
+Ta kitaenyo, umadanin ti aldaw, gumilgil-ayab a kasla hurno, inton amin dagiti natangsit ken amin a nadangkes ket agbalinto a kasla garami. Ti dumteng nga aldaw ti manguram kadakuada,” kuna ni Yahweh a Mannakabalin amin, “ket daytoy ti mangkisap kadakuada agingga nga awan iti matda uray ramut wenno sanga.
+Ngem dakayo nga agbuteng iti naganko, agsingisingto ti init iti kinalinteg nga adda pannakaagas kadagiti payyakna. Aglalagtokayto a rummuar a kasla kadagiti baka manipud iti kulungan.
+Ket ibadebaddekyonto dagiti nadangkes, ta agbalindanto a dapu kadagiti dapanyo iti tiempo nga agtignayak,” kuna ni Yahweh a Mannakabalin amin.
+“Laglagipenyo ti agtulnog iti linteg ni Moises nga adipenko, dagiti pagalagadan ken dagiti paglintegan nga imbilinko kenkuana idiay Horeb para iti entero nga Israel.
+Adtoy, ibaonko ni Elias a propeta sakbay a dumteng ti nakaro ken nakaam-amak nga aldaw ni Yahweh.
+Pagkaykaysaennanto ti puso dagiti ama kadagiti annak, ken ti puso dagiti annak kadagiti amada; tapno saanak nga umay ken dumarup iti daga a mangiwayat iti naan-anay a pannakadadael.”
 Daytoy ti libro a nakailistaan ti kapuonan ni Jesu-Cristo nga anak ni David nga anak ni Abraham.
 Ni Abraham ti ama ni Isaac, ken ni Isaac ti ama ni Jacob, ken ni Jacob ti ama ni Judah ken dagiti kakabsatna a lallaki.
 Ni Judah ti ama ni Perez ken Zerah a putotna kenni Tamar, ni Perez ti ama ni Hezron, ket ni Hezron ti ama ni Ram.
@@ -27691,7 +27691,7 @@ Kas nakitayo ngarud a dagitoy a banbanag ket saan a mailibak, rebbengna laeng ko
 Ta inyegyo dagitoy a lallaki ditoy a pangukoman, ket saanda met nga agtatakaw kadagiti templo wenno mannagtabbaaw iti diostayo.
 Ngarud, no ni Demetrio ken dagiti agtrabtrabaho a kaduana ket addaan ti pammabasol a maibusor iti siasinoman, dagiti pangukoman ket silulukat ken adda met dagiti 'ukom.' Bay-anyo nga agpipinnabasolda.
 Ngem no maipanggep iti sabali pay a banbanag ti sapsapulenyo, masapul nga maurnos a dagus iti kadawyan a panaguummong.
-Ta pudno unay nga agpeggadtayo a mapabasol maipapan ti riribuk a napasamak iti daytoy nga aldaw. Awan ti makagapu iti daytoy a riribuk, ken saanmi a kabaelan nga ilawlawag daytoy.”
+Ta pudno unay nga agpeggadtayo a mapabasol maipapan ti riribuk a napasamak iti daytoy nga aldaw. Awan ti makagapu iti daytoy a riribuk, ken saanmi a kabaelan nga ilawlawag daytoy.” Idi naibagana daytoy, pinagawidna dagiti naummong.
 Kalpasan a nagsardeng ti riribuk, imbaon ni Pablo dagiti adalan ket pinabilegna ida. Ket imbagana nga agpakadan isuna kadakuada ket pimmanaw a napan idiay Macedonia.
 Idi napan isuna kadagidiay a rehion ken pinabilegna iti kasta unay dagiti namati, napan isuna idiay Grecia.
 Kalpasan iti tallo a bulan a panagtalinaedna sadiay, maysa a dakes a panggep ti binuangay dagiti Judio a maibusor kenkuana idi dandanin nga aglayag isuna a mapan idiay Siria, isu nga inkeddengna ti agsubli a magna idiay Macedonia.
