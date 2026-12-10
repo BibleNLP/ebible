@@ -926,6 +926,7 @@ Laban ese Iakob ma e hereva henia, eto, Ini nadi bona ina pupuna na ita raruosi 
 Ini nadi anidia binai bona ina pupuna anina binai: lau ese ini nadi basina rakadia hanai, oi ihadikamu, bona oi ese ini nadi bona ina pupuna basio rakadia hanai, lau ihadikagu.
 Abraham ena Dirava, Nahoro ena Dirava, tamadia ena Dirava danu, ia ese baine hahemaoro henida. Bena Iakob na ia tamana Isaak ese e gari henia Diravana ladana ai e gwau hamata.
 Bena Iakob ese Dirava e boua una ororo ai, bona ena orea taudia e haduadia, bae aniani. Taunabunai, e aniani, bona ororo ai e noho rani.
+Daba ai Laban e tore isi, tubuna mai sinadia ida e harahudia bona e hanamodia. Bena e rakatanidia, ena hanua e lou henia.
 Iakob na ena dala ai ela, bena Dirava ena aneru loḡora ida e hedavari.
 Iakob ese e itadia, bena eto, Ina na Dirava ena tuari oreana: taunabunai una gabu ladana e hatoa Mahanaim.
 Una negana ai Iakob ese ena hesiai taudia e siaidia guna, kakana Esau dekena baela, Seiri tanona ai: Edom ena tano bunai.
@@ -958,7 +959,6 @@ Bena Iakob ese e nanadaia, eto, Mani emu kara, oi ladamu ba hadibagu. Hari tau e
 Bena Iakob ese una gabu ladana e hatoa Peniel; eto, Dirava vada na itaia, raruosi vada ame hegaga heheni, to vada na maurimu.
 Bena Penuel e rakaia hanai ai daba e rere, ia na aena e heride.
 Badina bunai Israel besena taudia na mamu varovarodia asie animu ema bona harihari: badina be Iakob mamuna varovarona e daua toho bena aena e heride.
-
 Bena Iakob na e gaga isi, Esau e itaia, ena orea taudia sinahuhaniosi ida e maiva. Bena ia ese natuna e hididia, Lea natuna bona Rahela natuna bona hesiai hahinedia natudia;
 hesiai hahinedia mai natudia ida vairai bae raka, idia muridiai Lea mai natuna ida, ma idia muridiai Rahela mai natuna Iosef ida.
 A ia na e raka guna, nega hahitu tano ai e goru diho, ela bona kakana e raka henia kahi.
@@ -1709,10 +1709,6 @@ A Aigupto mea taudia na una kara heḡereḡerena ma e kara, edia mea daidai. Be
 Hari Farao na e lou, ena ruma ela, se helalo.
 Bena Aigupto taudia iboudiai ese guri e ḡei, sinavai isena ai, inuinu ranuna e tahua, badina be sinavai ranuna na se heḡereḡere bae inua.
 Iehova ese sinavai e botaia murinai dina hitu vada ela.
-
-
-
-
 Bena Iehova ese Mose ma e haduaia, eto, Farao dekena aola, ba hamaoroa, baoto “Iehova na ini e gwau tomamu: Egu orea taudia a kahudia nege, baela, bae toma henigu diho;
 a basio kahudia nege, lau na parapara baina siadia emu tano idoinai bae hadikaia.
 Sinavai na parapara ai bae honu; bena bae dae emu ruma ai, bona emu mahuta gabuna ai, bona emu mahuta patana ai, bona emu hesiai taudia edia ruma ai, bona emu orea taudia edia ruma ai, bona emu amu lalodiai, bona emu dihu lalodiai.
@@ -1741,6 +1737,10 @@ Bena Farao ese Mose bona Aaron e boiridia, eto, Aola, ina tano ai emui Dirava ba
 A Mose eto, Unu baia kara toma na dia maoro; badina be Iehova emai Dirava ibouna ai baia aladia ḡaudia na Aigupto taudia ese e dadaraidiamu ḡaudia, bena idia vairadiai unu baia kara toma, idia ese nadi amo bae hodomai.
 A baia laolao tano ḡaḡaena ai, dina toi baia raka, Iehova, emai Dirava, baia boua, baine haḡanimai heḡereḡerena.
 Bena Farao eto, Baina kahumui nege; Iehova, emui Dirava, do ba boua tano ḡaḡaena ai; ḡau tamona dauha basiola, bona lau daigu ai ba ḡuriḡuri.
+Bena Mose eto, Oi vairamu amo aina raka lasi, Iehova baina noia, ini lao momo be Farao ena amo bona ena hesiai taudia edia amo bona ena orea taudia edia amo kerukeru bae heabi oho. Ḡau tamona, Farao na basine koikoi lou, emai taunimanima na Iehova ibouna baela, basine rudia.
+Taunabunai Mose na Farao vairana amo e raka lasi, Iehova e ḡuria.
+Bena Iehova ese Mose ena noinoi heḡereḡerena e karaia: lao momo be Farao ena amo bona hesiai taudia edia amo bona ena orea taudia edia amo e abi oho, ta se miava.
+A Farao na lalona ma e ha-aukaia lou, Heberu taudia se kahudia nege.
 Bena Iehova ese Mose e haduaia, eto, Farao dekenai ba raka vareai, ba hamaoroa, baoto “Iehova, Heberu taumai emai Dirava, ini e gwau tomamu: Egu orea taudia ba kahudia nege, bae toma henigu diho. ?
 Badina be boma rudia, doene boma dogodia tao,
 lau Iehova imagu na emu seri taora ai e nohomu latadiai baine kau, hosi latadiai bona doniki latadiai bona kamelo latadiai bona boromakau latadiai bona mamoe latadiai: gorere dikana ediai baine kau.
@@ -2112,7 +2112,6 @@ Tau ta ese guri ta hekehona ai baine rakatania, eiava guri baine ḡeia, bena ba
 guri biaguna ese davana baine karaia; ia ese boromakau eiava doniki biaguna moni baine henia, a mase ḡauna na iena.
 Tau ta ena boromakau ese tau ta ena boromakau baine alaia mase, mauri ḡauna na bae hoia, bena raruosi ese davana bae haria; mase ḡauna danu bae haria.
 Bema biaguna mai dibana una boromakau na vaia unu vada e kara toma, to basine koua kunuka-kunuka, ia ese davana do baine karaia, boromakau ta boromakau ta davana, bona mase ḡauna be iena.
-
 Tau ta ese boromakau ta eiava mamoe ta baine henaoa, bena baine alaia eiava baine hoia, ia na davana do baine karaia: boromakau ta davana boromakau ima baine heni, eiava mamoe ta davana mamoe hani baine heni. Davana na unu baine karaia toma; a imana bema tuna, ia bema hoia, davana ihaḡuḡuruna.
 Henao taudia na ruma ihamakohina ai bae davaria, bena bae botaia mase, ia rarana na asi davana;
 a bema daba e rere murinai bae botaia mase, rarana na mai davana.
@@ -2143,6 +2142,7 @@ badina be una na ena hetaru ḡauna bona ena hahedoki: ede baine mahuta toma? Ia
 Dirava basio maumauraia, bona emu bese lohiana ta basio uduguiraia.
 Taboro negana ai, ihaboulaina karadia ai basio halahe: emu uma anidia bona emu vine anidia ba heni momo. Natumu roboana lau ba henigu;
 emu boromakau bona emu mamoe danu unuheto. Dina hitu natuna roboana na sinana dekenai baine noho; dina ihataurahanina ai lau ba henigu.
+Umui na hehelaḡa: taunabunai uda boromadia ese e alaia mase ḡauna na basio ania; sisia ba henidia.
 Sivarai koikoi basio gwauraia. Kara dika taudia ida basio henega bou, hahebade koikoi igwaurina totona.
 Hutuma muridiai basio raka, kara dika ikarana totona, eiava hahemaoro ihagagevana totona.
 A ogoḡami tauna danu basio durua hahemaoro ihagagevana ai.
@@ -2848,13 +2848,6 @@ Tau ta baine koikoi, Iehova ena helaḡa ḡaudia iḡaukaralaidia baine hakerer
 Tau ta baine kara dika, Iehova ena taravatu baine tata utu, ena be asi dibana, to ia na mai ena kerere, bona ena kara dika davana baine heni.
 Ia ese mamoe maruanena asi bebeka-bebekana ta ena seri ai baine abia, baine mailaia hahelaḡa tauna dekenai; davana danu oi ese ba haeroa, ena kara-dika boubouna ai bainela. Unu amo hahelaḡa tauna ese kara dika taunaena kara dika bagunai herohemaino karana baine karaia; bena ena dika baine hegwau tao.
 Ina na kara-dika boubouna; ia na Iehova vairanai vada e kara dika.
-
-
-
-
-
-
-
 Iehova ese Mose e hamaoroa, eto,
 Tau ta baine kerere, Iehova baine koia, bona dekena tauna ena kohu inarina ai baine koikoi, eiava abitorehai iheni-louna ai baine koikoi, eiava baine dadidadi, eiava dekena tauna baine hahisia,
 eiava boio ḡauna baine davaria bena baine herevalaia koikoi eiava baine gwau hamatalaia koikoi: unu baine koikoi toma tauna
@@ -2878,6 +2871,13 @@ Aaron mai natuna ida ese Iehova ini bae boua toma, ia ihorona dinana ai: flaoa n
 Dehoro ida bae buloa, ataga ai bae gabua. Bena oi ese ba mailaia, ba bakia, boubou ḡauna ai ba halaoa, bonana namo ḡauna Iehova ena.
 Hahelaḡa tauna danu Aaron natuna edia amo bae abia hidi, tamana ibolona ai bae horoa, ia ese Iehova unu baine boua toma. Mia-hanaihanai taravatuna binai: idoinai bae gabua Iehova ena, lahi ese baine ḡolea oho.
 Hahelaḡa tauna ena flaoa boubouna be baine heḡole-oho vaitani; basie ania.
+Iehova ese Mose ma e hamaoroa, eto,
+Aaron mai natuna verina ida ini ba haḡanidia toma. Kara-rea boubouna taravatuna binai: kara-rea boubouna ḡauna na Iehova vairanai bae alaia mase, ḡole-oho bouboudiaḡaudia e aladia masemu gabuna ai, ia na helaḡa herea.
+Hahelaḡa tauna ese baine hahelaḡaia, kara dika boubouna ai bainela, bena baine ania; gabu helaḡana ai, hebou kalagana maḡuna lalonai, baine ania.
+Hidiona baine daua toho tauna na baine helaḡa. Rarana na dabua ta ai baine hetuturu, una dabua na gabu helaḡana ai bae huria.
+Lalonai e nadua urona na bae hamakohia, eiava bema auri urona, bae kakasia bona ranu ai bae huria.
+Maruane iboudiai hahelaḡa taudia edia iduhu ai bae ania diba; ia na helaḡa herea.
+A kara-rea bouboudia raradia na hebou kalagana lalonai bema vareailai, gabu helaḡana ai herohemaino ḡauna ai bae halaoa, dika iabi-ohona totona, ia be basie ania; idoinai lahi ese baine ḡolea oho.
 Kara-dika boubouna taravatuna binai: ia na helaḡa herea.
 Kara-dika boubouna ḡauna na bae alaia mase, ḡole-oho bouboudia ḡaudia e aladia masemu gabuna ai. Hahelaḡa tauna ese rara na ihaboulaina patana latanai bona badinai baine nevaria heḡeḡe.
 Digarana idoinai na boubou ḡauna ai bainela: iuna digarana, bona boga bona bogarau urubina,
@@ -4228,6 +4228,21 @@ tanobada ese uduna e hahaḡaia bona e hadonodia, mai edia ruma taudia ida, bona
 Taunabunai, idia mai edia orea idoinai na mauridia ai mase taudia edia gabu ai e diho. Tano ese e habubunidia, hebou taudia bogaragidiai e mase ore.
 Bena Israel taudia, e ginidia heḡeḡe taudia, ese edia tai lolololo e kamonai ai, e heau karoho; eto, Tano ese baine hadonoda na garina.
 Bena lahi na Iehova ena amo e diho, hari tatau sinahu-rua imahuiosi, muramura maibonadia e gabu taudia, e aradia ore.
+Bena Iehova ese Mose ma e hereva henia, eto,
+Hahelaḡa tauna Aaron natuna Eleasara ba hamaoroa, Iahi bogaragina amo kebere helaḡadia baine abidia lasi, gidadia baine bubu nege; badina be idia na hehelaḡa.
+Ene kara havara daidiai vada e mase taudia edia gida keberedia na hehelaḡa: ba hododia severa-severa, ihaboulaina patana iḡovana ḡaudia aibaela, badina be Iehova vairanai e hahelaḡadia, taunabunai idia na hehelaḡa. Unu amo idia na toa ai baela, Israel taudia edia.
+Taunabunai, hahelaḡa tauna Eleasara hari auri labora-labora keberedia, lahi ese e aradia taudia edia kebere, e abidia, e hododia severa-severa, ihaboulaina patana iḡovana,
+bona helalo-tao toana, Israel taudia ese bae laloa tao, idau tauna ta, dia Aaron garana, na Iehova basine raka henia kahi, muramura mai bonana igabuna totona; Kora mai bamona ida heḡereḡeredia ai baela na garina. Iehova ese Eleasara unu e hamaoroa toma, Mose uduna amo.
+Kerukeru, Israel oreana taudia ibouboudiai ese Mose bona Aaron e maumauraidia, eto, Umui ese Iehova ena orea taudia vada o aladia mase.
+Ibouboudiai na Mose bona Aaron ialadia totona e hebou; bena e roha lao, hebou kalagana e itaia, ori ese vada e ḡovaia ahu, bona Iehova diaridiarina vada e hedinarai.
+Bena Mose bona Aaron na hebou kalagana iduarana amo e raka lasi.
+Bena Iehova ese Mose e hamaoroa, eto,
+Ene e heboumu taudia edia amo a raka siri; lau ese aina habuadia tari. Bena raruosi na tano ai e goru diho.
+Bena Mose ese Aaron e hamaoroa, eto, Emu gida keberena bavabia, muramura mai bonadia gida ai bavato kau; ba laohaia haraḡa-haraḡa hebou taudia dekediai, idia daidiai herohemaino karana bakaraia; badina be badu na Iehova ena amo vada e kau, dai-hanai gorerena vada e vara.
+Bena Aaron ese kebere e abia, Mose ena hereva heḡereḡerena, bena e heau lao hebou taudia bogaragidiai. Dai-hanai gorerena na vadae vara matama, taunimanima ediai. Bena ia ese muramura mai bonadia na gida ai e ato kau, hebou taudia daidiai herohemaino karana e karaia.
+Ia ese mase taudia bona mauri taudia padadiai e gini; bena gorere vada e doko.
+Gorere ese e hamasedia taudia na gerebu-ta daha-hani sinahu-hitu; a Kora ena kara havara dainai e mase taudia be ma idau.
+Bena Aaron ese Mose e lou henia, hebou kalagaana iduarana ai Gorere vada e doko.
 Iehova ese Mose e haḡania, eto,
 Israel taudia ba hamaorodia, itotohi bae henimu, iduhu ta ta ikwaradia taudia ese edia itotohi ta ta bae henimu: itotohi iboudiai bae gwauta-rua. Itotohi ta ta ai iduhu ikwaradia taudia ladadia ta ta ba tore;
 bona Levi iduhuna taudia edia itotohi ai Aaron ladana ba torea. Iduhu ikwaradia taudia ta ta edia itotohi ta ta bavabi.
@@ -4241,21 +4256,6 @@ Bena Iehova ese Mose ma e haḡania, eto, Aaron ena itotohi bavatoa lou, taravat
 Mose na unu e kara toma: Iehova ese e haḡania heḡereḡerena, unu mo e kara toma.
 Bena Israel taudia ese Mose e hamaoroa, eto, A itaia, ai na vada a masemu, vada ame baia, iboumai ai vada ame baia.
 E raka kahiramu, Iehova ena dubu e raka henia kahimu, taudia iboudiai e masemu. Ai iboumai ai baia mase ore a?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Iehova ese Aaron e hereva henia, eto, Kerere gabu helaḡana ai bae vara na oi bona natumu bona emu iduhu taudia latamui ai; bona hahelaḡa taudia edia kerere na oi bona natumu latamui ai.
 Varavaramu danu, Levi iduhuna taudia, tamamu ena iduhu taudia, na oi ida bae raka kahi mai, oi ida bae ḡaukara hebou, bona oi isiaimu bae lao heni. Ḡau tamona, oi mai natumu ida mo taravatu mauana kalagana lalonai ba ḡaukara.
 Idia ese oi isiaimu bae lao heni, bona hebou kalagana ḡaukaradia bae kara; a gabu helaḡana kohudia basie raka henidia kahi, bona ihaboulaina patana basie raka henia kahi, idia bae mase bona umui ba mase na garina.
@@ -4647,6 +4647,7 @@ Dina ihataurahanina ai, umui na hebou helaḡana ta bavabia; una dina ai ḡauka
 Flaoa boubouna bona inuinu bouboudia danu baheni, boromakau; ena, bona mamoe maruanena ena, bona mamoe natudia ta ta edia, taravatu heḡereḡerena.
 Nani maruanena ta danu ba hahelaḡaia, kara-dika iabi-ohona boubouna. Ini iboudiai be dina kavakava ena ḡole-ohoboubouna, mai ena flaoa boubouna bona ena inuinu boubouna ida, ba heni hebou.
 Ini iboudiai na Iehova ba henia, emui aria dinadia ai, emui gwau-hamata ḡaudia bona emui herahia ḡaudia ida. Emui ḡole-oho bouboudia bona emui flaoa bouboudia bona emui inuinu bouboudia bona emui herohemaino bouboudia unu ba heni toma.
+Bena Mose ese ini hereva iboudiai na Israel taudia e hamaorolaidia, Iehova ese ia e haḡania heḡereḡerena.
 Mose ese Israel iduhudia lohiadia e hereva henidia, eto, Iehova ena haheḡani binai:
 tau ta ese Iehova baine gwau henia hamata, eiava Iehova vairanai baine gwau hamata kara ta baine karaia, ia na basine koikoi; ena gwau hamata do baine hamomokania.
 Tamana ena ruma ai nohona ai, hane-ulato ta ese Iehova baine gwau henia hamata, bona Iehova vairanai baine gwau hamata kara ta baine karaia,
@@ -4663,7 +4664,6 @@ Hahine ena gwau hamata adavana ese baine hamomokania diba, eiava baine gwaua tao
 A dina haida baela, adavana ese hereva ta basine gwauraia, una be ena gwau hamata hamomokania karana; vada e hamomokania, badina be e kamonai dinana ai ia na se hereva.
 A baine kamonai murinai baine gwaua tao, hahine ena kerere be ia ese baine huaia.
 Iehova ena haheḡani bunu, ia ese Mose e henia: tau mai adavana ida taravatudia, bona tau mai natuna kekenina ida taravatudia, kekeni na tamana ena ruma nohona ai.
-
 Iehova ese Mose na e hereva henia, eto,
 Midian taudia ese Israel taudia vada e ala-ala henidia davana na bavala-ala henidia; una murinai tubu tama dekediai ba hahebou.
 Taunabunai Mose ese Israel taudia e hamaorodia, eto, Umui bogaragimui amo haida ese edia tuari ḡaudia bae abi heḡaeḡae, Midian taudia bae tuari henidia, edia kara davana Iehova ese vada e gwauraia do ba kara henidia.
@@ -5271,6 +5271,7 @@ Nahuamui ba toho, ini na haḡanilaimuimu herevadia iboudiai na karadia ba kara;
 Iehova, umui Dirava, ese gabudia bavabi besedia baine negedia daure, bena umui ese gabudia bavabi bona edia tano ba noholaia;
 una negana ai nahuamui ba toho, idia do bae hebua tari murinai edia dala ai ba raka na garina, bona edia dirava ba herevalaidia, baoto “Ini bese na edia dirava ede e toma henidia diho tomamu Lau danu unu baina kara toma”, na garina.
 Iehova, emui Dirava, na unu basio kara henia toma; badina be lebulebu karadia iboudiai Iehova ese e inai henimu be idia ese vada e kara, edia dirava ihanamolaidia; oibe, natudia mamaruanedia bona natudia hahinedia na lahi ai e haḡoledia oho, edia dirava ihanamolaidia.
+Vada na henimui haheḡanidia iboudiai ba badinadia namonamo; latadiai hereva ta basio atoa kau, bona edia amo hereva ta basio kokia.
 Bogaragimui ai peroveta tauna eiava nihi tauna ta bema tore isi, toa ta eiava hoa karana ta bema gwauraia guna,
 gabeamo ia ese e gwauraia guna toana eiava hoa karana bema vara, bena ia bema toma “Dirava idaudia, umui do asi dibamui diravadia, baita tahudia bona isiaidia baita lao heni”,
 una peroveta tauna eiava nihi tauna ena hereva basio abia dae. Badina be Iehova, emui Dirava, ese e tohomuimu, baine diba, Iehova emui Dirava o lalokau heniamu mai lalomui idoidiai bona mai laumamui idoidiai ida eiava lasi.
@@ -5289,7 +5290,6 @@ una hanua taudia na dare amo bavaladia mase; hanua na ba habuaia tari, bona taun
 Kohuna idoinai na ariara ai ba habou, unuseni ai ba doudia; kohu na bae ara, hanua danu baine ara, e kara ḡole-oho boubouna na heto, Iehova, emui Dirava, ena. Gabu na baine vahu hanaihanai, hanua na basie haginia lou.
 = helaḡana ta imamu ai basio abia. Bena Iehova na ena badu siahuna ma baine keruma; ia na baine bogamui hisi bona baine hahutumamui, senemui e gwau henidia hamata heḡereḡerena.
 Iehova, emui Dirava, erena boma kamonai, bona ena, haheḡani iboudiai hari dina ai na haḡanilaimuimu na boma badinadia, bona Iehova, emui Dirava, vairanai boma kara maoromaoro, bena unu baine karamui toma.
-
 Umui na Iehova, emui Dirava, natuna. Mase daidiai kopimui basio iva bona ramamui basio nau.
 Badina be umui na Iehova, emui Dirava, ena bese helaḡana, Iehova ese tanobada kopina ai e nohomu besedia iboudiai edia amo vada e abimui hidi, ena orea korikori ai baine halaomui totona.
 Ḡau dikadia basio ani.
@@ -5499,6 +5499,7 @@ a hane-ulato enai kara ta basio karaia, badina be ia na se kerere, taunabunaiasi
 Badina be tano paka ai e davaria, bena hane-ulatona e lolo, a asi iduruna tauna ta unuseni ai.
 Tau ta ese hane-ulato rami-hebou ta asi maohenina bema davaria, bena bema rosia bona bema eno henia, bena taunimanima ese bae davaria,
 hari tau ese hane-ulato tamana na silver sekeledia imahui baine henia, bona hane-ulato baine adavaia danu; badina be ia ese vada e hahemaraia. Ia na basine hadihoa, ena mauri dinadia iboudiai.
+Tau ta ese tamana adavana basine abia, basine eno henia.
 Abona nadinadina e heala eiava usina e heutu tauna na Iehova ena hebou lalonai basine raka vareai.
 Ariara natuna na Iehova ena hebou lalonai basine raka vareai; ia garana danu Iehova ena hebou lalonai basie raka vareai, ela bona uru ihagwautana.
 Amono tauna ta eiava Moab tauna ta Iehova ena hebou ai basine raka vareai, ela bona uru ihagwautana, eIa bona hanaihanai;
@@ -5524,7 +5525,6 @@ A basioma gwau hamata, oi na asi emu kara dika.
 Udumu bibinadia amo bae lasi herevadia ba badinadia bona karadia ba kara; lalomu ena ura dainai udumu vada e hereva, Iehova, emu Dirava, vairanai, taunabunai karana ba karaia.
 Dekemu tauna ena vine imeana ai ba raka vareai negana ai, vine anidia bavani, emu hitolo heḡereḡerena, a haida basio uda emu moda ai.
 Dekemu tauna ena uit umana ai ba raka vareai negana ai, uit anidia na imamu ai ba buruki, a emu ilapa amo basio utu.
-
 Tau ta baine headava, gabeai adavana basine ura henia, hahine ena kara mirona ta dainai, ia ese hekoho revarevana baine torea, baine henia; bena baine hadihoa.
 Hahine na baine diho; bena baine ura negana ai ia na bainela, tau ta ma baine adavaia.
 A adavana ihararuana basinema ura henia, bena hekoho revarevana baine henia bona baine hadihoa, eiava hari adavana ihararuana bema mase,
@@ -5679,7 +5679,6 @@ Unu bese bogaragidiai basio noho namonamo, bona aemui basie laḡa ani. Iehova e
 Emui mauri dainai ba daradara: dina ai bona hanuaboi ai kudoumui bae hetaha, ba mauri eiava lasi.
 Daba ai baoto “Hanua bema boi”. Hanuaboi ai baoto “Daba bema rere”. Lalomui bae garilai ḡaudia bona matamui bae ita ḡaudia daidiai unu ba hereva toma.
 Iehova ese lagatoi ai baine laohaimui, Aigupto ba lou henia; na hamaorolaimui nato “Basio itaia lou” dalana amo ma ba lou. Unuseni ai sibomui ba hehoi toho, inaimui edia hesiai taudia bona edia hesiai hahinedia ai baola totona; a tau ta ese basine hoimui.
-
 Taravatu herevadia bini, Iehova ese Mose e haḡanilaia Moab tanona ai, Israel taudia ma baine haḡanilaidia totona; ini hereva na Horeb ai e henidia taravatudia latadiai e ato kau.
 Mose ese Israel taudia iboudiai e boiridia, e hamaorodia, eto: Iehova ese Aigupto tanona ai umui vairamui ai e kara karadia na o itadia, Farao mai ena hesiai taudia iboudiai ida bona ena tano i (idoinai ede e karadia toma.
 Hedibaḡani badadia bona toa bona hoa karadia na matamui ese e itadia;
@@ -5708,6 +5707,7 @@ Bena taunimanima baeto “Badina be idia ese Iehova, senedia edia Dirava, ena ta
 dirava idaudia isiaidia e lao heni bona e toma henidia diho, asi dibadia bona ia ese se henidia diravadia.
 Una dainai Iehova ena badu vada e siahu ina tano enai bona heuduguirai idoinai ina buka ai e hetore na anina e havaraia;
 edia tano amo e raḡadia oho, ena badu siahuna ai, bona e luludia lasi idau tano ai bae noho, hari ina dina ai e nohomu heḡereḡerena.”
+Ḡau hehunidia na Iehova, eda Dirava, ena; to hedinarai ḡaudia na ita eda bona ita garada edia ela bona hanaihanai, ini taravatu herevadia iboudiai baita badinadia helaoreana.
 Ini hahenamo bona heuduguirai herevadia vada na gwaurai henimui na anidia iboudiai do bae vara vaitani negana ai umui do ba helalo. Iehova, emui Dirava, ese bese idau-idau bogaragidiai baine hakarohomui rohoroho gabudia ai.
 Bena Iehova, emui Dirava, ba lou henia, ia erena ba kamonai, ena haheḡani iboudiai hari ina dina ai vada na gwaurai henimui na ba badinadia, umui bona natumui danu, mai lalomui idoidiai bona mai laumamui idoidiai.
 Bena Iehova, emui Dirava, ese baine hamaurimui, baine bogamui hisi; bena Iehova, emui Dirava, ese bese idau-idau bogaragidiaie hakarohomui rohoroho gabudia amo ma baine haheboumui lou.
@@ -7772,6 +7772,7 @@ A mero na ḡau ta asi dibana; Ionatan bona David sibodia mo una kara anina mai 
 Bena Ionatan ese ena peva bona ena diba na ena mero e henia, eto, Aola, ba laohaidia hanua ai.
 Mero na e raka oho, bena David na nadi senuna badibadina amo e tore isi, tano ai e goru diho, nega toi e igo diho. Bena raruosi e haherahu heheni bona e taitai hebou, ela bona David na taitai ai e herea.
 Bena Ionatan ese David e hamaoroa, eto, Mai mainomu ida aola; badina be ita raruosi na Iehova ladana ai vada ta hegwauhamata heheni, tato Iehova na lau bona oi padadai bona lau garagu bona oi garamu padadiai ela bona hanaihanai. Bena David e tore isi, e raka oho; a Ionatan na hanua e lou henia.
+Bena Ionatan ese David e hamaoroa, eto, Mai mainomu ida aola; badina be ita raruosi na Iehova ladana ai vada ta hegwauhamata heheni, tato Iehova na lau bona oi padadai bona lau garagu bona oi garamu padadiai ela bona hanaihanai. Bena David e tore isi, e raka oho; a Ionatan na hanua e lou henia.
 David na Nob ela, hahelaḡa tauna Ahimelek dekenai e kau. Ahimelek na e raka lasi mai heude-heudena ida, David ida e hedavari, eto, Dahaka dainai sibomu oma? Badina dahaka asi bamomu?
 David ese hahelaḡa tauna Ahimelek e harnaoroa, eto, Pavapava ese ḡaukara ta e henigu, e hamaorogu, eto “Ikarana na siaimu bona na haḡanilaimu ḡaukarana na tau ta basio hamaorolaia”. Eregabe taudia ida vada a henega, gabu ta ai baia hebou.
 Benaini, aniani ḡauna emu ai be dahaka? Flaoa igabu ima. eiava dahaka aniani ḡauna emu ai mia, na boma henigu.
@@ -7787,7 +7788,6 @@ David ese unu hereva e lalo hadailaidia, bena ia ese Akisi, Gata pavapavana, gar
 Taunabunai, ia ese ena kara e ha-idauaidia vairadiai, e kara idia imadia ai vada e kavaia na heto, maḡu iduaradia e kakasi, bona uduna tabana na aukina huina amo e diho.
 Bena Akisi ese ena hesiai taudia e hamaorodia, eto, Vada o itaiamu ina tau na e kavaiamu; dahaka dainai vada o mailaia dekegu ai.
 Kava taudia ai na dabumu a, una dainai ina tau vada o mailaia, lau vairagu ai baine kavaia totona? Ina tau na egu ruma lalonai baine raka vareai a?
-
 David na unu amo e raka oho, Adulama kohuana ai e komu. Tadikakana bona tamana ena ruma taudia iboudiai ese harina e kamonai, bena unu ela ia dekenai.
 Bena lalo-hisihisi taudia bona maiedia abi-torehai taudia bona maumau taudia iboudiai na ia dekenai e hebou; bena ia ese e biagudia. Ienai e hebou taudia na sinahu hani sisivana.
 David na unu amo ma ela, Mispe ela, Moab tanona ai. Bena ia ese Moab pavapavana e noia, eto, Mani emu kara tamagu bona sinagu na oi dekemu ai bae noho, ela bona baina diba Dirava ese ede baine karagu toma.
@@ -7839,6 +7839,7 @@ Bena Saulo mai ena orea taudia ida na ia itahuna ela. Haida ese David e hadibaia
 Saulo mai ena oreataudia ida na ororo kahana amo e raka, a David mai ena orea taudia ida na ororo kahana amo ma e raka; David na e ḡava, Saulo ena amo baine roho mauri eto. A Saulo mai ena orea taudia ida ese David mai ena orea taudia ida e koudia heḡeḡe, bae abidia mauri helaoreana.
 Una negana ai gwaukau tauna ta Saulo dekenai e kau, eto, Aoma haraḡa, badina be Filistia taudia na tano vada e tuari henia.
 Taunabunai, Saulo ese David igavana amo e lou lao, Filistia taudia e tuari henidia. Una dainai, una gabu ladana e hatoa Roho-mauri Nadina.
+David na unu amo e dae ela, Engedi ena ororo doridia ai e nohova.
 Saulo na Filistia taudia ihahavadia amo e lou, bena haida ese e hamaoroa, eto, A kamonai, David na En-gedi tano-ḡaḡaena aie nohomu.
 Bena Saulo ese tatau mai goadadia daha toi Israel taudia iboudiai edia amo e abidia hidi; bena idia ese David mai ena orea taudia itahudia ela, Uda Nanidia edia Haga-nadidia vairadiai.
 Dala ai, ia namamoe maḡudia e rakadia hanai. Unuseni ai na kohua ta, bena Saulo na kohua lalonai e raka vareai, baine murimuri eto. Una negana ai David mai ena orea taudia ida na una kohua gunigunina ai hehelai.
@@ -7861,7 +7862,6 @@ Tau ta ese ia inaina baine davaria negana ai, ia ese baine kahua nege mai maurin
 A kamonai, lau dibagu oi na pavapava ai baola, bena Israel basileiana baine gini tutuka-tutuka oi imamu ai.
 Taunabunai, Iehova ladana ai a gwau henigu hamata, lau dihigu na basio aladia ore lau murigu ai. bona lau ladagu na tamagu ena iduhu amo basio haboioa.
 David ese Saulo na unu e gwau henia hamata toma. Bena Saulo na ena ruma ela; a David mai ena orea taudia ida na edia komu-namo gabuna e dae lao.
-
 Una negana ai Samuel e mase; bena Israel taudia iboudiai e hebou, ia taina e taiva. Bena ena ruma ai e ḡuria, Rama ai. Bena David e tore isi, Paran tano-ḡaḡaena ela.
 Tau ta Maono ai e nohova; ena ḡaukara gabuna be Karamele ai. Ia na taḡa tauna: ena mamoe na daha toi bona ena nani na daha ta. Ia ese ena mamoe huidia e utu Karamele ai.
 Una tau ladana na Nabala; adavana ladana na Abigail. Hahine na mai aonegana bona mai hairaina, a tau na mai daḡedaḡena bona kara dika tauna. Ia na Kaleb ena iduhu tauna.
@@ -8511,6 +8511,7 @@ Bena hanua pavapavana eto, Hari eregabe tauna Absalombe namo a? Ahimasa e haere,
 Hanua pavapavana eto, A raka siri, iniseni ai ba gini. Bena ia na e raka siri, e gini.
 Bena Kusu tauna e kau. Kusu tauna eto, Hari namona, egu lohia bona egu pavapava emu. Badina be hari dina ai Iehova ese e tuari henimuva taudia iboudiai edia siahu amo vada e harohomu mauri.
 Hanua pavapavana ese Kusu tauna e nanadaia, eto, Hari eregabe tauna Absalom be namo a? Kusu tauna e haere, eto, Egu lohia bona egu pavapava inaina bona ihadikamu totona e tuari henimumu taudia iboudiai na una eregabe tauna ida bae heḡereḡere baine namo.
+Bena hanua pavapavana na darana e doko; ikoukou daena daiutuna ai e dae kau, e tai. Bona daekauna ai danu e tai, eto, Natugu Absalom o, natugu o, natugu Absalom o! Oi gabumu ai bama mase, Absalom o; natugu o, natugu o!
 Haida ese Ioab e hamaoroa, eto, Hanua pavapavana na e taitaimu, Absalom taina e taimu.
 Taunabunai, una dina ai kwalimu na taitai ai e hahelao, taunimanima iboudiai ediai; badina be una dina ai idia e kamonai “Hanua pavapavana na natuna dainai lalona e hisihisimu”.
 Bena una dina ai taunimanima na asi rakirakidia hanua lalonai e didi vareai helada, tuari amo e heau bena mai hemaraidia ida asi rakirakidia edia hanua ai e raka vareai helada taudia na heheto.
@@ -8554,7 +8555,6 @@ A hanua pavapavana na Gilgal ela, bona hari Kimuhamu na ia ida ela. Iuda taudia 
 Bena Israel taudia iboudiai na hanua pavapavana enai e kau, e nanadaia, eto, Badina be dahaka tadikakamai Iuda taudia ese vada e dadihaimai, hanua pavapavana bona ena ruma taudia na Ioridane sinavaina amo vada e hakaudia hanai, bona David ena orea taudia iboudiai danu ia ida.
 Bena Iuda taudia iboudiai ese Israel taudia e haere henidia, eto, Badina be hanua pavapavana na ai varavaramai. Ina kara dainai o badu henimaimu badina be dahaka? Ai na hanua pavapavana ena aniani taidia a animu a? Eiava herahia ḡauna ta vada e henimai a?
 Bena Israel taudia ese Iuda taudia e haere henidia, eto, Ai ahumai na gwauta, hanua pavapavana enai; David enai ai ahumai na bada, umui ahumui be maraḡi. Matona, dahaka dainai o dadaraimaimu? Ai na asia guna, hanua pavapavana iabi-louna dalana iherevalaina ai a? A Iuda taudia edia hereva daḡedaḡena na bada, Israel taudia edia hereva daḡedaḡena na maraḡi.
-
 Kara-kava kara-kava tauna ta e nohova, ladana na Sieba Bikri, Beniamina tauna ta. Ia ese kibi e hiriria, bena eto, Ita na asi ahuda David enai, Asi ahuda ta Iese natuna enai. Israel e, ta ta ena kalaga ena kalaga a lou heni.
 Taunabunai, Israel taudia iboudiai ese David e rakatania, Sieba Bikri murina amo ela; a Iuda taudia ese edia hanua pavapavana e ḡavaia, Ioridane sinavaina amo ela bona Ierusalem.
 David na ena ruma ai e kau, Ierusalem ai; bena hanua pavapavana ese e adavadia hahinedia gwautaosi, hari ruma inarina totona e rakatanidia hahinedia, na e abidia, ruma ta ai e koudia ahu mai igimadia; unuseni ai e ubudia, a dekediai se raka vareai. Taunabunai idia na e hekou ahu, e nohova vabu na heheto, ela bona e mase.
@@ -8865,6 +8865,20 @@ Iehosafat Parua, Isakara ai;
 Simei Elaha, Beniamina ai;
 Gebere Uri, Gilead tanona ai, (Amoro taudia edia pavapava Sihon bona Basan pavapavana Og edia tano bunai). Bona heitatao tauna ta danu na Iuda tanona ai.
 Iuda taudia bona Israel taudia na hutuma herea, kone mirina na heto; e anianiva, e inuinuva, e moaleva.
+Solomon ese basileia iboudiai e halohiadia, Eufrate sinavaina amo ela bona Filistia taudia edia tano bona Aigupto tanona hetoana; idia ese heaiva monina e mailaia, bona Solomon isiaina e lao heniva, ena mauri dinadia iboudiai lalodiai.
+Solomon ena ruma anianina dina ta lalonai na flaoa kurokurona koro toi-ahui, bona flaoa mia-kurona koro tauratoi-ahui,
+bona boromakau mamaruanedia mai digaradia gwauta, bona boromakau rei gabudia amo ruahui, bona mamoe sinahu-ta, bona dia badadia bona uda nanidia bona dia maraḡidia bona kokoroku mai digaradia.
+Badina be Eufrate sinavaina lahara kahana tanona idoinai, Tifsa amo ela bona Gasa, ia ese e lohiaia, bona Eufrate sinavaina lahara kahana pavapavadia iboudiai ia ese e biagudia; bena e heḡeḡemadai tanodia iboudiai vada e maino.
+Iuda taudia bona Israel taudia na e noho namonamova, Dan amo ela bona Bere-sieba, ta ta ena vine auna ena vine auna henudiai bona ena suke auna ena suke auna henudiai, Solomon ena mauri dinadia iboudiai lalodiai.
+Solomon na mai ena kariota hosidia danu, ta ta mai rumadia, iboudiai na gerebu hani; bona ena hosi-gui taudia na gerebu-ta daha-rua.
+Hari heitatao taudia ese King Solomon ana, bona King Solomon ena pata ai adia e abiva taudia adia, e heni, ta ta hua ta ta amo; ḡau ta ai asie hadabudiava.
+Bali bona rei kakoro danu, kariota hosidia bona gui hosidia adia bona edia, na e gwaurai gabudia e laohai, ta ta e haḡanidia heḡereḡerena.
+Bena Dirava ese aonega bona lalo-parara bada-herea na Solomon e henia, bona lalo-hadai dobudia momo danu, kone mirina na heto.
+Taunabunai, Solomon ena aonega ese mairiveina kahana taudia iboudiai edia aonega bona Aigupto aonegana idoinai e hereadiava.
+Badina be ia ese taunimanima iboudiai na aonega ai e hereadiava; Etana tau Esraha, bona Maholo natuna tatoiosi, Hemana bona Kalakolo bona Darada, edia aonega danu. Bena ia harina e piua, hegegemadai besedia iboudiai lalodiai.
+Ia ese danu lada-isi herevadia daha toi e gwauraidia; bona ena ane na daha-ta dikoana ima.
+Au danu ia ese e herevalaidiava, Lebanon sida audia amo ela bona husopo avana nadi-maḡudia nadidia padadiai e tubumu ḡauna; boroma idau-idau bona manu bona e raumu ḡaudia bona gwarume danu ia ese e herevalaidiava.
+Bena bese iboudiai amo taunimanima na Solomon ena aonega ikamonaina totona ema, bona tanobada pavapavadia, ena aonega harina vada e kamonai taudia, edia amo danu.
 Hirama, Turo pavapavana, ese harina e kamonai Solomon vada e horoa bona pavapava ai vada e halaoa tamana gabuna ai, bena ena hesiai taudia na Solomon dekena e siaidia; badina be ia na vaia David e ura heniava.
 Bena Solomon ena gwau-kau e siaia Hirama dekenai, eto,
 Oi dibamu tamagu David na asi ena dala dubu auta baine haginia, Iehova, ena Dirava, ladana ena, inaina ese e koua heḡeḡe bona e tuari henia dainai; ela bona Iehova ese ia aena henudiai e atodia.
@@ -8883,20 +8897,6 @@ Solomon ese kohu ihuadia taudia gerebu hitu bona nadi-utu taudia gerebu taurahan
 Solomon ena heitatao taudia na daha-toi sinahu-toi; idia ese ḡaukara e itaia tao bona ḡaukara taudia e biagudia.
 Hanua pavapavana ena haheḡani heḡereḡerena ai, idia ese nadi badadia, davadia babada gaudia, e ḡeidia, isedia bae ninidia bena dubu badidia nadidia ai bae halaodia totona.
 Taunabunai, Solomon ena ruma-hagini taudia bona Hirama ena rumahagini taudia bona Gebala taudia ese au bona nadi e utudia, bona e haḡoevadia heḡaeḡae, dubu ihaginina totona.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Israel taudia na Aigupto tanona amo e raka lasi murinai laḡani sinahu-hani taurahani-ahui vada ela, Solomon ese Israel e lohiaia laḡanina ihahanina ai, hua iharuana, ladana Sivi, lalonai, ia ese Iehova ena dubu e haginia matama.
 Iehova ena dubu King Solomon ese e haginia ḡauna ena lata na kiubit tauratoi-ahui, ena lababa na kiubit ruahui, bona harana latana na kiubit toi-ahui.
 Dubu vairanai na dehe ta; ena lata na kiubit ruahui, dubu lababana heḡereḡerena, bona ena lababa na kiubit gwauta, dubu vairanai.
@@ -9524,6 +9524,7 @@ Taunabunai Ahaba na tubu tama dekediai e mahuta; ia natuna Ahasia na ia gabuna a
 Ahaba, Israel pavapavana, ena lohia laḡanina ihahanina lalonai, Iehosafat, Asa natuna, ese Iuda e lohiaia matama.
 E lohiaia matama negana ai ena mauri laḡanidia na toi-ahui ima; bena Ierusalem ai e lohia, laḡani ruahui ima. Sinana ladana na Asuba Silihi.
 la na tamana Asa ena dala idoinai lalonai e raka, una dala amo se raka siri; kara maoromaoro e karava Iehova vairanai. Ḡau tamona, atai gabudia helagadia na se kokidia oho; taunimanima na dounu edia boubou ḡaudia e hahelaḡadiava bona muramura mai bonana e gabuava unu atai gabudia ai.
+la na tamana Asa ena dala idoinai lalonai e raka, una dala amo se raka siri; kara maoromaoro e karava Iehova vairanai. Ḡau tamona, atai gabudia helagadia na se kokidia oho; taunimanima na dounu edia boubou ḡaudia e hahelaḡadiava bona muramura mai bonana e gabuava unu atai gabudia ai.
 Iehosafat na Israel pavapavana ida danu e herohemaino.
 Iehosafat ena kara oredia, ena siahu ede e hahedinaraia toma bona ena tuari sivaraidia na Iuda Pavapavadia Sisigadia Bukana ai vada e hetore, ani?
 Ia ese danu enobou karadia helaḡadia e karava taudia oredia, tamana Asa ena nega ai dounu e nohova taudia, na e aladia ore.
@@ -9534,7 +9535,6 @@ Bena Iehosafat na tubu tama dekediai e mahuta; idia dekediai e guria, senena Dav
 Iehosafat, Iuda pavapavana, ena lohia laḡanina ihagwauta-hituna ai, Ahasia, Ahaba natuna, ese Israel e lohiaia matama Samaria ai. Laḡani rua hona ia ese Israel e lohiaia.
 Ia na e kara havarava, Iehova vairanai, tamana bona sinana edia dala ai e rakava, bona Ieroboam Nebata, Israel e hakaraia dika tauna, ena dala ai danu.
 Ia ese Baal isiaina e lao heniva bona e toma henia dihova, bona Iehova, Israel Diravana, e habaduava, tamana ese e habaduava daladia iboudiai lalodiai.
-
 Ahaba e mase murinai, Moab taudia ese Israel taudia e daḡedaḡe henidia.
 Una negana ai Ahasia na ena atai daiutuna Samaria ai gaba-mauru amo e hedagwa dobi; bena mai gorerena ida e hekureva. Taunabunai, ia ese gwaukau taudia haida e siaidia, eto, Aola, Baal-sebub, Ekron diravana, enai ba henanadai, ina gorere amo baina namo eiava.
 A Iehova ena aneru ese Elia, tau Tisbe, e hereva henia, eto, A tore isi, aola, Samaria pavapavana ena gwaukau taudia ida ba hedavari, ba hamaorodia, baoto: Israel na asi Diravana dainai Baal-sebub, Ekron diravana, inanadaina o laomu a?
@@ -9851,6 +9851,7 @@ Bena Iehoiada ese Iehova bona hanua pavapavana bona taunimanima na e haherohedia
 Bena tano taudia iboudiai na Baal ena dubu ela, eha ḡiḡia dobi; ena ihaboulaina patadia bona ena kaivakuku danu e hamakohidia rohoroho; bona Matan, Baal ena hahelaḡa tauna, na ihaboulaina patadia vairadiai e alaia mase. Bena hahelaḡa tauna ese Iehova ena dubu igimana taudia e atodia.
 Bena ia ese orea biagudia bona Kariti taudia bona gima taudia bona tano taudia iboudiai e abidia; bena idia ese hanua pavapavana na Iehova ena dubu amo e hakaua diho, gima taudia edia ikoukou amo e raka hanai, ela hanua pavapavana ena ruma ai. Bena ia na pavapava edia terono ai e helai.
 Taunabunai, tano taudia iboudiai e moaleva. Atalia na hanua pavapavana ena ruma ai dare amo e alaia mase, bena hanua na asi reḡereḡena.
+Iehoasa e lohia matama negana ai na ena mauri laḡanidia na hitu hona.
 Iehu ena lohia laḡanina ihahituna ai, Iehoasa e lohia matama; ena lohia laḡanidia Ierusalem ai na hari-ahui. Sinana ladana na Sibia; ia na Bere-sieba hahinena.
 Iehoasa na Iehova vairanai e kara maoromaorova ena dina iboudiai lalodiai; badina be hahelaḡa tauna Iehoiada ese e hadibadibaia.
 Ḡau tamona, atai gabudia helaḡadia na asie kokidia oho; taunimanima na dounu boubou karadia e karava bona muramura mai bonadia e gabuva unu atai gabudia ai.
@@ -9872,7 +9873,6 @@ Iehoasa, Iuda pavapavana, ese herahia helaḡadia iboudiai, Iehosafat bona Iehor
 Ioasa ena kara oredia, e kara karadia iboudiai, sivaraidia na Iuda Pavapavadia Sisigadia Bukana ai vada eme hetore, ani?
 Iena hesiai taudia na e tore isi, ia iala-masena totona e henega bou; bena idia ese Ioasa e alaia mase Milo kohorona ai, Sila lao dalana ai.
 Ena hesiai taudia rarua, Iosakara Simeata bona Iehosabad Somere, ese e rahua mase, bena vada e mase. Bena David ena hanua ai e guria, tubu tama dekediai; bena natuna Amasia ese ia gabuna ai e lohia.
-
 Ioasa Ahasia, Iuda pavapavana, ena lohia laḡanina iharuahui-toina ai, Iehoahasa Iehu ese Israel e lohiaia matama, Samaria ai; ena lohia laḡanidia na gwauta-hitu.
 Iehova vairanai e kara havara, Ieroboam Nebata ena kara dika, Israel taudia e hakaradia dikalai ḡaudia, na e badinadia; unu kara dika amo se raka oho.
 Bena Iehova ena badu vada e ḡaraḡara Israel taudia latadiai; Hasaele, Suria pavapavana, bona Ben-hadad, Hasaele natuna, imadia ai e atodia loulou.
@@ -10456,21 +10456,6 @@ Manase iduhu-kahana taudia na una tano ai e nohova; idia na hutuma herea, Basan 
 Tamadia edia iduhu kwaradia bini: Efere, Isi, Eliele, Asriel, Ieremia, Hodavia, bona Iahadiele, tuari taudia mai goadadia bona mai haridia, tamadia edia iduhu kwaradia.
 A idia ese tamadia edia Dirava e kara havara henia, bona una tano taudia edia dirava e toma henidia diho, Dirava ese idia vairadiai vada e habuadia tari ḡaudia.
 Taunabunai, Israel Diravana ese Pulu, Asuria pavapavana, bona Tiglata-pilnesere, Asuria pavapavana, na lalodia e haḡaraḡara, bena idia ese hari Ruben bona Gad iduhudia bona Manase iduhu-kahana taudia e laohaidia oho, Hala bona Haboro bona Hara bona Gosan sinavaina badinai e hanohodia, ema bona ina dina.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Levi natuna: Gereson, Kohat, Merari.
 Kohat natuna: Amram, Isahara Heberon, Usiele.
 Arnram natuna: Aaron, Mose, Miriama. Aaron natuna: Nadab, Abihu, Eleasara, Itamara.
@@ -10537,6 +10522,21 @@ Merari taudia edia iduhu ta ta amo na hanua gwauta-rua e gwaurai henidia, Ruben 
 Taunabunai, Israel taudia ese Levi taudia na hanua, mai edia rei gabudia ida, e henidia.
 Bona Iuda bona Simeon bona Beniamina iduhudia amo ini ladadia vada e tore hanuadia na mari amo e henidia.
 Kohat taudia edia iduhu haida na edia hanua e abidia, Efraim taudia edia tano amo.
+Roho-mauri hanuadia na e henidia: Sekem, mai ena rei gabudia ida, Efraim ororodia ai; Gesere, mai ena rei gabudia ida;
+Iokomeama, mai ena rei gabudia ida; Bete-horono, mai ena rei gabudia ida;
+Aialono, mai ena rei gabudia ida; Gata-rimon, mai ena rei gabudia ida.
+Bona Manase iduhu-kahana amo: Anere, mai ena rei gabudia ida; bona Bileama, mai ena rei gabudia ida. Kohat taudia edia iduhu oredia edia gabu bunu.
+Gereson taudia na Manase iduhu-kahana amo ini hanua e henidia: Golan, Basan ai, mai ena rei gabudia ida; bona Astaroto, mai ena rei gabudia ida.
+Bona Isakara iduhuna amo: Kede, mai ena rei gabudia ida; Dabera, mai ena rei gabudia ida;
+Ramoto, mai ena rei gabudia ida; Aneme, mai ena rei gabudia ida.
+Bona Asere iduhuna amo: Masala, mai ena rei gabudia ida; Abdon, mai ena rei gabudia ida;
+Hukoko, mai ena rei gabudia ida; Rehob, mai ena rei gabudia ida.
+Bona Napatali iduhuna amo: Kede, Galilea ai, mai ena rei gabudia ida; Hamon, mai ena rei gabudia ida; Kiriataimi, mai ena rei gabudia ida.
+Merari taudia orena na ini hanua Sebulun iduhuna amo e henidia: Rimono, mai ena rei gabudia ida; bona Taboro, mai ena rei gabudia ida.
+Bona Ioridane sinavaina unukahana ai, Ieriko ai, Ioridane mairiveina kahana ai, Ruben iduhuna amo: Besere, tano ḡaḡaena ai, mai ena rei gabudia ida; Iahasaha, mai ena rei gabudia ida;
+Kedemoto, mai ena rei gabudia ida; Mefata, mai ena rei gabudia ida.
+Bona Gad iduhuna amo: Ramoto, Gilead ai, mai ena rei gabudia ida; Mahanaim, mai ena rei gabudia ida;
+Hesebon, mai ena rei gabudia ida; bona Iasere, mai ena rei gabudia ida.
 Isakara natuna: Tola, Pua, Iasub, Simron; tatau hahani.
 Tola natuna: Usisi, Refaia, Ieriele, Iahamai, Ibsam, Semuel. Idia na edia iduhu, Tola iduhuna, ikwaradia. Idia na tuari taudia mai goadadia edia uru ai; iboudiai na gerebu-rua daha-rua sinahu-tauratoi, David ena nega ai.
 Usisi natuna na Isirahia. Isirahia natuna: Mikael, Obadia, Ioel, Isihia; tatau laima, iboudiai na lohia taudia;
@@ -10726,6 +10726,7 @@ Ini na David dekena ela Siklag ai taudia. Una negana ai David na asi ena raka ev
 Idia na peva taudia; diba ikinodia bona vilipopo nadidia idavedia, ima-idibadia eiava ima-lauridia amo, na mai dibadia; idia na Beniamina taudia, Saulo varavarana.
 Ginigunana na Ahiesere, bona ia murinai na Ioasa; raruosi Sema, tau Gibea, natuna. Idia muridiai na lesiele bona Pelet, Asamavete natuna raruosi; Beraka; Iehu, tau Anatoto;
 Isimaia, Gibeon tauna, goada-herea tauna ta tatau toiahuiosi bogaragidiai bona toiahuiosi igunalaidia tauna ta; Ieremia; Iahasiel; Iohanan; Iosabad, tau Gedera;
+Isimaia, Gibeon tauna, goada-herea tauna ta tatau toiahuiosi bogaragidiai bona toiahuiosi igunalaidia tauna ta; Ieremia; Iahasiel; Iohanan; Iosabad, tau Gedera;
 Elusai; Ierirnoto; Bealia; Semaria; Sefatia, Harufu tauna;
 Elkana; Isia; Asarele; Ioesere bona Iasobeama, Kora taudia;
 Ioela bona Sebadia, Ierohama tau Gedoro natuna raruosi.
@@ -10762,7 +10763,6 @@ Ruben bona Gad iduhudia bona Manase iduhu-kahana Ioridane sinavaina unukahana am
 Ini tuari taudia iboudiai na edia tuari oreadia ta ta ai e raka lao Heberon, edia lalo-hadai korikori be David na Israel idoinai pavapavana ai bae halaoa; Israel taudia oredia iboudiai danu edia lalo-hadai tamona na unuheto.
 Dina toi unuseni ai David ida e nohova, e anianiva bona e inuinuva, badina be tadikakadia ese adia vada e abi heḡaeḡae.
 Bona noho hetabira taudia danu, ela bona Isakara bona Sebulun bona Napatali ese aniani ḡaudia e mailai, doniki bona kamelo bona hosi bona boromakau mamaruanedia dorudia ai: flaoa momo; suke manedia; vine huahuadia, e hakaukaudia ḡaudia, takodia; vine ranuna bona dehoro; boromakau mamaruanedia bona mamoe; badina be Israel tanona ai e moaleva dainai.
-
 David na daha lohiadia bona sinahu lohiadia bona hegunalai taudia iboudiai ida e henega bou.
 David ese Israel hegogona idoinai e hamaoroa, eto, Lalomui bema heḡereḡere bona Iehova, eda Dirava, bema ura, ita ese hereva baita siaia, varavarada Israel tanona idoinai e nohomu ediai, bona hahelaḡa taudia bona Levi taudia rei hanuadia ai e nohomu ediai danu; bena idia na baema, ita ida baitame tao hebou.
 Bena Dirava ena maua helaḡana baita loulaia, badina be Saulo ena nega ai asita haḡerea.
@@ -11214,7 +11214,6 @@ Solomon ese kariota bona hosi-gui taudia na e haboudia. Ena kariota na daha-ta s
 Hanua pavapavana ese silver bona gold na ḡau pipikidia ai e halaodia Ierusalem ai, nadi na heheto; bona sida audia na e hahohodia, Sefela sukeaudia na heheto.
 Solomon ena hosi na Aigupto bona Kue amo e abidia; hanua pavapavana ena hoihoi taudia ese Kue amo e abidia, mai davadia.
 Kariota ta na Aigupto amo e abia, davana na silver sekeledia sinahutauratoi; bona hosi ta davana na silver sekeledia sinahu-ta imahui. Bena idia ese ma e hoihoilaidia lou, Hiti taudia edia pavapava iboudiai bona Suria pavapavadia ediai.
-
 Solomon ena lalo-hadai na dubu auta baine haginia, Iehova ladana ena, bona pavapava rumana auta, ia sibona ena.
 Bena Solomon ese tatau gerebu-hitu e haḡaukaradia, kohu bae hua, bona gerebu-taurahani, ororo kahadia ai nadi bae ḡei, bona daha-toi sinahu-tauratoi na bae heita tao.
 Bena Solomon ese hereva e siaia, Hurama, Turo pavapavana, enai, eto, Sida audia na tamagu David dekena o siaidia, ena noho rumana baine haginia totona; ia o kara henia heḡereḡerena lau danu unu ba kara henigu toma.
@@ -11232,6 +11231,7 @@ ia na Dan iduhuna hahinena ta natuna, a tamana na Turo tauna. Gold bona silver b
 Taunabunai, hari uit bona bali bona vine ranuna bona dehoro, egu lohia ese vada e herevalai ḡaudia, na vada baine siaidia, ena hesiai taudia dekediai.
 Bena ai ese dahaka dahaka o uramu audia na Lebanon ai baia utu; bena keridia baia rai, davara amo baia toidia vasi ela bona lopa; bena unu amo ba daelaidia Ierusalem ai.
 Bena Solomon ese idau bese taudia Israel tanona ai e nohova na e hagaudia, tamana David ese e karaia heḡereḡerena; iboudiai na domaga-ta gerebu-ima daha-toi sinahu-tauratoi e davaridia.
+Bena ia ese e haḡaukaradia: tatau gerebu-hitu na kohu bae hua; tatau gerebu-taurahani na ororo kahadia ai nadi bae ḡei; bona tatau daha-toi sinahu-tauratoi na heitatao taudia ai e halaodia, idia ese taunimanima bae haḡaukaradia totona.
 Bena Solomon ese Iehova ena dubu na Ierusalem ai e haginia matama, Moria ororona ai; una gabu ai Iehova ese ia tamana David e hahedinarai henia, bena David ese una gabu e abia hidi, Oronana, tau Iebusu, ena uit ikwadina gabuna ai.
 Ena lohia laḡanina ihahanina huana iharuana ai, ia ese e haginia matama.
 Solomon ese Dirava ena dubu badidia na ini e karadia toma: latana na kiubit tauratoi-ahui (una na sene edia kiubit), bona lababana na kiubit ruahui.
@@ -11478,7 +11478,6 @@ Bena Abia ese Ieroboam e hahavaia, bona hanua haida na iena amo e abidia, Betele
 Ieroboam ese ena siahu na se abia lou Abia ena nega ai; Iehova ese e rahua mase, bena vada e mase.
 A Abia na e goada e laova. Ia ese hahine gwauta-hani e adavadia; natuna mamaruanedia na ruahui-rua, bona natuna hahinedia na gwauta-tauratoi.
 Abia ena kara oredia, ena dala bona ena hereva, na peroveta tauna Ido Sisigana Bukana ai e hetore.
-
 Taunabunai, Abia na tubu tama dekediai e mahuta; David ena hanua ai e guria. Ia gabuna ai natuna Asa e lohia. Iena nega ai tano na e laḡa ani, laḡani gwauta lalodiai.
 Asa ese kara namodia bona maoromaorodia e karava, Iehova, ena Dirava, vairanai.
 Ia ese dirava idaudia edia ihaboulaina patadia bona atai gabudia helagadia e abidia oho, bona au-tubua e hagaridia, bona kaivakuku e utudia.
@@ -11493,6 +11492,7 @@ Bena Asa ese Iehova, ena Dirava, e boi henia, eto, Iehova e, asi ikahamai ta oi 
 Taunabunai, Iehova ese Etiopia taudia e hadareredia, Asa bona Iuda taudia vairadiai. Bena Etiopia taudia na e heau.
 Asa mai bamona ida ese e hahavadia ela bona Gerara; Etiopia taudia na e aladia mase, ela bona ta se mauri; badina be Iehova bona ena tuari oreana vairanai idia na e makohi rohoroho. Iuda taudia ese kohu momo e hua lao.
 Bena idia ese Gerara kahana hanuadia iboudiai e habuadia tari; badina be Iehova igari-henina na idia lalodiai. Idia ese hanua iboudiai kohudia e abi, badina be lalodia kohudia na momo.
+Boromakau ireḡudia taudia edia kalaga danu e habuadia tari; bena mamoe momo e laohaidia, bona kamelo danu. Bena idia na Ierusalem e lou lao.
 Dirava ena lauma ese Asaria Odede e rohea,
 bena ia na e raka lasi Asa ihedavari-henina totona. E hereva henia, eto, Asa e, bona Iuda bona Beniamina idoinai, a kamonai henigu! Umui na Iehova enai o taomu ai, ia na umui ida. Boma tahua, do ba davaria, a boma rakatania, ia ese baine rakatanimui.
 Nega daudau Israel na asi edia Dirava korikori, asi edia hahedibadiba hahelaḡa tauna, bona asi edia taravatu.
@@ -12362,12 +12362,6 @@ Idia ohedia ai, Sadok Imere ese magu e bania, iena ruma italaina ai. Ia ohena ai
 Ia ohena ai, Hanania Selemia bona Hanunu, Salafa natuna ihatauratoina, ese magu kahana ta e bania. Ia ohena ai, Mesulama Berekia ese maḡu e bania, ena daiutu italaina ai.
 Ia ohena ai, Malkia, gold iḡaukaralaina taudia ta, ese maḡu e bania ela bona dubu ena hesiai taudia edia ruma bona hoihoi taudia edia ruma, Tuari Taudia Ihagaudia Ikoukouna italaina ai, bona daiguni latana daiutuna.
 Hari daiguni latana daiutuna bona Mamoe Ikoukouna padadiai gold iḡaukaralaina taudia bona hoihoi taudia ese maḡu e bania.
-
-
-
-
-
-
 Ai ese maḡu a haginia sivaraina na Sanbalata e kamonai negana ai ia na e badu dikadika, bena ia ese Iuda taudia e kirikirilaidia.
 Tadikakana bona Samaria tuari oreana vairadiai e hereva, eto, Ini Iuda taudia mamanodia na dahaka e karamu? Ḡau bae hamatamatadia a? Boubou karadia bae kara a? Dina tamona ai bae ha-orea a? Lahi ai e ara nadidia na momoru senusenudia amo bae kara lou a?
 Tobia, tau Amono, na ia badibadinai; bena ia eto, Oibe, idia na dahaka e haginiamu; uda sisiana ta na edia nadi maḡuna latanai bema dae kau, ia ese bema hahegiḡia dobi.
@@ -12385,6 +12379,12 @@ Lau na roharoha, bena na tore isi, hanua lohiadia bona heitatao taudia bona taun
 Inaimai e kamonai ai na vada a diba, bona Dirava ese edia lalo-hadai vada e laoa ahu, negana ai, ai iboumai ai ese maḡu a lou henia, ta ta ena ḡaukara ena ḡaukara ai.
 Una dina amo ela, egu hesiai taudia edia orea kahana na maḡu e ḡaukaralaia, a kahana be edia io kesi peva bona tuari dabuadia e abi hata; bona hegunalai taudia na Iuda iduhuna taudia iboudiai,
 maḡu e haginia taudia, muridiai e gini. Kohu-hua taudia edia maduna e haheḡereḡeredia, bena imadia kahana ta e ḡaukara, kahana ta be edia tuari ḡaudia e abi heni.
+Maḡu e haginiava ai ḡaukara taudia na ta ta ena dare ena dare gabadia ai e kara; kibi ihiririna tauna na lau badibadigu ai e gini.
+Bena lau ese hanua lohiadia bona heitatao taudia bona taunimanima oredia na hamaorodia, nato, Gaukara na bada, bona e heato roro gabu idoinai, bona ita na mai padada magu latanai, bona padada danu daudau.
+Edena kaha amo kibi reḡena ba kamonai, unuseni ai ba heau hegogo mai, ai dekemai ai. Eda Dirava na ita daidai baine tuari.
+Taunabunai, ai na ḡaukara a hekwarahilaia; orea kahana taudia ese io e abi hata, daba matana amo ela bona hisiu e dae ai.
+Una negana ai, lau ese taunimanima ma na hamaorodia, nato, Taunimanima iboudiai mai edia hesiai taudia ida na Ierusalem ai bae noho rani; bena hanuaboi bae gimamai, a dina ai bae ḡaukara.
+Taunabunai, lau bona tadikakagu bona egu hesiai taudia bona kito taudia, lau murigu amo e rakava taudia, na iboumai ai emai dabua asia doki oho; ta ta ena tuari ḡauna ena tuari ḡauna na imana ai e abi hata.
 Una negana ai maumau badana e vara, hanua taudia bona adavadia ese tadikakadia Iuda taudia na e maumauraidia.
 Badina be haida eto, Ai mai natumai mamaruanedia bona hahinedia ida na huhutuma; aniani ḡaudia baia ha-abi, baia aniani, baia mauri.
 Ma haida eto, Emai uma bona emai vine imeadia bona emai ruma na a gwau hamatalaimu, abitorehai davadia, aniani iabina, doe dainai.
@@ -12490,11 +12490,11 @@ Idia na ladadia e tahu, lada-tore bukadia ai, to asie davaridia; una dainai hahe
 Hekwara tauna ese e hamaorodia, idia na aniani helaḡa-hereana basie ania, ela bona hahelaḡa tauna ta baine tore isi, Urim bona Tumim baine nanadaidia.
 Hegogo idoinai be taunimanima gerebu-hani daha-rua sinahu-toi tauratoi-ahui,
 bona edia hesiai tataudia bona hahinedia danu, daha-hitu sinahu-toi toi-ahui hitu; edia ane-abi tataudia bona hahinedia na sinahu-rua hari-ahui ima.
-Edia hosi na sinahu-hitu toi-ahui tauratoi; edia doniki badadia na sinahu-rua hari-ahui ima;
-edia kamelo na sinahu-hani toi-ahui ima; bona edia doniki na daha-tauratoi sinahu-hitu ruahui.
+Edia hosi na sinahu-hitu toi-ahui tauratoi; edia doniki badadia na sinahu-rua hari-ahui ima; edia kamelo na sinahu-hani toi-ahui ima; bona edia doniki na daha-tauratoi sinahu-hitu ruahui.
 Iduhu kwaradia haida ese ḡaukara idurulaina ḡaudia e heni. Hekwara tauna ese gold darikidia daha-ta, nau imahui, bona hahelaḡa taudia edia hahedoki sinahu-ima toi-ahui e heni.
 Bona iduhu kwaradia haida ese ḡaukara idurulaina ḡaudia e heni: gold darikidia gerebu-rua bona silver minadia daha-rua sinahu-rua.
 Taunimanima oredia e heni ḡaudia be gold darikidia gerebu-rua bona silver minadia daha-rua, bona hahelaḡa taudia edia hahedoki tauratoi-ahui hitu.
+Taunabunai, hahelaḡa taudia bona Levi taudia bona ikoukou igimadia taudia bona ane-abi taudia bona orea taudia haida bona dubu ena hesiai taudia bona Israel idoinai na edia hanua lalodiai e nohova. Hua ihahituna e kau ai Israel taudia iboudiai na edia hanua ai nonoho.
 Taunimanima iboudiai na e hegogo hebou, tau tamona na heto, Ranu Ikoukouna ariarana lalonai. Bena idia ese itorena tauna Esera e hamaoroa, Mose ena taravatu, Iehova ese Israel vada e henia ḡauna, bukana na baine mailaia.
 Hua ihahituna dinana gini-gunana ai, hahelaḡa tauna Esera ese taravatu na hebou taudia, tatau bona hahine bona natudia badadia, ikamonaina mai dibadia memerodia, vairadiai e mailaia.
 Vairana na Ranu Ikoukouna ariarana e henia, bena taravatu lalona amo e duahia, daba maraḡi amo ela bona dina tubua, tatau bona hahine bona natudia badadia, ikamonaina mai dibadia memerodia, vairadiai; bona taunimanima iboudiai taiadia e kirara, taravatu bukana herevadia na e hakala henidia.
@@ -12550,6 +12550,7 @@ emai pavapava bona emai lohia bona emai hahelaḡa taudia bona tamamai ese tarav
 Edia basileia lalonai, bona emu harihari-bada, o henidia ḡauna, lalonai, bona tano badana bona namona, vairadiai o atoa ḡauna, lalonai, oi isiaimu asie lao heni; bona edia kara dika amo asie raka oho.
 A itaia, ina dina ai ai na hesiai taumai; senemai o henidia, anina bona ena herahia ḡaudia bae moalelai, tanona lalonai a itamai, ai na hesiai taumai.
 Hari pavapava, emai kara dika amo daemai ai vada o atodia taudia, ese ia anina herea-daena e abiamu; idia na mai siahudia danu, tau-animai bona emai ubu-ubu gaudia bae biagudia, edia ura heḡereḡerena ai; bona ai na vada a hekwarahi mase.
+Ina idoinai dainai ita ese gwauhamata aukana ta karaiamu bona ta toreamu, bona eda lohia bona eda Levi taudia bona eda hahelaḡa taudia ese edia toa amo e hamomokaniamu.
 Edia toa amo e hamomokaniamu taudia bini: Nehemia, hekwara tauna, Hakalia natuna; Sedekia,
 Seraia, Asaria, Ieremia,
 Pasahuru, Amaria, Malkia,
@@ -12589,7 +12590,6 @@ bona natuda mamaruanedia roboadia bona eda boromakau natudia roboadia danu eda D
 bona eda flaoa, e tari baroko guna ḡaudia, bona eda herahia ḡaudia, au-huahua idau-idau bona vine ranuna bona dehoro, na hahelaḡa taudia dekedia baita laohai, eda Dirava ena dubu ena habou-habou daiutudia lalodiai; bena eda tano anidia baita karoadia, karoa gwauta, bena karoa ta na Levi taudia dekedia baita laohai, badina be hari Levi taudia ese karoa ihagwautadia e haboumu, eda digi hanuadia iboudiai lalodiai.
 Hahelaḡa tauna, Aaron garana, na Levi taudia ida bae tao hebou, Levi taudia ese karoa ihagwautadia bae abi negana ai; bena Levi taudia ese edia karoa ihagwautadia ma bae karaoadia, karoa gwauta, bena una ikaroana amo karoa ta na eda Dirava ena dubu ai bae daelaia, habou-habou daiutudia ai bae haboua.
 Badina be Israel taudia bona Levi garana taudia ese herahia ḡaudia, aniani bona vine ranuna bona dehoro, na habou-habou daiutudia lalodiai bae vareailai, gabu helaḡana kohudia e miamu, bona hahelaḡa taudia, dubu ḡaukaradia e karamu taudia, bona ikoukou igimadia taudia bona ane-abi taudia e nohomu gabuna ai. Eda Dirava ena dubu basita laloa herekwa.
-
 Bese igunalaina taudia na Ierusalem ai e nohova. Taunimanima oredia na mari e kara, bena taunimanima gwauta gwauta lalodia amo ta ta na hanua helaḡana Ierusalem ai bae hanoho, a oredia ihataurahanitadia na hanua idau-idau ai bae noho.
 Bena taunimanima ese Ierusalem inoho ura-kwalimuna taudia iboudiai e hanamodia.
 Ini na basileia lohiadia, Ierusalem ai e nohova taudia; a Iuda hanuadia ai ta ta ena tano ena tano ai e nohova, edia hanua lalodiai, Israel taudia, hahelaḡa taudia, Levi taudia, dubu ena hesiai taudia, bona Solomon ena hesiai taudia garadia.
@@ -13890,14 +13890,6 @@ Telimi audia henudiai e hekuremu; siriho lalodiai, bona gohu ai.
 Telimi audia ese e hakerukeruamu, bona sinavai isena audia ese e koua heḡeḡemu.
 A itaia, abata e lasimu negadia ai ia na se garimu; ena be Ioridane sinavaina ese ia uduna e toiamu, to asi ena gari.
 Kimai amo ba veria diba, eiava udu-baubauna ba idoaia, a?
-
-
-
-
-
-
-
-
 Leviathan na kimai amo ba veria diba eiava malana na ba idoaia a?
 Udu-baubauna na kwanau amo ba idoaia diba eiava aukina na kimai amo ba gaua a?
 Ia ese baine noinoi henimu eiava hereva manadadia baine gwaurai henimu a?
@@ -13924,6 +13916,14 @@ Hidiona baruru-barurudia e hahekapa-hekapadiamu; ia tau-anina ai e aukamu, basie
 Ia lalona na auka, nadi na heto; nadi-hurona, latanai uit e ririamu ḡauna, na heto.
 E tore isimu negana ai goada taudia na e garimu; reḡena e kamonaimu, bena e magigimu.
 Ena be dare na enai baine kau, to asi anina; io bona diba bona karaudi danu asi anidia.
+Auri na rei kakoro na heto ienai, bona auri labora-labora na au houka-houkana na heto.
+Diba ese basine hagaria, bena basine heau; vilipopo nadidia na uit momona ai e halaoamu.
+Kareva na uit momona heḡereḡerena ienai; io reḡedia na e kirikirilaiamu.
+Ia kopana na ataga ganoka-ganokadia na heheto; kopukopu na e kwadiamu, uit ikwadilaina auna na heto.
+Gadobada na e halohilohiamu, uro anina na heto; davara na uro mai muramurana heḡereḡerena ai e halaoamu.
+Ia murinai gwaragwara e hekaramu; davara na e hanahuaiamu.
+Tanobada ai ia heḡereḡerena ta lasi; ia na asi gari dibana ḡauna.
+Atai ḡaudia iboudiai na e itadiamu; ia na hekokoroku ḡaudia iboudiai edia pavapava.
 Bena Iobu ese Iehova ma e haere henia, eto:
 Lau dibagu oi na ḡau iboudiai ikaradia dibamu, bona emu lalo-hadai ta basine helao ahu.
 Ina na daika, hahealo herevadia e hunidiamu asi aonegana dainai? Taunabunai, lalogu se pararamu ḡaudia vada na gwauraidia; e hahoagu herea ḡaudia, asi dibagu ḡaudia, vada na herevalaidia.
@@ -13959,6 +13959,7 @@ Auri itotohina amo ba hamakohidia, uro na heto ba huaridia.
 Pavapava e, ba aonega; tanobada lohiamui e, ba diba.
 Iehova ba toma henia diho mai garimui, bona mai heude-heudemui ida.
 Ia aena palapaladia ba harahudia, baine badu henimui bena dala ai ba mase na garina; badina be ena badu e vara haraḡamu. Ia e abidadama heniamu taudia be nanamo.
+
 Iehova e, e inai henigumu taudia na ede hohodia! E tuari henigumu taudia na hutuma.
 Hutuma herea ese lau e herevalaigumu, etomu, Dirava ese se kahaiamu. (Selah)
 Iehova, e, o ḡeḡegu ahumu, egu kesi ai o laomu; oi na egu diari, lau kwaragu o abia isimu.
@@ -14049,7 +14050,6 @@ Kara dika taudia na mase taudia edia gabu baela; Dirava e laloa boiomu besedia i
 Badina be e dabumu taudia na basine lalodia boio hanaihanai, bona ogoḡami taudia edia helaro na basine mase hanaihanai.
 Iehova e, a tore isi! Taunimanima na basie kwalimu; bese idau-idau na oi vairamu ai bae hahemaoro henidia.
 Iehova e, ba hagaridia! Bese idau-idau taudia bae diba idia na taunimanima mo. (Selah)
-
 Iehova e, dahaka dainai oi na dauhai o ginimu? Dahaka dainai dika negadia ai o noho hehunimu?
 Kara dika taudia ese ogoḡami taudia e hahisihisidiamu mai hekokorokudia ida; sibodia edia lalo-hadai dikadia ai bae heidoa.
 Badina be kara dika tauna ese sibona ena ura e heagilaiamu, bona mata-ḡaniḡani tauna ese Iehova e uduguiraiamu bona e dadaraiamu.
@@ -14075,6 +14075,7 @@ Iehova na ena dubu helaḡana ai e nohomu, Iehova ena terono na guba ai mia; ia 
 Iehova ese kara maoromaoro taudia bona kara dika taudia e dibadiamu; ia laumana ese daḡedaḡe karadia e ura henimu tauna na e inai heniamu.
 Ia ese lahi gidadia bona teio na kara dika taudia latadiai baine ḡiḡi dobi; lai siahuna na edia kehere anina ai bainela.
 Badina be Iehova na maoromaoro, bona kara maoromaorodia ia ese e ura henidiamu; kara maoromaoro taudia ese ia vairana bae itaia.
+
 Iehova e, a kahamai! Badina be Dirava imatauraina taudia vada e ore; kamonai taudia na taunimanima natudia bogaragidia amo vada e puki oho.
 Iboudiai na dekedia taudia e koidiamu; bibinadia na hereva manada-manadadia amo e koikoimu, bona lalo-rua amo e herevamu.
 Bibinadia amo hereva manada-manadadia koikoidia bona maladia amo hekokoroku herevadia e gwauraimu taudia na Iehova ese bema negedia daure be namo.
@@ -14088,8 +14089,7 @@ Iehova e, ela bona edena nega ai? Ba lalogu boio ela bona hanaihanai a? Vairamu 
 Daragu baine doko ela bona edena nega ai? Lalogu na dina idoinai baine hisihisi a? Lau inaigu baine hereagu ela bona edena nega ai?
 Iehova e, egu Dirava, ba haeroa bona ba haere henigu; matagu ba hadiaridia, mase ena mahuta ai baina mahuta na garina,
 inaigu na baineto “Vada na hadarerea” na garina, bona na manokamu dainai e inai henigumu taudia bae moale na garina.
-A lau na emu hebogahisi vada na abidadama henia; lau lalogu ese emu hahemauri baine moalelaia.
-Ane baina abia, Iehova ena; badina be ia ese ena harihari-bada ai vada e hanamogu.
+<range>
 Kavakava tauna ese lalona e hadaiamu, e tomu “Dirava na lasi”. Idia na didika, kara mirodia vada e kara; asi tauna ta ese kara namodia e karamu.
 Iehova na guba amo e roha dobimu, taunimanima natudia e nenediamu; baine itadia, ta e kara aonegamu eiava, ta ese Dirava e tahuamu eiava.
 Iboudiai vada e raka boioboio, iboudiai na didika; ta se kara namomu, lasi ona lasi vaitani.
@@ -14128,6 +14128,7 @@ Idia na leona damuna idarena e ura lalodikamu na heto, leona natuna na komu gabu
 Iehova e, a tore isi! Ba tuari henidia, ba tahodia dobi! Emu dare bavabia, dika taudia edia amo ba hamaurigu;
 Iehova e, oi imamu amo ba hamaurigu, taunimanima edia amo, tanobada ai mo edia mauri ahuna e abiamu taudia edia amo. Adia vada o abi heḡaeḡae ḡaudia amo bogadia ba hakunu; natudia bogadia bae kunu bona bahu baine mia; edia bahu baine mia, natudia karukarudia adia.
 A lau be kara maoromaoro ai oi vairamu baina itaia; baina noga negana ai oi oromamu itana ai lalogu do baine namo.
+
 Iehova e, egu goada, na lalokau henimumu!
 Iehova na egu nadi-gini, egu maḡu, egu hahemauri tauna; egu Dirava, egu nadi-gini, na abidadama heniamu tauna; egu kesi, egu mauri doana, bona egu kohoro.
 Iehova, e imodaiamu Diravana, na tai heniamu, bena inaigu edia amo e hamaurigumu.
@@ -14249,7 +14250,6 @@ Badina be basileia na Iehova ena, ia ese bese bese e lohiadiamu.
 Momokani, heaḡi taudia iboudiai tanobada ai ese ia bae toma henia diho; ḡahu ai e dihomu taudia iboudiai na ia vairanai bae igo diho, bona sibona ihamaurina asi dibana tauna danu.
 Garada ese ia isiaina bae lao henia; taunimanima ese uru gabena na Iehova sivaraina bae hamaorolaidia;
 do asie vara taudia na iena hahemauri bae hadibalaidia, hari vada e hahedinaraia heḡereḡerena.
-
 Lau ireḡugu tauna mamoe ireḡuna na heto Iehova mo; lau na ḡau ta ai basina dabu.
 Rei manoka-manoka gabudia ai ia ese e hahekuregumu; deḡedeḡerahu gabuna ranudia badibadidiai e hakaugumu.
 Lau laumagu ia ese e hamauria loumu; kara maoromaoro daladia ai ia ese e hakaugumu, ia ladana dainai.
@@ -14334,6 +14334,7 @@ Iehova gadona ese tano ḡaḡaena e haheude-heudeamu, Iehova ese Kade tano-ga�
 Iehova gadona ese oak audia e odadia hirihirimu, bona uda au-raudia e oda ohomu; iena dubu ai ḡau iboudiai ese ia hairaina e gwauraiamu.
 Iehova na ena terono ai e helaimu, utu-utu daediai; Iehova na ena terono ai e helaimu, e pavapava hanaihanaimu.
 Iehova ese ena orea taudia na goada baine henidia; Iehova ese ena orea taudia na maino amo baine hanamodia.
+
 Iehova e, aina heatolaimu, badina be oi ese vada o verigu isi; lau inaigu vada o rudia, basie kirikirilaigu.
 Iehova e, egu Dirava, na tai henimu, ba kahagu nato; bena oi ese o hamaurigu.
 Iehova e, lau laumagu na mase taudia edia gabu amo vada o hakaua dae; mase gabuna vada ela taudia bogaragidia amo vada o hamaurigu.
@@ -14371,7 +14372,6 @@ Iehova aina hanamoa; badina be ena hebogahisi na egu ai vada e hahedinaraia, hoa
 Egu gari ai nato “Oi vairamu amo na henege daure”. A oi ese egu noinoi o kamonai, na tai henimu negana ai.
 Iehova ena helaḡa taumui e, ia ba lalokau henia. Iehova ese kamonai taudia e hamauridiamu, a heaḡi karadia e karamu taudia na davadia e henidiamu.
 Ba goada, ba boga auka, Iehova o nariamu taumui iboumui ai.
-
 Ena kara dika eme hegwau tao tauna be namo, ena kara havara e heḡova ahu tauna danu namo.
 Iehova ese se habadelaiamu tauna na namo, laumana na asi koikoina tauna danu namo.
 Egu kara dika asina gwauraia hedinarai negana ai, lau taugu anina na e varoda-varodava, dina idoinai na ḡanaḡanava dainai.
@@ -14405,6 +14405,7 @@ idia laumadia na mase amo baine harohodia mauri totona, bona doe negana ai baine
 Ita laumada ese Iehova e nariamu; ia na ita ikahada, bona eda kesi.
 Oibe, ita laloda ese ia e moalelaiamu, badina be ia ladana helaḡana ta abidadama heniamu.
 Iehova e, emu hebogahisi na ai latamai ai baine mia, ai emai helaro na oiemu ai e miamu heḡereḡerena.
+
 Nega iboudiai Iehova baina hanamoa; ia iheatolaina na udugu ai baine mia hanaihanai.
 Laumagu ese Iehova e heaḡilaiamu; manau taudia ese bae kamonai, bena bae moale.
 Lau ida Iehova baita imodaia, ia ladana baita heatolaia hebou.
@@ -14427,7 +14428,6 @@ Kara maoromaoro tauna ena hisihisi na momo, a Iehova ese iboudiai lalodia amo e 
 Ia turiana iboudiai Iehova ese e gimadiamu, ta se kwaidumu.
 Kara dika tauna na dika ese baine alaia; kara maoromaoro tauna e inai heniamu taudia na bae baia.
 Iehova ese ena hesiai taudia laumadia e hamauridiamu; ia e abidadama heniamu tauna ta basine baia.
-
 Iehova e, e heai henigumu taudia na ba heai henidia, e tuari henigumu taudia na ba tuari henidia.
 Kesi bona keme aurina avabi, a tore isi, ba durugu.
 Io bona dare a veridia lasi, e havagumu taudia ba laodia ahu. Lau laumagu a hereva henia, aoto “Lau binai oi ihamaurimu”.
@@ -14456,6 +14456,7 @@ Idia na basie hereva heheni, basieto “Aha, eda ura vada ta abia;” ma basieto
 Egu hisihisi e moalelaiamu taudia na ba hahemaraidia bona ba dadaraidia vaitani; edia daḡedaḡe egu ai e habadaiamu taudia na hemarai bona hedadarai amo ba ḡovadia.
 Igwaurai-maorogu e uramu taudia na bae hisi dae bona bae moale; bae hereva hanaihanai, baeto “Iehova na herea, ia ese ena hesiai tauna ihanamona e moalelaiamu”.
 Bena malagu ese oiemu kara maoromaoro baine gwauraia, bona dina idoinai baine imodaimu.
+
 Kerere ese kara dika tauna e hereva heniamu, ia lalona ai e herevamu; Dirava igari-henina na ia matana ai se miamu.
 Ia sibona matana ai e heaḡimu, e tomu, ena kara dika na ta ese basine davaria, bona basine inai henia diba.
 Ia uduna herevadia na didika bona kokoikoi; aonega karadia bona kara namodia vada e hadoko.
@@ -14468,7 +14469,6 @@ Badina be mauri ranuna na oiemu amo e lohi lohi daemu, bona oiemu diari ai diari
 Emu hebogahisi ba hahesiriua, oiemu ai e manadamu taudia ediai; emu hahemauri danu, lalodia mamaoro-mamaoro taudia ediai.
 Hekokoroku tauna aena ese basine moigu tao, kara dika tauna imana ese basine dorigu oho.
 Kara dika taudia na e goru paraparamu; vada e doridia dobi, asi edia tore isi dalana ta.
-
 Alomu na basine hekwarahi kara dika taudia daidiai, kara kerere taudia danu basio vaḡeḡe henidia.
 Badina be asi vanahana bae utudia, rei na heto; bae kakoro, au raudia na heheto.
 Iehova bavabidadama henia, kara namo ba kara; bena tano ai ba noho, mai mainomu ida.
@@ -14509,6 +14509,7 @@ Asi ena kerere tauna ba haeroa, bona kara maoromaoro tauna ba itaia, badina be d
 A kara dika taudia na bae mase ore, dokona ai bae henege daure.
 Kara maoromaoro taudia ihamauridia na Iehova ena amo; ia na edia hahemauri gabuna, hekwarahi negadia ai.
 Iehova ese e durudiamu bona e hamauridiamu; ia ese kara dika taudia imadia amo e hamauridiamu, e harohodia maurimu, badina be idia ese ia e abidadama heniamu.
+
 Iehova e, emu badu ai basio gwvau henigu, emu badu ḡaraḡara ai basio hahisigu;
 badina be emu diba na lauegu ai vada e heholo vareai, oi imamu metauna na latagu ai.
 Hidiogu na se digaramu, emu badu dainai; turiagu na asie aukamu, egu kara dika daidiai;
@@ -14589,12 +14590,12 @@ Dina ai Iehova ese ena hebogahisi e haheḡanilaiamu, hanuaboi ai ena ane ese e 
 Dirava, egu nadi-gini, na hereva heniamu, na tomu “Dahaka dainai vada o lalogu boio? Badina be dahaka na tai ḡadeḡademu, inaigu edia daḡedaḡe karadia daidiai?”
 Tau-anigu bema haberoa na heto, inaigu ese lalogu e daia urumu. E nanadaigu louloumu, e tomu “Emu Dirava be edeseni ai?”
 Laumagu e, dahaka dainai vada o metau? Dahaka hekwarahina lalogu ai o karaiamu? Dirava ba laroa; badina be lau do baina hanamoa lou, lau ikahagu bona egu Dirava.
-
 Dirava e, ba gwauraigu maoro; se matauraimumu besena enai maorogu ba gwauraia; kara koikoi bona kara gageva-gageva taudia imadia amo ba hamaurigu.
 Oi na lau igimagu Diravana; dahaka dainai vada o negegu daure? Badina be dahaka na tai ḡadeḡademu, inaigu edia daḡedaḡe karadia daidiai?
 Emu diari bona emu hereva momokani a siaia mai, idia ese bae hakaugu; emu ororo helaḡana bona emu noho kalagana ediai bae hakaugu vasi.
 Bena Dirava ena ihaboulaina patana baina lao henia; na moalelaia badamu Diravana baina lao henia. Dirava e, egu Dirava, lau ese gitara amo baina hanamomu.
 Laumagu e, dahaka dainai vada o metau? Dahaka hekwarahina lalogu ai o karaiamu? Dirava ba laroa; badina be lau do baina hanamoa lou, lau ikahagu bona egu Dirava.
+
 Dirava e, taiamai amo vada a kamonai, tamamai ese vada e hamaoromai, idia edia dina ai dahaka dahaka o kara, nega gunadia ai.
 Sibomu imamu amo bese idau-idau o luludia lasiva, a idia na o atodia; bese idau-idau oi ese o hahisidiava, a idia na o hamauridia.
 Badina be dia idia sibodia edia dare amo tano e abia, bona dia idia sibodia imadia amo e kwalimu; a oi imamu idibana amo, oi imamu bona oi vairamu diarina amo; badina be oi ese o moalelaidiava.
@@ -14697,7 +14698,6 @@ Badina be baine mase negana ai ḡau ta basine abia kau, basine laohaia; ia hair
 Ena be ena mauri dinadia ai ia na sibona moale tauna ai baine hegwaurai, ena be sibona ena namo e havaraiamu tauna na bae imodaia,
 to tamana ena uru taudia baine lao henidia; idia ese diari basie itaia lou.
 Tau ta na ena hairai ai basine noho diba, ia na e masemu boromadia na heheto.
-
 Goada-bada Diravana Iehova, vada e hereva, tanobada vada e boiria, dina e daemu gabuna amo ela bona dina e dihomu gabuna.
 Siona, hairai-herea gabuna, amo Dirava diarina e taramu.
 Eda Dirava na e maimu, asine mai kumamu, ia vairanai na lahi hururu-hururuna, lai gubadia ese e gegea ahumu.
@@ -14721,6 +14721,8 @@ o helaimu, tadikakamui o habadelaidiamu, sinamui natudia mamaruanedia o habadela
 Ini vada o kara toma, asina hereva; umui banava oto lau na umui heḡereḡeremui. A harihari na gwau henimuimu, egu hahebade na vairamui ai na gwauraiamu.
 Ina na ba laloa, Dirava o laloa boiomu taumui, baina daremui, bena ta ese basine hamaurimui diba, na garina.
 Hahenamo e mailaiamu tauna na ena boubou bunai, una tau ese e matauraigumu. Ena mauri dalana e reḡua namonamomu tauna na Dirava ena hahemauri baina haheitalaia.
+
+
 Dirava e, a bogagu hisi, emu lalokau heḡereḡerena; emu hebogahisi bada-herea heḡereḡerena ai egu kara dika ba rohodia.
 Egu kara havara ba huridia oho, egu kerere amo ba haḡoevagu.
 Badina be egu kara dika na dibagu, egu kerere na vairagu ai nega iboudiai.
@@ -14752,13 +14754,13 @@ Kara maoromaoro taudia bae itaia, bena bae gari, bae kirikirilaia, baeto
 A lau na olive auna mai rauna matamatadia na heto, Dirava ena ruma ai; Dirava ena hebogahisi na abidadama henia hanaihanaimu.
 Lau ese baina imodaimu ela bona hanaihanai, badina be oi ese vada o karaia; oi ladamu baina heatolaia, badina ia na namo Dirava e matauraiamu taudia vairadiai.
 
-
 Kava tauna na lalona ai e tomu “Dirava na lasi”. Idia na mimiro, kara dika-hereadia e karamu; asi tauna ta ese kara namo e karamu.
 Dirava na guba amo e roha dobimu, taunimanima natudia e nenediamu; baine itadia, aonega taudia haida nonoho, eiava Dirava e tahuamu taudia haida nonoho.
 Iboudiai vada e keto, iboudiai vada e miro; asi tauna ta ese kara namo e karamu, lasi ona lasi vaitani.
 Kara dika taudia na asi edia lalo-parara a? Idia na egu orea taudia e anidiamu, flaoa e animu na heto; idia ese Dirava asie boi heniamu.
 Idia bunu, gari bada ese e butudia taomu, gari idauna, nega gunana ta se vara ḡauna. Badina be Dirava ese asie matauraiamu taudia turiadia baine ḡiḡidia rohoroho; idia na bae hahemaraidia, badina be Dirava ese vada e dadaraidia.
 Israel ihamaurina na Siona amo bema mai be namo! Dirava ese ena orea taudia baine haginidia lou negana ai Iakob baine moale, bona Israel baine hisi dae.
+
 
 Dirava e, oi ladamu amo ba hamaurigu, oi goadamu amo ba gwauraigu maoro.
 Dirava e, egu noinoi a kamonai, lau udugu herevadia ba hakala henidia.
@@ -14767,7 +14769,6 @@ A itaia, Dirava na lau ikahagu, Ḡaubada na egu mauri imudana.
 Lau inaigu na dava dikana baine henidia; emu momokani ai ba habuadia tari.
 Egu lalo-namo ai egu boubou ḡauna baina hahelaḡaia oiemu; Iehova e, oi ladamu baina hanamoa, badina be ia na namo.
 Badina be oi ese hekwakwanai iboudiai lalodia amo vada o harohogu mauri; inaigu na egu kwalimu ai na itadia nenenenemu.
-
 
 Dirava e, egu guriḡuri a kamonai, egu noinoi na basio dadaraia.
 A hakala henigu, a haere henigu; egu hisihisi ese vada e hadareregu.
@@ -14849,6 +14850,7 @@ Aniani itahuna e loa eva-evamu, bona bogadia asie kumumu negadia ai e ḡiḡimu
 A lau na oiemu goada baina anelaia, daba ai emu hebogahisi baina anelaia bada; badina be oi na egu kohoro, bona egu roho-mauri gabuna, egu hisihisi dinana ai.
 Egu Goada e, oi ihanamolaimu anedia baina abi, badina be, Dirava e, oi na egu kohoro; e bogagu hisimu Diravana.
 
+
 Dirava e, oi ese vada o dadaraimai, vada o hadareremai, vada o badu; mani emu kara bavabimai dae lou.
 Oi ese tano vada o haheude-heudea, vada o hapararaia; ba haginia lou, badina be e marere-mareremu.
 Kara aukadia amo emu bese taudia vada o hahisidia; vine ranuna vada o henimai, vada a inua, vada a kekero.
@@ -14861,7 +14863,6 @@ Daika ese hanua mai maḡuna lalonai baine hakaugu vareai? Daika ese Edom baine 
 Dirava e, vada o dadaraimai ani? Dirava e, emai tuari oreadia ida so raka lasimu.
 Ame kahamai, inaimai ituari-henidia ai; badina be taunimanima edia hekaha na asi anina.
 Dirava ida baita goada balaheni; ia ese ita inaida baine moidia tao.
-
 
 Dirava e, egu taitai a kamonai, egu ḡuriḡuri bavabia dae;
 lau kudougu e hetahamu negana ai na tanobada dokona amo baina boi henimu. Mani a hakaugu lao, baine hagagu tao nadina enai;
@@ -14921,7 +14922,6 @@ E ruadia tanodia o hapariparidia badamu, tano latalatadia o hataoradiamu, medume
 Emu herahia ese laḡani ihanamona e haḡuḡuruamu, aemu gabudia amo digara e dihomu,
 tano ḡaḡaena reidia ai e dihomu, ororo ese edia moale e rioamu.
 Rei gabudia ese mamoe seridia na e hadabuadiamu, koura ese uit e hadokiamu, ane e abimu, e moale hisi daemu.
-
 Tanobada idoinai, Dirava ba hisi dae henia;
 ia ladana hairaina anedia bavabi, ba imodaia badabada.
 Dirava ba hanamoa, baoto: Emu kara na hahegari karadia. emu siahu na bada herea, oi inaimu na vairamu ai e gari igo dihomu.
@@ -14942,6 +14942,7 @@ Lau ese ia na boi henia, lau malagu ese ia e imodaia.
 Lalo-hadai dikadia na lalogu ai bema mia, Ḡaubada ese basinema kamonai henigu.
 A momokani Dirava ese vada e kamonai, ia ese egu noinoi herevadia vada e abi dae.
 Dirava aina hanamoa, badina be egu ḡuriḡuri se dadaraia, ena hebogahisi egu amo na se abia oho.
+
 Dirava baine bogada hisi, baine hanamoda, ia vairana diarina baine henida. (Selah)
 Tanobada ai oiemu dala bae diba totona; bona emu hahemauri siahuna bese iboudiai bogaragidiai danu.
 Dirava e, bese idau-idau bae hanamomu, bese iboudiai bae imodaimu.
@@ -15028,7 +15029,6 @@ Lauegu mauri iabi-ohona dalana e tahuamu taudia na ba hahemaraidia bona ba hahe�
 E gwau henigumu, e tomu “Aha, aha”, taudia na edia hemarai dainai bae kudou hetaha.
 E tahumunu taudia iboudiai na bae moale, oi bae moalelaimu; emu hahemauri e ura heniamu taudia na bae hereva loulou, baeto “Dirava na herea-dae”.
 A lau be na ogoḡamimu bona na dabumu; Dirava e, aoma haraḡa dekegu ai. Oi na lau ikahagu bona lau ihamaurigu; Iehova e, basio halahe.
-
 Iehova e, oi mo na abidadama henimumu; ba durugu, nega ta basie hahemaraigu.
 Emu kara maoromaoro ai ba rauagu bona ba hamaurigu; ba hakala henigu, ba harohogu mauri.
 Egu roho-mauri nadina ai baola, egu kohoro aukana ai baola, ihamaurigu totona; badina be oi na egu nadi-gini bona egu kohoro.
@@ -15124,6 +15124,7 @@ Emu gwauhamata ba laloa; badina be tano ena dibura gabudia na daḡedaḡe rumad
 Vada e moidia tao taudia na basie hahemaraidia; ogoḡami taudia bona e dabumu taudia ese oi ladamu bae hanamoa.
 Dirava e, a tore isi; emu hahemaoro na sibomu ba karaia; dina idoinai asie matauraimu taudia ese ede e kirikirilaimu toma na ba laloa tao.
 Oi inaimu gurudia basio lalo boio; e inai henimumu taudia edia heloḡo-heloḡo reḡena na e dae louloumu.
+
 Dirava e, ai oi a hanamomumu, a imodaimumu; oi ladamu a hahaneamu, emu hoa karadia a gwauraidia hedinaraimu.
 Na gwauraia guna negana baine kau, bena baina hahemaoro ḡoevaḡoeva.
 Tanobada mai inoho-henina taudia iboudiai ida e raragararagamu negana ai, lau ese na imudadiamu. (Selah)
@@ -15168,7 +15169,6 @@ Ori ese medu e hadihoa, guba danu e rahua, bona emu kevaru e kevarua isi, kaha i
 Emu guba rahurahu e makohi dagu, koea hirihiri lalonai, emu kevaru ese tanobada e hadiaria, tanobada e marere-marere bona e heude-heude.
 Emu raka na davara bogaragina amo, emu dala na ranu badadia bogaragidia amo; a vataḡamu na tau ta ese se itadia.
 Emu bese taudia na o hakaudia, mamoe serina na heto, Mose bona Aaron imadia amo.
-
 Egu orea taumui e, egu hahediba herevadia a kamonai, taiamui a hakala, lau udugu herevadia a kamonai.
 Sivarai heḡereḡerena ta baina gwauraia, sene herevadia hehunidia;
 ai a kamonai bona dibamai, tamamai ese vada e hamaoromai ḡaudia, baina gwaurai.
@@ -15254,6 +15254,7 @@ Anina be dahaka bese idau-idau baeto “Edia Dirava be edeseni ai?” Emu hesiai
 Iḡui taudia edia ḡanaḡana na oiemu ai baine dae; vada e revadia mase taudia na oi siahumu badana amo ba hamauridia.
 Ḡaubada e, ai dekemai taudia latadiai oi vada e ihi-ihiraimu taudia edia heihi-ihirai na nega hahitu ba halou henidia;
 bena ai, emu bese taudia, emu seri mamoedia, baia imodaimu hanaihanai; uru ta ela bona ma uru ta oi ihanamomu baia gwaurai hesiriu-hesiriu.
+
 Israel Ireḡuna e, a hakala! Oi ese Iosef o hakauamu, mamoe serina na heto. Kerubi latadiai o helaimu Diravana, a diari,
 Efraim bona Beniamina bona Manase vairadiai. Mai goadamu ida ba tore isi; ihamaurimai totona baoma.
 Dirava e, ma bavabimai dae lou; oi vairamu baine diari, bena baia roho mauri.
@@ -15290,7 +15291,6 @@ Egu bese taudia bema kamonai henigu bema namo; Israel na egu dala ai bema raka b
 Bena idia inaidia bama hadareredia haraga, e tuari henidia taudia bama tuari henidia.
 Iehova e inai heniamu taudia na ia vairanai bema igo diho; matadia ihakanidia bema hesiriu hanaihanai.
 Uit namo-hereana amo bama ubumui, bada-ranuna nadi amo e abiamu na bama ubulaimui.
-
 Dirava ese dirava edia hebou lalonai ena gabu vada e abia, dirava idau-idau bogaragidiai hahemaoro e karaiamu.
 Umui na ba hahemaoro kerere-kerere ela bona edena nega ai? Kara dika taudia ediai ba tao ela bona edena nega ai? (Selah)
 Asie goadamu taudia bona ihareha na hahemaoro maorona ba henidia, hisihisi taudia bona ogoḡami taudia edia dala maorodia ba gwaurai.
@@ -15299,6 +15299,7 @@ Idia na asi edia aonega bona asi edia lalo-parara, dibura ai a loa eva-evamu; ta
 Lau na tomamu: Umui na dirava; iboumui ai na Herea Mikamika natuna;
 ḡau tamona, taunimanima heḡereḡeredia do ba mase, hanua pavapavana natuna ta heḡereḡerena ba keto.
 Dirava e, a tore isi, tanobada ba hahemaoro henia; badina be bese iboudiai na oiemu.
+
 Dirava e, basio noho hedavauhe, Dirava e, eremu basio kumaia, Iaḡamu basio ania.
 A itaia, oi inaimu na e heloḡo-heloḡomu, e inai henimumu taudia na e gaga isimu.
 Oiemu bese idoadia daladia e ato hatamu, o reḡudiamu taudia ihadikadia totona e henega boumu.
@@ -15344,7 +15345,6 @@ Hebogahisi bona heabidama bae hedavari, kara maoromaoro bona maino bae haherahu 
 Heabidadama na tano amo baine tubu, kara maoromaoro na guba amo baine igo dobi.
 Momokani, Iehova ese ḡau namodia baine henimai, bona emai tano ese anina baine hatubua.
 Kara maoromaoro na ia vairanai bainela, ia aena gabudia baine lailai.
-
 Iehova e, taiamu a hakala, a haere henigu, badina be na ogoḡamimu, na dabumu.
 A hamaurigu, badina be oiemu ai na taomu; emu hesiai tauna oi e abidadama henimumu ba hamauria.
 Oi na egu Dirava. Ḡaubada e, ba bogagu hisi; badina be oi na tai henimumu dina idoinai.
@@ -15369,6 +15369,7 @@ Rahaba bona Babulono na dibadia lau, Filistia bona Turo bona Etiopia danu: “In
 Siona danu bae herevalaia, baeto “Ina bona una na ia lalonai e vara”. Badina be Herea Mikamika ese baine haginia tutuka-tutuka.
 Bese idau-idau e hagaudiamu negana ai Iehova na e gwaumu “Ina na unuseni ai e vara”. (Selah)
 Ane-abi taudia bona mavaru taudia na e gwaumu “Lau badigu idoinai na oiemu ai”.
+
 Iehova, ihamaurigu Diravana e, dina ai na boi henimumu, ba kahagu totona, hanuaboi ai danu na tai henimumu.
 Egu ḡuriḡuri baine dae vasi emu ai, egu taitai ba hakala henia.
 Lau laumagu na e hekwarahi masemu, egu mauri na mase gabuna e kahi laomu.
@@ -15440,7 +15441,6 @@ Tau be daika ena mauri baine hesiriu, mase basine mamia toho? Daika sibona mase 
 Ḡaubada e, emu hesiai tauna e dadaraiamu na ba laloa tao; bese iboudiai edia heuduguirai na lau ese na huaiamu;
 Iehova e, heuduguirai bunu, oi inaimu edia heuduguirai, unu amo idia ese oi o horoa tauna ena raka e ḡonaḡonalaiamu.
 Iehova baita hanamoa hanaihanai. Amen. Amen.
-
 Ḡaubada e, emai noho gabuna oi mo, uru iboudiai lalodiai.
 Ororo do asie vara, tanobada bona motumotu do so kara, una negana ema bona hari ela bona hanaihanai oi mo Duava.
 Oi ese taunimanima na ḡahu ai ma o halaodiamu, ini o gwau tomamu “Taunimanima natuna loḡora e, ba lou”.
@@ -15474,6 +15474,7 @@ Leona bona hekori gaigaina do ba moidia, leona natuna bona gaigai na aemu amo ba
 Ia ese e lalokau henigumu dainai, lau ese baina hamauria; lau ese baina gimaia, badina be lau ladagu na dibana.
 Baine boi henigu negana ai, lau ese baina haere henia; lau ese ena hekwarahi ai baina bamoa, baina hamauria, bona imatauraina baina henia.
 Mauri dinadia momo baina henia; egu hahemauri baina hahedinarai henia.
+
 Iehova ihanamona be namo. Herea Mikamika e, oi ladamu iheatolaina be namo:
 emu hebogahisi igwauraina daba ai, bona emu heabidadama hanuaboi ai,
 gitara bona ivilikou reḡedia amo, bona hatai-hatai ḡauna reḡena amo.
@@ -15489,7 +15490,6 @@ Kara maoromaoro taudia na e varamu, pamu auna na heto, e tubumu, Lebanon sidana 
 Iehova ena ruma ai vada e hadodia, eda Dirava ena ikoukou ai e tubumu.
 Sene audia na huahuadia dounu e havaramu; todedia e arumu, rau matamatadia e hekaramu;
 unu ese e hahedinaraiamu Iehova na maoromaoro. Ia na egu nadi-gini; ia lalonai na asi kara dikana ta.
-
 Iehova na pavapava, ia ese hairai e hahedokilaiamu; Iehova ese goada e hahedokilaiamu, bona e rioamu. Oibe, tanobada vada e gini tutuka-tutukamu, ia basine marere.
 Oiemu terono sene negana amo vada o haginia; oi na o noho hanaihanaimu.
 Iehova e, abata vada e dae, abata reḡedia vada e daemu, abata gurudia na babada.
@@ -15585,6 +15585,7 @@ Ia dekena tauna e habadelaia hehunimu tauna na lau ese baina alaia mase; e hekok
 Heabidadama taudia ina tano ai baina lalo namo henidia idia na lau dekegu ai bae noho; asi kererena dalana ai e rakamu tauna ese lau isiaigu baine lao heni.
 Koikoi karadia e karamu tauna na lauegu ruma ai basine noho; koikoi herevadia e gwauraimu tauna na lau vairagu ai basine noho.
 Daba ta ta amo kara dika taudia ina tano ai na iboudiai baina aladia mase; kara havara taudia iboudiai na Iehova ena hanua amo baina luludia oho.
+
 Iehova e, egu noinoi a kamonai; egu taitai na dekemu aine vasi,
 Oi vairamu na egu amo basio hunia, egu hisihisi dinana ai. Taiamu ae kirara egu ai; baina boiboi dinana ai ba haere henigu haraḡa.
 Badina be egu mauri dinadia na e lao bubunimu, kwalahu na heto; turiagu na e aramu, lahi hururuna na heto.
@@ -15613,7 +15614,6 @@ Oi ese gunaguna tanobada badina o hadaia, guba danu oi imamu ese e karaia.
 Idia na bae ore, a oi na ba hesiriu; idia iboudiai na bae mouka-mouka, dabua na heto. Oi ese o bolodiamu, hahedoki na heto, bena idia na e boiomu;
 a oi na so idaumu, bona emu laḡani na asi dokodia.
 Emu hesiai taudia natudia na bae noho namonamo; idia garadia na vairamu ai bae gini.
-
 Laumagu e, Iehova ba hanamoa; lalogu idoinai, ia ladana helaḡana ba hanamoa.
 Laumagu e, Iehova ba hanamoa; ena harihari-bada iboudiai na basio lalo boio.
 Ia ese emu kara dikadia iboudiai e gwau taomu, ia ese emu gorere iboudiai lalodia amo e hamaurimumu.
@@ -15807,6 +15807,7 @@ una negana ai ia ese pavapava e ihi-ihiraidiamu, e siaidia laomu, tano ḡagaedi
 a ogoḡami taudia na edia hisihisi amo e abidia isimu, bona garadia e hahohodiamu, mamoe seridia na heheto.
 Kara maoromaoro taudia ese e itaiamu, bena e moalemu; kara dika taudia iboudiai na ududia e hakapumu.
 Daika na mai aonegana, ia ese ini ḡau do baine lalodia, taunimanima ese Iehova ena hebogahisi bae haeroa.
+
 Lalogu vada eme heḡaeḡae, Dirava e, lalogu vada eme heḡaeḡae; ane baina abi, hahenamo anedia baina abi. Laumagu e, a noga.
 Ivilikou e, gitara e, a noga; daba mamana baina haoa.
 Iehova e, orea idau-idau bogaragidiai baina hanamomu, bese idau-idau bogaragidiai oi ihanamolaimu anedia baina abi.
@@ -15820,7 +15821,6 @@ Daika ese hanua mai maḡuna lalonai baine hakaugu vareai? Daika ese Edom enai b
 Dirava e, vada o dadaraimai a? Dirava e, emai tuari oreadia ida so raka lasi.
 A durumai, inai taudia imadia amo ba hamaurimai, badina be taunimanima edia hekaha na asi anina.
 Dirava na ita ida baita goada; ia ese ita inaida baine moidia tao.
-
 Na imodaiamu Diravana e, udumu basio hakapua.
 Badina be dika bona koikoi taudia ududia ese lau ihadikagu herevadia e gwauraimu, maladia mai koikoidia ese lau e hadikagumu.
 Inai herevadia amo e haheḡeḡegu daemu, asi badina e heatu henigumu.
@@ -16329,6 +16329,7 @@ Iehova e, e inai henimumu taudia na na inai henidiamu ani? e daḡedaḡe henimu
 Na inai henidia lalo dikamu; idia na lau inaigu na tomamu.
 Dirava e, ba tahugu, lalogu na ba diba; ba tohogu, egu lalo-hadai ba dibadia.
 Ba itaia, dala dikana ta lalogu ai e miamu eiava; bona mia hanaihanai dalana ai ba hakaugu.
+
 Iehova e, kara dika taudia edia amo ba harohogu mauri; daḡedaḡe taudia edia amo ba hamaurigu.
 Idia ese kara dikadia e lalo hadailaimu, bona tuari e havaradia louloumu.
 Maladia na e hamatakamu, gaigai malana na heto; bibinadia henudiai na hekori gaigaidia edia mase muramurana. (Selah)
@@ -16342,7 +16343,6 @@ lahi gidadia na latadiai bae moru, guri ai bae tahodia dobi, basie tore isi lou,
 Taunimanima ihadikadia herevadia e gwauraimu tauna na tano ai basine noho taritari; dika ese daḡedaḡe tauna na baine lasia tao haraḡa.
 Lau dibagu Iehova ese hisi e animu tauna ena dala baine hamiaia, bona e dabumu tauna na ahuna maorona baine henia.
 Momokani, kara maoromaoro taudia ese oi ladamu bae hanamoa, kara ḡoevaḡoeva taudia na oi vairamu ai bae noho.
-
 Iehova e, na boi henimumu, aoma haraḡa dekegu ai, na boi henimumu negana ai ba hakala henigu.
 Egu ḡuriḡuri na muramura mai bonana ai bainela oi vairamu ai, bona imagu na dudui isimu na adorahi boubouna ai bainela.
 Iehova e, udugu ba gimaia, udugu bibinadia iduarana ba naria.
@@ -16353,6 +16353,7 @@ Haga nadina na ta hamakohiamu, tano ai ta ḡiḡia rohorohomu na heto, idia tur
 Ḡaubada Iehova e, lau oi na hageremumu; oiemu ai na roho maurimu; asi igimagu ai basio rakatanigu.
 Iabigu totona vada e atoa rikirikina amo ba rauagu; kara dika taudia edia idoa amo ba hamaurigu.
 Kara dika taudia na sibodia edia huo ai bae heabi, a lau baina roho mauri.
+
 Eregu amo Iehova na tai heniamu, eregu amo Iehova na noinoi heniamu.
 Egu lalo-hisihisi na ia vairanai na herevalaiamu, egu lalo-hekwarahi na ia vairanai na gwauraiamu.
 Laumagu e dauremu negana ai, egu dala oi mai dibamu. Na rakalaiamu dalana ai, iabigu rikirikina vada e hunia.
@@ -16360,7 +16361,6 @@ Idiba kahana na roha heniamu bona na henarimu, a ta ese se lalogumu; asi egu roh
 Iehova e, na tai henimumu, na tomu “Egu roho-mauri gabuna na oi, oi na lau ahugu, mauri taudia edia tano ai”.
 Egu noinoi a kamonai, badina be vada e taogu tao. E daḡedaḡe henigumu taudia edia amo ba hamaurigu, badina be lauegu ai idia na gogoada heherea.
 Dibura rumana amo ba hakaugu lasi, bena oi ladamu baina hanamoa. Kara maoromaoro taudia ese bae gegegu ahu, badina be oi ese ba harihari henigu.
-
 Iehova e, egu ḡuriḡuri a kamonaia, egu noinoi a hakala henia. Emu heabidadama ai bona emu kara maoromaoro ai ba haere henigu.
 Emu hesiai tauna basio hahemaoro henia, badina be harihari e maurimu tauna ta asi ena maoromaoro oi vairamu ai.
 Badina be inai tauna vada e havagu, egu mauri na tano ai vada e taoa tao, dibura gabuna ai vada e atogu, idau nega masedia na heheto.
@@ -17465,7 +17465,6 @@ Eregabe tauna mai aonegana, ena be ia na e vara ogoḡami tauna mo basileia lalo
 <range>
 Mauri taudia iboudiai dina henunai e raka eva-evamu na itadia, bona una pavapava burukana baine boloa eregabena danu.
 Unu taunimanima iboudiai na asi iduahidia; ia ese iboudiai e biagudiava. Ḡau tamona, gabeai baema taudia ese basie moalelaia. Momokani, ina danu asi anina, bona lai ianina.
-
 Dirava ena dubu ai ba raka vareai negadia ai na aemu ba nari; ikamonaina totona ba raka kahira be namo, kavakava taudia edia boubou ḡaudia ihahelaḡadia na e hereaiamu, badina be idia na asi dibadia e kara dikamu.
 Udumu basine hereva haraga-haraga, bona lalomu na hereva ta igwauraina ai basine haraḡa Dirava vairanai; badina be Dirava na guba ai a oi na tanobada ai, una dainai emu hereva na bae gadoi.
 Badina be nihi na hekwarahi momo amo e varamu, bona hereva momo na kavakava tauna gadona amo.
@@ -17485,6 +17484,7 @@ Ina danu dika badana ta: ema heḡereḡerena ai ma bainela; ia na lai iabina e 
 bona ena dina iboudiai na dibura bona lalo-hisihisi bona lalo-hekwarahi bona gorere bona tudaga lalodiai e ha-oredia, anina be dahaka?
 Vada na itaia, ina na namo bona heḡereḡere: taunimanima na btine aniani, bona baine inuinu, bona ena hekwarahi idoinai Dirava ese ena mauri dinadia oreoredia dina henunai vada e henia lalodiai baine moalelaia; badina be ia ahuna korikori bunai.
 Dirava ese taḡa bona kohu vada e henidia taudia iboudiai na siahu danu vada e henidia, bae moalelaidia, bona ahudia bae abi dae, bona edia hekwarahi ai bae moale; una na Dirava ena harihari ḡauna.
+Badina be idia ese edia mauri dinadia basie lalodia bada; badina be Dirava ese e hamoalediamu, bona una mo bae laloa bada.
 Dika ta vada na itaia dina henunai, taunimanima e hametaudiamu ḡauna:
 tau ta be Dirava ese taḡa bona kohu bona dagi e heniamu, bena ena ura ḡauna ta ai se dabumu; ḡau tamona, Dirava ese imoalelaina siahuna se heniamu, a idau tauna ta ese e moalelaidiamu. Ina na asi anina, hahehisi badana.
 Tau ta natuna bema sinahu-ta, bona ena mauri bema daudau, ela bona ena mauri laḡanidia bema momo herea, a ena mauri ihanamona ḡaudia basinema moalelaidia bona ena mase negana ai basiema ḡuria; lau na tomamu masena ai e vara merona ese ia e hereaiamu.
@@ -17694,6 +17694,7 @@ Egu pune na ḡoeva-dae, ia mo sibosibona; ia na sinana ena lalokau, e havaraia 
 Ina be daika, ita-itana na daba e reremu na heto? Mai hairaina hua na heto? Mai diaridiarina dina na heto? Itana na mai garina, tuari oreana mai pepena na heto, ani? *****
 Okari imeana na lao henia, koura heraheradia baina itadia; baina itaia, vine vada e tubu eiava; baina diba, rimono vada e kobo eiava.
 Asi vanahana na mata hanai: lau na kariota ai, egu lohia tauna badibadinai nato. *****
+Sulama kekenina e, a lou mai, a lou mai; baina raraimu tao, a lou mai, a lou mai. ***** Badina be dahaka Sulama kekenina ba raraia, Mahanaim mavaruna boma raraia na heto? *****
 Lohia kekenimu e, emu mai tamakadia ida be daka hairai! Mamumu bauka-baukadia na herahera nadidia na heheto, karakara tauna namona ese e kara.
 Hudomu na kehere kuboruna na heto, vine ranuna ai e honu hanaihanaimu. Bogamu na uit isenuna ta, sosana ese e haheḡeḡea daemu.
 Ratamu ruaosi na uda nanidia natudia rua na heheto, uda nanina natuna vara-hekapa.
@@ -17707,7 +17708,6 @@ Lau na egu lalokau tauna ena; ia ese e ura henigumu.
 Egu lalokau e, aoma! aita raka lasi tano paka ai, hanua maraḡidia ai baita noho;
 daba ai vine imeadia baitala, baita itaia, vine vada e kobo dae eiava, baita diba, buredia vada e papa eiava, baita tahua, rimono vada e tubu eiava lasi. Unuseni ai baina ura henimu.
 Dudai bonadia na e daemu, emai iduara daediai na huahua namo-hereadia idau-idau, matamatadia bona gunadia, vada na haboudia oiemu, egu lalokau e!
-
 Bema oi na lau taihugu, sinagu ratana e inuava tauna, ariara ai baitama hedavari bena bama harahumu, bona ta ese basinema ihi-ihiraigu.
 Sinagu ena ruma ai, e havaragu hahinena ena daiutu ai, bama hakaumu vareai. Vine ranuna mai muramurana bama henimu, egu rimono ranuna bama ha-inulaimu.
 Imana laurina amo bema hahekwinagu, imana idibana amo bema rosigu.
@@ -17897,7 +17897,6 @@ Bae hamaoromui, baeto “Rohe taudia bona mea taudia, e tanatanamu bona e hereva
 Hahediba daladia bona hahediba herevadia ba badinadia. Momokani ina e gwauraiamu herevana na asi diarina.
 Tano bae rakaia hanai mai hisihisi badadia bona mai hitolodia ida; bena bae hitolo negana ai bae badu ḡaraḡara, bena edia pavapava bona edia Dirava bae uduguiraidia. Bae gaga dae,
 bona tanobada bae raraia, a hisihisi bada bona dibura mo bae ita, hisihisi bada-hereavaburana; bena dibura masemase lalonai bae doridia vareai.
-
 A hisihisi ese e gugubaiava hahinena na vabura ai basinela. Nega gunana ai ia ese Sebulun bona Napatali tanodia na hedadarai gabudia ai e halaodia; a nega gabena ai ia ese davara dalana, loridane sinavaina unukahana tanona, bese idau-idau edia Galilea, baine hahairaia.
 Dibura ai e rakava taudia ese diari badana vada e itaia; dibura masemase tanona ai e nohova taudia latadiai diari vada e tata dae roha.
 Bese vada o hahutumaia, bona ena moale vada o habadaia; idia na oi vairamu ai e moalemu, taboro imoalelaina na heto, eiava vada e dadi kohudia e harimu taudia edia moale na heto.
@@ -17918,6 +17917,7 @@ Taunabunai Ḡaubada ese edia eregabe taudia se moalelaidiamu, bona edia ihareha
 Badina be kara dika na e aramu, lahi na heto; ava ḡiniḡini bona au ginigini e aradia oremu. Uda audia hedoma-hedomadia e aramu, kwalahudia na e daemu.
 Iehova Sabaota ena badu ḡaraḡara dainai tano na e aramu; taunimanima na au rakuraku na heto, asi tauna ta ese tadikakana e bogaia hisimu.
 Idiba kahana ai e dadidadimu, a doini e hitolodiamu; lauri kahana ai e anianimu, a bogadia asie kunumu; ta ta ese dekena tauna dekena tauna hidiodia e animu.
+Manase ese Efraim e aniamu, bona Efraim ese Manase e aniamu, bona raruosi ese Iuda e hadikaiamu. Ina idoinai vada e vara, to ena badu do se keru, ia imana na doini e hetoi roromu.
 Hahedua herevadia dikadia e gwauraimu taudia madi ihabaidia; itorena taudia hahehisi herevadia e tore louloumu, madi ihabaidia!
 E dabumu taudia edia amo hahemaoro ḡoevaḡoeva e lao ahumu, bona ogoḡami taudia egu bese lalonai ahudia korikori e dadimu; edia dadidadi ḡaudia na vabu, bona damudia na ihareha.
 Dika davana iabina dinana ai dahaka ba karaia? Lai gubana dauha amo bainema negana ai dahaka ba karaia? Daika ba heau henia baine kahamu totona? Emu taḡa be edeseni ai ba rakatania?
@@ -18953,8 +18953,7 @@ Badina be oi na ai Tamamai; ena be Abraham asi dibana ai, bona Israel ese besena
 Iehova e, dahaka dainai emu dala ai o hakereremaimu, bona lalomai o ha-aukadiamu, bena asia gari henimumu? Emu hesiai taudia, oi dihimu besena, daidiai ba lou mai.
 Nega taina emu bese helaḡana ese emu gabu helaḡana e noholaia; a inaimai ese vada e moia tari.
 Ai na nega ta so lohiadia taudia heḡereḡeredia ai vada ala, oi ladamu asie henemailai taudia heḡereḡeredia ai.
-Guba boma hapararaia, boma diho! Ororo bema heude-heude oi vairamu ai!
-Lahi ese au rakodia e aradiamu, bena ranu e hadaidaiamu na heto, oi ese ladamu na inaimu ba hadibalaia, bona basileia idau-idau na oi vairamu ai bae heude-heude helaoreana.
+Guba boma hapararaia, boma diho! Ororo bema heude-heude oi vairamu ai! Lahi ese au rakodia e aradiamu, bena ranu e hadaidaiamu na heto, oi ese ladamu na inaimu ba hadibalaia, bona basileia idau-idau na oi vairamu ai bae heude-heude helaoreana.
 Hahegari karadia, asia larova karadia, o kara negana ai, oi na o diho, bena ororo na oi vairamu ai e heude-heude.
 Sene negana amo tau ta se kamonai, eiava taiana ai reḡe ta se vareai, bona mata ta ese dirava idauna ta se itaia, oi mo sibomu; oi na e narimumu taudia daidiai o ḡaukaramu Diravana.
 Oi ese mai moalena ida e kara maoromaoromu tauna bona emu dala ai e lalomu taomu taudia o hedavari henidiamu. A itaia, oi na o badu, bona ai na a kara dika, emai kara dika ai vada a noho daudau; baia hahemauri diba a?
@@ -18964,6 +18963,7 @@ Asi tauna ta ese oi ladamu e hahaneamu, eiava oi ikahu-taomu e gugulaiamu; badin
 Iehova e, basio badu ḡaraḡara, bona kara havara na basio lalo tao hanaihanai. A itaia bona ba haeroa, ai iboumai ai na oiemu bese taumai.
 Oiemu hanua helaḡadia vada e ḡaḡae, Siona danu vada e ḡaḡae, Ierusalem vada e hahevahu.
 Emai dubu helaḡana mai hairaina, senemai ese oi e imodaimuva gabuna, na bona a moalelaiva gabudia vada e vahu.
+Iehova e, ini ḡau e varamu, a imamu do ba veria dua a? Asi reḡereḡemu ba noho, bona ba hahisihisimai badabada a?
 Lau na heḡaeḡae, asie nanadailaigu taudia bae tahugu nato; na heḡaeḡae, asie tahugu taudia bae davarigu nato. Ladagu asie hahanea basileiana taudia na hereva henidia, nato “Lau o ina, lau o ina”.
 Dagedage besena, dala dia namo ai e rakamu taudia, sibodia edia ura e ḡavadiamu taudia, na imagu na toi roro henidiamu, dina idoinai.
 Idia ese ihabadugu karadia lau vairagu ai e kara louloumu; uma lalodiai boubou karadia e karamu, bona e tunu nadidia latadiai muramura mai bonadia e gabumu;
@@ -19242,7 +19242,6 @@ A hakala, egu bese kekenina e taitaimu, tano ena lata bona ena lababa amo, e tom
 Taboro negana vada e ore, lailai huana vada e kau, bona ta ese do se hamaurida;
 badina be egu bese kekenina berona dainai lalogu na e hisihisimu, na taitaimu, bena gari ese e butugu taomu.
 Gilead na asi ena dahudahu muramurana a? Asi gorere ihanamona tauna ta unuseni ai a? Matona, dahaka dainai egu bese kekenina ena gorere na se namomu.
-
 Kwaragu anina bema ranu mo, bena matagu amo iruru-mata bema aru; bena bama tai boi tai rani, egu bese kekenina ena mase taudia taidia bama tai.
 Bema mai egu taruha ta tano ḡaḡaena ai, bena egu bese taudia bama rakatanidia, edia amo bama raka oho! Badina be idia iboudiai na heuda-hanai taudia, kara dibaka oreana;
 maladia e marediamu peva na heto, koikoi karadia vada e goada tano lalonai, dia kara momokanidia; badina be dika ta amo e laomu ela bona ma dika ta, bona asi dibadia lau. Iehova na e herevamu.
@@ -19268,6 +19267,7 @@ A hereva, baoto, Iehova na ini e gwau tomamu: Mase taudia na bae heḡiḡi dobi
 Iehova na ini e gwau tomamu: Aonega tauna ese ena aonega basine heaḡilaia; goada tauna ese ena goada basine heaḡilaia; taḡa tauna ese ena taḡa basine heaḡilaia.
 A heaḡi e wamu tauna ese ina na baine heaḡilaia: ia dibana lau bona egu ai lalona e pararamu; dibana lau na Iehova, hebogahisi karadia bona hahemaoro ḡoevaḡoeva bona kara maoromaorodia na karamu tanobada ai; badina be unu ḡau na moalelaidiamu. Iehova na e herevamu.
 Iehova na e tomu. A itaia, negana vada e maimu, vada e heperitome to asi anina peritomena taudia iboudiai na lau ese davadia baina henidia,
+Aigupto, Iuda, Edom, Amono besena, Moab, bona tano ḡaḡaena ai e nohomu bona bagudia huidia e merameramu taudia iboudiai. Badina be ini bese iboudiai na asie peritomedia, bona Israel taudia danu peritome ai lalodia asie hahelaḡadia.
 Israel besena e, Iehova ese e hereva henimu herevana na ba kamonai! Iehova na ini e gwau tomamu:
 Basileia idau-idau edia dala basio hahedibalai, bona guba toadia basio garilai, basileia idau-idau ese e garilaidiamu dainai;
 badina be bese idau-idau edia kara na kokoikoi. Uda auna ta e hagariamu, bena ima-idibaka tauna ese ira amo e haḡoevaiamu;
@@ -21007,6 +21007,11 @@ Bena Israel tanona, senemui na gwau henidia hamata baina henidia nato tanona, Ia
 Unuseni ai emui dala bona sibomui o hahemirolai karadia iboudiai na ba lalodia une; bena sibomui ba hedadarai, emui kara dika iboudiai daidiai.
 Bena lau ladagu bagunai baina kara henimui, dia emui dala dikadia eiava emui kara bodagadia heḡereḡeredia, negana ai umui ba diba lau na Iehova. Israel besena e, Ḡaubada Iehova na e herevamu.
 Iehova ena hereva na egu ai e kau, eto,
+Taunimanima natuna e, talaimu na diho kahana ba henia, diho kahana latanai ba haroro, bona diho kahana uda-tanona latanai ba peroveta.
+Hari diho kahana udana ba hamaoroa, baoto, Iehova ena hereva ba kamonai. Ḡaubada Iehova na ini e gwau tomamu: A itaia, oi lalomu ai lahi ta baina ha-araia; bena una lahi ese au mauridia iboudiai bona au masedia iboudiai na baine aradia ore; ta ese lahi hururu-hururuna basine habodoa, bona vaira iboudiai, diho kahana amo ela bona mirigini kahana, na baine hodaridia.
+Taunimanima iboudiai na bae diba lau Iehova ese na ha-araia; bena ta ese basine habodoa.
+Bena lau nato, Ḡaubada Iehova e, idia ese e herevalaigumu, e tomu “Ia na sivarai heḡereḡeredia igwauraidia tauna ani?”
+Iehova ena hereva na egu ai e kau, eto,
 Taunimanima natuna e, talaimu na Ierusalem ba henia, bona gabu helaḡadia latadiai ba haroro. Israel tanona latanai ba peroveta;
 Israel tanona ba hereva henia, baoto, Iehova ini e gwau tomamu: Lau ese oi na inai henimumu; egu dare na iudalaina pauana amo baina veria lasi, bena kara maoromaoro taudia bona kara dika taudia na oiemu amo baina utudia oho.
 Badina be kara maoromaoro taudia bona kara dika taudia na oiemu amo baina utudia oho dainai, egu dare na iudalaina pauana amo baine lasi, taunimanima iboudiai, diho kahana amo ela bona mirigini kahana, ihadikadia totona.
@@ -21038,11 +21043,6 @@ Idia ese oi daimu ai e mata hanai koikoimu bona e bagu haoro koikoimu lalonai, u
 Iudalaina pauana lalonai ba udaia lou. E havaramu gabuna ai, emu vara tanona korikorina ai, lau ese baina hahemaoro henimu.
 Egu badu na latamu ai baina bubua dobi; egu badu-ḡaraḡara lahina amo baina pururumu; daḡedaḡe taudia, hahebua-tari mai dibadia taudia, imadia ai baina atomu.
 Oi na lahi auna ai baina halaomu; oi raramu na tano bogaraginai baine mia; badina be lau Iehova vada na hereva.
-
-
-
-
-
 Iehova ena hereva na egu ai ma e kau, eto,
 Oi danu, taunimanima natuna, ba hahemaoro heni a? Ina hanua mai rarana ba hahemaoro henia a? Benaini, ena kara dika-rohorohodia iboudiai ba gwaurai henia.
 Oi na baoto, Ḡaubada Iehova na ini e gwau tomamu: Hanuana binai, bogaraginai rara e hahebubuamu, ena nega baine kau helaoreana, bona kaivakuku e karamu, ia sibona ihamirolaina.
@@ -21904,9 +21904,6 @@ Bena heitatao taudia, hanua lohiadia, basileia lohiadia bona hanua pavapavana en
 Bena Nebukadnesara eto, Sadaraka, Mesaka bona Abedenego edia Dirava na aita hanamoa. Ia ese ena aneru ta e siaia, ena hesiai taudia, ia e abidadama henia bona hanua pavapavana ena haheḡani e dadaraia bona idau dirava ta isiaina asie lao heni bona asie toma henia diho a edia Dirava korikorina mo dainai tau-anidia e heni taudia, na e hamauridia.
 Taunabunai, lau na haheganimu; bese ta eiava basileia ta eiava gado ta taudia ese Sadaraka, Mesaka bona Abedenego edia Dirava na bae uduguiraia, vada bae daredia patapata, bona edia ruma na bae ḡiḡidia dobi; badina be asi dirava ta na hahemauri mai dibana ina heḡereḡerena.
 Bena hanua pavapavana ese Sadaraka, Mesaka bona Abedenego e hadaedia, Babulono tanona ai.
-
-
-
 A King Nebukadnesara ena hereva, bese idau-idau bona basileia idau-idau bona gado idau-idau iboudiai, tanobada idoinai e noho heniamu taudia iboudiai ediai, binai. Maino baine bada emui ai!
 Vada na laloa, namona be toa bona hoa karadia Herea Mikamika Diravana ese egu ai vada e kara mani aina hamaorolaimui.
 Iena toa na daka bada! lena hoa karadia na daka siahu! lena basileia na e hesiriu hanaihanaimu, bona ena lohia siahuna na uru uru latadiai.
@@ -21941,6 +21938,9 @@ Hanua pavapavana na dounu e herevava ai, gado ta na guba amo e diho, eto, King N
 taunimanima bogaragidia amo bae lulumu lasi, uda boromadia ida ba noho; rei do bavani, boromakau na heto; laḡani hitu na oi latamu ai ba ha-ore, ela bona vada ba diba, Herea Mikamika Diravana ese taunimanima edia basileia e lohiaiamu, bona e uramu baine henia tauna na e heniamu”.
 Bena asi vanahana una hereva anina e vara Nebukadnesara latanai. Taunimanima bogaragidia amo e lulua lasi, bena rei e aniva, boromakau na heto, bona tau-anina na guba hununa ese e haparipariava, ela bona huina e lata, ugava huina na heto, bona kahauna na manu kahaudia na heheto.
 Unu dina dokodia ai, lau Nebukadnesara na gaga dae guba ai, bena daragu ma e vara lou, bona Herea Mikamika Diravana na hanamoa, e noho hanaihanaimu Diravana na imodaia bona na heatolaia. Badina be ia siahuna na mia hanaihanai siahuna, bona iena basileia na uru ta ela bona ma uru ta e hesiriumu;
+tanobada inoholaina taudia iboudiai e nenediamu, dia ḡau ta na heto; ia na sibona ena ura e karamu guba oreana bogaraginai, bona tanobada inoholaina taudia bogaragidiai danu; ta ese ia imana basine laoa ahu diba, eiava basine nanadaia, basineto “Dahaka o karamu?”
+Una negana ai danu daragu ma e vara lou; bona pavapava dagina bona hairaina ma e ahulaigu, egu basileia ihahairaina totona. Egu hahealo taudia bona egu lohia taudia ese e tahugu, bona egu basileia ai e haginigu, bena egu siahu na e bada e laova.
+Harihari lau Nebukadnesara ese guba Pavapavana na imodaiamu, na heatolaiamu bona na matauraiamu; badina be iena kara iboudiai na mamaoro-mamaoro bona ena dala na gogoeva-goḡoeva; bona mai hekokorokudia ida e rakamu taudia ihahemaraidia na mai dibana.
 King Belesasara ese aria badana ta e karaia, ena lohia taudia daha-ta adia; bena ia ese vine ranuna e inua, unu tatau daha-ta vairadiai.
 Belesasara ese vine ranuna e demaia toho, bena ia na e haheḡani, tamana Nebukadnesara ese Ierusalem dubuna amo e abidia keheredia, gold bona silver gaudia, na bae mailaidia, bena hanua pavapavana bona ena lohia taudia bona adavana korikoridia bona e adavadia hahinedia danu ese vine ranuna na unu ḡau amo bae inu.
 Bena haida ese hari gold bona silver keheredia, Ierusalem dubuna, Dirava ena dubu, amo e abi ḡaudia, na e mailaidia; bena hanua pavapavana bona ena lohia taudia bona adavana korikoridia bona e adavadia hahinedia ese vine ranuna na unu ḡau amo e inuinulai.
@@ -21971,6 +21971,7 @@ TEKELE, metaumu vada e hahetohoa, so heḡereḡere;
 PERE, emu basileia vada e haria, Mede bona Parasa taudia vada e henidia.
 Bena Belesasara e haheḡani, bena Daniel na dabua kakakakadia amo e hadabualaia, bona gold agevana na aiona ai e ha-inulaia, bona e gwauraia hedinarai, ia na lohia dagina ihatoina baine abia basileia lalonai.
 Una hanuaboi, Belesasara, Kaldea pavapavana, na e alaia mase.
+Bena Darauese, tau Mede, ese basileia e abia; ena mauri lagarudia na tauratoi-ahui-rua sisivana.
 Ena ura dainai, Darauese ese heitatao taudia sinahu-ta ruahui e duanaidia, basileia na bae biagua, basileia kahadia iboudiai;
 bona idia daediai hekwara taudia tatoi e atodia, ta be Daniel. Hari heitatao taudia ese edia ḡaukara sivaraidia na hekwara taudia bae hamaorolaidia, hanua pavapavana ena ḡau ta basine boio helaoreana.
 Bena hari Daniel ese hekwara taudia bona heitatao taudia iboudiai e hereadia, badina be lauma herea-daena ese e rohea; bena hanua pavapavana ese e laloa hata, basileia idoinai ikwarana ai baine halaoa eto.
@@ -21999,7 +22000,6 @@ Bena King Darauese ese revareva ta e torea, bese idau-idau bona basileia idau-id
 Na haheḡanimu, lau ese na lohiaiamu basileiana idoinai lalonai taunimanima na bae heude-heude bona bae gari, Daniel ena Dirava vairanai. Badina be ia na Mauri Diravana, e mauri hanaihanaimu; ena basileia na basie habuaia tari ela bona hanaihanai, ena siahu na baine hesiriu ela bona dokona.
 Ia na e hahemaurimu bona e herauamu, toa bona hoa karadia ia ese e karamu, guba ai bona tanobada ai danu. Ia ese Daniel vada e hamauria, leona edia siahu amo.
 Bena hari Daniel ena namo e badava, Darauese ena lohia negana ai, bona Kurese, tau Parasa, ena lohia negana ai.
-
 Belesasara, Babulono pavapavana, ena lohia laḡanina gini-gunana ai, Daniel na e nihi, bona mata-hanai ḡaudia haida na kwarana lalonai e hedinarai, ena mahuta patana ai e hekureva negana ai. Bena ia ese nihi sivaraina e torea, bona anina e hahedinaraia.
 Daniel eto, Hanuaboi ai na mata hanai bena na itaia, guba laina haniosi ese gadobada e hahurehurea.
 Bena mauri ḡaudia badadia hani na davara lalona amo e dae, ita-itadia na idau-idau.
@@ -22170,6 +22170,8 @@ Hahine na e rogorogo lou, natuna kekenina ta e abia. Iehova ese Hosea e hamaoroa
 A Iuda iduhuna taudia baina bogadia hisi; lau Iehova, edia Dirava, sibogu ese baina hamauridia, dia peva eiava dare eiava tuari eiava hosi eiava hosi-gui taudia amo.
 “Se bogaia hisimu” ese sinana ratana e rakatania murinai, hahine na ma e rogorogo lou, bena mero ta ma e abia.
 Bena Iehova eto, Ladana ba nemaia “Dia lauegu bese”; badina be umui na dia lauegu bese bona lau na dia emui Dirava.
+Ḡau tamona, Israel taudia na bae hutuma, kone mirina na heto, basie hahetohodia bona basie duahidia diba ḡauna. E hamaorodia “Umui na dia lauegu bese” gabuna ai, bae hamaorodia, baeto “Mauri Diravana natuna verina”.
+Bena Iuda taudia bona Israel taudia na bae hahebou, ikwaradia tauna tamona bae gwauraia hidi. Bena tano amo bae dae lao, badina be Iesrele ena dina baine bada.
 Tadikamamui ba hamaorodia, baoto “Egu bese”, bona taihumui ba hamaorodia, baoto “Hebogahisi vada e davaria”.
 Sinamui ba noia, badina be ia na dia lau adavagu, bona lau na dia ia adavana; ba noia, ena ariara karadia na vairana amo baine atodia siri, bona ena heuda-hanai ratana padadia amo;
 ena dabua iboudiai baina tapusi oho ena vara dinana ai e ga ae heḡereḡerena ai baina halaoa, tano ḡaḡaena bona tano kaukauna heḡereḡerena ai baina halaoa, bona ranu-mase amo baina alaia na garina.
@@ -22193,8 +22195,6 @@ Heabidadama ai maohenigu ai baina halaomui; bena Iehova vada ba dibaia.
 Iehova na e tomu: Una dina ai guba baina haere henia, bena guba ese tanobada baine haere henia;
 tanobada ese uit bona vine ranuna bona dehoro baine haere henidia, bena idia ese Iesrele bae haere henia;
 tano ai ia baina hadoa lauegu. Bena “Se bogaia hisimu” na baina bogaia hisi; bona “Dia lauegu bese” baina hamaoroa, bainato “Oi na egu bese”, bona ia baineto “Oi na egu Dirava”.
-
-
 Iehova ese ma e hereva henigu, eto, Ma baola, tau ta ese e eno henia bena ia ida e heuda hanai hahinena na ba ura henia, Iehova ese Israel taudia, dirava idaudia e haḡerediamu bona vine huahuadia kaukaudia manedia e ura henimu taudia, na e ura henidiamu heḡereḡerena.
 Taunabunai, lau ese silver sekeledia gwauta-ima bona bali homere ta mai kahana amo na hoia.
 Bena na hamaoroa, nato, Dina hoho adavagu ai baola, ariara karadia basio kara, idau tauna ta enai basiola; lau ese danu unu baina karamu toma.
@@ -22318,6 +22318,7 @@ Efraim e, ede baina kahumu nege toma? Israel e, haida imadia ai ede baina atomu 
 Egu badu ḡaraḡara basina halasia, Efraim basina habuaia tari lou. Badina be lau na Dirava, dia taunimanima; lau na Helaḡa Diravana umui bogaragimui ai, hahebua-tari totona basina vasi.
 Idia ese Iehova na bae gavaia, ia na leona na heto baine gou; oibe, ia na baine gou, bena natuna na lahara kahana amo baema mai kudou-hetahadia ida;
 mai kudou-hetahadia ida Aigupto amo baema, manu na heheto, Asuria tanona amo baema, pune na heheto; bena ma baina haloudia, edia noho gabudia korikori baela. Iehova na e herevamu.
+Efraim ese koikoi amo vada e haheḡegegu dae bona Israel iduhuna ese danu hedibaḡani amo; a Iuda na Dirava ese doini e dibaiamu, ia na Helaḡa Diravana enai e taomu.
 Efraim ese lai e reḡuamu, bona laurabada e gavaia loamu, dina idoinai. Idia ese koikoi bona daḡedaḡe e habadadiamu, Asuria ida e herohe mainomu, bona dehoro na Aigupto e laohaiamu.
 Iehova na mai ena hahebade Iuda latanai, bona Iakob matana baine hakania, ena dala heḡereḡeredia, bona davana baine henia, ena kara heḡereḡeredia.
 Sinana bogana ai ia ese kakana ae-geduna e dogoa tao, bona tau-badana ai ia na Dirava ida e hedaverai.
@@ -22332,7 +22333,6 @@ Bema kara havara na Gilead ai mia, idia na momokani bae baia; bema Gilgal ai bor
 (Iakob na Aram tanona e heau lao, unuseni ai Israel na hesiai karadia e karava, adavana idavalaina, adavana iabina totona mamoe e regudiava.)
 Peroveta tauna imana amo Iehova ese Israel na Aigupto tanona amo e hakaua lasi; bona peroveta tauna imana amo ia ese e hamauria.
 Efraim vada e daḡedaḡe dikadika, taunabunai ena Ḡaubada ese rara ihahebubuna gwauna na ia latanai baine hamiaia, bona ena maumau na ia latanai ma baine halou henia.
-
 Efraim e hereva negadia ai, taunimanima na e heude-heude; Israel ai idia ese ia e imodaia, a Baal dainai e kerere, bena e mase.
 Harihari idia ese edia kara dikadia e hahohodiamu, bona edia kaivakuku na e hahetaria aurina amo e karadiamu; kaivakuku na silver amo e karadiamu mai ima-idibakadia ida, iboudiai na ima-idibakadia taudia ese e karadiamu. Idia na e tomu “Ini na ba boudia”. Taunimanima ese boromakau natudia laulaudia e harahudiamu.
 Taunabunai, idia na daba ninoana heḡereḡerena ai baela, eiava e puki haraḡamu hununa heḡereḡerena ai; uit ikwadilaina gabuna amo e heoda ohomu momona na heto, eiava kwalahu gaba-mauru amo e lasimu na heto.
@@ -22348,6 +22348,7 @@ Efrai ena kara havara na vada e kumia, ena kara dika na vada e koua.
 Sinana e hekamonaimu, to ia na kavakava merona, ena vara negana vada e kau to sinana bogana amo se lasimu.
 Mase gabuna amo baina rauadia a? Mase amo baina hamauridia a? Mase e, emu hahehisi be edeseni ai? Mase gabuna e, emu hahebua-tari be edeseni ai? Hebogahisi na matagu amo vada eme hehuni.
 Ena be tadikaka bogaragidiai bema bada oho bada oho, to laurabada, Iehova ena lai, bainema, tano ḡaḡaena amo baine toa; ela bona ranuna basine helohilohi, bona ena ranu gabuna baine kororo; ena habou-habou rumana lalona amo ḡau hereadia iboudiai baine ha-oredia.
+Samaria ese ena kerere davana baine huaia, badina be ia ese ena Dirava vada e daḡedaḡe henia; idia na dare ai bae mase, natudia maraḡidia na bae huaridia patapata, bona edia rogorogo hahinedia na bae dapadia parara.
 A Israel e, Iehova, emu Dirava, ba lou henia, badina be vada o hekwakwanai, emu kara havara daidiai.
 Mai herevamui ida baola, Iehova ba lou henia; ba hamaoroa, baoto: Kara havara iboudiai bavabi oho; ḡau namona bavabia dae; bena bibinamai anidia baia henimu.
 Asuria ese basine hamaurimai, hosi ai basia gui; bona imamai amo a kara ḡaudia basia hereva henidia lou, basiato “Emai Dirava”. Oiemu ai ihareha ese hebogahisi e davariamu.
@@ -22357,7 +22358,6 @@ ia tuhutuhuna bae idia roro; ia hairaina na olive hairaina heḡereḡerena ai b
 Idia na bae lou mai, lau ikerukerugu ai bae noho; bae tubu, uma ḡaudia na heheto. Idia na bae huahua, vine auna na heto; bonadia bae dae, Lebanon vine-ranuna na heto.
 Efraim e, lauegu ḡaukara kaivakuku ediai be dahaka? Lau ese na haere henimumu bona na gimamumu. Lau na beroso auna, rauna se hehuhumu ḡauna, na heto; huahuamu na lauegu amo e varamu.
 Daika mai aonegana, ia ese ini ḡau baine lalo davari. Daika mai lalo-pararana, ia ese baine dibadia. Badina be Iehova ena dala na mamaoro-mamaoro; kara maoromaoro taudia na lalodiai e rakamu, a kara kerere taudia na lalodiai e hekwakwanaimu.
-
 Iehova ena hereva Ioel Petuel enai e kau. Ini e gwau toma:
 Iahu e, ina na a kamonai! Tano inoholaina taumui iboumui ai, taiamui a hakala! Umui emui nega ai eiava tamamui edia nega ai kara inihetomana vada e vara a?
 Natumui ba hamaorolaidia, bena idia ese natudia ma bae hamaorolaidia, gabeai unu natudia ese uru ta ma bae hamaorolaidia.
@@ -22405,32 +22405,32 @@ Uit ikwadilaina gabudia ai na uit ai bae honu, vine ranuna bona dehoro na hodu a
 Kwadi tabatabadia, roho kwadidia, hahevahu kwadidia, rau-ani kwadidia, egu tuari oreana badana, bogaragimui ai na siaia vasi oreana, ese e ani ore laḡanidia na lau ese ma baina henimui lou.
 Bavani lava dae, bogamui bae kunu, Iehova, emui Dirava, ladana ba imodaia; ia ese hoa karadia vada e karalai henimui. Egu orea taudia na nega ta ai ma basie hahemaraidia lou.
 Ba diba, lau na Israel bogaraginai, lau, Iehova, na emui Dirava, idauna ta na lasi. Egu orea taudia na nega ta ai ma basie hahemaraidia lou.
+Nega gabena ai ina na baine vara: lau laumagu baina seia dobi taunimanima iboudiai latadiai; bena natumui mamaruanedia bona hahinedia do bae peroveta; emui iahu bae nihi, bona emui eregabe bae mata hanai.
+Unu dinadia ai hesiai taudia bona hesiai hahinedia latadiai danu laumagu do baina seia dobi.
+Toa ḡaudia danu baina hahedinaraidia, guba ai bona tanobada ai, rara bona lahi bona kwalahu tubu-daena.
+Dina do baine dibura, hua na rara ai bainela, Iehova ena dina badana mai garina ida do basine kau ai.
+Bena Iehova ladana bae hahanea taudia iboudiai na bae mauri, badina be Siona ororona ai bona Ierusalem ai haida na bae roho mauri, Iehova ena hereva heḡereḡerena; bona unu roho-mauri taudia bogaragidiai Iehova ese e vavedia taudia danu bae noho.
 A itaia, Iuda bona Ierusalem baina hanamodia lou negana ai, unu dinadia ai bona una negana ai
 lau ese bese iboudiai baina haboudia, Iehosafat ena koura lalonai baina hakaudia diho. Unuseni ai lau ese baina hahemaoro henidia, egu bese taudia daidiai, bona dihigu Israel dainai; badina be idia na vada e karoho rohoroho bese idau-idau bogaragidiai, bona egu tano vada e haria;
 mari vada e kara, egu bese taudia iabidia; mero ta vada e heni, ariara hahinena davana; bona kekeni ta vada e hoia, vine ranuna davana, bena una vine ranuna vada e inua.
 Turo bona Sidono bona Filistia kahadia iboudiai, umui be dahaka lauegu ai? Egu kara ta davana egu ai o halouamu a? Bema dava ta o halouamu, lau ese emui kara davana na kwaramui ai ma baina haloua haraga-haraga.
 Badina be umui ese egu silver bona egu gold vada o abi, bona egu kohu namo-hereadia na emui dubu lalodiai vada o huadia vareai.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Iuda bona Ierusalem taudia vada o hoidia, Helene taudia ediai; edia tano amo vada o abidia oho dauhai.
+A harihari lau ese o ha hoidia gabudia lalodiai baina haraiva-raivadia, bona emui kara davana na kwaramui ai baina haloudia.
+Natumui mamaruanedia bona hahinedia na lau ese baina hoidia Iuda garana imadia ai; bena idia ese Sabea taudia ediai ma bae ha hoidia, dauhai e nohomu besena taudia ediai; badula be Iehova vada e hereva.
+Bese idau-idau bogaragidiai ini ba gwau toma: Tuari ba hegaegaelaia, goada taudia ba haraiva-raivadia. Tuari taudia iboudiai na bae raka kahi mai, bae dae baema.
+Emui ruarua auridia na dare ba karalai, bona emui ilapa na io ba karalai; bena manoka tauna baineto “Lau na tuari taugu”.
+Aoma haraga-haraga, heḡeḡe-madai besedia iboumui ai; unuseIli ai ba hahebou. Iehova e, emu tuari taudia ba hakaudia diho.
+Bese idau-idau bae tore tore isi, bae dara dae, Iehosafat ena koura baema; badina be unuseni ai baina helai, heḡeḡe-madai besedia iboudiai baina hahemaoro henidia.
+Ba lapa lapa, badina be uit iutuna negana vada e kau. A raka vareai, ba moi tao moi tao; badina be vine itaolaina gabuna vada eme honu. Uro anidia e hepurai dobimu, badina be edia dika na bada herea.
+Hutuma, hutuma herea, lalo-davari kourana ai! Badina be Iehova ena dina vada eme kahira-kahira, lalo-davari kourana ai!
+Dina bona hua na e diburamu, bona hisiu na asie nakamu.
+Iehova na Siona amo e lolomu, Ierusalem amo e herevamu, bena guba bona tanobada e heude-heudemu. A Iehova na ena bese taudia edia roho-mauri gabuna, Israel taudia edia gabu aukana.
+Taunabunai umui ba diba lau na Iehova, emui Dirava; Siona ai, egu ororo helaḡana ai, na nohomu. Ierusalem do baine helaga, bona idau taudia ese basie rakaia hanai lou.
+Una dina ai vine ranuna gaihona na ororo amo baine hetuturu dobi, bona ororo komutadia ai rata baine aru, bona Iuda koupadia iboudiai lalodiai ranu baine aru; Iehova ena dubu amo ranu baine lohilohia, Sitim kourana baine haranua.
+Aigupto baine vahu, bona Edom baine ḡaḡae vaitani, Iuda taudia na e daḡedaḡe henidia dainai; badina be asi edia kerere taudia raradia na edia tano ai e hahebubu.
+A Iuda na bae noholaia hanaihanai, bona Ierusalem danu ela bona uru iboudiai.
+Raradia davadia baina abi, bona kerere taudia na maorodia basina gwaurai; badina be Iehova na Siona ai e nohomu.
 Amos, Tekoa mamoe ireḡudia taudia ta, ena hereva, Israel dainai e ita ḡaudia herevadia, Usia, Iuda pavapavana, bona Ieroboam loasa, Israel pavapavana, edia nega ai, laḡani rua dounu mimia ema bona tano-laga e kau negana ai.
 Ia eto: Iehova na Siona amo e lolomu, Ierusalem amo e herevamu; mamoe ireḡudia taudia edia rei gabudia na e kakoromu, Karamele ororona dorina na e maraimu.
 Iehova ini e gwau tomamu: Damasko ena kerere toi bona hani daidiai, lau ese ena dika davana ihenina basina gwaua tao; badina be idia ese Gilead vada e kwadia, uit na heto, edia kwadikwadi ḡaudia na auri ḡaudia.
@@ -22614,6 +22614,7 @@ Ia ese e hamaorodia, eto, Bavabigu, davara ai ba tahogu dobi; bena davara baine 
 Taunabunai, idia ese Iehova e tai henia, eto, Iehova, e, ai ese a noimumu, ina tau ena mauri bagunai basia mase, bona asi kererena tauna rarana na ai latamai ai basio atoa kau; badina be, Iehova e, emu ura heḡereḡerena ai vada o karaia.
 Taunabunai idia ese Iona e abia, davara ai e tahoa dobi; bena davara na vada e gaima.
 Bena unu tatau ese Iehova e gari henia lalo-dika; idia ese boubou karadia e kara, Iehova ena, bona e gwau hamata danu.
+Bena Iehova ese gwarume badana ta e saia, ia ese Iona baine hadonoa; bena Iona na dina toi boi toi una gwarume bogana ai e nohova.
 Bena Iona ese gwarume bogana amo Iehova, ena Dirava, e ḡuria,
 eto Egu dara-doko ai Iehova na hahanea, bena ia ese e haere henigu; Mase gabuna lalona amo na tai, bena oi ese lau gadogu o kamonai.
 Badina be dobu gabuna ai o tahogu dobi, davara bogaragidiai; utu-utu ese e ha-utugu dae, emu hurehure bona emu sinaia ese e habubunigu.
@@ -22624,7 +22625,6 @@ Laumagu e daure negana ai lau ese Iehova na laloa tao; egu ḡuriḡuri na e dae
 Kaivakuku asi anidia e matauraidiamu taudia ese edia heabidadama ḡauna korikorina e rakataniamu.
 A lau ese oi baina boumu, mai egu hahenamo herevadia ida, egu gwauhamata baina hamomokanidia. Hahemauri na Iehova enai.
 Bena Iehova ese una gwarume e hereva henia; bena una gwarume ese Iona e kakaia lasi, tano kaukauna ai.
-
 Bena Iehova ena hereva na Iona enai ma e kau, nega iharuana, eto,
 A tore isi, hanua badana Nineve baola, lau ese baina henimu herevana ba gwaurai henia.
 Taunabunai, Iona e tore isi, Nineve ela, Iehova ena hereva heḡereḡerena. Hari Nineve na hauna bada-hereana, ena lababa na dina toi laolaona na heto.
@@ -22700,7 +22700,6 @@ Siona natuna kekenina e, ba hehure-hehure, ba ḡanaḡana, hekamonai hahinena n
 Harihari bese momo e heboumu, ituari-henimu totona; idia na e tomu “Bae hamiroa, bena matada ese Siona bae raraia tao”.
 A idia na Iehova ena lalo-hadai asi dibadia, ena lalo-hata ḡaudia asi dibadia; asi dibadia ia ese vada e haboudia, uit ikumidia na uit ikwadilaina gabuna ai e haboumu na heto.
 Siona natuna kekenina e, a tore isi, a kwadidia! Badina be doamu na auri ai baina halaoa, bona aemu na auri-laboralabora ai baina halaodia; bese momo ba botadia patapata, edia kohu na ba hahelagaia, Iehova ena, edia taḡa na ba hahelaḡaia, tanobada idoinai Lohiana ena.
-
 Harihari vada e maḡumu ahu; vada e kouda heḡege; hebota auna amo Israel lohiana vahana e botaiamu.
 Betelehem Efrata e, oi na maragi, Iuda iduhudia bogaragidiai, to oiemu amo tau ta baine tore isi egu, ia na Israel lohiana ai bainela; ena hematama na nega gunana amo, sene negadia amo.
 Taunabunai, ia ese baine rakatanidia, ela bona hekamonai hahinena baine mara negana ai, benil tadikakana orena bae lou mai Israel taudia dekediai.
@@ -22715,6 +22714,7 @@ Emui tano hanuadia baina habuadia tari, bona emui gabu aukadia iboudiai baina �
 mea ḡaudia na imamui ai baina hamakohidia, emui rohe taudia na bae ore;
 emui kaivakuku baina utudia gari, bona emui au-tubua danu bogaragimui ai; bena imamui amo e kara ḡaudia na basio toma henidia diho lou;
 emui au-tubua helaḡadia baina hagaridia bogaragimui ai, bona emui hanua baina habuadia tari.
+Mai badugu ida bona mai badu-ḡaraḡaragu ida, lau ese dava baina kara, asi edia kamonai besedia latadiai.
 Iehova ena hereva a kamonai: A tore isi, ororo vairadiai emui gini-kau gabuna ba herevalaia, ororo komutadia na gadomui bae kamonai.
 Ororo e, Iehova ena gwau-gwau herevadia a kamonai, tanobada badidia, o mia hanaihanaimu gabudia, danu a kamonai; badina be Iehova ese ena bese taudia e gwau henidiamu, ia ese Israel baine heai henia.
 Egu bese taumui e, ede vada na karamui toma? Ede vada na hahisihisimui toma? A haere henigu.
@@ -22765,6 +22765,7 @@ Iehova ihadikana dalana e lalo hatalaia bona kara dika e hahealolaia tauna ta oi
 Iehova ini e gwau tomamu: Ena be idia na gogoada bona huhutuma, to bae henege daure bona bae puki oho. Ena be vada na hahisihisimu, to basina hahisihisimu lou.
 Harihari iena madluna oi paḡamu ai na baina hakwaidua, bona iḡuimu varodia baina hamotudia.
 Iehova ese oi vada e haḡanilaimu, e tomu: Ini amo oi ladamu basine hesiriu; emu dirava edia dubu lalona amo e koroa bona e hahelaria kaivakukudia baina negedia daure; oiemu guri baina ḡeia, badina be oi na dika rohoroho.
+A itaia, hari namodia e mailaidiamu tauna, maino e harorolaiamu tauna, aena na ororo ai. Iuda e, emu aria ba kara, emu gwauhamata anidia ba kara, badina be kara dika tauna ese nega ta ai basine tuari henimu lou, ia na vada e henege daure vaitani.
 Ihamakohimu tauna ese vada e tuari henimumu, maḡu ba gimadia, dala ba itaia tao; emu rami ba hekasilaia, goadamu idoinai ba heḡaeḡaelaia.
 (Badina be Iehova ese Iakob siahuna e havaraia loumu, Israel siahuna heḡereḡerena; badina be dadidadi taudia ese vada e dadihaidia, bona rigidia na vada e hadihakia vaitani.)
 Iena goada taudia edia kesi na kakakaka, ena tuari taudia ese dabua kakakakadia vada e hahedokilai. Kariota e haboudia hegaeḡaemu negana ai idia na e hwuru-hururumu, lahi na heto; hosi na e hare loamu.
@@ -22778,7 +22779,6 @@ Hahevahu! Haheḡagae! Hahebua-tari! Kudou e hetahamu; tui e tabubu-tabubumu; ko
 Leona ena guri na edeseni ai? leona natuna edia kohua na edeseni ai? leona ese damuna e vareailaia gabuna, natuna e noholaiamu bena ta ese se hamarerediamu gabuna, be edeseni ai?
 Leona ese vamu e darea sisisisi, natuna adia, bona damuna gadona e koria, advana adia; ena kohua na damuna amo bona ena guri na vamu amo e hahonudia.
 Iehova Sabaota na e tomu: A itaia, lau ese na tuari henimumu; emu kariota na baina doudia, kwalahu ai baela; dare ese emu leona natudia baine ha-oredia; oi damumu na tanobada amo baina negea daure, bona emu gwaukau taudia eredia na basie hekamonai lou.
-
 Rara hebubu hanuana, madi ihabaina! Koikoi bona dadidadi ḡaudia ai e honu honu daemu; dadidadi karadia na asi dokodia.
 Hekwadi varona bona ava-keikei reḡedia e daemu; hosi bona kariota e heau lalo-dikamu.
 Hosi gui taudia e tata laomu, dare e hururu-hururumu, io e kiama-kiamamu; hutuma bada e masemu, mase tau-anidia na e hasenudiamu, mase tau-anidia na asi dokodia, ediai e hetutuhimu.
@@ -22962,6 +22962,10 @@ Taunabunai, lau ida a hereva-hereva aneruna ese e hamaorogu, eto, A boi lolo, ba
 Bena lau ese e noho namonamomu besedia na badu henidia dikadikamu; badina be sisina mo na badu negana ai, idia ese dika ma e habadaia.
 Taunabunai Iehova na ini e gwau tomamu: Ierusalem vada name lou henia, mai hebogahisigu ida. Iehova Sabaota na e tomu, Egu dubu na ia lalonai bae haginia, bona hahetoho varona na Ierusalem daenai baine heveri roro.
 Ma ba boi lolo, baoto, Iehova Sabaota ini e gwau tomamu: Egu hanua badadia na noho-namo ai ma bae honu honu dae, bona Iehova ese Siona ma baine hahealo henia lou, bona Ierusalem ma baine abia hidi lou.
+Bena na gaga isi, doa hani na itadia.
+Bena lau ida a hereva-hereva aneruna na nanadaia, nato, mi be dahaka? Bena ia ese e haere henigu, eto, Ini na Iuda bona Israel bona Ierusalem vada e hakaroho rohoroho doadia.
+Bena Iehova ese auri iḡaukaralaina taudia hahani na e haheitalaigu.
+Bena lau nato, Ini na dahaka ikarana totona vada e maimu? Ia ese e haere, eto, Unu na Iuda e hakarohoa rohoroho doadia, bena tau ta se gaga isi; a ini na ihagaridia totona vada ema, hari Iuda tanona iḡiḡi-rohorohona totona doadia e abidia isi besedia na ini hahaniosi ese bae tahodia dobi.
 Bena na gaga isi, tau ta na itaia, mai ena hahetoho varona imana ai.
 Bena na nanadaia, nato, Ede bo laomu? Ia ese e haere henigu, eto, Ierusalem ihahetohona totona na laomu, baina itaia ena lababa na ede badana bona ena lata na ede badana.
 Bena lau ida a hereva-hereva aneruna na itaia, ia na e raka lasi, bona aneru ma ta e raka kahi mai, ia ihedavari-henina totona,
@@ -22975,10 +22979,6 @@ Siona natuna hahinena e, ane avabia, a moale; badina be, a itaia, lau na vasimu,
 Una dina ai bese momo na Iehova enai bae tao, egu bese ai baela; bena lau ese umui bogaragimui ai baina noho, bona umui na ba diba Iehova Sabaota ese vada e siaigu vasi.
 Bena Iehova ese Iuda baine abia, ia ahuna ai baine halaoa, tano helaḡana lalonai; bona Ierusalem ma baine abia hidi lou.
 Taunimanima iboumui ai, asi reḡereḡemui ba noho, Iehova vairanai; badina be ia na vada e tore isi, ena noho gabuna helaḡana amo vada e raka lasi.
-
-
-
-
 Bena ia ese hahelaḡa tauna badana Iosua e haheitalaigu, Iehova ena aneru vairanai e gini, bona Satana na ia idibana kahana ai e gini, ihabadelaina totona.
 Bena Iehova ese Satana e hereva henia, eto, Satana e, Iehova ese aine lodu henimu! Iehova, Ierusalem e abia hidi Diravana, ese aine lodu henimu! Ina na dia lahi amo e veria lasi tutuna a?
 Hari Iosua na aneru vairanai e gini, mai hahedokina miroka-mirokadia ida.
@@ -23205,12 +23205,12 @@ Ina negana amo, hekokoroku taudia na namodia baita gwaurai; kara dika taudia na 
 Bena Iehova garina e gariva taudia na e hereva heheniva; Iehova ese e hakala henidia, bona edia hereva e kamonai, bena Iehova garina e gariva bona ia ladana e helalolaiava taudia ilalo-taodia bukana vada e torea ia vairanai.
 Iehova Sabaota eto, Idia na lauegu taunimanima korikoridia, kara baina karaia dinana ai, bona baina hamauridia, tau ta ese natuna, ia isiaina e lao heniamu merona, e hamauriamu na heto.
 Bena emui haero-haero ai kara namo taudia bona kara dika taudia ma ba hididia lou, Dirava isiaina e lao heniamu tauna bona isiaina se lao heniamu tauna danu ba hididia.
-
-
-
-
-
-
+Iehova Sabaota na e tomu, Badina be, a itaia, dina na e maimu; e siahumu amu siahuna na heto. Una dina ai hekokoroku taudia iboudiai bona kara dika taudia iboudiai na rei kakoro heḡereḡerena ai baela; hari bainema dinana ese baine aradia ore, bena idia ediai ramu ta eiava rigi ta basine mia.
+A umui, lau ladagu o gari heniamu taumui, emui ai kara maoromaoro dinana baine dae, mai hahemaurina ia hanina ai. Do ba raka lasi mai rohomui ida, boromakau natudia na edia aniani gabuna amo e roho lasimu na heto.
+Bena lau ese karana baina karaia dinana ai, kara dika taudia na ba moimoilaidia, badina be idia na kahu ai baela, aemui palapaladia henudiai. Iehova Sabaota na e herevamu.
+Egu hesiai tauna Mose ena taravatu ba badinaia, ena taravatu bona ena hahemaoro herevadia lau ese Horeb ai na haganilai heniava, Israel idoinai ese bae badina ḡaudia.
+A itaia, Iehova ena dina badana mai garina ida do basinema negana ai, lau ese peroveta tauna Elia do baina siaia vasi.
+Bena ia ese tama lalodia na baine haloudia natudia ediai, bona natu lalodia na baine haloudia tamadia ediai, lau baina vasi bena tano na heuduguirai amo baina habuaia tari na garina.
 Iesu Keriso ena vara revarevana binai: ia na David natuna, Abraham natuna.
 Abraham ese Isaak e havaraia; Isaak ese Iakob e havaraia; Iakob ese Iuda mai tadina ida e havaradia;
 Iuda ese Perese bona Sera e havaradia, Tamara bogana ai; Perese ese Hesrom e havaraia; Hesrom ese Ram e havaraia;
@@ -27691,7 +27691,7 @@ Ini hereva be asi igwau-tubudia, taunabunai ba noho namonamo, basio kara havarah
 Badina be ini o hakaudia mai taudia na dia dubu ai asie dadidadi; eda dirava hahinena danu asie hadikaia.
 Taunabunai, Demetrio mai ena ḡaukara taudia ida lalodia baeto tau ta ese vada e hadikadia, hahemaoro rumadia vada eme hekeho, gavana danu noho: benaini, bae hahebade heheni.
 A bema idau hereva ta mia, hebou korikori ai bae herevalaia.
-A hari dina ena heloḡo-heloḡo dainai bae habadelaida be baita kerere; badina be ina heloḡo-heloḡo na asi anina, bona ina hebou badina na basita gwauraia diba.
+A hari dina ena heloḡo-heloḡo dainai bae habadelaida be baita kerere; badina be ina heloḡo-heloḡo na asi anina, bona ina hebou badina na basita gwauraia diba. Ia e hereva vaitani, bena e haḡanidia bae karoho.
 Helogo-helogo e doko murinai, Paulo ese Iesu ibadinana taudia e haboudia, e hahealo henidia, e hatonidia; bena e rakatanidia, Makedonia ela.
 Unu gabu e rakadia hanai, hereva hoho ai e hahealo henidia; bena Akaia ela,
 hua toi unuseni ai e nohova. Lagatoi ai baine ḡui Suria bainela eto, to Iuda taudia ese ihadikana karana e henegalaia dainai ia ese lalona e hadaia Makedonia amo baine lou.

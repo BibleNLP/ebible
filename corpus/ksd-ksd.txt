@@ -926,6 +926,7 @@ Ma Laban i ga biti tai Iakob: Gire go ra anguvai vat, ma una gire ra vat na vaki
 Go ra anguvai vat na da ra vakilang, ma ra pagapaga na vat na da ra vakilang, ba pa ina bolo lake go ra anguvai vat, upi ina tadav u, ma ba koko una bolo lake go ra anguvai vat ma go ra pagapaga na vat, upi una tadav iau ma ra vakikiu.
 A God kai Abaraam, ma ra God kai Nakor, a God kai tama i dir, na varkurai pire dor. Ma Iakob i ga vavalima tai nina Isak tamana i ga ru ia.
 Ma Iakob i ga pait ra tinabar ta ra ul a luana, ma i ga ting pa ra umana turana upi diat a en ra gem; ma dia ga en ra gem, ma dia ga ki ra marum par ta ra luana.
+Ma ta ra kavunvun Laban i ga tut, ma i ga galum ra umana natuna, a umana tutana ma ra umana vavina, ma i ga tata vadoane diat; ma Laban i ga tut ma i ga talil.
 Ma Iakob i ga vana ta kana nga, ma dia ga varkuvo ma ra umana angelo kai God.
 Ma ba i ga gire diat, Iakob i ga biti: A kor kai God go; ma i ga vaiang nam ra gunan ba Makanaim.
 Ma Iakob i ga tulue ra umana tultul pire turana Esau, dia ga lua tana, ta ra gunan Seir, ma ra langun Edom.
@@ -958,7 +959,6 @@ Ma Iakob i ga tir ia ma i ga biti: Una vatang tar ra iangim tagu. Ma i ga biti: 
 Ma Iakob i ga vaiang nam ra pakana pia ba Peniel, tago i ga biti: Amir tar varboboi ma God, ma ra tulungeagu i laun boko.
 Ma ra keake i ga vana rikai ba i ga bolo aro Peniel, ma i ga vana bukabukal ika ure ra kelakelegina.
 Kari a tarai Israel pa dia en ra urat na vo na keke tuk ta ra bung gori, tago i ga bili ra urat i ra varpakan i ra kelakelegina.
-
 Ma Iakob i ga idok ma i ga gigira, ma ea, Esau i ga vut, diat ma ra ivat na mar na tutana. Ma i ga tibe ra umana bul pire Lea ma Rakel, ma pire ra ura tultul na vavina.
 Ma i ga tulue ra ura tultul na vavina ma ra umana natu i dir upi diat a lua, ma Lea ma ra umana natuna namur, ma Rakel ma Iosep dir mur kakit.
 Ma ia iat i ga bolo lake lua ta diat, ma i ga va timtibum lavurua na pakana, tuk tar ba i ga maravai pire turana.
@@ -1709,10 +1709,6 @@ Ma ra umana tena papait Aigipto dia ga pait bula ra mangamangana damana ma kadia
 Ma Parao i ga lilikun ma i ga ruk na pal, ma pa i ga nuk pa go ra magit.
 Ma ra tarai Aigipto par dia ga kakal upi ta tava na nimomo maravai pire ra tava alir; tago i ga dekdek upi diat a mome ta tava ta ra tava alir.
 Ma ba ra Luluai i tar kita ra tava alir, i ga kaina lavurua na bung.
-
-
-
-
 Ma ra Luluai i ga ve Moses: Una ruk tadav Parao, ma una biti tana: Ra Luluai i biti dari, Una pala vue kaugu tarai upi diat a lotu piragu.
 Ma ona u ole, ma pa u pala vue diat, gire, ina kita kaum gunan parika, ma ra lavur rokrok diat a vana rikai tana;
 ma ra tava alir na kor ma ra rokrok, ma diat a irop tana, ma diat a ruk ra kubam, ma kaum pal na vava, ma diat a pil ta kaum vava iat, ma diat a ruk ra kuba i kaum umana tultul, ma diat a vana rikai pire kaum tarai, ma diat a ki ta kaum lavur ubu, ma kaum lavur la di bing ra plaua tana;
@@ -1741,6 +1737,10 @@ Ma Parao i ga oro pa Moses ma Aron, ma i ga biti: Avat a vana, ma avat a vartaba
 Ma Moses i ga biti: Pata, pa i topa ia, upi avet a pait ia damana; tago avet a vartabar ma ra magit i bilak ta ra mata i ra umana te Aigipto, ma kan diat a tupar doko avet.
 Avet a vana urima ra bil, da ra vinavana na utul a bung, ma avet a pait ra tinabar tadav ra Luluai kaveve God, varogop ma kana vartuluai.
 Ma Parao i ga biti: Io, ina nur vue avat, upi avat a vana ma avat a vartabar tadav ra Luluai kavava God ta ra bil; ia kaka, koko avat a vana vailik; amur a araring ure iau.
+Ma Moses i ga biti: Gire, ina irop kan u, ma ina lul God upi ra livur na langa na pap na panie ningene kan Parao, kan kana umana tultul, ma kana tarai; ia kaka, koko Parao na tuam mule avet, ma koko na tigal vake ra tarai, upi koko diat a vana ma diat a vartabar tadav ra Luluai.
+Ma Moses i ga irop kan Parao, ma i ga lulul ra Luluai.
+Ma ra Luluai i ga torom ta ra tinata kai Moses; ma i ga tak vue ra livur na langa na pap kan Parao, ma kan kana tarai; ma pa ta tikai i ga ki mulai.
+Ma ta go mulai Parao i ga valeo ra balana, ma pa i ga pala vue ra tarai.
 Ma ra Luluai i ga biti tai Moses: Una vana tadav Parao, ma una ve, ba ra Luluai, a God kai ra tarai Ebraio, i biti dari, Una pala vue kaugu tarai upi diat a lotu tadav iau.
 Tago ona u ole, ma pa u pala vue diat, ma u tigal vake diat mulai,
 gire, ra lima i ra Luluai na bili kaum lavur vavaguai ta ra gunan, ra lavur os, ma ra lavur as, ma ra lavur kamel, ma ra kikil na bulumakau ma ra kikil na sip; a kaina minait na tup diat.
@@ -2112,7 +2112,6 @@ Ma ona ta tikai i papa are ta tung, ba ona ta tikai i kal ta tung, ma pa i tuba,
 ma tika na bulumakau ba ta as i bura tana, nina ba kana ra tung na bali pa ia ma ra mani, ma ra viruana kana ka.
 Ma ona ra bulumakau kai ta tikai i ubu vakaina ra bulumakau kai ta ra tikai, ma i mat, io, dir a ivure ra bulumakau i laun, ma dir a tibe ra mataina ta dir par; ma dir a tibe bula ra viruana.
 Ma ona di nunure ba lua bula ra mangamangana iat kai nam ra bulumakau upi na varubu, ma nina ba kana pa i ga veva, na bali ra bulumakau ma ra bulumakau, ma na vatur vake ra viruana.
-
 Ba tikai i long tika na bulumakau, ba tika na sip, ma i doka, na bali ra kopono bulumakau ma ra ilima na bulumakau, ma ra kopono sip ma ra ivat na sip.
 A tena nilong na varkul, ma ona pa i vung ta magit boina ba da ivure ure kana nilong. Ma ona nam ra magit i long ia na laun boko pirana, ba ta bulumakau, ba ta as, ba ta sip, na vaura bali ia. Ona di babare ra tena kinakinau ba i lolobong, ma dia ubu doka, koko ra vartakun ure ra gapuna. Ona ra keake i tar vana rikai, da vartakun ure ra gapuna.
 <range>
@@ -2143,6 +2142,7 @@ tago nam uka kana tubatuba, kana olovoi ure ra pal a pakana; na va ma ra ava? Ma
 Koko una vul God, ma koko una tata vakaina ra lualua kai kaum tarai.
 Koko una muie vake ra vartabar ta ra peal vuai kaum uma ma ra polo i ra vuai ra vain. A luaina ta diat ra umana natum, a umana tutana, una tabar iau me.
 Damana una pait ia bula ma kaum nat na bulumakau ma kaum nat na sip; lavurua na bung na ki pire tinana, ma ta ra valavutuluna una tabar iau me.
+Ma avat kaugu tarai, avat a gomgom; kari koko avat a en ra kanomong i ta vavaguai di ubu kadakadal ia ara ra pui; avat a tabar ika ra umana pap me.
 Koko una vatang vanavana ra varvai vavaongo, ma koko una maravut nina i rara ma ra varvai i gegagege.
 Koko una mur ra nuknuk i ra kor upi ra kaina; ma koko una varvai maravut ta ra magit na vartakun vardada ma ra nuknuk i ra kor ika upi una pukue varara ra varkurai;
 ma koko una maravut vakuku ra luveana ta kana vavaarikai.
@@ -2848,13 +2848,6 @@ na bali bula nam i ga kap varara ta ra magit di ga vagomgom ia ure ra Luluai, ma
 Ma gala ta tikai i pait ra varpiam, ma i pait ta magit ta go diat nina ba ra Luluai i ga kure ba koko da pait ia, ma gala i ga tuptup ure, i pait ra varpiam, ma na puak ra vuai kana varpiam.
 Na kap ta sip, a tomotoina i ko kakit kan ra kikil na sip tadav ra tena tinabar ure ra tinabar na varpiam, ma ra tena tinabar na pait ra varporong bat ia ure ra magit i ga rara tana ma ra tuptup, tago pa i ga nunure; da nur vue.
 la ra tinabar na varpiam, tago a dovotina i ga rara ta ra luaina mata i ra Luluai.
-
-
-
-
-
-
-
 Ma ra Luluai i ga tata pire Moses ma i biti:
 Gala ta tikai i pait ra varpiam, ma i varpiam pire ra Luluai, ba i valunga talaina ure ra vakilang ba ra vuvung varirap, ba i ga long, ba i ga ki taun talaina,
 ba i ga varpuai ure ra magit i ga rara nina i ga na tadav ia ma i ga vavalima vavaongo tana;
@@ -2878,6 +2871,13 @@ Go iat ra vartabar na nian nina ba Aron ma ra umana natuna diat a tul tar ia tai
 Da tun varurungane ma ra dangi ta ra palariam; ba di tar pota da kap tar ia; io, da tul tar go ra tinabar na vuai na uma, a magit i ang na katkat tadav ra Luluai.
 Ma ra tena tinabar nina di ga pilak pa ia ta ra umana natuna na tul tar ia; ia ra varkurai tuktukum ba da tun vapar vue tadav ra Luluai.
 Ra lavur tinabar na vuai na uma, nina ba ra tena tinabar i tul tar ia, da vaimur vue, pa da en ia muka.
+Ma ra Luluai i ga tata pire Moses ma i biti:
+Una tata pire Aron ma ra umana natuna, ma una biti: Go iat ra varkurai ure ra tinabar na varporong; ta ra pakana di doko ra tinabar di tuntun tar ia tana, ta nam bula ra pakana da doko ra tinabar na varporong ta ra luaina mata i ra Luluai; ia ra magit i gomgom kakit.
+Ra tena tinabar nina i vartabar me na en ia; ta ra pakana i gomgom da en ia, ta ra bala na gunan ai ra pal na varbarat.
+Nina i bili ra viono tana na gomgom; gala di lingire ta gap kan ia tai ta mal, da puk vagomgom ra mal nina ra gap i ga tadav ia ta ra pakana gunan i gomgom.
+Ra la na pia nina di ga tun ia tana, da nila vue, ia kaka gala di ga kabalane ta ra la na palariam gobol da vagomgom ia, ma da puk ia ta ra gomgom na tava.
+A umana tutana parika ta ra umana tena tinabar diat a ian tana, ia ra magit i gomgom kakit.
+Pa da en muka ta tinabar na varporong nina ba di kap ra gapuna ta ra bala na pal na varbarat upi ra varporong; da vaimur vue ta ra iap.
 Go iat ra varkurai ure ra tinabar na varpiam, ia ra magit i gomgom kakit.
 Ta ra pakana di doko ra tinabar di tuntun tar ia tana, ta nam bula ra pakana da doko ra tinabar na varpiam tana, ma da apure ra gapuna ta ra umana paparai ra uguugu na vartabar.
 Ma ra tena tinabar na vartabar ma ra bira parika tana, ra taukuna nina i bira, ra bira di pulu ra balana me,
@@ -4229,6 +4229,21 @@ Damana diat ma kadia tarai dia ga vana ba ta ra ruarua na tulungen, a umana laun
 Ma ra tarai Israel ba dia tur kikil diat, dia ga vilau ta kadia kunukula; tago dia ga biti: Kan ra pia na konom pa dat bula.
 Ma ra iap i ga vana rikai tai ra Luluai, ma i ga vaimur vue ra ura mar ma a ilima na vinun na tarai nina dia ga pait ra tinabar na mi.
 Ma ra Luluai i ga tata pire Moses dari:
+Una tata pire Eleasar, natu i Aron, ra tena tinabar, upi na kap ra umana la na mi kan ra iap, ma una imire varbaiane ra iap abara; tago dia tabu;
+a umana la na mi kai go ra tarai nina dia ga pait ra kaina ma dia ga virua ure, da tut vapalar diat upi da vung vapetep tar diat ta ra uguugu na vartabar; tago dia ga tul tar diat ta ra luaina mata i ra Luluai, damana diat a tabu; ma diat a da ra vakilang pire ra tarai Israel.
+Ma Eleasar ra tena tinabar i ga kap ra umana la na mi na palariam gobol, nina diat dia ga virua dia ga tul tar diat; ma di ga tut vapalar diat upi da vung vapetep tar diat ta ra uguugu na vartabar;
+upi ra magit na varvanuknuk pire ra tarai Israel dari, ba pa ta tutana vakuku, nina vakir a bul mur tai Aron, na vana maravai upi na tul tar ra tinabar na mi ta ra luaina mata i ra Luluai, kan na da Kora ma ra taraina; da ra Luluai i ga tatike ta ra ngie i Moses.
+Ma ta ra kubakene ra kor na tarai Israel par dia ga tata mukumuk ure Moses ma ure Aron, ma dia ga biti: Amur ga doko ra tarai kai ra Luluai.
+Ma ba ra kor, na tarai dia ga tut varurung ure Moses ma ure Aron, dia ga gigira uro ta ra pal na varbarat; ma gire, a bakut i ga pulu ia, ma ra minamar i ra Luluai i ga vana rikai.
+Ma Moses ma Aron dir ga vana ta ra mata na pal na varbarat.
+Ma ra Luluai i ga tata pire Moses dari:
+Amur a tur irai kan go ra tarai upi ina vapaine lulut vue diat. Ma dir ga bura timtibum.
+Ma Moses i ga biti tai Aron: Una kap kaum la na mi, ma una vung ra iap tana kan ra uguugu na vartabar, ma una vung ra bulit i ang na katkat tana, ma una kap lolole tadav ra kor na tarai, ma una pait ra varporong ure diat; tago ra kankan kai ra Luluai i ga vana rikai ma ra kaina minait i tar vut.
+Ma Aron i ga kakap da Moses i ga vatang ia ma i ga vutvut pire ra kor na tarai; io, ra kaina minait i ga tar tur pa ia upi na monong diat, ma i ga vung tar ra bulit i ang na katkat, ma i ga pait ra varporong ure ra tarai.
+Ma i ga tur livuan ta ra umana minat ma ra umana launa; ma ra kaina minait i ga par.
+A vinun ma a ivat na arip ma lavurua na mar dia ga mat ta ra kaina minait, (ma ta ra umana mulai dia ga mat ta ra mangamangana kai Kora).
+Ma Aron i ga. lilikun pire Moses ta ra matakilalat i ra pal na varbarat; ma ra kaina minait i ga par.
+Ma ra Luluai i ga tata pire Moses dari:
 Una tata pire ra tarai Israel, ma una vatur vake ta ra umana lualua kai ra umana vuna tarai a vinun ma a ura buka, ure ra umana vuna tarai tikatikai; ma una tumu ra iang i tikatikai ta kana buka.
 Ma una tumu ra iang i Aron ta ra buka ure ra vuna tarai Levi; ma tikatika na lualua na vuna tarai na vung tika na buka.
 Ma una vung diat ta ra pal na varbarat ta ra luaina mata i ra tinata, aina dor varvarbarat tana.
@@ -4241,21 +4256,6 @@ Ma ra Luluai i ga biti tai Moses: Una vung mule ra buka kai Aron ta ra luaina ma
 Moses i ga pait ia damana; i ga pait ia da ra Luluai i ga vartuluai pirana.
 Ma ra tarai Israel dia ga tata pire Moses, ma dia ga biti: Ea, ave to na virua, ave tar rara, ave tar rara parika.
 Nina i vana maravai, i vana maravai tadav ra pal kai ra Luluai, na mat; dave avet a virua par?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Ma ra Luluai i ga biti tai Aron: Avat ma ra umana natum ma kaum apik na tarai avat a puak ra varpiam ure ra gomgom na pal; ma avat ma ra umana natum avat a puak ra varpiam ure kavava kini na tena tinabar.
 Ma ra tara na turam ta ra vuna tarai Levi, a vuna tarai kai tamam, una ben vamarave diat, upi diat a tur maravut u, ma diat a toratorom tam; ma avat ma ra umana natum avat a ki ta ra luaina mata i ra pal ure ra tinata.
 Ma diat a torom ta kaum vartuluai, ma ra vartuluai ure ra pal na mal; ia kaka, koko diat a vana maravai tadav ra umana gomgom na la ma tadav ra uguugu na vartabar, upi koko diat a mat, diat ba avat.
@@ -4647,6 +4647,7 @@ ma avat a tul tar ra tinabar di tun tar ia, a tinabar ta ra iap, a magit i ang n
 a tinabar na vuai na uma tana, ma ra tinabar na nimomo tana, ure ra bulumakau, ure ra sip, ma ure ra umana nat na sip; na da ra niluluk i diat, da ra togotogo ure;
 ma tika na me, a tomotoina, ure ra tinabar na varporong; varurung ma ra tinabar di tuntun tar ia vatikai, ra tinabar na vuai na uma tana, ma ra tinabar na nimomo tana.
 Avat a tul tar go diat tadav ra Luluai ta kavava lavur lukara, varurung ma kavava lavur tinabar na vavalima, ma kavava lavur tamarigat na vartabar, ure kavava lavur tinabar di tun tar ia, ma ure kavava lavur tinabar na vuai na uma, ma ure kavava lavur tinabar na nimomo, ma ure kavava lavur tinabar na varmaram.
+Ma Moses i ga ve ra tarai Israel ta ra lavur magit ba ra Luluai i ga vartuluai pire Moses tana.
 Ma Moses i ga tata pire ra umana luluai na vuna tarai ta ra tarai Israel, dari: Go ia ra magit ba ra Luluai i ga kure:
 ba ta tutana i kubu tar ta magit pire ra Luluai ma ra vavalima, ba i vavalima dekdek ure ta magit ba na pait ia, koko na vatamam vue kana tinata; na pait ot pa ra lavur magit i ga vatang diat.
 Tikai bula, ba ta vavina i kubu tar ta magit pire ra Luluai ma ra vavalima, ba i vavalima dekdek ure ta magit, ba i ki ta ra kuba i tamana, ba i gara boko;
@@ -4663,7 +4664,6 @@ A lavur kunubu na vavalima, ma ra lavur vavalima dekdek upi ra vinevel, kana tut
 Ma gala kana tutana i ki mut uka tana ta ra bungbung, i vatur kana lavur kunubu na vavalima ma kana lavur vavalima dekdek nina dia ki tana; i ga vatur diat tago i ga ki mut uka tana ta ra bung ba i ga valongore diat.
 Ma gala na pun vue diat namur ta nam ba i ga valongore diat, a nirara kai nam ra tutana iat.
 Go diat ra umana varkurai, nina ra Luluai i ga vartuluai tana pire Moses, livuan ta ra tutana ma kana taulai, ma livuan ta ra tutana ma natuna, a gara na vavina, ta ra kuba i tamana.
-
 Ma ra Luluai i ga tata pire Moses, dari:
 Una obo pa ra tarai Israel ta ra tarai Midian; namur una ga mat.
 Ma Moses i ga tata pire ra tarai, dari: Ta umana ta vavat diat a vaninare ra vargal upi ra vinarubu, upi diat a tut ure Midian, ma diat a pait ot pa ra varobo kai ra Luluai ta ra tarai Midian.
@@ -5271,6 +5271,7 @@ Una nuk pa go ra lavur tinata iau tul tar ia tam, ma una valongore, upi avat ma 
 Ba ra Luluai kaum God na rubat vue ra umana Tematana ta ra luaina matam ta nam ra gunan una vana tana upi una vatur vake, ma ba u ur vue diat ma u ki ta kadia gunan,
 una balaure u kan una virua ta ra kun ba u mur kadia mangamangana, ba di tar li vue diat kan ra luaina matam; ma koko una titir upi kadia lavur god vakuku dari: Go ra lavur Tematana dia lotu tadav kadia lavur god ma ra mangamangana lotu ava? Ina pait ia bula damana.
 Koko una pait ra damana tadav ra Luluai kaum God; tago dia tar lotu tadav kadia lavur god vakuku ma ra lavur bilak na mangamangana ba ra Luluai i milmilikuane; tago dia tun tar ra umana natu i diat bula, a umana tutana ma ra umana vavina, tadav kadia lavur god vakuku.
+A lavur magit iau vartuluai piram ure, una nuk pa diat upi una pait diat; koko una vot diat, ma koko una tak vue ta magit kan diat.
 Ba tika na propet na tur rikai livuan tam, ba ra tena ririvon bar, ma i vaarike ra vakilang ba ra magit na kinaian,
 ma i ot ra vakilang ba ra magit na kinaian, ma ona i tata piram dari: Boina dat a mur ra umana enana god, nina u tar tuptup ure diat, ma dat a toratorom ta diat;
 koko una kapupi ra tinata kai nam ra propet, ba kai nam ra tena ririvon; tago ra Luluai kaum God i valar u pi na nunure ba u mari ra Luluai kaum God ma ra balam par ma ra nuknukim par.
@@ -5289,7 +5290,6 @@ una ubu muka ra tarai ta nam ra pia na pal ma ra pakat na vinarubu, una li vakak
 Una vung varurue ra tabarikik tana ta ra tavul livuan ta ra pia na pal, ma una tun vue ra pia na pal ma ra iap, ma damana ra lavur tabarikik par avat a tun vakakit tar ia tadav ra Luluai kaum God. ma na da ra anguvai vat pa na mutu; koko da vatur mule.
 Ma koko una vatur vake ta ngungu magit di ga vatabue; upi ra Luluai na nur vue kana karangap na kankan, ma na mari u, ma na vapealane u, da i ga kubu tar ia ta ra lavur tamam ma ra vavalima,
 ba una kapupi ra nilai ra Luluai kaum God, upi una torom ta kana lavur vartuluai par nina iau tul tar ia tam gori, upi una pait ra magit i takodo ta ra luaina mata i ra Luluai kaum God.
-
 Avat a umana natu i ra Luluai kavava God; koko avat a te mule avat, ma koko avat a vakulkul ra tur lua na ulu i vavat ure ra minat.
 Tago avat a gomgom na tarai kai ra Luluai kavava God, ma ra Luluai i tar pilak pa avat kan ra lavur tarai par ta ra rakarakan a gunagunan upi avat kana enana tarai.
 Koko avat a en ta magit i milmilikuan.
@@ -5499,6 +5499,7 @@ ma koko una pait ta magit ta ra vavina, tago ra vavina pa i ga pait ta magit ba 
 tago i ga na tadav ia ta ra pupui; ra vavina di ga tane bat ia i ga kukula, ma pa ta na abara ba na maravut ia.
 Ba tika na tutana i na tadav ra vavina, a inip ma pa di tane bat ia boko, ma i kinim vake, ma i va tadav ia, ma di babare dir,
 io, ra tutana ba i ga va pirana na varkul pire tamana ma ra ilima na vinun na mamat na silva, ma dir a taulai, tago i ga varuva; ma i dekdek upi na vung vue ta kana nilaun par.
+Koko ta tikai na ben pa ra vavina kai tamana, ba na pala vue kana mal.
 Koko ta tikai ba i tar kinkin ra kolokina, ba ta tikai di tar poko vue ra kuruna, na ruk ta ra kivung kai ra Luluai.
 Koko ra nat na kete na ruk ta ra kivung kai ra Luluai, ma koko bula ra lavur bul mur tana diat a ruk ta ra kivung kai ra Luluai; na tuk tar ta ra vavinun na taun tarai.
 A tutana Amon ma ra tutana Moab koko dir a ruk ta ra kivung kai ra Luluai; tuk tar ta ra vavinun na taun tarai, koko ta tikai ta diat na ruk ta ra kivung kai ra Luluai, damana vatikai namur;
@@ -5524,7 +5525,6 @@ Ma ona pa u kubu tar ta magit ma ra vavalima, pa na kaina piram.
 Una mur ra lavur tinata u tar tatike, ma una pait ia, varogop ma ra magit u tar kubu tar ia ma ra vavalima tai ra Luluai kaum God, a tamarigat na vartabar, nina u tar kubu tar ia ma ra ngiem.
 Ba u vana ta ra uma na vain kai talaim, ona u mainge, una en ra vuai na vain upi una maur tana; ma koko una vung ta na ta kaum rat.
 Ba u vana ta ra uma na kon kai talaim, io, una doko pa ra tur a kon ma ra limam uka; ma koko una pakat ra kon kai talaim ma ra pakat i likokoi. A varkurai ure ra kutu varbean
-
 pa tika na vavina ma dir taulai, ma namur pa i manane mule, tago i gire tadav ta magit i kaina tana, io, na tumu tika na buk na pala varbean, ma na tul tar ia tana, ma na tul vairop vue kan ra kubana.
 Ma ba i tar vana kan ra kubana, ona i mainge, na vana ma na taulai ma ta enana tutana mulai.
 Ma ona ra vauruana tutana pa i manane, ma i tumu tar ra buk na pala varbean tana, ma i tulue kan ra kubana, ba ona ra vauruana tutana dir ga taulai me i mat ika,
@@ -5679,7 +5679,6 @@ Ma ba u ki pire nam ra lavur Tematana pa una balamat, ma ra pal a kaum pa na ngo
 a vinirua na tur vatikai ta ra luaina matam, ma una burburut ta ra bungbung na keake ma ra bungbung na marum, ma pa una nunure bulu ba na dave bar kaum nilaun;
 ta ra malana una biti, Gala na ravian! ma ta ra ravian una biti, Gala na malana! ure ra bunurut ra balam na dadadar me, ma ure ra magit ra matam na gire.
 Ma ra Luluai na vako u ta ra umana parau pi una vana mulai Aigipto, ta ra nga iau ga biti tam ba pa una gire mule; ma abara una valar ia ba una ivure mule u ta kaum lavur ebar, upi u kadia tultul na tutana ma kadia tultul na vavina, ma pa ta na na kul vake u.
-
 Go ra tinata na kunubu nina ra Luluai i ga vartuluai pire Moses ure, upi diat ma ra tarai Israel diat a pait ia ta ra gunan Moab, tika na pakana mulai ta nam ra kunubu dia ga pait ia aro Koreb.
 Ma Moses i ga oro pa ra tarai Israel par, ma i ga biti ta diat dari: Ava tar gire ra lavur magit a Luluai i ga pait ia ta ra luaina mata i vavat ta ra gunan Aigipto, tai Parao, ma ta kana lavur tultul, ma ta kana gunagunan par,
 ra lavur valavalar ra mata i vavat i ga gire, ra lavur vakilang, ma ra lavur ngala na magit na kinaian;
@@ -5708,6 +5707,7 @@ Ma ra tarai diat a biti dari: Tago dia ga piam vue ra kunubu kai ra Luluai, ra G
 ma dia ga vana ma dia ga torom ta ra umana enana god, ma dia ga lotu tadav diat, a umana god ba pa dia ga nunure diat, ma nina pa i ga togue tar ia ta diat;
 kari ra kankan kai ra Luluai i ga tut ure go ra gunan, upi na vakadik ia ma ra lavur bilak na magit di ga tumu diat ta go ra buk;
 ma ra Luluai i ga kankan ma i ga rubat vue diat kan kadia gunan, ma i ga kavavar, ma i ga ngala kana milmilikuan pire diat, ma i ga okole vue diat tar ta ra enana gunan, da i ot gori.
+Kai ra Luluai kada God ra lavur magit i pidik; ma ra lavur magit di ga vaarike, kadat ma kai ra lavur natu i dat pa na mutu, upi dat a pait ra lavur tinata ta go ra varkurai.
 Ma ba go ra lavur magit dia tar tadav u, ra magit na varvadoan ma ra magit na varvabilak, nina iau ga vaarike diat piram, ma una nuk pa diat ba u kiki livuan ta ra umana Tematana nina ra Luluai kaum God, i ga korot tar u pire diat,
 ma ba una lilikun tadav ra Luluai.kaum God, avat ma ra umana natum, ma una toratorom ta ra nilaina ta nam parika iau vartuluai piram ure ta go ra bung, ma ra balam parika ma ra nuknukim parika,
 io, ra Luluai kaum God na pala vue u kan ra kini na vilavilau, ma na mari u, ma na lilikun piram ma na ben varurue u kan ra lavur Tematana, nina ra Luluai kaum God i ga imimire vurvurbingitane u pire diat.
@@ -7772,6 +7772,7 @@ ma ra nat na bul pa i ga kapa ure; Ionatan ma David, dir ika dir ga kapa ure ra 
 Ma Ionatan i ga tul tar kana panak ma ra umana pu pire kana bul, ma i ga ve ba na kap diat ura na gunan.
 Ma ba ra bul i ga vana papa, David i ga tut rikai kan ra anguvai vat, ma i ga va timtibum, ma i ga bura ruru a utul a pakana, ma dir ga vargalum, ma dir ga tangi.
 Ma Ionatan i ga biti tai David: Una vana ma ra malmal, ma da dor ga tar vavalima ta ra luaina mata i ra Luluai, a Luluai na ki livuan ta dor, ma livuan tai ra umana natugu ma ra umana natum.
+Ma Ionatan i ga biti tai David: Una vana ma ra malmal, ma da dor ga tar vavalima ta ra luaina mata i ra Luluai, a Luluai na ki livuan ta dor, ma livuan tai ra umana natugu ma ra umana natum.
 Ma David i ga tut ma i ga vana, ma Ionatan i ga olo mulai ta ra gunan. Ma David i ga vana tadav Akimelek, ra tena tinabar aro Nob. Ma Akimelek i ga dadadar ba i ga barat David, ma i ga biti tana: Ta ra ava u vana varkolono. ma pa amur varagur ma ta tikai?
 Ma David i ga biti tai Akimelek ra tena tinabar: Ra king i ga tulue iau upi ta magit, ma i ga ve iau ba i tabu ba ta tikai na kapa ure ra magit i ga tulue iau upi ia, ba ure bula ra magit nina i ve iau tana. Ave tar kubu ma ra umana tena vinarubu, a umana barmana, ba avet a varkuvo tai ta pakana.
 Io, ona a ilima na gem dia ki piram, ba ta magit u ga vung ia, una tul tar ia tagu.
@@ -7787,7 +7788,6 @@ Ma David i ga kodop vake kadia tinata ta ra balana, ma i ga burutue Akis ra king
 Ma i ga pepepel, ma dia ga vatur ia, ma i ga ubu ra umana banbanu, ma i ga ngolangolo ra ngiene tar ta ra ivuna kabene.
 Ma Akis i ga biti tai kana umana luluai na vinarubu: Ava gire go ra tutana i longlong, ma ta ra ava ava ga ben ia uti piragu?
 Dave, iau ki na niiba vang upi ra longlong na tarai, pi kari ava kap go ra tutana pi na tata na papaua ta ra luaina matagu? Dave, go ra tutana na ruk ra kubagu?
-
 Ma David i ga vana, ma i ga lop tadav ra babang kai Adulam; ma ba ra umana turana ma diat par ta ra apik na tarai kai tamana dia ga valongore ure, dia ga vana tadav ia abara;
 ma nina ba pa i ki bulu, ba i dinau, ba i vartoto, diat par dia ga pot tadav ia, ma i ga luluai pire diat; ma dia ga papait na varogop ma a ivat na mar na tutana.
 Ma David i ga vana papa uro Mispe ta ra langun Moab, ma i ga biti tai ra king Moab: Iau lul u ba tamagu ma nagu dir a ki piram tuk tar ania ina kapa ure nina ra magit God na pait ia tagu.
@@ -7839,6 +7839,7 @@ Ba Saul ma kana tarai dia ga tikan upi ia, David i ga valongore ure, ma i ga van
 ma ba Saul i ga vanavana tai tika na papar a luana, David ma kana tarai dia ga tia vanavana tai ta ra papar maro pi diat a lop kan Saul, tago dia ga burutue. Ma ba Saul ma kana tarai dia ga to na vaninara upi diat a kinim vake David ma kana tarai,
 a tena kapkap varvai i ga pot pire Saul ma ra tinata dari: Una talil lulut tago ra tarai Pilistia dia ga tut ure ra gunan.
 Damana Saul i ga nur vue ra varkorot murmur David, ma i ga talil upi na varubu ma ra tarai Pilistia. Ma di ga vaiang nam ra pakana ba Sela-Amaklekot.
+Ma David i ga vana papa kan nam ra pakana, ma i ga ki ta ra umana gunan na bakbakit aro En-Gedi.
 Ba Saul i ga lilikun kan ra vinarubu ma ra tarai Pilistia di ga ve ba David i ga ki ta ra bil aro En-Gedi.
 Damana Saul i ga pilak pa ra utul a arip na marmar na tutana ta ra tarai Israel par, ma i ga vana upi na tikan upi David ma kana tarai ta ra umana vat, nina ra umana kuabar na me dia ki tana.
 Ma i ga pot tadav ra umana liplip na sip, ma tika na babang abara, ma Saul i ga ruk tana upi na valangalanga ra balana; ma David ma kana tarai dia ga ki ara iat ta ra umana ngovo ta ra babang na vat.
@@ -7861,7 +7862,6 @@ Boina ba ra Luluai na bali ra boina u tar pait ia piragu ma ra boina.
 Go ieri iau nunure ba a dovotina una king, ma ba di tar tul tar ra varkurai Israel upi kaum.
 Una vavalima tagu tai ra Luluai, ba pa una okole vue ra umana natugu ta ra bung ba ina mat, ma pa una pun vue ra iangigu kan ra apik na tarai kai tamagu.
 Ma David i ga vavalima damana pire Saul; ma Saul i ga lilikun ta ra kubana, ma David ma kana tarai dia ga lilikun tar ta ra gunan na bakbakit.
-
 Ba Samuel i ga mat, ra tarai Israel par dia ga pot upi diat a tangtangie, ma dia ga punang ia ta ra kubana aro Rama. Ma David i ga mareng tadav ra bil Paran.
 Ma tika na uviana tutana i ga ki aro Maon, ia kaka kana tabarikik i ga ki aro Karmel; i ga vatur vake a utul a arip na marmar na sip ma tika na arip na marmar na me; ma i ga ki gil aro Karmel upi ra varkukut na Sip.
 A iang i go ra tutana ba Nabal, ma ra iang i kana taulai Abigail. Ra vavina i ga kabinana ma a potar na vavina, ma ra tutana i ga ngangar kana tinata, ma pa i ga nunure ra varmari, ma ia ra te Kaleb.
@@ -8511,6 +8511,7 @@ Ma ra king i ga biti: Dave, ra barmana Absalom i laun boina? Ma Akimas i ga biti
 Ma ra king i ga biti: Una tur irai uboro. Ma i ga tur irai ma i ga tur vovovon ika.
 Ma ra tutana Kus i ga pot; ma ra tutana Kus i ga biti: A varvai pire kaugu luluai ra king; tago gori ra Luluai i tar pait ra varobo pire diat par dia ga tut ure u.
 Ra king i ga biti tai ra tutana Kus: Ma dave, ra barmana Absalom i laun boina? Ma ra tutana Kus i ga biti: Boina ba ra umana ebar kai kaugu luluai ra king, ma diat par dia tut ure u pi diat a vakaina u, diat a vardada ma nam ra barmana.
+Ma ra bala i ra king i ga manga mamat, ma i ga koa tutua tar ta ra bagialar ta ra pal na matakilalat, ma i ga tangi; ma ba i ga tutua vanavana i ga biti: Ui, natugu Absalom, natugu, natugu Absalom! Gala na boina gala iau ga mat ure u, ui Absalom, natugu, natugu!
 Ma di ga ve Ioab: Ea, ra king i tabun ma i tangie Absalom.
 Ma ra niuvia ta nam ra bung di ga pukue upi ra niligur pire ra tarai par; tago ra tarai dia ga valongore ba ra king i tangie natuna.
 Ma ra tarai dia ga kinao varbaiai tar ta ra pia na pal, da ra tarai dia ga vavirvir tago dia ga lop ta ra vinarubu.
@@ -8554,7 +8555,6 @@ Ma ra king i ga vana uro Gilgal, ma dir ga varagur ma Kimam; ma ra tarai Iuda pa
 Ma ra tarai Israel par dia ga vana tadav ra king, ma dia ga biti tai ra king: Ta ra ava ra umana tura i vevet ra tarai Iuda dia ga tar long pa u, ma dia ga puak vabolo ra king ma diat ta ra kubana ta ra Iordan, ma ra tarai par kai David varurung me?
 Ma ra tarai Iuda dia ga biti tai ra tarai Israel: Tago ave barniuruna ma ra king; ta ra ava ava kankan ta go ra magit? Ave tar ian laka ta ra vatar na nian kai ra king? Dave, i ga tul tar vang ta vartabar ta vevet?
 Ma ra tarai Israel dia ga biti tai ra tarai Iuda: Kavevet ra vinun na kakalai ta ra king, ma tai David bula avet a umana luaina ta vavat; ta ra ava vang ava ga nuk vaikilik pa avet? Ma vakir vang ave ga nuk value pa ia pi da ben valilikun pa kada king? Ma ra umana tinata kai ra tarai Iuda i ga manga karangap ta ra tinata kai ra tarai Israel.
-
 Ma tika na kaina tutana, a iangina Seba natu i Bikri a te Beniamin, i ga vu ra tavur ma i ga biti: Pa kaveve ta tiniba tai David, pa kaveve ta tiniba tai ra natu i Iese; ea, Israel, tikatika na tutana na vana ta kana pal na mal.
 Ma ra tarai Israel par dia ga vana kan David, ma dia ga mur Seba natu i Bikri; ia kaka ra tarai Iuda par dia ga tatabai ta kadia king, papa ra Iordan tuk urama Ierusalem.
 Ba David i ga pot ta ra kubana aro Ierusalem, ra king i ga ben pa kana vinun na tultul na vavina, nina i ga tibe diat upi diat a balaure ra pal, ma i ga varuk diat tai tika na pal nina dia ga mono bat ia; i ga tibe ra nian ure diat, ia kaka pa i ga vana tadav diat. Damana di ga banu bat diat tuk tar ba dia ga mat, ma dia ga laun uka da ra umana ua na vavina.
@@ -8865,6 +8865,20 @@ Ieosapat natu i Paruak ure Isakar;
 Simei natu i Ela ure Beniamin;
 Geber natu i Uri ure ra papar Gilead, ra langun kai Sikon ra king kai ra tarai Amor ma kai Og ra king Basan; ma tika na raprap ure ra gunan Iuda.
 Iuda ma Israel dir ga peal da ra veo ra valian, a ngala na kor diat, ma dia ga iaian, ma dia ga momamomo, ma dia ga ga.
+Ma Solomon i ga kure ra lavur gunan na varkurai papa ra Tava Alir ma tuk uro ra gunan kai ra tarai Pilistia, ma tuk tadav ra langun Aigipto; ma dia ga kap ra umana vartabar pire Solomon, ma dia ga torom pirana ta nam ra umana bung i ga laun tana.
+Ma ra nian kai Solomon ure tika na bung uka i ga dari: a utul a vinun na valavalar na bo na plaua, ma laptikai na vinun na valavalar na kon,
+a vinun na bulumakau ba di ga tabar bulu diat, ma a ura vinun na bulumakau nina dia ga ian ika ta ra bala na vura, ma tika na mar na sip; ma dia ga en bula ra umana leing na me ma ra umana are, ma ra umana kakaruk ba di ga tabar bulu diat.
+Ma Solomon i ga kure ra lavur gunagunan ta ra papar a Tava Alir mati, papa Tipsa ma i ga tuk uro Gasa; i ga kure ra lavur king ta ra papar a Tava Alir mamati, ma ra malmal i ga ki kikil ia.
+Ma Iuda ma Israel dia ga ki bulu, tikatika na tutana ta ra vavai kana davai na vain ma ta ra vavai kana lovo; i ga damana papa Dan ma tuk uro Ber-Seba ta nam ra umana bung Solomon i ga laun tana.
+Ma Solomon i ga vatur vake a ivat na vinun na arip na marmar na kuba i ra os, ma ra umana os ta diat ure kana umana kiki na vinavana ure ra vinarubu, ma a vinun ma a urua na arip na marmar na tutana nina dia ki ta ra umana os.
+Ma nam ra umana raprap dia ga balaure ra nian ure ra vatar na nian kai Solomon ma ure diat par bula nina dia ga ian ta ra vatar na nian kai Solomon, tikatika na raprap i ga varbalaurai ure kana gai iat, ma pa dia ga nuk vue ta magit na nian.
+Dia ga kap bula ra barli ma ra vura i makuk tar ta ra pakana ure, upi ai ra umana os ma ra umana os ure ra vinilau, tikatika na tutana da kana tiniba iat.
+Ma God i ga tul tar ra kabinana pire Solomon, ma ra ngala na minatoto, ma ra ninunuk ba pa i kom pit, ma i ga da ra veo ra valian.
+Ma ra kabinana kai Solomon i ga lia ta ra kabinana kadiat maro ra matana taur, ma ra kabinana kai Aigipto par.
+I ga manga kabinana ta ra tarai par; i ga lia tai Etan ra te Esra, ma Eman ma Kalkol ma Darda ra utul a natu i Makol; ma i ga rararang livuan ta ra umana Tematana nina dia ki kikil ia.
+Ma i ga vatang vaarike ra utul a arip na marmar na tinata valavalar, ma kana umana kakailai tika na arip na marmar ma a ilima diat.
+Ma i ga tata ure ra umana davai, ure ra umana tagatagal nina dia ki aro Lebanon ma ure bula ra isop nina i tavua ta ra papar a liplip na vat; i ga tata bula ure ra umana leing, ma ra umana beo, ma ra umana magit dia kakao ra pia, ma ra umana en.
+Ma ra lavur mangana tarai par maro pire ra umana king ta ra rakarakan a gunagunan, nina dia ga valongore ure kana kabinana, dia ga pot upi diat a valongore ra kabinana kai Solomon.
 Ma Kiram ra king Tiro i ga tulue kana umana tultul pire Solomon, tago i ga tar valongore ba dia ga tar ku ia pi na king ta ra kiki na king kai tamana; tago Kiram dir ga talaina tuna ma David.
 Ma Solomon i ga vartuluai pire Kiram, ma i biti:
 U nunure ba pa i ga tale David tamagu ba na pait ta pal ure ra iang i ra Luluai kana God, i vuna ta ra vinarubu nina kana umana ebar dia ga tut ure, tuk tar ra Luluai i ga tar vamolo tar diat ta ra vavai na kauna.
@@ -8883,20 +8897,6 @@ Ma Solomon i ga vatur vake a lavurua na vinun na arip na marmar na tena kinakap,
 ma i ga vatur vake bula a utul a arip ma a utul a mar na tena varbalaurai ure ra papalum, nina dia ga kure ra tarai na papalum.
 Ma ra king i ga vartuluai, ma dia ga poko ra umana ngalangala na vat nina i ngatngat ra mataina tana, upi da pait ra vunapai ra pal ma ra umana vat di ga mal ia.
 Ma ra umana tena madaka kai Solomon ma Kiram ma ra tarai Gebal dia ga poko mal diat, ma dia ga vaninare ra davai ma ra vat upi da pait ra pal me.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Ma ta ra kilala a ivat na mar ma lavutul na vinun papa nam ra kilala a tarai Israel dia ga irop kan ra gunan Aigipto, ta ra vaivatina kilala ta ra kini na king kai Solomon ure Israel, ta ra gai Siv nina ba ra vauruana gai, Solomon i ga tur pa ia pi na pait ra kuba i ra Luluai.
 Ma ra pal nina Solomon ra king i ga pait ia ure ra Luluai, i ga a vinun ma a ilima na pokono a lolovinana, ma a ilima na pokono a tababana, ma ra tuluaina i ga lavurua na pokono ma a papar.
 Ma ra mata na pal i gomgom i ga a ilima na pokono a lolovinana, varogop ma ra tababana ta ra pal i gomgom; ma i ga a ura pokono ma a papar ra tababana ta ra mata na pal.
@@ -9524,6 +9524,7 @@ Ma di ga vadiop Akab varurung ma ra umana tamana; ma Akasia natuna i ga kia vue 
 Ma Ieosapat natu i Asa i ga tur pa ia pi na king ure Iuda ta ra vaivatina kilala ta ra kini na king kai Akab ra king Israel.
 Ieosapat i ga utul a vinun ma a ilima kana kilala na nilaun ba i ga tur pa ia pi na king, ma i ga ki na king arama Ierusalem a ura vinun ma a ilima na kilala. A iang i tinata Asuba natu i Silki.
 I ga mur ra mangamangana par kai Asa tamana; pa i ga vana irai kan ia, ma i ga pait nam ba i takodo ta ra luaina mata i ra luluai; ia kaka pa di ga tak vue boko ra umana tavul a lotu; ra tarai dia ga pait boko ra tinabar ma dia ga tun ra bulit i ang na katkat ta ra umana tavula a lotu.
+I ga mur ra mangamangana par kai Asa tamana; pa i ga vana irai kan ia, ma i ga pait nam ba i takodo ta ra luaina mata i ra luluai; ia kaka pa di ga tak vue boko ra umana tavul a lotu; ra tarai dia ga pait boko ra tinabar ma dia ga tun ra bulit i ang na katkat ta ra umana tavula a lotu.
 Ma Ieosapat i ga ki na malmal ma ra king Israel.
 Ma ra umana enana papalum kai Ieosapat, ma kana ngala na niuvia, ma kana umana vinarubu, pa di ga tumu diat vang ta ra buk na tutumu vakai ure ra umana king Iuda?
 Ma i ga tul vue ra umana igoro na tutana ma ra umana igoro na vavina na lotu vakuku, nina dia ga ki boko papa ra e kai tamana Asa kan ra gunan.
@@ -9534,7 +9535,6 @@ Ma di ga vadiop Ieosapat varurung ma ra umana tamana, ma di ga punang ia varurun
 Akasia natu i Akab i ga tur pa ia pi na king ure Israel aro Samaria ta ra kilala a vinun ma lavurua ta ra kini na king kai Ieosapat ra king Iuda, ma i ga ki na king ure Israel a ura kilala.
 Ma i ga pait nam i ga kaina ta ra luaina mata i ra Luluai, ma i ga mur ra mangamangana kai tamana, ma ra mangamangana kai tinana, ma ra mangamangana kai Ieroboam natu i Nebat nina i ga varirap Israel upi ra kaina.
 I ga toratorom tai Baal, ma i ga lotu tadav ia, ma ga vakankan ra Luluai ra God kai Israel, da nam parika tamana i ga pait ia.
-
 Ma ba Akab i ga tar mat, Moab i ga tut na varpiam ure Israel.
 Ma Akasia i ga bura ba kan ra mata na kalangar ta kana bagialar arama liu ta ra kubana aro Samaria, ma i ga mait; ma i ga tulue ta umana tultul, ma i ga biti ta diat: Avat a vana ma avat a matoto tai Baal-Sebub ra god kai Ekron ba ina langalanga mulai kan go ra minait.
 Ma ra angelo kai ra Luluai i ga biti tai Elia ra te Tisbe: Una tut, ma una barat ra umana tultul kai ra king Samaria, ma una biti ta diat: Dave, pa ta God i ki Israel pi ava vana pi avat a matoto tai Baal-Sebub ra god kai Ekron?
@@ -9851,6 +9851,7 @@ Ma leoiada i ga pait ra kunubu ure ra Luluai ma ra king ma ra tarai, upi diat a 
 Ma ra tarai par ta ra gunan dia ga vana tar ta ra kuba i Baal, ma dia ga re vue; kana umana uguugu na vartabar ma kana umana tabataba dia ga pamar gigi diat, ma dia ga doko Matan ra tena tinabar kai Baal ta ra luaina mata i ra umana uguugu. Ma ra tena tinabar i ga tibe ra umana monamono ure ra kuba i ra Luluai.
 Ma i ga ting pa ra umana luluai na vinarubu, ma ra tarai Kar, ma ra umana monamono, ma ra tarai par; ma dia ga ben pa ra king kan ra kuba i ra Luluai tadav ra kuba i ra king, ma dia ga olo ta ra mataniolo kai ra umana monamono. Ma i ga ki ta ra kiki na king.
 Ma ra tarai par ta ra gunan dia ga gugu; ma ra pia na pal i ga nunure ra malmal, ba di ga doko Atalia ma ra pakat na vinarubu ta ra kuba i ra king.
+Ioas i ga laun vue lavurua na kilala ba i ga tur pa ia upi na king.
 Ioas i ga tur pa ra kini na king ta ra kilala lavurua ta ra kini na king kai Ieu; ma i ga ki na king a ivat na vinun na kilala arama Ierusalem; ma ra iang i tinana Sibia a vavina Ber-Seba.
 Ma Ioas i ga pait nam i ga takodo ta ra luaina mata i ra Luluai ta nam ra umana bung ta kana nilaun ba leoiada ra tena tinabar i ga vateten ia tana.
 la kaka pa di ga re vue ra umana tavul a lotu; ra tarai dia ga pait ra tinabar ma dia ga tun ra bulit i ang na katkat boko ta ra umana tavul a lotu.
@@ -9872,7 +9873,6 @@ Ma Ioas ra king Iuda i ga tak pa ra umana gomgom na magit nina Ieosapat ma Ieora
 Ma ra umana enana papalum kai Ioas, ma ra lavur magit i ga pait ia, pa di ga tumu diat vang ta ra buk na tutumu vakai ure ra umana king Iuda?
 Ma kana umana tultul dia ga tut na varpit ure, ma dia ga ubu Ioas ta ra pal Milo ta ra nga uro Silo.
 Ma Iosakar natu i Simeat, ma Ieosabad natu i Somer, kana ura tultul, dir ga ub ia ma i ga mat; ma dia ga punang ia varurung ma ra umana tamana ta ra pia na pal kai David; ma Amasia natuna i ga kia vue ta ra kini na king.
-
 Ta ra kilala a ura vinun ma a utul ta ra kini na king kai Ioas natu i Akasia ra king Iuda, Ieoakas natu i Ieu i ga tur pa ia pi na king ure Israel aro Samaria, ma i ga ki na king a vinun ma lavurua na kilala.
 I ga pait nam i ga kaina ta ra luaina mata i ra Luluai, ma i ga mur ra lavur kaina mangamangana kai Ieroboam natu i Nebat, nina i ga varirap Israel tana; pa i ga vana kan ia.
 Ma ra kankan kai ra Luluai i ga tut ure Israel, ma i ga nur vatikene tar diat ta ra lima i Kasael ra king Siria, ma ta ra lima i Ben-Adad natu i Kasael.
@@ -10456,21 +10456,6 @@ Ma ra ngungu vuna tarai Manase dia ga kale ra gunan Basan tuk uro Baal-Kermon ma
 Go ra iang i diat ra umana luluai ta kadia umana apik na tarai: Eper, Isi, Eliel, Asriel, Ieremia, Odavia, ma Iadiel, a umana lebe, a umana rangrangina, dia ga lue kadia umana apik na tarai.
 Ma dia ga tut na varpiam ure ra God kai ra umana tama i diat, ma dia ga anan upi ra umana god kai ra tarai na gunan, nina ba God i ga nila vue diat ta ra luaina mata i diat.
 Ma ra God kai Israel i ga vararak Pul ra king Asiria, ma Tiglat-Pileser ra king Asiria, ma i ga ben vavilavilau vue diat, ra tarai Ruben, ma ra tarai Gad, ma ra ngungu vuna tarai Manase, ma i ga agur pa diat uro Kala, Kabor, Ara, ma tadav ra tava alir Gosan, ma dia ki ie tuk gori.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 A umana natu i Levi, a umana tutana, go dital: Gerson, Koat, ma Merari.
 Ma ra umana natu i Koat go diat: Amram, Isar, Kebron, ma Usiel.
 Ma ra utul a natu i Amram go dital: Aron, Moses, ma Miriam. Ma ra umana natu i Aron go diat: Nadab, Abiu, Eleasar, ma Itamar.
@@ -10537,6 +10522,21 @@ Ma di ga padapadailam ure ra umana natu i Merari, varogop ma kadia umana apik na
 Ma ra tarai Israel dia ga tul tar ra umana pia na pal ma ra umana pia na vura ta diat pire ra tarai Levi.
 Ma di ga tul tar nam ra umana pia na pal nina di ga tar tumu vake ra iang i diat, kan ra vuna tarai Iuda, ma kan ra vuna tarai Simeon, ma kan ra vuna tarai Beniamin.
 Ma ta umana ta diat ta ra apik na tarai kai Koat dia ga vatur vake kadia umana pia na pal ta ra langun kai ra vuna tarai Epraim.
+Ma dia ga tul tar go ra umana pia na pal na bakbakit pire diat: Sekem ta ra pakana i lualuana ta ra langun Epraim ma ra pia na vura tana, Geser ma ra pia na vura tana,
+Iokmeam ma ra pia na vura tana, Bet-Koron ma ra pia na vura tana,
+Aialon ma ra pia na vura tana, ma Gat-Rimon ma ra pia na vura tana;
+ma kan ra ngungu ta ra vuna tarai Manase, Aner ma ra pia na vura tana ma Bileam ma ra pia na vura tana; go diat ure ra ibaiba ta diat ta ra apik na tarai kai Koat.
+Ma di ga tul tar go diat pire ra umana natu i Gerson kan ra ngungu ta ra vuna tarai Manase: Golan aina Basan ma ra pia na vura tana ma Astarot ma ra pia na vura tana;
+ma kan ra vuna tarai Isakar, Kedes ma ra pia na vura tana, Daberat ma ra pia na vura tana,
+Ramot ma ra pia na vura tana, ma Anem ma ra pia na vura tana;
+ma kan ra vuna tarai Aser, Masal ma ra pia na vura tana, Abdon ma ra pia na vura tana,
+Kukok ma ra pia na vura tana, ma Rekob ma ra pia na vura tana;
+ma kan ra vuna tarai Naptali, Kedes aina Galilaia ma ra pia na vura tana, Kamon ma ra pia na vura tana, ma Kiriataim ma ra pia na vura tana.
+Ma di ga tul tar go diat pire ra ibaiba ta ra vuna tarai Levi, diat ta ra apik na tarai kai Merari: kan ra vuna tarai Sebulun, Rimono ma ra pia na vura tana ma Tabor ma ra pia na vura tana;
+ma ta ra papar a Iordan maro marave Ieriko, ta ra papar a taur ta ra Iordan di ga tul tar ia pire diat kan ra vuna tarai Ruben, Beser aina ta ra bil ma ra pia na vura tana, Iasa ma ra pia na vura tana,
+Kedemot ma ra pia na vura tana, ma Mepat ma ra pia na vura tana;
+ma kan ra vuna tarai Gad, Ramot aina Gilead ma ra pia na vura tana, Makanaim ma ra pia na vura tana,
+Kesbon ma ra pia na vura tana, ma Iaser ma ra pia na vura tana.
 A umana natu i Isakar, a umana tutana, go diat: Tola, Pua, Iasub, ma Simron, a ivat diat.
 Ma ra umana natu i Tola go diat: Usi, Repaia, Ieriel, Iamai, Ibsam, ma Semuel, a umana lualua ta ra umana apik na tarai. A dekdek na apik na tarai go kai Tola; kadia niluluk ta ra e kai David i ga a ura vinun ma a ura arip ma laptikai na mar na tarai.
 A umana natu i Usi: Israkia ma ra umana natuna, Mikael, Obadia, Ioel, ma Isia, a ilima diat, a umana luluai par;
@@ -10726,6 +10726,7 @@ Go diat a umana tutana nina dia ga varagur ma David uro Siklag, ba Saul natu i K
 Dia ga varubu ma ra panak, ma dia ga. vavaian ma dia ga papanak ma ra ura lima i diat tikatikai; ma diat ma Saul kai ra vuna tarai Beniamin.
 A luaina ta diat Akieser, ma namur Ioas natu i Sema maro Gibea, Iesiel ma Pelet ra ura natu i Asmavet, Beraka, Ieu ra te Anatot;
 Ismaia ra te Gibeon, a rangrang na tutana, i ga tur varurung ma ra utul a vinun, ma i ga kure diat; Ieremia, Iakasiel, Iokanan, Iosabad ra te Gederat,
+Ismaia ra te Gibeon, a rangrang na tutana, i ga tur varurung ma ra utul a vinun, ma i ga kure diat; Ieremia, Iakasiel, Iokanan, Iosabad ra te Gederat,
 Elusai. Ierimot, Bealia, Semaria, Sepatia ra te Karup;
 Elkana, Isia, Asarel, Ioeser, ma Iasobeam, ra umana tutana ta ra apik na tarai Kora;
 Ioela ma Sebadia, ra ura natu i Ierokam maro Gedor.
@@ -10762,7 +10763,6 @@ ma kan ra papar a Iordan maro, ta ra vuna tarai Ruben ma ra vuna tarai Gad ma ra
 Go parika ra tarai na vinarubu nina dia ga mong ure ra vinarubu dia ga vana uro Kebron ma ra kopono mamainga ta ra nuknuk i diat, upi diat a vaki David pi na king ure Israel par; ma ra tarai Israel par bula i ga kopono ra nuknuk i diat ba da vaki David upi na king.
 Ma dia ga ki varurung ma David abara a utul a bung, ma dia ga iaian ma dia ga momamomo, tago ra umana tura i diat dia ga vaninara ure diat.
 Ma ra umana talai diat maro iat Isakar ma Sebulun ma Naptali, dia ga kap ra nian ta ra umana as ma ra umana kamel ma ra umana miul ma ra umana bulumakau, a gem tuna, ma ra gem di pait ia ma ra vuai na lovo, ma ra umana kura vuai na vain nina di ga vuare, ma ra polo na vuai na vain, ma ra dangi, ma ra umana bulumakau, ma ra umana sip nina ba pa dia ga luk valar pa diat, tago a gugu i ga ki ta ra gunan Israel.
-
 Ma David i ga tata pire ra umana luluai ta ra umana arip na marmar, ma pire ra umana luluai na marmar, maia, ra lavur luluai parika.
 Ma David i ga biti ta ra tarai Israel: Ona ava mulaot i tana, ma i varogop ma ra nuknuk i ra Luluai kada God, dat a vartuluai pire kada tarai nina dia ki vurvurbit boko ta ra gunan Israel, ma pire ra umana tena tinabar ma ra tarai Levi nina dia ki boko pire diat, ta kadia umana pia na pal nina ba a bala na vura i ki ta diat, upi diat a ki maravut dat;
 ma dat a kap valilikun mule ra bok na kunubu kai kada God pi na ki pire dat, tago pa da ga nuk upi ia ta ra e kai Saul.
@@ -11214,7 +11214,6 @@ Ma Solomon i ga kul varurue ra umana kiki na vinavana ure ra vinarubu ma ra uman
 Ma ra king i ga vapealane ra silva ma ra goled upi na peal da ra umana vat arama Ierusalem, ma i ga vapealane ra umana davai na tagatagal upi diat a peal da ra umana lovo ta ra male.
 Ma di ga kap ra umana os kai Solomon maro Aigipto; ra umana tena kunukul kai ra king dia ga kul diat ma tika na mangana mataina ure tika na kikil na os.
 A matai tika na kiki na vinavana ba di ga kap ia maro Aigipto, i ga da laptikai na mar na pakana silva, ma ra os di ga kul ia ma tika na mar ma a ilima na vinun na pakana silva; ma ra umana king kai ra tarai Ket ma kai ra tarai Siria dia ga kul diat pirana.
-
 Ma Solomon i ga nuknuk boko upi na pait ra pal ure ra iang i ra Luluai. ma tika na pal na king bula.
 Ma Solomon i ga tibe lavurua na vinun na arip na marmar na tutana pi diat a puak ra umana kinakap, ma lavutul na vinun na arip na marmar na tutana pi diat a mumut na vat ta ra umana luana, ma i ga tibe a utul a arip ma laptikai na mar upi diat a kure diat.
 Ma Solomon i ga vartuluai uro pire Kiram ra king Tiro, ma i ga biti: Da u ga mari David tamagu, ma u ga tulue ra umana davai na tagatagal pirana upi na pait ra kubana me, damana una mari iau.
@@ -11232,6 +11231,7 @@ natu i ra vavina ta ra vuna tarai Dan, ma tamana a tutana Tiro, nina i la muka t
 Ma nam ra vit, ma ra barli, ma ra dangi, ma ra polo na vuai na vain, nina ba kaugu luluai i ga varvai ure, boina ba na tulue pire kana umana tultul;
 ma avet a bual ra umana davai aro Lebanon, nina ba na topa kaum papalum, ma avet a alire diat ta ra umana gokara ta ra ta tuk uro Iopa, ma una kap pa diat urama Ierusalem.
 Ma Solomon i ga luk ra umana vaira parika nina dia ga ki ta ra langun Israel, da David tamana i ga luk diat; ma dia ga da tika na mar ma a ilima na vinun ma a utul a arip ma laptikai na mar.
+Ma i ga tibe lavurua na vinun na arip na marmar upi diat a puak ra umana kinakap, ma lavutul na vinun na arip na marmar upi diat a mumut na vat ta ra umana luana, ma utul a arip ma laptikai na mar upi diat a kure ra tarai na papalum.
 Ma Solomon i ga tur pa ia pi na pait ra kuba i ra Luluai arama Ierusalem, ta ra ul a buana Moria, ta ra pakana nina ba ra Luluai i ga tur kapet pire David tamana tana, ra pakana nina David i ga kul vaninare ta ra tavul a rararama vuai kai Ornan ra te Iebus.
 Ma i ga tur pa ra papalum ta ra vauruana bung ta ra vauruana gai ta ra vaivatina kilala ta kana kini na king.
 Go diat a umana valavalar kai Solomon ure ra papalum ta ra kuba i God: ba di ga valar ia ma ra mangana valavalar lualua, i ga da a vinun ma a ilima na pokono ra lolovinana, ma a ilima na pokono ra tababana.
@@ -11478,7 +11478,6 @@ Ma Abia i ga korot mur Ieroboam, ma i ga kap vue ra umana pia na pal kan ia, Bet
 Ma Ieroboam pa i ga ongor mulai ta ra umana bung kai Abia. Ma ra Luluai i ga ub ia ma i ga mat.
 Ma Abia i ga ongor vanavana, ma i ga taule ra vinun ma a ivat na vavina, ma i ga vangala a ura vinun ma a ura bul tutana ma a vinun ma laptikai na bul vavina.
 Ma ra umana enana papalum kai Abia, ma kana mangamangana, ma kana umana tinata, di ga tumu diat ta ra buk kai ra propet Ido.
-
 Ma di ga vadiop Abia varurung ma ra umana tamana, ma di ga punang ia ta ra pia na pal kai David, ma Asa natuna i ga kia vue ta ra kini na king; ma ta kana e ra gunan i ga ki na malmal a vinun na kilala.
 Ma Asa i ga pait nam i ga takodo ma i ga boina ta ra luaina mata i ra Luluai kana God;
 tago i ga re vue ra umana uguugu na vartabar kai ra umana vaira na god, ma ra umana tavul a lotu, ma i ga bubur ra umana pagapaga, ma i ga mut vue ra umana tabataba i Asera,
@@ -11493,6 +11492,7 @@ Ma Asa i ga kail tadav ra Luluai kana God, ma i ga biti: Luluai, u kaka u pait v
 Ma ra Luluai i ga ubu ra tarai Etiopia ta ra luaina mata i Asa ma ra tarai Iuda; ma ra tarai Etiopia dia ga vilau.
 Ma Asa ma ra tarai nina dia ga varagur me dia ga korot mur diat tuk aro Gerar, ma ra tarai Etiopia dia ga virua ma pa ta tikai ta diat i ga laun valili; ma dia ga kaina ta ra luaina mata i ra Luluai, ma ta ra luaina mata i kana tarai na vinarubu; ma dia ga kap vue ra ngala na tabarikik.
 Ma dia ga ubu ra lavur pia na pal kikil Gerar, tago a bunurut ure ra Luluai i ga tadav diat; ma dia ga vakaina ra umana pia na pal upi ra tabarikik ta diat, tago i ga ngala muka.
+Ma dia ga vakaina ra umana liplip na vavaguai, ma dia ga ra pa ra peal sip ma ra peal kamel, ma dia ga lilikun urama Ierusalem.
 Ma ra Tulungea i God i ga ki tai Asaria natu i Oded,
 ma i ga vana upi na barat Asa, ma i ga biti tana: Asa, ma ra tarai Iuda ma Beniamin, avat a valongore iau; a Luluai i ki pire vavat ba ava ki pirana; ma ona avat a tikan upi ia, na ki pi avat a tikan tadav ia; ma ona ava vana kan ia, na vana kan avat.
 I tar vavuan ba pa ta dovot na God pire Israel, ma pa ta tena tinabar ba i varvartovo, ma pa ta tinata na vartovo;
@@ -12362,12 +12362,6 @@ Sadok natu i Imer i ga mamal ta kadia ngu na papalum, maravai ta ra kubana iat. 
 Kanania natu i Selemia ma Kanun ra valaptikaina natu i Salap dir ga mal pa ta ra tika na pakana ta kana ngu na papalum. Ma Mesulam natu i Berekia i ga mamal ta kana ngu na papalum, maravai ta kana pakana pal.
 Malkia, tikai ta diat ra umana tena madaka ta ra goled, i ga mamal ta kana ngu na papalum, ma i tuk tar ta ra kuba i ra umana tena papalum ta ra pal i gomgom, ma ra kuba i ra umana tena kunukul, ta ra pakana i tur vartalai ma ra Mataniolo na Niluluk, ma tuk tar ta ra pakana pal arama ta ra ngu na liplip.
 Ma ra umana tena madaka na goled ma ra umana tena kunukul dia ga mamal livuan ta ra pakana pal arama ta ra ngu na liplip ma ra Mataniolo na Sip.
-
-
-
-
-
-
 Ma ba Sanbalat i ga valongore ba ave ga pait ra liplip na vat, i ga kankan, ma i ga ngangal na kulot, ma i ga kulume ra umana Iudaia.
 Ma i ga tata ta ra luaina mata i ra umana turana ma ra tarai na vinarubu Samaria, ma i ga biti dari: Ava ra magit go ra umana bilua na Iudaia dia pait ia? Diat a pait bar ra liplip ure diat? Diat a pait ra tinabar bar? Diat a vaip ia ta ra kopono bung vang? Dave, diat a valaun mule ra umana vat ta ra ul a puputa, tago dia tar dodo?
 Io, Tobia ra te Amon i ga tur maravai pirana, ma i ga biti dari: Ma go ra an dia pait ia, gala tika na leing na pap na vana tana, gala na re vue kadia liplip na vat.
@@ -12385,6 +12379,12 @@ Ma iau ga gire, ma iau ga tut, ma iau ga biti ta ra umana ngalangala, ma ta ra u
 Ma ba kaveve umana ebar dia ga valongore ba ave ga matoto tana, ma ba God i ga noe vue kadia varpit, avet par ave ga talil mulai ta ra liplip na vat upi kaveve papalum tikatikai.
 Ma papa nam ra bung ta umana ta kaugu umana tultul dia ga ongor ta ra papalum, ma ra ibaiba dia ga vature ra umana rumu, ma ra umana ramravit, ma ra umana panak, ma ra umana ongaongoi; ma ra umana tena varkurai dia ga tur namur ta ra tarai Iuda par.
 Diat dia ga pait ra liplip ma diat dia ga kakap dia ga ongor mat, ma diat par dia ga papalum ma tika na lima i diat, ma dia ga vature kadia vargal ma ta ra tikai.
+Ma diat par ra umana tena pait liplip dia ga vi pit ma ra pakat na vinarubu, ma damana dia ga papalum. Ma nina i vu ra tavur i ga tur piragu.
+Ma iau ga biti ta ra umana ngalangala ma ra umana tena varkurai, ma ta ra tarai par dari: Ra papalum i ngala ma i tup ia, ma da tur varbaiai ta ra liplip, tikai i tur vailik kan ta ra tikai;
+ba ava valongore ra tavur tai tika na pakana, boina avat a vana tadav avet; kada God na varubu maravut dat.
+Damana ave ga ongor ta ra papalum; ma tika na ngungu tarai dia ga vatur ra rumu papa ra kaukau tuk tar ta ra pakana bung a umana tagul dia vana rikai tana.
+Ma ta nam ra bung iau ga biti bula ta ra tarai dari: Boina ba ra tarai par, tikatikai ma kana tultul, diat a va Ierusalem, upi diat a mono ra marum ure dat, ma na keake diat a papalum.
+Io, damana avet ma ra umana turagu, ma kaugu umana tultul, ma ra umana monamono nina dia mur iau bula, pa ta tikai ta vevet i ga ule vue kana mal, ma avet par ave ga kap kaveve vargal.
 Io, a ngala na tinata na vartakun kai ra tarai ma kadia umana taulai i ga vana rikai ure ra umana tura i diat, a umana Iudaia.
 Tago ta umana dia ga biti: Avet ma ra umana natu i vevet, a umana tutana ma ra umana vavina, mangoro avet; boina avet a vila pa ra kon, upi avet a ian ma avet a laun.
 Ta umana bula dia ga biti: Ave tar kail ra mani, ma ave tar noe tar kaveve pia na uma ma kaveve umauma na vain, ma ra umana kuba i vevet; boina avet a nuk upi ra kon, tago ra mulmulum.
@@ -12490,11 +12490,11 @@ Go diat dia ga tikan upi ra iang i diat ta ra buk na vuna tarai pire diat di ga 
 Ma ra luluai na gunan i ga biti ta diat ba koko diat a en ra magit i gomgom tuna, tuk tar ta ra bung tika na tena tinabar na tut rikai upi na vavaarikai ma ra Urim ma ra Tumim.
 Ma diat ra tarai par di ga luk guve diat ba a ivat na vinun ma a ura arip ma a utul a mar ma laptikai na vinun ot,
 ma kadia lavur tultul na tutana ma kadia lavur tultul na vavina, lavurua na arip ma a utul a mar ma a utul a vinun ma lavurua diat; ma kadiat a ura mar ma a ivat na vinun ma a ilima na tena kakailai bula, a tarai ma ra vaden.
-Kadia lavur os, lavurua na mar ma a utul a vinun ma laptikai; kadia lavur miul, a ura mar ma a ivat na vinun ma a ilima;
-kadia lavur kamel, a ivat na mar ma a utul a vinun ma a ilima; kadia lavur as, laptikai na arip ma lavurua na mar ma a ura vinun ot.
+Kadia lavur os, lavurua na mar ma a utul a vinun ma laptikai; kadia lavur miul, a ura mar ma a ivat na vinun ma a ilima; kadia lavur kamel, a ivat na mar ma a utul a vinun ma a ilima; kadia lavur as, laptikai na arip ma lavurua na mar ma a ura vinun ot.
 Ma ta umana lualua na apik na tarai dia ga vartabar ure ra papalum. A luluai na gunan i ga tul tar tika na arip na marmar na pal a, mani i goled ta ra vuvuvung na mani, ma a ilima na vinun na la, ma a ilima na mar ma a utul a vinun na mal na tena tinabar.
 Ma ta umana lualua na apik na tarai dia ga tul tar a ura vinun na arip na marmar na pal a mani i goled ta ra vuvuvung na mani, ma tika na arip na kilogram (a ura arip ma a ura mar na paun) na silva.
 Ma ra tarai par dia ga vartabar ma a ura vinun na arip na marmar na pal a mani i goled, ma ra lavuvat na mar na kilogram (a ura arip na marmar na paun) na silva, ma laptikai na vinun ma lavurua na mal na tena tinabar.
+Damana ra umana tena tinabar, ma ra tarai Levi, ma ra umana monamono na matakilalat, ma ra umana tena kakailai, ma ta umana ta ra tarai, ma ra tarai na papalum ta ra pal i gomgom, ma ra tarai Israel par, dia ga kiki ta kadia lavur pia na pal. Ma ba i ga vut ra gai lavurua, a tarai Israel par dia ga ki ta kadia lavur pia na pal.
 Ma ra tarai par dia ga vana varurung ma ra kopono nuknuk i diat ta ra bala na taman pire ra Mataniolo na Tava; ma dia ga ve Esra ra tena tutumu upi na vila pa ra buk na varkurai kai Moses, nina ra Luluai i ga vartuluai tana pire ra tarai Israel.
 Ma Esra ra tena tinabar i ga kap ra buk na varkurai ta ra kivung, pire ra tarai ma ra vaden, ma pire diat par dia valongore ma ra minatoto, ta ra luaina bung ta ra gai lavurua.
 Ma i ga luluk tana ta ra bala na taman pire ra Mataniolo na Tava, i ga tur pa ia ta ra malana ikilik ma i ga tuk tar ta ra keake i ki tur, ta ra luaina mata i ra tarai ma ra vaden ma nina i ga tale diat ra minatoto tana; ma ra talinga i ra tarai par dia ga ki na valongor upi ra tinata ta ra buk na varkurai.
@@ -12550,6 +12550,7 @@ ma kaveve umana king, ma kaveve umana luluai, ma kaveve umana tena tinabar, ma r
 Tago pa dia ga torom tam ta kadia e na varkurai, ma ure kaum ngala na varmari ba u ga tul tar ia ta diat, ma ta ra gunan i ngala ma i boina nina u ga tabar diat me; ma pa dia ga vana tapuku kan kadia lavur bilak na mangamangana.
 Ea, avet ra umana tultul gori; ma ure ra gunan nina u ga tul tar ia ta ra umana tama i vevet upi diat a en ra vuaina ma ra lavur bo na magit tana, ea, ave ki na tultul tana.
 Ma ra umana king u ga tibe diat ba diat a kure avet ure kaveve varpiam dia vatur vake ra ngala na tabarikik tana; dia kure ra pal a paka i vevet bula, ma kaveve lavur vavaguai, da dia mainge, ma ave ki na malari tuna.
+Ma ure go ra lavur magit ave pait ra dovot na kunubu, ma ave tumu ia; ma kaveve umana luluai, ma kaveve tarai Levi, ma kaveve umana tena tinabar, dia pait kadia vakilang na bulit tana.
 Diat dia ga pait kadia vakilang na bulit tana, go diat; Nekemia ra luluai na gunan natu i Kakalia, Sedekia,
 Seraia, Asaria, Ieremia,
 Paskur, Amaria, Malkia,
@@ -12589,7 +12590,6 @@ damana bula ra luaina ta kaveve umana bul tutana, ma ta kaveve lavur vavaguai, d
 ma upi avet a kap ra luaina plaua, ma ra lavur tinabar na tutuluai, ma ra vuai ra lavur mangamangana davai, ma ra vain ma ra dangi, tadav ra umana tena tinabar ta ra umana pakana pal ta ra kuba i kaveve God; ma ra vavinun na pakana ta ra vuai ra pia tadav ra tarai Levi, tago ra tarai Levi dia varurue ra vavinun na pakana ta ra lavur pia na pal ta kaveve umauma.
 Ma ra tena tinabar natu i Aron diat a varagur ma ra tarai Levi ba ra tarai Levi dia vila pa ra vavinun na pakapakana; ma ra tarai Levi diat a kap ra vavinununa ta ra vavinun na pakapakana ta ra kuba i kaveve God, ta ra palpal ta ra pal na vuvuvung.
 Tago ra tarai Israel ma ra tarai Levi diat a kap ra vartabar di tultulue, ta ra kon ma ra vain ma ra dangi, ta ra umana pakana pal nina ra umana la ure ra pal i gomgom dia tur tana, ma damana ra umana tena tinabar nina dia kudakudar, ma ra umana monamono na matakilalat, ma ra umana tena kakailai; ma pa avet a nur vue ra kuba i kaveve God.
-
 Ma ra umana luluai kai ra tarai dia ga ki Ierusalem; ma ra tarai par bula dia ga ilailam upi da agur pa ta tikai ta ra vinvinun na tarai upi na ki Ierusalem ra pia na pal i gomgom, ma ra lavuvat dia tur valili diat a ki ta ra lavur enana pia na pal.
 Ma ra tarai dia ga pite pa ra umana tutana par nina dia ga tul tar diat iat ma ra minariga upi diat a ki Ierusalem.
 Io, go ra umana luluai na langun dia ga ki Ierusalem; ma ta ra umana pia na pal Iuda diat par dia ga ki, tikatikai ta kana pia, ta kadia umana pia na pal: Israel, ra umana tena tinabar, ma ra tarai Levi, ma ra tarai na papalum ta ra pal i gomgom, ma ra umana bul mur ta ra umana tultul kai Solomon.
@@ -13890,14 +13890,6 @@ I va ta ra malur i ra umana davai, Ba i parau ta ra titiparar ta ra lum.
 A umana davai dia malmalur dia tuba bat ia; Ma ra umana iara ta ra papar a tava dia tur kikil ia.
 Ea, pa i burut ba ra tava i lovon; Ma ba ra Iordan i noro ta ra ngiene i tur patuan ika.
 Dave, i tale ta tikai ba na kinim ia ba i bobe bat ia, Ma na al pa ia ma ra vinau ta ra bilauna?
-
-
-
-
-
-
-
-
 Dave, una il ra pukpuk ma ra ngie na il, Ba una vi ra karameana ma ra kuara?
 Dave, una vung ra vinau ta ra bilauna, Ba una go laka ra pagupagu na ngiene ma ra rumu?
 Dave, na lul vovo pa u, Ba na tata vovovon piram?
@@ -13924,6 +13916,14 @@ Di varpakane ra pal i ra pakana, I ki bulu tana, ma i dekdek upi da tak vue.
 A balana i leo da ra vat, I leo da ra vat na uduudu.
 Ba i tut, a umana rangrang na tutana dia burut, Dia dadadar ari i ubuubu lup ta ra ta.
 A pakat na vinarubu pa i topa ta magit, Damana bula ra rumu ma ra pu ma ra magit i mangi tuna.
+A palariam i da ra kubul pirana, Ma ra palariam gobol i da ra davai i maroto.
+Pa na lop kan ra pu; Ma ra umana lika dia da ka ra timul a kunai pirana.
+A umana ram dia da ra vuvur; Ma i nongone ke ra umana rumu dia bebe.
+A balana i da ra umana epene vat dia mangi; I va da ra gegege tapiok ta ra pikai.
+I vakakapal ra ta da ra kabala; I vurue ra lamanana da di vurue ra vamong ta ra kaka.
+A taina i pua murmur tana, Ma ta tikai na nuk ia ba ra ta iat i pua.
+Pa ta magit i varogop me ta ra rakarakan a gunagunan, Tago pa i nunure ra bunurut.
+I gire ra lavur ngala na magit; I king ure ra lavur magit i kolakolo.
 Ma Iob i ga tata bali ra Luluai, ma i ga biti:
 Iau nunure ba u pait valar pa ra lavur magit parika, Ma i dekdek ba da tur bat ra nuknukim.
 To ia i ive ra kabinana ma ra tuptup? Iau ga tata ma ra tuptup Ure ra umana magit nina ba kaugu kabinana pa i ga tale ba na kodop vake.
@@ -13959,6 +13959,7 @@ Una puar diat ma ra buka na palariam, Una pamar gigi diat da ra la na pia.
 Kari avat a matoto, a umana king, Avat a kapupi ra varpit, a umana tena varkurai mamati ra pia.
 Avat a toratorom tai ra Luluai ma ra bunurut, Avat a gugu ma ra nidadar.
 Avat a galum natuna, kan na kulot, Ma avat a virua na nga, Tago kana kankan na arikai lulut. Diat dia nurnur tana dia ti doan.
+
 Luluai, kaugu umana ebar dia tar peal! Mangoro dia tut na tur varbat ure iau.
 Mangoro dia biti ure iau dari: Pa ta maramaravut kai God pirana. Sela.
 Ma u, Luluai, u a ramravit kikil iau; U kaugu minamar, ma u vatur ra ulugu urama.
@@ -14049,7 +14050,6 @@ A umana tena varpiam diat a talil ta ra ruarua na tulungen, Maia pa, diat par a 
 Tago diat dia ki na niiba vakir da nuk vue diat vatikai, Ma pa na rara tukum nam ba ra umana luveana dia nuknuk upi ia.
 Luluai, una tut; koko ra tarai diat a uvuvia; Boina ba da kure ra umana Tematana ta ra luaina matam.
 Luluai, una vaburut na kaia diat; Boina ba ra lavur Tematana diat a nunure ba diat a tarai ka. Sela.
-
 Luluai, ta ra ava u tur vavailik? Ta ra ava u ki ivai ta ra kilala na purpuruan?
 A tena varpiam i malamala ngala, ma di korot mur tuna ra luveana; Boina ba diat a virua mulai ta ra magit dia varpit ure.
 Tago ra tena varpiam i langlang ta kana lavur mamainga, Ma ra tena vavaranai i piam vue ra Luluai, ma i vul ia bula.
@@ -14075,6 +14075,7 @@ Ra Luluai i ki ta kana pal tabu, Ra Luluai, kana kiki na king i tur arama ra bal
 Ra Luluai i valar ra umana tena takodo. Ma ra tulungeana i pidimuane ra tena varpiam ma nina bula i varvakaina.
 Na vapeal ra umana kun pire ra umana tena varpiam; A iap ma ra pakar ma ra malamalapang na vuvu, nam kadia tiniba.
 Tago ra Luluai i takodo, I mainge muka ra mangamangana takodo; A umana tena takodo diat a gire ra matana.
+
 Luluai, una maramaravut, tago ra tena lotu i tar panie; Tago diat i dovot ra maukua i diat dia par pire ra umana natu i ra tarai.
 Dia tatike ra magit vakuku ka, tikatikai dir ma talaina; Dia tata na varmananai vavaongo, ma ra bala i diat dir enana ma kadia tinata.
 Ra Luluai na nila vue ra ngie i diat par dia tata na varmananai vavaongo, Ma ra karamea i diat dia vangala vakuku kadia tinata.
@@ -14088,8 +14089,7 @@ Luluai, na tuk vingai bar? Una valubane vatikene iau vang? Aivia ra bung boko un
 Aivia ra bung boko ina nununuk ta ra balagu, Ma ra niligur na ki ta ra balagu ra bungbung par? Aivia ra bung boko kaugu ebar na ngala ta mimir?
 Luluai, kaugu God, una nuk pa iau, ma una torom tagu; Una vakapa ra kiau na matagu kan ina diadiop ma ra niva na minat;
 Kan kaugu ebar na biti: Iau tar uvia pa ia; Kan kaugu lavur ebar diat a manga gugu ba iau takari.
-Ma iau tar nurnur ta kaum varmari; A balagu na manga gugu ta kaum varvalaun;
-Ina kakailai tadav ra Luluai, Tago i tar vapeal kana bo na mangamangana piragu.
+<range>
 A nuknuk i ra lunga dari: Pa ta God. Di tar vakaina kadia lavur mangamangana, di tar manga vabilak diat; Pa ta tikai ba na pait ra boina.
 Ra Luluai i gigira ba marama ra bala na bakut, ma i na tadav ra umana natu i ra tarai. Upi na gire ba ta umana dia minana bar, Ma diat a tikan upi God.
 Diat parika dia tar vana irai; dia tar dur par. Pa ta na ba i pait ra boina; pa ta tikai ka.
@@ -14128,6 +14128,7 @@ Dia varogop tuna ma ra leon i mulmulum upi ra ana virua, Ma dia da ra nat na leo
 Luluai, una tut, Avat a tur varmatam, ma una ub diat. Una valaun iau ma kaum pakat na vinarubu kan ra tena varpiam;
 Ma kan ra tarai ma ra limam, Luluai, Kan ra tarai ta go ra rakarakan a gunagunan ba kadia tiniba i tur ta go ra nilaun uka, Ma kan diat ba u vabuka ra bala i diat ma kaum ngatngat na tinabar; A nuknuk i diat i ngo, tago mangoro na natu i diat, Ma ra ibaiba na tabarikik kadiat dia tibe tar ia ta ra umana natu i diat.
 Ma boina ba ina gire ra matam ure ra mangamangana takodo; Ba ina tavangun, boina ba na ngo ra nuknukigu ta ra malalarim.
+
 Luluai, ra dedekigu, iau mari u.
 Ra Luluai ia kaugu vat i ta, kaugu pal na bakbakit, ma kaugu tena valaun; Kaugu God, kaugu padikat na vat i ta, ina rivarivan tana. Kaugu ramravit, ma ra dekdek iau lalaun tana, kaugu pal na rivarivan i manga tuluai urama.
 Ina kail tadav ra Luluai, nina i topa ia ba da pite pa ia, Ina laun kan kaugu lavur ebar.
@@ -14249,7 +14250,6 @@ Tago ra Luluai iat i vatur vake ra varkurai; Ma ia iat ra Luluai kai ra lavur vu
 Diat par dia tubu ta ra rakarakan a gunagunan diat a ga ian ma diat a ga lotu; Diat par dia to na mat, diat a va timtibum pirana, Maia pa, nina bula ba i mama valaun mule.
 Tika na taun tarai na torom tana; Ma da varvai ure ra Luluai pire ra taun tarai namur.
 Diat a vut, ma diat a varvai ta kana mangamangana takodo. Pire ra tarai ba da kava diat boko, Diat a vaarike ba i tar pait ia.
-
 Ra Luluai kaugu tena varbalaurai; pa ina iba upi ta magit.
 I vadiop iau ta ra vura i lubalubang, I agure pa iau ta ra papar a tava na ningo.
 I valagar pa kaugu nilaun; I lue rap iau ta ra lavur nga i ra mangamangana takodo ure ra iangina.
@@ -14334,6 +14334,7 @@ A nilai ra Luluai i vadadar ra bil, Ra Luluai i vadadar ra bil Kades.
 A umana me dia kakava ta ra nilai ra Luluai, A nilai ra Luluai i rama vue ra lavur mapina davai ta ra pupui. Ma ra lavur mangana par ta ra kubana dia biti: Variru!
 Ra Luluai i ga ki na king ta ra lovon ta, Maia pa, ra Luluai i ki na king pa na mutu.
 Ra Luluai na tul tar ra dekdek ta ra taraina; Ra Luluai na vadoane ra taraina ma ra malmal.
+
 Ina pite vangala pa u, Luluai; tago u tar al vatut iau, Ma pa u mulaot ba kaugu umana ebar diat a gugu ma iau.
 Luluai kaugu God, Iau ga tangi tadav u, ma u tar valagar pa iau.
 Luluai, u tar vatutua ra tulungeagu kan ra ruarua na tulungen; U tar valaun iau kan diat dia kuba ta ra tung na minat.
@@ -14371,7 +14372,6 @@ Da pite pa ra Luluai, Tago i tar vaarike kana enana varmari tagu ta ra dekdek na
 Ma iau, ta kaugu nirut, iau ga biti dari: Di tar vamutue iau ta ra luaina matam; Ma u ga valongore ke kaugu lavur nilul vovo, Ba iau ga tangi tadav u.
 Avat a mari ra Luluai, avat par kana tarai na lotu; Ra Luluai i vaale bat ra dovot na tarai, Ma i manga balbali pire diat dia malamala luluai.
 Avat a ongor, ma koko avat a burut, Avat par ba ava nurnur upi ra Luluai.
-
 I ti doan nina ba di tar pun vue kana mangamangana varpiam, nina ba di tar tuba kana nirara.
 I ti doan nam ra tutana ba ra Luluai pa i vatang tar kana lavur varpiam tana, Ma nina ba pa ta vaongo i ki ta ra tulungeana.
 Ba iau ga ive kaugu mangamangana i tar rabu ra pakagu Ure kaugu niriri ta ra bung parika.
@@ -14405,6 +14405,7 @@ Upi na valangalanga ra tulungea i diat kan ra minat. Ma na tabar valaun diat ta 
 A tulungea i dat i tar ki nunur upi ra Luluai; Ia iat kada maramaravut ma kada. ramravit.
 Tago ra bala i dat na manga gugu tana, Tago da tar nurnur ta ra gomgom na iangina.
 Luluai, boina ba kaum varmari na ki pire vevet, Tago ave tar nurnur tam.
+
 Ina pite pa ra Luluai ta ra bungbung par, Ma kana pite varpa na ki vatikai ta ra ngiegu.
 A balagu na langlang tai ra Luluai; Diat i madu ra bala i diat diat a valongore, ma diat a ga.
 Ea, dat varurung, dat a pite pa ra Luluai, Ma dat par dat a tata vangala pa ra iangina.
@@ -14427,7 +14428,6 @@ A tena takodo i kairane mangoro na magit na varmonong, Ma ra Luluai i valangalan
 I vaale bat ra uruna par, Pa ta tikai i tabubur.
 Ra kaina mangamangana na ubu ra tena varpiam, Ma da kure diat dia milikuane ra tena takodo.
 Ra Luluai i kul bat ra nilaun kai kana umana tultul, Ma pa da takun ta tikai ta diat dia nurnur tana.
-
 Luluai, una tata maravut iau ure diat dia takun iau, Una tur bat diat dia tut na vinarubu ure iau,
 Una tak pa ra ramravit ma ra bakbakit, Ma una tut upi una maravut iau.
 Una ele pa ra rumu, ma una pore bat ra nga ure diat dia korot mur iau, Una biti ta ra tulungeagu dari: Iau kaum valavalaun.
@@ -14456,6 +14456,7 @@ Koko diat a nuknuk ia dari: Io, damana ave mainge; Koko diat a biti: Ave tar kon
 Boina ba diat par dia gugu ta kaugu kinadik, diat a vavirvir ma diat a ruva ka; Boina ba diat dia malamala luluai piragu, diat a vavauluvai ma ra niruva ma ma ra vavirvir.
 Boina ba diat dia maravut kaugu takodo na vavaarikai, diat a ngenge ma ra gugu, ma diat a ga; Maia, diat a biti vatikai dari: Da pite vangala pa ra Luluai, Nina i gugu ta ra tinavua kai kana tultul.
 Ma ra karameagu na varvai ure kaum mangamangana takodo, Ma ure kaum pite varpa ra bungbung parika.
+
 A varpiam i varvai dari ta ra bala i ra tena varpiam ba Pa ta bunurut ure God ta ra luaina matana.
 Tago i manane vavaongo pa ia ta ra luaina matana, dari: Ba pa da gire tadav kana varpiam, ma pa da milikuane.
 A tinata nina i irop ta ra ngiene i kaina ma i vavagu; Pa i kabinana mulai upi na pait ra boina.
@@ -14468,7 +14469,6 @@ Tago ra vunapai ra nilaun i tur piram, Ma ta kaum kapa ave na ilam tadav ra kapa
 Koko una ngo ma kaum varmari pire diat dia nunure u; Ma kaum mangamangana takodo na vala tadav diat i dovot ra bala i diat.
 Koko nina i malamala luluai na rua vakaina iau, Ma koko ra tena varpiam na korot vue iau.
 A umana tena varpiam dia tar bura; Di tar rapue diat, ma i dekdek upi diat a tut mulai.
-
 Koko u ngarangarao ure ra umana tena varpiam, Ma koko u varngu ure diat dia pait ra mangamangana gegagege.
 Tago i maravai ba da raut kutu vue diat da ra vura, Ma diat a makuk boko da ra davai i lubalubang.
 Una nurnur tai ra Luluai, ma una pait ra boina ka; Una kiki ta ra gunan ma una mur ra dovotina.
@@ -14509,6 +14509,7 @@ Una nuk pa ra tutana i ko tuna, ma una gire ra dovot na tutana; Tago a tutana na
 Ma ra umana tena vana rara diat a virua varurung, Ra umana bul mur ta diat, da vamutue diat.
 Ma ga ra valavalaun kai ra umana tena takodo i arikai tai ra Luluai; Ia iat kadia pal na bakbakit ta ra e na purpuruan.
 Ma ra Luluai na maravut diat ma na valaun diat; Na valangalanga diat kan ra umana tena varpiam, ma na valaun diat, Tago dia tar rivarivan tana.
+
 Luluai, koko una pit iau ta kaum ngala na kankan; Ma koko una virit iau ta kaum ngangal na kulot.
 Tago kaum umana pu dia tur vadekdek iau, Ma ra limam i mamat i tagu.
 A pal a pakagu pa i lagar bulu ure kaum kankan, Ma pa ta bo na nilaun ta ra urugu ure kaugu varpiam.
@@ -14589,12 +14590,12 @@ Ma ra Luluai i tul tar kana varmari ba na balaure iau ta ra keake, Ma ta ra maru
 Ina biti tai God kaugu vat ki dari: Ta ra ava u tar valubane iau? Ta ra ava iau lingligur ta ra dekdek na varkurai kai kaugu ebar?
 Diat dia arung bat iau dia vul iau, da dia kita ra urugu; Tago dia tir vatikene pa iau dari: Akave kaum God?
 U ti lingligur dave, tulungeagu? Ma ta ra ava u ngarangarao? Una nurnur tai God, tago ina pite pa ia boko, la iat kaugu tena maramaravut ma kaugu God.
-
 Una kure maravut iau God, ma una tata maravut iau ure ra tarai vakuku. Una valangalanga iau kan ra tarai dia vartuam ma i gegagege ra maukua i diat.
 Tago u God, u ra dekdekigu; u vung vue iau dave? Ta ra ava ina tenten vurvurbit ma ra tinabun ure ra ebar, nina i arung bat iau?
 Una tulue vaarike kaum kapa ma kaum dovotina; boina dir a rap lue iau; Boina ba dir a agure iau ta kaum luana gomgom, Ma tadav ra lavur kubam.
 Upi ina tadav ra uguugu kai God, Tadav God, nina iau manga gugu tana, Ma ina pite pa u ma ra pagol, u God, kaugu God.
 Tulungeagu, u ti lingligur dave? Ma ta ra ava u ngarangarao? Una nurnur tai God, tago ina pite pa ia boko, la iat kaugu tena maramaravut, ma kaugu God.
+
 Ave tar valongore ma ra talinga i vevet iat, God, a umana tama i vevet dia tar ve avet ure Ra lavur magit u ga pait ia amana ba dia ga laun.
 U ga rubat vue ra umana Tematana ma ra limam iat, ma u ga kalie diat; U ga vakadik ra tarai vakuku, ma u tul vue diat upi diat a ingaingarina varbabaiai.
 Tago vakir dia ga vatur vake ra gunan ure kadia pakat na vinarubu, Ma pa dia ga ongor pa ia ma ra lima i diat iat, Dia ga ongor pa ia ka ure ra limam, a limam tuna iat, ma ure ra kapa na matam, Tago u ga gugu ta diat.
@@ -14697,7 +14698,6 @@ Tago ba i mat pa na kap vue ta magit; Kana ngala na minamar pa na kuba mur ia.
 A dovotina ba i ga laun boko i biti ba i ti doan, Ma ra tarai dia pite pa u ba i tavua kaum tabarikik;
 Na vana tadav ra umana tamana, Nina ba pa dia gire ra keake mulai.
 Ba tikai i tadar ma pa i matoto, I da ra umana leing nina dia virua ka.
-
 God, maia pa, ra Luluai God i tar tata, Ma i oro varurue pa ra rakarakan a gunagunan maro ra nguna a keake i vana rikai tana tuk tar ta ra nguna i kuba tana.
 God i pupua rikai marama Sion, A kaliana kakit.
 Kada God na vut ma pa na ki mut! A iap i ulur na lua tana, Ma i tup ia ra vuvu kikil ia;
@@ -14721,6 +14721,8 @@ U ki, ma u takun turam, U takun vavaongo pa natu i tinam iat;
 U tar pait go ra lavur magit, ma iau ki mut uka, U ga biti ba dor varogop uka; Ma ina pit u boko, ma ina vaarike kaum mangamangana tikatikai ta ra luaina matam.
 Io, avat ba ava nuk vue God, avat a nuk pa nam; Kan ina karat kadakadal u, ma pa ta na akari ba na valavalaun;
 Diat par ba dia tul tar ra tinabar na pite varpa dia ru iau, Ma nina i mal pa kana mangamangana, Ina ve tar ra valavalun kai God tana.
+
+
 God, una mari iau, vardada ma kaum varmari ta; Varogop ma kaum pepeal na varmari una pun vue kaugu lavur varpiam;
 Una dalu vakakit vue kaugu varpiam, Ma una dur vue kaugu nirara kan iau.
 Tago iau nunure kaugu lavur varpiam, Ma kaugu nirara i tur vatikai ta ra luaina matagu.
@@ -14752,13 +14754,13 @@ Ea, go ra tutana pa i ogogabut tai God; I nurnur uka ta kana pepeal tabarikik, M
 Ma iau, iau da ra davai na oliva i lubalubang ta ra kuba i God, Iau nurnur vatikai ta ra varmari kai God, ma pa na mutu.
 Ina pite vatikene pa u, tago u tar pait ia; Ma ina nurnur ta ra bo na iangim ta ra luaina mata i kaum lavur tena lotu.
 
-
 A papaua i varpuai ta ra balana dari: Pa ta God. Dia ga pait ra kaina magit, a magit i milmilikuan tuna; Pa ta na ba i pait ra boina.
 God i gigira ba marama ra bala na bakut, Ina upi ra umana natu i ra tarai, Kan ta na dia minana Ma dia tikan upi God.
 Diat par dia tar vana rara, dia tar dur par, Pa ta na ba i pait ra boina, maia pa, pa ta tikai ka.
 Dave; ra umana tena varpiam pa dia minana vang? Diat ba dia en vue kaugu tarai da dia en ra adia magit, Ma pa dia araring tadav God.
 Dia ga burut i tuna, ma pa ta vuna; Tago God i kabu vue vanavana ra uru i diat dia tut na vinarubu ure u. U tar varuva diat, tago God i pilak vue diat.
 Boina ba ra valavalaun na ga vana rikai maro Sion! Ba God na ben vatalil kana tarai di ga kinim vavilavilau diat, Iakob na manga gugu, ma Israel na ga.
+
 
 God, una valaun iau ure ra iangim, Ma una varkurai ure iau ma ra dekdekim.
 God una valongore kaugu niaring, Ma ra tinata na ngiegu na ruk ta ra talingam.
@@ -14767,7 +14769,6 @@ Ea, God kaugu tena maramaravut, A Luluai iat i tukatukal kaugu nilaun.
 Na bali ra kaina magit ta kaugu umana ebar; Una vamutue diat varogop ma ra dovot na maukuam.
 Ina vartabar piram ma ra tamarigat na vartabar; Luluai, ina pite pa ra iangim tago i boina.
 Tago i tar valangalanga iau kan ra lavur magit par i monong iau; Ma ra matagu i tar gire ra magit iau mainge pire kaugu umana ebar.
-
 
 God, una valongore kaugu niaring; Ma koko una ki ivai kan kaugu nilul.
 Una nuk pa iau, ma una torom tagu; Iau ngarangara ure kaugu kaina kini, ma iau oir,
@@ -14849,6 +14850,7 @@ Diat a vana vurvurbit upi ta magit, Ma diat a ki ra marum bula ona pa dia maur.
 Ma iau, ina kakailai ure ra dekdekim; Maia, ina manga kakailai ure kaum varmari ta ra malana; Tago u ga da ra dekdek na pal na bakbakit piragu, Ma a rivarivan ta ra bung iau ki na malari tana.
 U ra dekdekigu, ina kakailai tadav u, Tago u, God, kaugu dekdek na pal na bakbakit, ra God ba i mari tuna iau.
 
+
 God u tar vung vue avet, u tar rip vue avet; U tar kulot; boina una valagar pa avet mulai.
 U tar vaguria ra gunagunan; u tar pelegi ia; Una mal mule nina i tapelegi, tago i dadadar.
 U tar vaarike tar ra umana dekdek na magit pire kaum tarai; U tar vamomo avet ma ra tava longlong.
@@ -14861,7 +14863,6 @@ To ia na agure vaolo iau ta ra dekdek na pia na pal? To ia na ben vaolo iau ta r
 Dave, God, pa u ga vung vue avet? Ma pa da varagur ma kaveve lavur kor.
 Una maravut avet ure ra ebar; Tago a maramaravut kai ra tarai a magit vakuku.
 Ba dat ma God, dat a ongaongor tuna; Tago ia iat na ruarua taun kada lavur ebar.
-
 
 Una valongore kaugu kinail, God; Una torom ta kaugu niaring.
 Maro iat ra ngu na rakarakan a gunagunan ina kail u, ba i tup ra balagu; Una ben vatutua iau ra ul a vat ki, nina i manga tuluai urama.
@@ -14921,7 +14922,6 @@ U vabilim ra nga na niipuk, U ap kana lualuana, U vamaumau ia ma ra bata, U vado
 U vatoke ra kilakilala ma ra lavur bo na magit piram, Ma ba u vanavana, u imimire ra ngala na varvadoan.
 I bura tar ta ra pia na vura ta ra bil; Ma ra umana ilil dia mal ma ra gugu.
 A pia na vura i kor ma ra kikil na sip, Ma ra kon i tup ia ta ra umana male; Dia ngenge ma ra gugu, maia, dia kabila kakailai.
-
 A rakarakan a gunagunan par, una kukula na gugu tadav God;
 Avat a vaarike ra minamar i ra iangina ma ra kakailai; Avat a mal tuna kana pite varpa.
 Avat a biti tai God: Kaum lavur papalum dia enana tuna! Tago a dekdekim i ngala na kaia, kaum lavur ebar diat a ongo tam.
@@ -14942,6 +14942,7 @@ Iau ga kail ia ma ra ngiegu, Ma iau ga pite vangala pa ia ma ra karameagu.
 Tumu iau nuk pa ra varpiam ta ra balagu, Ra Luluai pa na valavalongor;
 Ma a dovot God i tar valongor, I tar torom ta kaugu tinata na niaring.
 Da pite pa God, Nina ba pa i pidimuane kaugu niaring, Ma pa i tak vue kana bala na varmari kan iau.
+
 God, una mari avet, ma una tata vadoane avet, A matam na pupua taun avet; Sela.
 Upi da nunure kaum mangamangana ati ra pia, Ma kaum valavalaun ta ra lavur vuna gunan.
 Boina ba ra lavur vuna tarai diat a pite pa u, God, Boina ba ra lavur vuna tarai par diat a pite pa u.
@@ -15028,7 +15029,6 @@ Boina ba diat dia nuk upi kaugu nilaun, Diat a vavirvir ma diat a malari; Diat d
 Boina ba diat a takap ure kadia vavirvir, Diat ba dia biti: Ioi! Ioi!
 Diat dia tikatikan up u, boina ba diat a gugu, ma diat a ga par tam. Ma diat dia mainge kaum valavalaun, diat a biti varikai dari: Da pite vangala pa God!
 Ma iau, a malari na tutana ma a luveana iau, God, una rurut ma una tadav iau. U kaugu tena maramaravut ma kaugu tena valaun, Luluai, koko una vavabing.
-
 Luluai, iau tar rivarivan piram; Koko ina vavirvir ta tika na bung.
 Una ga valangalanga iau, ma una ga valaun iau ta kaum takodo na mangamangana; Una valongore iau, ma una valaun iau.
 Una da ra dekdek na bakbakit piragu upi ina vala vilau ruk tana; U tar varkurai ba da valaun iau, Tago u kaugu vat ki ma kaugu dekdek na pal na bakbakit.
@@ -15124,6 +15124,7 @@ Una nuk pa ra kunubu; Tago ra lavur pakapakana gunan na bobotoi dia kor ma ra vi
 Galiaka una tul vavirvir vue diat di arung bat diat; Boina ba diat dia malari ma dia luveana diat a pite pa ra iangim.
 God, una tut, una tata vovo ure kaum papalum iat, Una nuk pa ra umana pepel, tago dia vul u a bungbung par.
 Koko una valubane ra tinata kai kaum lavur ebar; Ma kadia varvareo dia tut ure u i tubang rikai vatikai.
+
 God, ave pite pa u; Ave pite varpa, tago ra iangim i maravai; A tarai dia varvarvai ta kaum lavur enana papalum.
 Ba ina tadav ra bung di ga kubu ia, Iau ina varkurai takodo.
 Ba ra rakarakan a gunagunan i purpuruan ma ra tarai tana bula, Iau, iau tar vatur vapadikat ra pagapaga tana. Sela.
@@ -15168,7 +15169,6 @@ A umana bakut dia lingire ra bata, A lao i pangpagur; Kaum lavur meme dia pala i
 A nilai kaum pipi i.po rikai ta ra ragia, A umana meme dia vakapa ra gunagunan; Ra pia i guria ma i dadadar.
 A ta kaum nga, Ma u vanavana ta ra ngala na polo, Ma ra pal a kaum i pidik.
 U ga agur pa kaum tarai da ra kikil na sip, Ta ra lima i dir Moses ma Aron.
-
 Avat kaugu tarai, avat a valongore kaugu tinata na vartovo. Avat a nuk pa ra tinata na ngiegu.
 Ina tatike ra tinata valavalar, Ina vatang ra umana tinata i pidik, nina amana iat tana.
 Nina da tar valongore ma da tar nunure, Ma ra umana tama i dat dia ga ve dat i tana.
@@ -15254,6 +15254,7 @@ Ta ra ava ra umana Tematana diat a biti boko dari: Akave kadia God? Boina ba una
 Boina ba ra mamadang kadiat di ga vi diat na vana rikai piram; Vardada ma ra ngala na dekdekim una valaun diat dia to na mat;
 Ma una valavurua ma ra balbali tadav diat dia ki kikilane avet, Ure ra varvul, Luluai, nina di ga vul u me.
 Damana avet kaum tarai, a kikil na sip nina u tabatabar diat, Avet a pite vatikene pa u; Avet a vaarike kaum pite varpa pire ra lavur taun tarai par.
+
 U ra tena varbalaurai kai Israel, una valongore, U ba u agagure Iosep da ra kikil na sip; U ba u ki na king ta ra ul a angelo, una pupua rikai.
 Una lue rap Epraim ma Beniamin ma Manase, una ongor, Ma una mai upi una valaun avet.
 Una vadoane mule avet, God, A matam na pupua, ma avet a laun.
@@ -15290,7 +15291,6 @@ Gala kaugu tarai diat a valongore iau! Gala Israel na vanavana ta kaugu lavur ng
 Gala ina uvia lolole pa kadia lavur ebar, Ma ra limagu na tur bat diat dia ki na vargegelenai me.
 Diat dia milikuane ra Luluai, diat a ongo boko tana, Ma na damana pire diat pa na mutu.
 Maia, ina tabar diat ma ra kon i boina kakit, Ma ina tabar vamaur diat ma ra polo na livur i ki ta ra vat ki.
-
 God i tur livuan ta ra kivung na tarai kai God; Na varkurai livuan ta ra umana god vakuku.
 Aivia ra bung boko kavava varkurai na rara, Ma avat a ru vakuku ra umana tena varpiam? Sela.
 Avat a kure maravut diat dia bilua ma ra umana nat na ling bula, Avat a vatakodo ra varkurai ure diat di monong diat ma ure ra umana luveana.
@@ -15299,6 +15299,7 @@ Pa dia kabinana ma pa dia minana; Dia vana vurvurbit ta ra bobotoi; A vunapaina 
 Iau ga biti: Ava da ra umana god, Ma avat par a umana natu i ra Ngala Kakit.
 la kaka avat a mat da ra tarai, Ma avat a virua da tika na luluai.
 Una tut, God, una kure ra rakarakan a gunagunan, Tago una kale pa boko ra lavur vuna tarai par.
+
 God, koko una ki mut uka, Koko una paum bat ra ngiem, ma koko una ngo, God.
 Tago kaum umana ebar dia urung, Ma diat dia milikuane u dia tar vatur ra ulu i diat urama.
 Dia varpit ure kaum tarai, Ma dia tata guvai ure kaum tarai nina u mataure diat.
@@ -15344,7 +15345,6 @@ A varmari ma ra dovotina dir ga varkuvo, A mangamangana takodo ma ra malmal dir 
 A dovotina i gol ta ra gunagunan, Ma ra mangamangana takodo i gigira ba marama ra bala na bakut.
 Maia, ra Luluai na tul tar ra magit i boina; Ma kada gunan na vuavuai.
 A mangamangana takodo na lua tana, Ma na mal ra pal a kauna upi ra nga.
-
 Luluai, una lingan uti, ma una torom tagu, Tago iau malari, ma iau ki na niiba.
 Una vaale bat kaugu nilaun, tago i boina ra maukuagu; U kaugu God, una valaun kaum tultul nina i nurnur tam.
 Luluai, una mari iau, Tago iau tangi tadav u a bungbung par.
@@ -15369,6 +15369,7 @@ Ina vatang Rab ma Babilon varurung ma diat dia nunure iau; Gire Pilistia, ma Tir
 Maia, da biti ure Sion: Di ga kava go ra tutana ba nam tana. Ma ra Ngala Kakit iat na vatur vapadikat ia.
 Ba i tumu vake ra tarai, ra Luluai na biti dari: Go di ga kava ie. Sela.
 Ma diat a kakailai, ma diat a malagene dari: A lavur vunapai kaugu gugu dia tur piram.
+
 Luluai God, kaugu tena valaun, Iau tar tangi ta ra luaina matam ra keake ma ra marum.
 Boina ba kaugu niaring na vana rikai piram, Una torom ta kaugu kinail;
 Tago ra balagu i purpuruan na kaia, Ma ra tulungeagu i marave ra ruarua na tulungen.
@@ -15440,7 +15441,6 @@ Luluai, akave kaum lavur varmari nina U ga vaarike diat lua? Nina u ga vavalima 
 Luluai, una nuk pa ra varvul di vul kaum umana tultul me; Una nuk pa ra varkaba kai ra tarai, nina ba ra balagu i kairane,
 Nina ba kaum lavur ebar dia varkaba me, Luluai, Nina dia ga vul ra pal a kau i nam ba u ga ku ia me.
 Da pite pa ra Luluai, ma pa na mutu. Amen ma Amen.
-
 Luluai, u kaveve rivarivan ta ra lavur taun tarai par.
 Ba pa di ga pait vaarike boko ra lavur lualuana, Ma ba pa u ga vaki boko ra pia ma ra rakarakan a gunagunan, U muka God u tar ki, pa ta vunapaim ma pa ta mutuaim.
 U kure ra tarai ma dia lilikun ta ra tobon; Ma u biti: Avat a talil, avat a lavur natu i ra tarai.
@@ -15474,6 +15474,7 @@ Una rua taun ra leon ma ra varkarat na vui, Ma una ruarua taun ra nat na leon ma
 Tago i mainge tuna iau, kari ina valaun ia, Ina vaki ia urama liu iat, tago i tar nunure ra iangigu.
 Ba i kail tadav iau, ina torom tana; Ina ki ravie ta ra bung na purpuruan; Ina valaun ia ma ina ru ia.
 Ina tabar ot pa ia ma ra lolovina nilaun, Ma ina vaarike kaugu valavalaun tana.
+
 I kat ba da pite pa ra Luluai, Ma ba da kakailai tadav ra iangim, u ra Ngala Kakit!
 Ba da vaarike kaum varmari na malana, Ma kaum dovot na mangamangana ta ra bungbung na marum par,
 Da ubu ra pagol, nina a vinun na vinau tana, Ma da ubu mal ra ngap.
@@ -15489,7 +15490,6 @@ A umana tena takodo diat a lubalubang da ra inaina lama, Diat a tavua da ra taga
 Diat di ga vaume diat ta ra kuba i ra Luluai, Diat a lubalubang ta ra gunan kai kada God.
 Diat a vuavuai boko ba dia kua, Na tup ia kadia bulit ma ra mapmap i diat;
 Upi da nunure tana ba ra Luluai i dovot; Ia kaugu vat ki, ma pa ta mangamangana gegagege i ki pirana.
-
 Ra Luluai i ki na king; i mong ma ra minamar; Ra Luluai i mong, i vi pit ma ra niongor; Maia, ra rakarakan a gunagunan i tur padikat ma pa na takari.
 Kaum kiki na king i tur padikat papa ania; U tar laun papa amana iat.
 A lavur lovon ta dia noro, Luluai, A lavur lovon ta dia noro muka, A lavur lovon ta dia buabuai.
@@ -15585,6 +15585,7 @@ Ina vamutue nina i takun ivaive talaina ma i vaongo ko tana; Ma pa ina mari nina
 Ina nuk upi ra dovot na tarai ta ra gunan upi diat a ki piragu; Nina i vanavana ta ra nga ba i ko tuna, nam na torom tagu.
 Nam ba na pait ra lavur vavagu pa na ki ra kubagu; Nam i tatike ra vaongo pa na tur vatikai ta ra luaina matagu.
 A bungbung par ta ra malana ina vamutue ra umana tena varpiam par ta ra gunagunan, Upi ina re vue ra lavut tena pait ra kaina par ta ra pia na pal kai ra Luluai.
+
 Luluai, una valongore kaugu niaring, Ma kaugu tinangi na tadav u.
 Koko una ive ra matam kan iau ta ra bung ba iau ki na malari tana; Una lingan upi iau; Ba iau kail up u, una torom lulut.
 Tago kaugu nilaun i panie da ra mi, Ma ra lavur urugu dia io da ra mapina ul.
@@ -15613,7 +15614,6 @@ Amana iat u ga vung ra vunapai ra rakarakan a gunagunan, Ma ra bala na bakut a k
 Dir a panie boko, ma ga u, una ga tur vatikai; Maia pa, dir par dir a maulana vanavana da ra mal; Ma da ra mal una ga kia dir, ma dir a enana vanavana;
 Ma u, pa u enana ka, Ma kaum nilaun pa na mutu.
 A umana natu i kaum lavur tultul diat a ki vatikai namur, Ma ra umana bul mur ta diat diat a tur ta ra luaina matam.
-
 A tulungeagu, una pite pa ra Luluai, Ma ra balagu par na pite pa ra lia na iangina.
 A tulungeagu, una pite pa ra Luluai, Ma koko una valubane kana lavur vartabar piram:
 I nur vue kaum lavur varpiam; I valagar u ta kaum lavur minait;
@@ -15807,6 +15807,7 @@ I manga kulume ra umana luluai, Ma i varara diat ta ra bil ba pa ta nga tana.
 Ma i vaki vabakite ra luveana kan ra kinadik, Ma i vatavua kana tarai da ra kikil na sip.
 A umana tena takodo dia gire, ma dia ga; Ma ra mangamangana gegagege par i ang bat ra ngiene.
 Ba tikai i matoto, boina ba na nuk pa go ra lavur magit, Ma na kapupi ra lavur varmari kai ra Luluai.
+
 God, a nuknukigu i tar vaninara; Ina kakailai, maia, iau iat ina kakailai na pite varpa;
 Amur a tavangun, ra ngap ma ra pagol; Iau iat ina vangun ra kau.
 Ina pite pa u, Luluai, livuan ta ra umana Tematana, Ma ina kakailai na pite varpa piram livuan ta ra umana vuna gunan.
@@ -15820,7 +15821,6 @@ To ia na agur vaolo iau ta ra pia na pal di tar liplip bat ia? To ia na rap vaol
 Dave, pa u tar okole vue avet, God? Pa ava varagur, God, ma kaveve kor na tarai na vinarubu.
 Una maravut avet, upi avet a tur bat ra ebar, Tago ra maramaravut kai ra tarai pai i topa ta magit.
 Ba dat ma God dat a ongaongor, Tago ia iat na rua taun kada umana ebar.
-
 Koko una ki mut, u ra God ba iau pite pa ia.
 Tago ra tena varpiam ma ra tena vavagu dir tak ngia ure iau. Dir tar vavaongo pa iau.
 Maia, dia vila babat iau ma ra tinata na vargegelenai, Ma dia varubu ure iau, ma pa ta vuna.
@@ -16329,6 +16329,7 @@ Luluai, pa iau milmilikuane vang diat dia milikuane u? Ma pa i takunuan ra balag
 Iau milikuane diat ma ra milmilikuan tuna; Ave ki na ebar ma diat.
 God, una pepeng ta ra balagu, ma una matoto ta ra nuknukigu; Una valar pa iau, ma una matoto ta kaugu lavur ninunuk;
 Ma una gire ba ta kaina mangamangana tagu, Ma una ben iau ta ra nga na nilaun tukum.
+
 Luluai, una valaun iau kan ra kaina tarai; Una vaale bat iau kan ra umana tena vinarubu;
 A bala i diat i nuk upi ra varpiam, Ta ra bungbung par dia varvargat upi ra vinarubu.
 Dia tar vamangi ra karamea i diat upi na da ra karamea i ra vui; A taring da kai ra varkarat na vui i ki ta ra vavai na bul na ngie i diat. Sela.
@@ -16342,7 +16343,6 @@ Boina ba ra lakit na iap na bura taun diat da ra bata; Boina ba da vue tar diat 
 A tena varvul pa na ki bulu ta ra rakarakan a gunagunan, Ma ra kaina na rovoi upi ra tena vakavakaina upi na virua.
 Iau nunure ba ra Luluai na maravut diat dia ki na malari, Ma na pait ra magit i takodo pire ra luveana.
 A dovotina ra umana tena takodo diat a pite pa ra iangim; Ma diat i dovot ra bala i diat diat a ki ta ra luaina matam.
-
 Luluai, iau tar kail u; una mai lulut; Una valongore ra nilaigu ba iau kail u.
 Kaugu niaring na tubang rikai piram da ra mi na lotu, Ma ba iau vatur ra limagu urama na da ra tinabar di tun tar ia ta ra ravian.
 Luluai, una vaki tika na monamono pire ra ngiegu, Una balaure bat ra matakilalatina.
@@ -16353,6 +16353,7 @@ Da tikai i mumut, ma i kita davai ra pia, Damana ra uru i diat na va vurvurbit t
 Tago iau lingalingan up u, Luluai God; Iau rivarivan tam; koko una nur vue iau pi ina virua.
 Una balaure bat iau ta ra kun di ga kapi ia ure iau, Ma ta ra ben kai ra umana tena pait ra kaina.
 Boina ba ra umana tena varpiam diat a bura tikatikai ta kana ubene iat, Ma iau, ina pila ka ta diat.
+
 Iau manga kail tadav ra Luluai; Iau lul vovo ra Luluai ma ra nilaigu.
 Iau rada kaugu nginarao ta ra luaina matana, Iau vaarike kaugu purpuruan pirana.
 Ba ra tulungeagu i matmat ika tagu, u nunure kaugu nga; A tarai dia ga kapi ive ra kun ta nam ra nga ba ina vanavana tana.
@@ -16360,7 +16361,6 @@ Una gire ra papar a limagu tuna, tago pa ta na piragu ba na kapupi iau; Pa ta gu
 Iau tangi tadav u, Luluai; Iau biti dari: U kaugu rivarivan Ma kaugu tiniba ta ra gunan kai ra umana launa.
 Una kapupi kaugu tinangi, tago iau bilua tuna. Una valangalanga iau kan diat dia vakavakaina iau, tago dia lia ma ra niongor tagu.
 Una pala vue iau ta ra pal na banubat, Upi ina tul tar ra pite varpa ta ra iangim; A umana tena takodo diat a tur kikil boko iau, Tago una ga mari maravut iau.
-
 Una valongore kaugu niaring, Luluai; una nuk pa kaugu lavur nilul vovo; Una torom tagu, tago i dovot ma i takodo ra maukuam.
 Ma koko u varvarkurai ure kaum tultul, Tago pa ta na ta diat dia ki ra pia na takodo ta ra luaina matam.
 Tago ra ebar i korot vakavakaina iau, I tar rapue iau ura ra pia; I tar vaki iau ta ra gunan i bobotoi, da diat dia tar mat amana.
@@ -17465,7 +17465,6 @@ A barmana nina i luveana ma i kabinana i boina ta dir ma ra king i patuana ma i 
 Tago di ga kava a luveana, ma di ga ben vairop ia kan ra pal na banubat upi na king.
 Iau ga gire ra ngala na kor na tarai dia vanavana ta ra gunagunan, dia torom pire ra barmana ba na kia vue.
 Pa di ga luk vapar diat dia ga gugu tana ba kadia lualua, ma namur pa dia ga kapupi mule. Go bula a magit vakuku tuna, a tinikan upi ra vuvu.
-
 Koko una ruk vakuku ta ra kuba i God; una kakari maravai pirana upi una ki na valavalongor; go na boina ta dir ma ra tinabar kai ra umana papaua, tago a umana papaua dia pait ika ra magit i bilak.
 Koko na pepeal kaum lavur tinata, ma koko ra balam na vaarike lulut ta magit ta ra luaina mata i God. God i ki arama ra bala na bakut, ma u ki ta ra rakarakan a gunagunan; damana koko na peal kaum lavur tinata.
 Tago ba i tup ia ra nginarao a tutana na ririvon; damana i tup ia ra tinata ba ra papaua i tatata.
@@ -17485,6 +17484,7 @@ A kaina magit i tuna go, ba ra tutana na vana kan ra rakarakan a gunagunan da i 
 I vapanie vue kana umana bung ta ra bobotoi, i purpuruan, i ngarangarao, ma ta umana bung i kulot i tana.
 Ea, ra magit iau ga tadav ia nina ba i boina ma i takodo i dari, ba ta tikai na ian, ma na momo, ma na ki na gugu ta ra lavur papalum i varvakai tana, ta nam ra umana bung nina ba God i ga tibe ba na laun tana; tago nam kana tiniba.
 Ba ta tutana i uviana, ma i ngala kana tabarikik, ma i gugu tana, ma i iaian ta nam di ga tul tar ia tana, ma i ki na gugu ba i papalum; go a vartabar kai God.
+Ma nam ra tutana pa na ngarao ba pa i lolokon kana nilaun, tago God i vagugu ra balana.
 Tika na kaina magit iau ga tar gire ta ra vavai na keake, ma i va taun ra tarai:
 a tutana nina God i ga tul tar ra tabarikik tana tuk tar i uviana, ma di ru ia, ma i tar kale nam parika ra balana i ga mainge, ma i mama gugu tana; tika na vaira ka i vatur vake ra boina tana. Go bula a magit vakuku tuna, ma i da ra kaina minait.
 A tutana nina i vangala ra mar na natuna, ma i laun vue mangoro na kilala, ma ra umana bungbung ta kana nilaun dia peal mat, ma ra balana pa i nunure ra gugu, ma ba i mat pa di punang ia; go i kaina ta dir ma ra bul tadoko;
@@ -17694,6 +17694,7 @@ Kaugu nat na uka, kaugu viviliai, ia ra kavakake, A kopono vavina kai nana; A bu
 Ia go i da ra kapa ai ra buabuarana, Ma i talapar da ra gai, Ma i pupua da ra keake, A magit na bunurut da ra loko na tarai na vinarubu ma ra vakilang na kamara?
 Iau ga vana ur ta ra uma na galip, Upi ina gire ra lavur ginol ta ra male, Pi ina gire ra davai na vain ba i karakap boko, Ma ra gamata ba i pupu.
 Ba pa iau ga nununuk boko, kaugu mamainga i ga vako iau Ta ra kiki na vinavana kai kaugu vakak.
+Ea, u ra vavina maro Sulam, una lilikun; Una lilikun, una lilikun, ma avet a gire u. Upi ra ava avat a gire ra vavina Sulam, Da ava bobe ra malagene maro Makanaim?
 Ea, u a natu i ra luluai, a vavina, i ti mamamar tuna ra ura kaum ba u vanavana! A paparai na kaum i guaguar da ra pupu na irima Varogop ba ra melemuna i ga madake.
 A bitom i da ra la na nimomo nina i vulu, Ma nina pa i iba upi ra polo na vuai na vain; Ra balam i da ra vinvin vit Nina ba Ta umana vaigoara dia tur kikil ia.
 A ura um dir da ra kanga, Da ra ura natu i ra leing, nina a bo na ginagira.
@@ -17707,7 +17708,6 @@ Iau kai kaugu vakak, Ma kana mamainga i tur tagu.
 Una mai, kaugu vakak, boina da dor a vana ta ra bala na vura; Boina ba dor a ki ta ra gunagunan.
 Boina ba dor a vana na taptapke uro ta ra umauma na vain; Dor a gire ba ra davai na vain i karakap boko, ma ra vuaina i arikai, Ma ba ra umana gamata dia pupu; Ma ina vaarike kaugu varmari piram abara.
 Ra umana davai na pepe ure ra varmari dia ang na vuai, Ma ra umana mangana vuaina davai dia boina, a kalamana ma ra maulana, dia va ta ra po, Nina ba iau ga vung ia ure u, kaugu vakak.
-
 Gala u a taigu, nina ba nagu i ga vau ia, Gala na boina! Ba ina tadav u ta ra taman, ma ina galum u, Pa ta na na kulume iau tana.
 Ina agure u tar ta ra kuba i nagu, Nina ba na vateten iau; Ina vamomo u ma ra polo na vuai na vain, nina di ga pota ma ra kavavar, Ma ra polo na vuai na vain nina i kalami.
 Boina ba ra limana, a maira, na va ta ra kabinamur na ulugu, Ma ra limana tuna na tal iau me.
@@ -17897,7 +17897,6 @@ Ma ba di ve avat dari, Avat a tir ra umana tena papait ma ra umana tena agagar, 
 Diat a tadav ra vartovo ma ra varvai! Ma ona pa dia varvai varogop ma go ra tinata, a tuna pa na malana pire diat.
 Ma diat a kairane, na tup diat, ma diat a mulmulum; ma ba diat a mulmulum diat a ngarangara, ma diat a vul kadia king ma kadia God bula, ma diat a tadarake;
 ma diat a gire ra pia, ma diat a na tadav ra magit na varmonong ma tadav ra bobotoi ka, a bobotoi ba diat a burut na kaia tana; ma da korot vue diat ta ra ngala na bingnimuna.
-
 Ma nina ba i ga ki ma ra ngala na bunurut pa na bang mulai ta ra bobotoi. Ta ra kilala lua i ga varuva ra gunan Sebulun ma ra gunan Naptali, ma ga ta ra kilala namur i tar vamong ia tuna ta ra valian, ta ra papar a Iordan maro iat, a langun kai ra umana Tematana.
 A tarai ba dia ga vanavana ta ra bobotoi dia tar gire ra ngala na kapa; diat dia ga ki ta ra gunan na malur na minat, a kapa i tar pupua taun diat.
 U tar vapealane ra vuna tarai, u tar vangala kadia gugu; dia gugu ta ra luaina matam, varogop di gugu ta ra e na varurue magit na uma, ma da ra tarai dia gugu ba dia tibe ra magit di ga varane.
@@ -17918,6 +17917,7 @@ Kari ra Luluai pa na ga ta kadia umana barmana, ma pa na mari kadia umana nat na
 Tago ra kaina mangamangana i io da ra iap; i vaimur vue ra kunai ma ra kait; maia pa, i vaneap ra lokalokor na pui, ma i pulung da ra vual na mi.
 Ta ra kulot kai ra Luluai kai ra lavur kor a gunan i imur, ma ra tarai dia da ra davai di vaulung ra iap me; pa ta na i mari turana.
 Ma tikai na rara pa ta ra papar a lima tuna, ma na mulmulum uka; ma na ian ta ra papar a maira, ma pa na maur; tikatika na tutana na en ra kanomong i ra limana iat;
+Manase na en Epraim, ma Epraim na en Manase; ma go dir varurung dir a ebar ma Iuda. Ma a dovotina, kana kulot pa i ngo, ma i tultulue boko ra limana.
 Na kaina ta diat dia vatur ra umana varkurai ba pa dia takodo, ma ta ra umana tena tutumu ba dia tumu ra tinata i gegagege;
 upi diat a tigal bat ra takodo na varkurai pire ra umana tolong me, ma upi diat a tak vue ra takodo na varkurai kan kaugu tarai ba dia ki na niiba, upi diat a long ra tabarikik kai ra umana ua na vavina, ma upi diat a ra pa ra magit kai ra umana nat na.ling!
 Ma avat a pait ra ava ta ra bung na balbali, ma ta ra e na vinirua ba na vut maro vailik? Avat a lop tadav to ia ba na maravut avat? Ma avat a vung kavava vurvur magit pire to ia?
@@ -18953,8 +18953,7 @@ Tago da tamana ma u, ma a dovotina Abaraam pa i nunure avet, ma Israel pa i mula
 Ea, Luluai, ta ra ava u varara avet kan kaum lavur nga, ma u valeo ra bala i vevet upi koko avet a ru mule u? Boina una talil ure kaum lavur tultul, ure ra lavur vuna tarai nina ba diat kaum tiniba.
 Kaum enana tarai dia ga vatur vake ra paupau bung uka; kaveve lavur ebar dia tar rua taun kaum pal i gomgom.
 Ave da diat ba pa u ga kure muka diat, da diat ba pa dia ga kap ra iangim.
-Gala una rada ra bakut upi una kuba, upi ra umana buana diat a guria ta ra luaina matam, gala na boina;
-da ra iap i vadodo ra kunai, ma da ra iap i vabuabuai ra tava; upi kaum lavur ebar diat a nunure ra iangim, upi ra umana Tematana diat a dadadar ta ra luaina matam!
+Gala una rada ra bakut upi una kuba, upi ra umana buana diat a guria ta ra luaina matam, gala na boina; da ra iap i vadodo ra kunai, ma da ra iap i vabuabuai ra tava; upi kaum lavur ebar diat a nunure ra iangim, upi ra umana Tematana diat a dadadar ta ra luaina matam!
 Ba u ga pait ra lavur enana magit na bunurut nina pa ave ga nuk upi diat, u ga kuba, ma ra umana buana dia ga dadadar ta ra luaina matam.
 Tago papa ania iat pa di valongore, ma pa di vatorome, ma pa di gire ma ra kiau na mata, ta enana god bula ba na maravut nina i ki pa ia.
 U totongo upi nina i gugu ba na pait ra mangamangana takodo, ma upi diat dia nuk pa u ma kaum mangamangana; ea, u ga kulot, ma ave ga rara; mangoro na bung ave kiki damana, ma dave, da valaun avet ba pata?
@@ -18964,6 +18963,7 @@ Ma go, Luluai, u tama i vevet; avet ave pia, ma u ra tena pait la; ma avet par r
 Koko una ngangangal ma ra kulot, Luluai, ma koko una kodop vatikene pa ra varpiam; ea, ave lul u pi una nuk pa ia ba avet par kaum tarai.
 Kaum umana pia na pal dia gomgom dia da ra pupui, Sion i pui ka, Ierusalem i tar lingling.
 Kaveve pal i gomgom, a kaliana, nina ba ra umana tama i vevet dia ga pite varpa piram tana, i tar io; ma di tar vakaina ra lavur magit ave ga manane.
+Dave, Luluai, una tur bat mule u ta go ra lavur magit? Dave, una ki mut bar, ma una manga vakadik boko avet?
 Iau tar torom ta diat ba pa dia ga tir iau; iau tar maravai pire diat ba pa dia tikan upi iau; iau ga biti ta ra vuna tarai ba pa dia kap ra iangigu: Avat a gire iau, avat a gire iau!
 Ta ra bung parika iau tar tulue ra limagu upi ra tarai na varpiam, upi diat dia vanavana ta ra nga ba pa i boina, ma dia mur uka ra nuknuk i diat;
 a tarai ba dia vakankan vatikene iau ta ra luaina matagu, ba dia pait ra tinabar ta ra lavur uma na nilibur, ma dia tun tar ra bulit i ang na katkat ta ra ul a vat na pia;
@@ -19242,7 +19242,6 @@ Ea, ra nilai natu i kaugu tarai, a vavina, i tangtangi maro ta ra gunan vailik: 
 A e na varuruai i tar par, a kilala na keake i tar mutu, ma pa di ga valaun dat.
 Iau tar kinkin ure ra kinkin kai natu i kaugu tarai, a vavina; iau tar korkor; a kinaian i tar vake iau.
 Dave, pa ta bira ure ra kinkin aro Gilead? Dave, pa ta tena valagar aro? Ta ra ava natu i kaugu tarai, a vavina, pa i lagar mulai?
-
 Gala ra ulugu na polo ko, ma gala ra matagu na da ra kivu na lur, gala ina tangi ra bungbung na keake ma ra bungbung na marum ure diat dia ga virua pire kaugu tarai!
 Gala kaugu ta pal na vavagil ure ra umana tena vinavana ta ra pupui, upi ina vana kan kaugu tarai ma ina ki irai kan diat! Tago diat par a umana tena nipo, a loko na tarai na vavagu.
 Ma dia lele ra karamea i diat da kadia panak up diat a vaongo; ma dia tar ongor ta ra gunagunan, ma ga vakir dia ongor upi ra dovotina; tago dia kia vue tika na kaina mangamangana ma ta ra kaina mangamangana, ma pa dia nunure iau, ra Luluai i biti.
@@ -19268,6 +19267,7 @@ Una varvai dari: A Luluai i biti dari: A umana minat i ra tarai diat a bura da r
 A Luluai i biti dari: Koko ra tena kabinana na langlang ta kana kabinana, ma koko ra tena niongor na langlang ta kana niongor, ma koko ra uviana na langlang ta kana peal tabarikik;
 Ma boina ba nina i langlang na langlang ta go, ba i kapa ra nuknukina, ma ba i nunure ba iau ra Luluai nina i varvarmari, ma i pait ra varkurai i ko, ma i pait ra mangamangana takodo ta ra rakarakan a gunagunan; tago iau gugu ta go ra lavur magit, ra Luluai i biti.
 Ea, ra e na vut, ra Luluai i biti, ba ina babali pire diat di tar poko kikil diat, ma pa dia pokakikil tuna,
+Aigipto, Iuda, Edom, a tarai Amon, Moab, ma diat dia gele ra ulu i diat nina dia ki ra bil; tago ra lavur Tematana pa dia pokakikil, ma ra tarai Israel par pa dia vatur vake ra pokakikil tuna ta ra bala i diat.
 Avat a valongore ra tinata ba ra Luluai i tatike ta vavat a tarai Israel;
 a Luluai i biti dari: Koko avat a mur ra mangamangana kai ra umana Tematana, ma koko avat a burut ta ra lavur vakilang arama liu; tago ra umana Tematana dia burutue diat.
 Tago ra umana mangamangana kai ra umana Tematana a magit vakuku; tago di bual ra davai ta ra pupui, ma ra tena madaka i palum ia ma ra pogot.
@@ -21006,6 +21006,11 @@ Ari ina kap varurue avat kan ra umana Tematana, ma kan ra umana gunagunan nina d
 Ma avat a nunure ba iau ra Luluai, ari ina agure avat tadav ra gunan Israel, tadav ra gunan nina iau ga vavalima ba ina tul tar ia pire ra umana tama i vavat.
 Ma avat a nuk pa kavava mangamangana abara, ma ra lavur magit ava ga pait ia, ra lavur magit nina ba ava ga vabilak avat me; ma avat a tibuna pidimuane mule avat ure kavava lavur bilak na mangamangana ava ga pait ia.
 Ea Israel, avat a nunure ba iau ra Luluai, ari ina kure avat ure ke ra iangigu, ma vakir bea na topa kavava varpiam ma ra lavur kaina magit ava ga pait ia, ra Luluai God i biti.
+Ma ra tinata kai ra Luluai i ga tadav iau ma i biti:
+Natu i ra tutana, una lingan uro ra matana taubar, ma una takun ra matana taubar, ma una varvai na propet tadav ra lokor aro Negeb;
+ma una biti ta ra lokor aro Negeb: Una valongore ra tinata kai ra Luluai; ra Luluai God i biti dari: Ea, ina vautunge ra iap livuan tam, ma na vaimur vue ra umana launa davai par tam, ma ra umana maranga na davai par; pa da pun ra birao tana, ma ra lavur pal a mata par papa ra matana taubar ma tuk uro ta ra matana labur diat a dodo.
+Ma ra lavur tarai diat a gire ba iau ra Luluai iau ga vautunge; ma pa da pun ia.
+Ma iau ga biti: Ea, Luluai God, dia biti ure iau, Vakir go laka nina i vavaarike ke ra umana tinata valavalar?
 Ma go ra tinata kai ra Luluai i ea tadav iau:
 Natu i ra tutana, una lingan uro Ierusalem, ma una varvai na vartakun ure ra umana gomgom na pia, ma una tata na propet ure ra gunan Israel;
 ma una biti tai ra gunan Israel: A Luluai i biti dari: Ea, iau ki na ebar ma u, ma ina ele pa kaugu pakat na vinarubu kan ra popopoi, ma ina kutu vue ra umana tena takodo ma ra umana tena varpiam nina dia ki livuan tam.
@@ -21038,11 +21043,6 @@ Ta ra ninana i rara ma ta ra varpadailam vavaongo di ga ve u ba una loe ta ra in
 Una valonge ta ra popopoi. Ina kure u ta kaum gunan iat, ta ra gunan di ga kava u tana.
 Ma ina lolonge kaugu kankan taun u; ina vu taun u ma ra birao ai kaugu kulot, ma ina nur tar u ta ra lima i ra kaina tarai, nina ra umana tena vardodoko.
 Una da ra davai ure ra iap; ra gapum da lolonge livuan ta ra gunan, ma da nuk vue u, tago iau ra Luluai iau ga biti damana.
-
-
-
-
-
 Ma ra tinata kai ra Luluai i ga tadav mule iau, ma i biti:
 Ma u, natu i ra tutana, dave, una vartakun, una vartakun ta ra gunan na gap? Ona damana, una vakapa ure kana lavur bilak na mangamangana.
 Ma una biti: Ra Luluai God i biti dari: Ea, ra pia na pal nina i lingire ra gap livuan tana iat, upi na ot kana bung, ma i pait kana umana tabataba upi na kaina tana!
@@ -21904,9 +21904,6 @@ Ma ra umana ngala na luluai, ma ra umana raprap na kiki na varkurai, ma ra umana
 Ma Nebukadnesar i ga tata ma i ga biti: Da pite pa ra God kai Sadrak, Mesak, ma Abed-Nego, nina i ga tulue kana angelo, ma i ga valaun kana utul a tultul nina dital ga nurnur tana ma dital ga uvia pa ra tinata kai ra king, ma dital ga nur tar ra pal a paka i dital upi koko dital a torom tai ta enana god ma koko dital a lotu tadav ia, ia kaka ta kadital God iat.
 Kari kaugu varkurai i dari: ra lavur vuna tarai, ra lavur vuna gunan, ma ra lavur alaala tinata, nina dia tata kakaina ure ra God kai Sadrak, Mesak, ma Abed-Nego, da poko ngidangide diat, ma da vakaina ra kubakuba i diat upi na da ra ul a buta, tago pa ta god mulai ba na valavalaun damana.
 Ma ra king i ga vangala ra kini kai Sadrak, Mesak, ma Abed-Nego, ta ra papar Babilon.
-
-
-
 Nebukadnesar ra king, tadav ra lavur vuna tarai, ma ra lavur vuna gunan, ma ra lavur alaala tinata, nina dia ki ta ra rakarakan a gunagunan: A malmal na tavua pire vavat!
 Iau tar nuk ia ba ina ve tar ra lavur vakilang ta vavat ma ra lavur magit na kinaian nina God ra Ngala Kakit i ga pait ia piragu.
 Kana lavur vakilang a umana enana ta! Ma ra lavur magit na kinaian i pait ia a umana dekdekina ta! Kana varkurai i tur tukum, ma kana varkurai pire ra lavur taun tarai mutu.
@@ -21941,6 +21938,9 @@ A tinata pa i ga irop par boko kan ra ngie i ra king, ma ra nilai tikai i ga ari
 ma da korot vue u kan ra tarai, ma avat a kiki varurung ma ra lavur leing ra pupui; da kure u pi una en ra vura da ra bulumakau, ma una ki vue lavurua na kilala, tuk una nunure ba ra Ngala Kakit i varvarkurai ta ra kiki na varkurai kai ra tarai, ma i tul tar ia ta nina iat i mainge.
 Ta nam ra pakana bung di ga pait ot pa nam ra magit pire Nebukadnesar. Di ga korot vue kan ra tarai, ma i ga en ra vura da ra bulumakau, ma ra pal a pakana i ga pupuk ma ra mavoko, ma ra pepe na uluna i ga lolovina da ra ivuna taragau, ma ra pulegi na limana da ra pulegi na beo.
 Ma ba i ga par nam ra lavur kilala, iau Nebukadnesar iau ga tadarake ra bakut, ma ra nuknukigu i ga kapa mulai, ma iau ga tata vadoane ra Ngala Kakit, ma iau ga pite pa ia, ma iau ga ru nina i laun pa na mutu; tago kana varkurai a varkurai pa na mutu, ma kana varkurai i tur padikat pire ra lavur taun tarai mutu;
+ma ra tarai par ta ra rakarakan a gunagunan dia da ra magit vakuku; ma i pait ra lavur magit i mainge pire ra kor arama ra bala na bakut, ma pire ra tarai bula dia ki ta ra rakarakan a gunagunan; ma pa ta na i tigal valar pa ra limana, ma pa ta na i tir valar pa ia dari: Ava u pait ia?
+Ta nam ra bung iat i ga kapa mulai ra nuknukigu; ma kaugu ngala na kini ma kaugu ngala na minamar dir ga lilikun mulai piragu, upi na mamar kaugu varkurai; ma kaugu umana tena varkurai ma kaugu umana luluai dia ga tadatadav iau, ma di ga vaki mule iau ta kaugu kiki na varkurai, ma kaugu kini i ga ngala muka.
+Io, iau Nebukadnesar iau pite pa ra King arama ra bala na bakut, ma iau manane, ma iau ru ia; tago i dovot kana lavur papalum, ma kana lavur mangamangana dia takodo; ma nina dia papait na luluai i varuva valar pa diat.
 Belsasar ra king i ga pait tika na ngala na lukara ure kana lavur luluai, tika na arip na marmar diat, ma i ga mome ra vain ta ra luaina mata i diat ra arip na marmar.
 Io, ba Belsasar i ga gugu ta ra vain i mome, i ga vartuluai pi da vila pa ra umana la na goled ma ra umana la na silva nina Nebukadnesar tamana i ga tak pa ia kan ra pal i gomgom aro Ierusalem, upi ra king ma kana umana luluai, ma kana umana taulai ma kana umana tultul na vavina, diat a momo tana.
 Ma di ga kap ra umana la na goled nina di ga tak vue diat kan ra pal i gomgom ta ra kuba i God arama Ierusalem; ma ra king ma kana umana luluai, kana umana taulai ma kana umana tultul na vavina, dia ga momo ta diat.
@@ -21971,6 +21971,7 @@ TEKEL, di tar valar u ta ra valavalar na mamat, ma vakir u mamat;
 PERES, di tar tibe varbaiane kaum vuna gunan, ma di tar tul tar ia ta ra tarai Media ma ra tarai Persia.
 Io, Belsasar i ga vartuluai, ma di ga vavauluve Daniel ma ra mal i meme marut, ma di ga vakurue ma ra kurkurua na goled, ma di ga varvai ure ba na vautuluna tena varkurai ta ra kiki na varkurai.
 Ta nam ra marum iat di ga ubu doko Belsasar ra king kai ra tarai Kaldea.
+Ma Darius ra te Media i ga vatur vake ra varkurai, ma i ga laun vue laptikai na vinun ma a ura kilala bar.
 Ma Darius i ga vaki tika na mar ma a ura vinun na luluai upi diat a kure kana vuna gunan par;
 ma i ga vaki ra utul upi dital a patuana pire diat, ma Daniel tikai ta dital, upi ra umana luluai diat a varvai pire dital, ma upi koko ta magit kai ra king na rara.
 Ma go Daniel i ga lia ta diat ra utul a patuana ma ra lavur luluai, tago ra nuknukina i ga boina tuna; ma ra king i ga nuk ia ba na vaki ia pi na luluai ure ra vuna gunan par.
@@ -21999,7 +22000,6 @@ Io, ra king Darius i ga tutumu tadav ra lavur vuna tarai, ma tadav ra lavur vuna
 Go kaugu varkurai ba ta ra lavur papar ta kaugu vuna gunan ra tarai diat a burut ta ra God kai Daniel ma diat a ru ia, tago ia ra God i laun ma i ki tukum, ma kana varkurai pa na panie, ma kana varkurai na tuk tar ta ra mutuaina.
 I varvalangalanga ma i varvalaun, ma i pait ra umana vakilang ma ra umana magit na kinaian arama ra bala na bakut ma ati ra pia, ma i tar valaun Daniel kan ra dekdek i ra umana leon.
 Io, go Daniel i ga tavua kana papalum ta ra kini na king kai Darius, ma damana bula ta ra kini na king kai Kores ra te Persia.
-
 Ta ra luaina kilala Belsasar i ga ki na king aro Babilon, Daniel i ga ririvon ma i ga gire ra umana ninana ta ra nuknukina ba i ga diop ta kana vava; ma namur i ga tumu ra ririvon ma i ga varvai ta ra kukurai ra lavur magit i ga tar gire.
 Daniel i ga tata ma i ga biti: Ta kaugu ririvon ra marum iau ga gigira, ma ea, ra ivat na vuvu dia ga tut ta ra ngala na ta.
 Ma ra ivat na ngala na leing dia ga tut rikai kan ra ta, ma dia ga enana varbaiai.
@@ -22170,6 +22170,8 @@ Ma i ga lalau pa mulai, ma i ga kava ra bul vavina. Ma ra Luluai i ga biti tana:
 Ma ina mari ka ra vuna tarai Iuda, ma ina valaun diat tai ra Luluai kadia God, ma pa ina valaun diat ma ra panak ba ra pakat na vinarubu, ba ra vinarubu, ba ra umana os, ba diat dia ki ra os.
 Ma ba Lo-Rukama i ga vung vue ra u, Gomer i ga lalau pa, ma i ga kava ra bul tutana.
 Ma ra Luluai i ga biti: Una vaiang tar ra iangina ba Lo-Ami, tago vakir avat kaugu tarai, ma vakir iau kavava God.
+Ma a dovotina, ra tarai Israel diat a peal boko da ra veo ara ra valian, nina ba di mama valar ia, ma i vurot; ma na dari: ta nam ra gunan ba di ga biti ta diat tana: Vakir avat kaugu tarai, da biti ta diat dari: Avat a umana natu i ra God a launa.
+Ma ra tarai Iuda ma ra tarai Israel diat a vana varurung, ma diat a tibe ra kopono lualua ta diat, ma diat a tutua mara ra gunan, tago nam ra bung kai Iesrel na ngala.
 Avat a vatang ra umana tura i vavat ba Ami; ma ra umana tai vavat ba Rukama.
 Amur a tingting pa na i mumur, amur a tingting pa ia; tago vakir kaugu vavina, ma vakir iau kana tutana; ma boina ba na vung vue kana mangamangana ruturut kan ra matana, ma kana lavur nipo kan ra una;
 kan ina ga pala vue kana mal, ma ina vaki ia upi na varogop ma ra bung di ga kava tana, ma ina vakaina upi na da ra bil, ma da ra gunan i maranga, ma ina ub ia ma ra nimar,
@@ -22193,8 +22195,6 @@ Ma ina tane bat u ta ra dovotina, ma una nunure ra Luluai.
 Ma ra Luluai i biti dari: Ta nam ra e ina torom, ina torom ta ra bala na bakut, ma ra bala na bakut na torom ta ra pia,
 ma ra pia na bali ia ma ra kon ma ra vain, ma ra dangi, ma diat a torom tai Iesrel.
 Ma ina vaume ta ra pia upi kaugu; ma ina mari nina ba pa di ga mari ia; ma ina biti ta diat ba vakir kaugu tarai lua dari: Avat kaugu tarai, ma diat a biti dari: U kaugu God.
-
-
 Ma ra Luluai i ga biti tagu: Una vana mulai, una la pire tika na vavina ba dir talaina ma tika na tutana, a tena nipo, da ra Luluai i mari ra tarai Israel, ma a dovotina, dia vana irai tadav ra umana god irairai, ma dia mainge ra gem ba di pait ia ma ra vuai na vain.
 Io, iau ga kul ia ma ra vinun ma a ilima na pakana silva upi kaugu, ma ure tika na valavalar na barli ma ra ngungu valavalar na barli.
 Ma iau ga biti tana dari: Una ki ka dari kaugu mangoro na bung; koko una paiga na vavina, ma koko amur a taulai ma tika na tutana, ma iau damana bula piram.
@@ -22318,6 +22318,7 @@ Ina vung davatane vue u Epraim? Ma ina nur davatane vue u Israel? I dekdek upi i
 Pa ina pait ot pa kaugu kankan, a karangapuna, pa ina lilikun upi ina li vue Epraim; tago iau God, ma vakir iau a tutana; a Lia Kakit livuan tam; ma pa ina pot ma ra kankan.
 Diat a mur ra Luluai, ma ia na kukula da ra leon, tago na kukukula, ma ra umana bul diat a vana rikai maro ra papar a labur, ma diat a dadadar.
 Diat a dadadar da ra beo maro Aigipto, ma varogop ra uka maro ra gunan Asiria; ma ina vaki diat ta ra kubakuba i diat, ra Luluai i biti.
+Ra vaongo kai Epraim i tar tur kikil iau ma ra vartuam kai ra kuba i Israel bula, ma Iuda pa i ki padikat pire God, ma pire ra Lia Kakit nina i dovot.
 Epraim i konokonom ra vuvu, ma i vila mur ra taubar; i vangala vatikene pa ra umana vaongo ma ra nila; diat ma Asiria dia pait ra kunubu, ma di tulue ra dangi uro Aigipto.
 A Luluai dir vartoto ma Iuda bula, ma na vakadik Iakob vardada ma kana mangamangana; vardada ma kana umana papait na babali pirana.
 Ta ra tatal na bul i ga kinim vake turana ta ra inabut na kauna; ma ba i tutana i ongor pa God;
@@ -22332,7 +22333,6 @@ Dave Gilead i kaina kakit, laka? Diat a magit vakuku par; arama Gilgal dia tun t
 Ma Iakob i vilau ta ra gunan Aram, ma Israel i toratorom ure ra vavina, ma i balaure ra sip ure ra vavina.
 Ma ra Luluai i agure vairop Israel ma ra propet, ma i balaure vake ma ra propet.
 Epraim i vuna ta ra kankan i mapak tuna; kari da takun vatikena ma ra vardodoko i ga pait ia; ma kana Luluai na bali kana mangamangana milmilikuan pirana.
-
 Ba Epraim i ga tatata dia ga dadadar; i ga lualua ta ra tarai Israel; ma ba i ga kaina ma ra Baal, i ga mat.
 Ma go dia vangala ra varpiam vanavana, ma dia ga mal kadia umana tabalar ma kadia silva, maia, dia pait ra umana tabalar varogop ma ra nuknuk i diat, ma ra umana tena madaka dia pait diat par; dia biti ure diat dari: Boina ba ra tarai dia tatatabar diat a galum ra ura nat na bulumakau.
 Kari diat a da ra vual na malana, ma da ra mavoko nina i panie lulut, da ra pal i ra kon nina ra vuvu i kap vue kan ra tavul a ramarama vue kon, ma da ra mi kan ra turtur na iap.
@@ -22348,6 +22348,7 @@ Di tar vi guve ra varpiam kai Epraim; di tar vung vake kana kaina papait.
 Na tup ia da ra vavina i. kakava; Epraim i da ra bul i lunga; tago i topa ia ba koko na vavabing ba ra umana bul dia vana rikai.
 Ina kul valaun diat kan ra dekdek i ra ruarua na tulungen, ma ina valaun diat kan ra minat. A minat, akave kaum lavur kinadik? A ruarua na tulungen, akave kaum varli? A varmari na ki ivai kan ra matagu.
 Ma ba i vuai livuan ta ra umana turana, a taubar na vut, a vuvu kai ra Luluai na vana rikai mara ra bil, ma kana kivu na mage, ma kana mata na tava na mama; na vu vue ra lavur ngatngat na tabarikik kan ra vuvuvung.
+A vuai ra varpiam kai Samaria na ki tana iat mulai, tago i ga tut na varpiam ure kana God; diat a virua ta ra pakat na vinarubu; kadia lavur kuramana da rapue diat, ma kadia vaden ba dia kap bala da leveng diat.
 Ea, Israel, una lilikun tadav ra Luluai kaum God, tago u tar bura ure kaum varpiam.
 Una vana ma ra tinata, ma una lilikun tadav ra Luluai; una biti tana dari: Una tak vue ra lavur varpiam par, ma una vatur vake nam i boina; damana avet a tul tar ra vartabar na bul na ngie i vevet tam da ra umana bulumakau.
 Asiria pa avet a nurnur mulai tana ba na maravut avet; pa avet a ki mule ra umana os, ma pa avet a biti mulai ta ra magit a lima i vevet i ga pait ia dari: Avat kaveve umana god; tago u mari ra umana nat na ling.
@@ -22357,7 +22358,6 @@ A umana ingaingarina diat a rebarebe, ma kana minamar na da ra davai na oliva, m
 Diat dia ki ta ra maluruna diat a lilikun; diat a tavua da ra kon, ma diat a pupu da ra davai na vain; a vuvuluna na da ra polo na vain ta ra Lebanon.
 Epraim na biti dari: Avet a talaina ma ra umana tabalar dave? Iau tar torom tana, ma ina nuk pa ia; iau da ra galip i lubalubang; da nunure boko ba ra vuaim i vuna tagu.
 To ia i kabinana upi na kapa pirana go ra lavur magit? To ia i minana upi na nunure diat? Tago ra umana nga kai ra Luluai dia takodo, ma ra umana tena takodo diat a vanavana tana; ma ga ra umana tena varpiam diat a bura tana.
-
 A tinata kai ra Luluai nina i ga tadav Ioel natu i Petuel.
 Avat a umana patuana, avat a valongore go, ma avat ra tarai par ta ra gunagunan avat a ki na valongor. Dave, di tar pait ra magit damana ta kavava e ba ta ra e kavava umana ngalangala dia ga laun tana?
 Avat a ve ra umana natu i vavat tana, ma ra umana natu i vavat diat a ve mule ra umana natu i diat, ma ra umana natu i diat diat a ve ta ra taun tarai mulai.
@@ -22405,32 +22405,32 @@ Ma ra umana tavul a rararama vuai diat a kor ma ra kon, ma ra umana ngala na tun
 Ma ina vamule ra magit ta vavat ba ra kubau i tar en ia, ma ra itit, ma ra tititinga, ma ra tabuta, nam kaugu ngala na kor ba iau ga tulue pire vavat.
 Ma avat a en ra ngala na magit, ma avat a maur, ma avat a pite pa ra iang i ra Luluai. kavava God, nina i ga enana kana lavur varmari tadav avat; ma kaugu tarai pa diat a ruva mulai.
 Ma avat a nunure ba iau ki livuan ta kaugu tarai Israel, ma ba iau ra Luluai kavava God, ma pa ta na mulai; ma kaugu tarai pa diat a vavirvir mulai.
+Ma namur ina lolonge ra Tulungeagu taun ra tarai par; ma ra umana natu i vavat, a umana tutana, ma ra umana natu i vavat, a umana vavina, diat a tata na propet; kavava umana patuana diat a ririvone ra umana ririvon, ma kavava lavur barmana diat a giragire ra umana ninana;
+ma damana taun ra umana tultul na tutana bula, ma taun ra umana tultul na vavina, ina lolonge ra Tulungeagu ta nam ra e.
+Ma ina ve tar ra umana magit na kinaian arama ta ra bakut, ma ta ra gunagunan ra pia, a gap, ma ra iap, ma ra vual na mi.
+A matana keake na bobotoi, ma ra gai na gap uka, ma ra bung kai ra Luluai na murmur, a ngala na bung nam, ma ra bung na kinaian.
+Ma na dari ka, diat par ba diat a kail upi ra iang i ra Luluai diat a laun; tago diat ba diat a pila tana diat a ki ta ra luana Sion ma aro Ierusalem, da ra Luluai i ga biti, ma diat ba ra Luluai na oro pa diat diat a ki pire diat dia tur valili.
 Tago ta nam ra lavur bung, ma ta nam ra e, ba ina ben vatalil ra tarai Iuda ma ra tarai Ierusalem,
 ina varurue ra lavur Tematana, ma ina agure vaur diat ta ra male Ieosapat; ma ina ki na varkurai ure diat abara, ure kaugu tarai ma ure kaugu tiniba Israel, nina dia ga korot varbabaiane diat upi dia ki livlivuan ta ra umana Tematana, ma dia ga tibe varbaiane kaugu gunan.
 Ma dia ga padapadailam ure kaugu tarai, ma dia ga kul kia ra paiga na vavina ma ra bul tutana, ma dia ga ivure ra bul vavina ure ra polo na vain, upi diat a momo.
 Maia, u Tiro, ma Sidon ma ra lavur langun Pilistia, dat a dave ma avat? Dave, avat a bali vang kaugu mangamangana? Ba ava mainge ba avat a bali kaugu mangamangana, ina lulut muka ma ra balbali pire vavat ure kavava mangamangana.
 Ava tar long kaugu silva ma kaugu goled, ma ava tar kap varuk kaugu lavur ngatngat na tabarikik ta kavava umana pal na vartabar.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Go bula: ava tar ivure ra tarai Iuda ma ra tarai Ierusalem pire diat ra tarai Elas, upi avat a kari vavailik vue diat kan kadia langun.
+Io, ina vargat diat ta nam ra gunan ava tar ivure diat i tana, ma ina bali kavava mangamangana ta vavat iat,
+ma ina tul tar kavava umana bul tutana ma kavava umana bul vavina ta ra tarai Iuda, ma diat a ivure diat ta ra tarai Seba, tadav ra vuna tarai dia ki vailik; tago ra Luluai i ga tatike.
+Avat a vaarike go pire ra lavur Tematana; avat a vaninara ta ra vinarubu, avat a vargat ra umana rangrang na tutana; a tarai na vinarubu diat a vana maravai, boina diat a tut rikai.
+Avat a mal pukue kavava umana kakakal upi diat a umana pakat na vinarubu, ma kavava umana kono upi diat a umana rumu; ma boina ba ra umana biluana diat a biti dari: Iau tar ongor.
+Avat a pampam, avat ra lavur Tematana ava ki kikil, avat a mai, ma avat a vana varurung; Luluai, una tulue vaur kaum lavur rangrang.
+Boina ba ra lavur Tematana diat a tut, ma diat a vana rikai ta ra male Ieosapat; tago ina ki na varkurai ie ure ra lavur Tematana vurkikil.
+Avat a dodoko, tago ra magit na uma i tar matuka; avat a mai, avat a rurua, tago ra tung na vain i tar buka, a umana ngala na la dia tar buka leke; tago kadia varpiam i tar ngala.
+A ngala na kor, a ngala na kor ta ra male na varkurai! Tago ra bung kai ra Luluai i maravai ta ra male na varkurai.
+Ra keake ma ra gai dir papait na bobotoi, ma ra lavur tagul pa dia pupua mulai.
+Ma ra Luluai na kukukula maro Sion, ma na tata marama Ierusalem; ma ra bala na bakut ma ra rakarakan a gunagunan dir a guria; ma ga ra Luluai na da ra pal na bakbakit ure kana tarai, ma ra dekdek na pal ure ra tarai Israel.
+Damana avat a nunure ba iau ra Luluai kavava God, ma ina ki Sion ta kaugu luana i gomgom; damana Ierusalem na da ra pia i gomgom, ma pa ta vaira na alalu mulai tana.
+Ma ta nam ra e ra umana ngala na luana diat a tua ma ra vain i kalami, ma ra polo na u na nanoro rikai ta ra umana ilil, ma ra tava na alir ta ra lavur alal Iuda par; ma tika na mata na tava na alir tamtavit rikai ta ra kuba i ra Luluai, ma na vabilim ra male Sitim.
+Aigipto na uliran, ma Edom na da ra bil i lingling, tago dir tar vakavakaina ra tarai Iuda, tago dir tar ubu ra umana tena takodo ta kadia gunan.
+Ma ra tarai diat a ki tukum tai Iuda, ma damana tai Ierusalem ta ra lavur taun tarai namur.
+Ma ina obo pa ra gapu i diat, nina ba pa iau ga obo pa ia boko; tago ra Luluai i kiki Sion.
 A tinata kai Amos, nina i ga ki varurung ma ra umana tena balabalaure sip aro Tekoa, ure ra magit i ga gire ure Israel ta ra kilala ba Usia i king Iuda tana, ma ta ra kilala ba Ieroboam natu i Ioas i king Israel tana, ma a ura kilala lua ta ra guria.
 Ma i ga biti dari: A Luluai na kukula marama Sion, ma na tata maro Ierusalem; ma ra umana bala na vura kai ra umana tena balabalaure sip diat a ligur, ma ra ul a Karmel na makuk.
 A Luluai i biti dari: Ure a utul a kaina mangamangana Damasko i pait ia, maia, ure a ivat, pa ina tak vue ra balbali pirana; tago dia ga ubu Gilead ma ra palariam na ramarama Vit;
@@ -22614,6 +22614,7 @@ Ma ra tarai dia ga ongor ma ra vinalu, upi diat a pukai mulai; ma i ga dekdek, t
 Kari dia ga kail tadav ra Luluai, ma dia ga biti: Luluai, ave lul u, koko avet a virua ure ke go ra tutana, ma koko una bali ra gapuna ta vevet, ona pa i rara; tago u, Luluai, u ga pait nam u mainge.
 Ma dia ga vatur Iona, ma dia ga vue vadudu ia na ta; ma i ga malila ra ta.
 Ma ra tarai dia ga manga ru ra Luluai; ma dia ga tul tar ra tinabar pire ra Luluai, ma dia ga pait ra umana vavalima.
+Ma ra Luluai i ga mal pa tika na ngala na en upi na konome Iona; ma Iona i ga ki ta ra bala i ra en a utul a bung na keake ma a utul a bung na marum.
 Ma Iona i ga araring ta ra bala i ra en tadav ra Luluai kana God.
 ma i ga biti: Iau ga tangi tadav ra Luluai, tago i ga tup iau ra kinadik, Ma i ga torom tagu. Iau ga tangi ta ra bala na ruarua na tulungen, Ma u ga valongore ra nilaigu.
 Tago u ga vue vaba iau ta ra lulur na ta, ta bala na ta iat; Ma ra lubu na ta i ga tur kikil iau; Ma kaum lavur bobol ma kaum lavur top dia ga vana taun iau.
@@ -22624,7 +22625,6 @@ Ba ra tulungeagu i ga matmat tagu, iau ga nuk pa ra Luluai, Ma kaugu niaring i g
 Diat dia torom ta ra magit vakuku, nina i vavaongo, Dia vana kan kadia varmari iat.
 Ma ina pait kaugu tinabar piram ma ra nilai ra pite varpa; Ina pait nam ra magit ba iau ga vavalima tana. A varvalaun kai ra Luluai kaka.
 Ma ra Luluai i ga tata tadav ra en, ma i ga marue vue Iona tar ta ra valian.
-
 Ma ra tinata kai ra Luluai i ga tadav Iona ra vauruana pakana, ma i ga biti:
 Una tut, ma una vana Nineve, nina ra ngala na pia na pal, ma una varvai tana ma nam ra varvai ba ina tul tar ia tam.
 Io, Iona i ga tut, ma i ga vana Nineve da ra tinata kai ra Luluai. Ma Nineve a ngala na pia na pal tuna, a utul a bung i topa ia ba da alalu ie.
@@ -22700,7 +22700,6 @@ Ra kinadik na monong u, ma una ongor upi una kakava, u natu i Sion, a vavina, da
 Ma go mangoro na vuna tarai dia tut varurung ure u, ma dia biti: Boina ba da vabilak ia, ma ra mata i dat na bobe Sion.
 Ma ga pa dia nunure ra nuknuk i ra Luluai, ma pa dia matoto ta kana varkurai; tago i tar varurue diat da di varurue ra lavur vinvin ta ra tavul a ramarama vue vit.
 Una tut ma una rarama vuai, u natu i Sion, a vavina; tago ina mal ra ramum upi na palariam, ma ina mal ra kaum upi na palariam gobol; ma una pamar gigi mangoro na tarai; ma una vakilang vaire tar kadia tabarikik tai ra Luluai, ma kadia vurvur magit ta ra Luluai i ra rakarakan a gunagunan par.
-
 Io, go di tar kikil bat u ma ra liplip; di tar tur vartakalat bat dat; diat a kita ra tena varkurai Israel ta ra pagupagu na ngiene ma ra virit.
 Ma u, Beteleem-Eprata, nina u ikilik ika pire ra umana apik na tarai Iuda, tikai na vana rikai piram, ma ina vaki ia pi na luluai pire ra tarai Israel; ma kana vinavana rikai papa ania, papa ra vunapaina.
 Kari i nur vue diat tuk tar ta ra e ba nina i kadik ma ra kinakava i tar kakava; namur ra ibaiba ta ra umana turana diat a lilikun tadav ra tarai Israel.
@@ -22715,6 +22714,7 @@ ma ina vamutue vue ra lavur pia na pal ta kaum gunan, ma ina re pukue vue kaum l
 ma ina vamutue vue ra lavur papait kan ra limam, ma pa ta tena agagar na ki mulai piram;
 ma ina vamutue vue kan u kaum lavur tabataba ma kaum umana pagapaga na tabalar; ma pa una lotu tadav mule ra papalum na limam.
 Ma ina rubat vue kaum lavur tabataba Asera; ma ina re vue kaum umana pia na pal.
+Ma ina pait ra varobo ma ra kankan, ma ina ngangangal na kulot ure ra umana vuna tarai ba pa dia ga torom.
 Io, avat a valongore ra tinata ra Luluai i tatike, dari: Una tut, una tata kapa ta ra luaina mata i ra umana luana, ma ra umana ilil diat a valongore ra nilaim.
 Avat a umana luana, avat a valongore ra tinata na vartoto kai ra Luluai, ma avat bula a umana padikat na vunapai ra rakarakan a gunagunan; tago ra Luluai dia vartoto ma kana tarai, ma na pit ra tarai Israel.
 Ea, avat kaugu tarai, ava iau ga pait ia ta vavat? Ma iau ga vatalanguan avat ma ra ava? Avat a takun iau.
@@ -22765,6 +22765,7 @@ Tikai i tar vana rikai tam ma i nuk pa ra kaina ure ra Luluai, ma i nuknuk pa ra
 A Luluai i biti dari: Ma ona i tar ot ra ongor i diat, ma dia peal, da mut vue ke diat, ma na par. A dovotina iau tar vakadik u, ma pa ina vakadik mule u.
 Ma go ina bubur vue kana kip kan u, ma ina al kutu ra am lavur vivi.
 Ma go ra Luluai i tar vartuluai ure u ba koko da oe mule ra iangim; ina vamutue vue kan ra kuba i kaum umana god ra umana tabalar di ga taba diat, ma diat di ga tun mal diat; ina kal ra tung ure u; tago u a magit vakuku.
+Ea, ra kak i nina i kap ra bo na varvai ma i vaarike ra malmal ta ra ul a lualuana! Iuda, una pait kaum lavur lukara, una pait ot pa ra magit u ga vavalima ure; tago ra tena varpiam pa na vana alalu mulai piram; i tar virua kakit.
 A, tena varpuai i tar tutua rikai piram; una vatur vake ra vargal, una makmakile ra nga, una vaongor ra livuam, una vapadikat tuna ra dekdekim.
 Tago ra Luluai i vamule ra minamar kai Iakob da ra minamar kai Israel; tago ra umana tena nilong dia tar long pa kadia vurvur magit, ma dia tar vakaina kadia davai na vain.
 A bakbakit kai kana umana lebe i birao, ra umana rangrang na tutana dia mal ma ra mal meme; ta ra bung na vaninara ra umana kiki na vinavana ure ra vinarubu dia bagabagele ma ra palariam, ma di vadadar tuna ra umana rumu.
@@ -22778,7 +22779,6 @@ I tar kapakapana, i tar uliran, i tar lingling; a bala i diat i bilua, a kau i d
 Akave ra kuba i ra umana leon, ma ra tavul a nian ure ra umana nat na leon, nam ba ra leon a tomotoina, ma ra leon a tana, dital ga limlibur ma ra nat na leon, ma pa ta na i ga vaburut diat?
 A leon i ga karat kadakadal ra magit i topa ra natnatina, ma i ga dodoko upi ai kana umana tana, ma i ga vabuka kana umana babang ma ra magit i ga ub ia, ma ra kubana ma ra magit i ga ra pa ia.
 A Luluai kai ra lavur kor i biti dari: Ea, iau tur bat u, ma ina tun vue kana lavur kiki na vinavana upi diat a mi, ma ra pakat na vinarubu na ubu vue kaum umana nat na leon; ma ina vamutue vue ra magit u ga ra pa ia kan ra rakarakan a gunagunan, ma pa da valongore mule ra nilai kaum umana tultul.
-
 Ui, ra pia na pal i bilingiran ma ra gap! I tup ia tana ra vaongo ma ra tabarikik na nilong; ma pa dia ngo ma ra ra varpa.
 A vivirit i titiunga, ma ra umana vil dia vartetelengei; a umana os dia pipil, ma ra umana kiki na vinavana dia vutvut;
 a tena ki os i vutvut na vinarubu, ma ra pakat na vinarubu i tangtagul, ma ra rumu i bagabagele; ma i tup ia diat dia tar virua, ma i ngala ra vuvungai na virua i diat; ma i vurot ra umana virua i diat; dia tutukai ta ra virua i diat;
@@ -22962,6 +22962,10 @@ Io, ra angelo ba amir ga tata me i ga biti tagu dari: Una oraoro dari: A Luluai 
 Ma iau kankanuane tuna ra umana vuna tarai dia ki vakuku; tago iau ga kankan a ik ika, ma dia ga vangala ka ra balbali.
 Kari ra Luluai i biti dari: Iau tar lilikun tadav Ierusalem ma ra varmari; da pait ra kubagu tana, ra Luluai kai ra lavur kor i biti, ma da valar Ierusalem ma ra vinau na valavalar.
 Una oraoro mulai dari: A Luluai kai ra lavur kor i biti dari: Kaugu umana pia na pal diat a vung rede boko; ma ra Luluai na vamaram Sion boko, ma na pilak pa boko Ierusalem.
+Ma iau ga idok, ma iau ga gigira, ma ea, a ivat na ramuna.
+Ma iau ga biti ta ra angelo ba amir ga tata me: Ava go diat? Ma i ga bali iau: Go ra ivat na ramuna nina dia ga korot varbaiane Iuda, Israel, ma Ierusalem.
+Ma ra Luluai i ga ve tar a ivat na tena madaka ta ra palariam tagu.
+Ma iau ga biti: Go diat dia vut upi ra ava? Ma i ga biti dari: Go ra ivat na ramuna dia ga korot varbaiane Iuda, ma pa ta tutana i ga vatur mule ra uluna urama; ma ga go diat dia ga vut upi diat a vaburut diat, upi diat a rapue ra umana ram u ra umana vuna gunan, diat ba dia ga vatur ra ramu i diat urama ure ra gunan Iuda upi diat a ubu varbaiane.
 Ma iau ga idaidok, ma iau ga gigira, ma ea, tika na tutana, Ma i ga vatur ra vinau na valavalar.
 Io, iau ga biti: U vana uve? Ma i ga biti tagu: Ina valar Ierusalem upi ina nunure ba aivia ra pokono ra tababana, ma aivia ra lolovinana.
 Io, ra angelo nina ba amir ga tata me i ga vana oai, ma ta ra tika na angelo i ga vana rikai upi dir a varkuvo me,
@@ -22975,10 +22979,6 @@ U natu i Sion, a vavina, una kakailai ma una gugu; tago ina pot ma ina ki livuan
 Ma mangoro na vuna tarai diat a agil ra Luluai ta nam ra e, ma diat kaugu tarai; ma ina ki livuan tam, ma una nunure ba ra Luluai kai ra lavur kor i tar tulue iau piram.
 Ma ra Luluai na kale pa Iuda kana tiniba ta ra gunan i gomgom, ma na pilak pa boko Ierusalem.
 A tarai par, avat a ki mut ta ra luaina mata i ra Luluai; tago i tar tut irop kan ra kubana i gomgom.
-
-
-
-
 Ma i ga vaarike Iosua tagu, ra tena tinabar ngalangala, i tur ta ra luaina mata i ra angelo kai ra Luluai, ma Satan i ga tur ta ra papar a limana tuna upi na takun ia.
 Ma ra Luluai i ga biti tai Satan: A Luluai na bor u Satan, maia, ra Luluai nina i ga pilak pa Ierusalem na bor u; dave, go pa i varogop bar ma ra pakana davai di gorone vue kan ra iap?
 Ma Iosua i ga vi pit ma ra mal i dur ta ra luaina mata i ra angelo.
@@ -23205,12 +23205,12 @@ Ma ra umana tena ninguk da vatang diat ba dia ti doan; maia pa, ra umana tena va
 Io, diat dia ru ra Luluai dia ga pirpir vargil; ma ra Luluai i ga nuk pa ia, ma i ga valongore, ma di ga tumu ra buk na kodakodop ta ra luaina matana, ure diat dia ru ra Luluai, ma dia nuk pa ra iangina.
 Ma ra Luluai kai ra lavur kor i biti dari: Ta nam ra bung ba ina varkurai ina vatur vake diat ba kaugu, kaugu ngatngat na tiniba iat; ma ina mari diat da tika na tutana i mari natuna, a tutana, ba i kudakudar pirana.
 Ta nam ra bung avat a ga nukpuku, ma avat a nunure ilam ra tena takodo ma ra tena varpiam, nina i toratorom tai God ma nina i piam ia.
-
-
-
-
-
-
+Tago ra bung i vut, i io da ra ubu, ma diat par dia malamala luluai, ma diat par dia pait ra varpiam, diat a da ra timul na kunai; ma nam ra bung ba i vut na vadudukau diat, ra Luluai kai ra lavur kor i biti, ma pa ta okor i diat ma pa ta ingar i diat na tur valili.
+Ma ra keake na mangamangana takodo na vana pangai pire diat dia ru ra iangigu, ma na kap ra nilagar ta ra bebeana, ma avat a vana rikai da ra umana nat na bulumakau kan ra kuba i diat, ma avat a pipil da diat.
+Ma avat a rua taun ra umana tena varpiam, tago dia da ra kabu ta ra vavai ra kau i vavat ta ra bung ba ina varkurai tana, ra Luluai kai ra lavur kor i biti.
+Avat a nuk pa ra varkurai kai Moses kaugu tultul, nina iau ga tul tar ia tana ta ra ul a luana Koreb ure ra tarai Israel par, a umana togotogo ma ra umana vartuluai.
+Ea, ina tulue value Elia ra propet pire vavat, ma namur ra ngala na bung kai ra Luluai ma ra bung na bunurut na vut.
+Ma na vamaram tar ra bala i ra umana patuana tadav ra umana natu i diat, ma ra bala i ra umana bul tadav ra umana tama i diat, kan ina vut ma ina kita ra gunan ma ra vinirua.
 A buk ure ra tarai lualua kai Iesu Kristo, natu i David, nina ba natu i Abaraam.
 Abaraam i ga vangala Isak: Isak i ga vangala Iakob: Iakob i ga vangala Iuda, ma diat bula dia barturana me;
 Iuda i ga vangala Pares ma Sara bula, na i dir Tamar; Pares i ga vangala Esrom; Esrom i ga vangala Aram;
@@ -27691,7 +27691,7 @@ Da varpuai dave ta go ra lavur magit? Boina ba avat a ki mut uka, ma koko avat a
 Tago ava tar ben kapi go ra ura tutana uti, ma pa dir ga long ta ra pal na lotu, ma pa dir ga vul kada god.
 Ba Demetrio diat ma ra umana tena papalum dia varagur me, dia nunure ta magit ure ta tikai, a kivung na varkurai ma ra umana tena varkurai go kari; boina ba diat a vartakun.
 Ba ona ava nuk upi ta magit ure ta ra umana enana mangamangana, da kure nam ta ra kivung iat.
-Kan da takun dat ma ra purpuruan ta go ra bung, tago pa ta vuna; ma ava dat a tatike ure, ma ure go ra kor bula?
+Kan da takun dat ma ra purpuruan ta go ra bung, tago pa ta vuna; ma ava dat a tatike ure, ma ure go ra kor bula? Ba i tar tatike dari, i tul varbaiane vue ra tarai ta ra kivung.
 Ba i ga par ra varvareo, Paulo i vartuluai upi ra tarai na vartovo, ma i vargat pa diat, ma i oro tule kapi diat ma i vana uro Makedonia.
 Ba i tar vana ta nam ra gunagunan, ma ba i tar manga vargat diat, i vana ura Akaia.
 Ba i tar ki pa ra utul a gai abara, ma ra umana Iudaia dia varirap upi ia, ba i tar vaninara upi na koa ra parau upi na vana uro Siria, i ot ra nuknukina, ba na lilikun ma na vana alalu Makedonia.

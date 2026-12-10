@@ -926,6 +926,7 @@ Moreouer Laban sayd to Iaakob, Beholde this heape, and behold the pillar, which 
 This heape shall be witnesse, and the pillar shall be witnesse, that I will not come ouer this heape to thee, and that thou shalt not passe ouer this heape and this pillar vnto me for euill.
 The God of Abraham, and the God of Nabor, and the God of their father be iudge betweene vs: But Iaakob sware by the feare of his father Izhak.
 Then Iaakob did offer a sacrifice vpon the mount, and called his brethren to eate bread. and they did eate bread, and taried all night in the mount.
+And earely in the morning Laban rose vp and kissed his sonnes and his daughters, and blessed them, and Laban departing, went vnto his place againe.
 Nowe Iaakob went forth on his iourney and the Angels of God met him.
 And when Iaakob saw them, he said, This is Gods hoste, and called the name of the same place Mahanaim.
 Then Iaakob sent messengers before him to Esau his brother, vnto the land of Seir into the countrey of Edom:
@@ -958,7 +959,6 @@ Then Iaakob demaded, saying, Tell me, I pray thee, thy name. And he said, Wheref
 And Iaakob called the name of the place, Peniel: for, saide he, I haue seene God face to face, and my life is preserued.
 And the sunne rose vp to him as he passed Peniel, and he halted vpon his thigh.
 Therefore the children of Israel eate not of the sinewe that shranke in the hollowe of the thigh, vnto this day: because he touched the sinew that shranke in the holow of Iaakobs thigh.
-
 And as Iaakob lift vp his eyes, and looked, behold, Esau came, and with him foure hundreth men: and he deuided the children to Leah, and to Rahel, and to the two maides.
 And he put the maides, and their children formost, and Leah, and her children after, and Rahel, and Ioseph hindermost.
 So he went before them and bowed him selfe to the ground seuen times, vntill he came neere to his brother.
@@ -1709,10 +1709,6 @@ And the enchanters of Egypt did likewise with their sorceries: and the heart of 
 Then Pharaoh returned, and went againe into his house, neither did this yet enter into his heart.
 All the Egyptians then digged rounde about the riuer for waters to drinke: for they could not drinke of the water of the riuer.
 And this continued fully seuen dayes after the Lord had smitten the riuer.
-
-
-
-
 Afterward the Lord sayde vnto Moses, Goe vnto Pharaoh, and tell him, Thus saith the Lord, Let my people goe, that they may serue me:
 And if thou wilt not let them goe, beholde, I will smite all thy countrey with frogges:
 And the riuer shall scral ful of frogges, which shall goe vp and come into thine house, and into thy chamber, where thou sleepest, and vpon thy bed, and into the house of thy seruants, and vpon thy people, and into thine ouens, and into thy kneading troughes.
@@ -1741,6 +1737,10 @@ Then Pharaoh called for Moses and Aaron, and saide, Goe, doe sacrifice vnto your
 But Moses answered, It is not meete to do so: for then we shoulde offer vnto the Lord our God that, which is an abomination vnto the Egyptians. Loe, can we sacrifice the abomination of the Egyptians before their eyes, and they not stone vs?
 Let vs go three dayes iourney in the desert, and sacrifice vnto the Lord our God, as he hath commanded vs.
 And Pharaoh said, I will let you go, that ye may sacrifice vnto the Lord your God in the wildernesse: but goe not farre away, pray for me.
+And Moses said, Behold, I will go out from thee, and pray vnto the Lord, that the swarmes of flies may depart from Pharaoh, from his seruants, and from his people to morowe: but let Pharaoh from hencefoorth deceiue no more, in not suffering the people to sacrifice vnto the Lord.
+So Moses went out from Pharaoh and prayed vnto the Lord.
+And the Lord did according to the saying of Moses, and the swarmes of flies departed from Pharaoh, from his seruants, and from his people, and there remained not one.
+Yet Pharaoh hardened his heart at this time also, and did not let the people goe.
 Then the Lord said vnto Moses, Go to Pharaoh, and tell him, Thus saith the Lord God of the Ebrewes, Let my people go, that they may serue me.
 But if thou refuse to let them goe, and wilt yet holde them still,
 Beholde, the hande of the Lord is vpon thy flocke which is in the fielde: for vpon the horses, vpon the asses, vpon the camels, vpon the cattell, and vpon the sheepe shalbe a mightie great moraine.
@@ -2112,7 +2112,6 @@ And when a man shall open a well, or when he shall dig a pit and couer it not, a
 The owner of the pit shall make it good, and giue money to the owners thereof, but the dead beast shalbe his.
 And if a mans oxe hurt his neighbours oxe that he die, then they shall sel the liue oxe, and deuide the money thereof, and the dead oxe also they shall deuide.
 Or if it bee knowen that the oxe hath vsed to push in times past, and his master hath not kept him, he shall pay oxe for oxe, but the dead shall be his owne.
-
 If a man steale an oxe or a sheepe, and kill it or sell it, he shall restore fiue oxen for the oxe, and foure sheepe for the sheepe.
 If a thiefe bee founde breaking vp, and be smitten that he dye, no blood shall be shed for him.
 But if it be in the day light, blood shall be shed for him: for he should make full restitution: if he had not wherewith, then shoulde he bee solde for his theft.
@@ -2143,6 +2142,7 @@ For that is his couering only, and this is his garment for his skin: wherin shal
 Thou shalt not raile vpon the Iudges, neither speake euil of the ruler of thy people.
 Thine abundance and thy licour shalt thou not keepe backe. The first borne of thy sonnes shalt thou giue me.
 Likewise shalt thou do with thine oxen and with thy sheepe: seuen dayes it shall bee with his damme, and the eight day thou shalt giue it me.
+Ye shall be an holy people vnto me, neither shall ye eate any flesh that is torne of beastes in the fielde: ye shall cast it to the dogge.
 Thou shalt not receiue a false tale, neyther shalt thou put thine hande with the wicked, to be a false witnes.
 Thou shalt not follow a multitude to do euil, neither agree in a controuersie to decline after many and ouerthrowe the trueth.
 Thou shalt not esteeme a poore man in his cause.
@@ -2848,13 +2848,6 @@ So hee shall restore that wherein hee hath offended, in taking away of the holy 
 Also if any sinne and doe against any of the commandements of the Lord, which ought not to be done, and knowe not and sinne and beare his iniquitie,
 Then shall he bring a ramme without blemishe out of the flocke, in thy estimation worth two shekels for a trespasse offring vnto ye Priest: and the Priest shall make an atonement for him concerning his ignorance wherein he erred, and was not ware: so it shalbe forgiuen him.
 This is the trespasse offring for the trespasse committed against the Lord.
-
-
-
-
-
-
-
 And the Lord spake vnto Moses, saying,
 If any sinne and commit a trespasse against the Lord, and denie vnto his neighbour that, which was take him to keepe, or that which was put to him of trust, or doth by robberie, or by violence oppresse his neighbour,
 Or hath found that which was lost, and denieth it, and sweareth falsely, for any of these things that a man doeth, wherein he sinneth:
@@ -2878,6 +2871,13 @@ This is the offering of Aaron and his sonnes, which they shall offer vnto the Lo
 In the frying panne it shalbe made with oyle: thou shalt bring it fryed, and shalt offer the baken pieces of the meate offering for a sweete sauour vnto the Lord.
 And the Priest that is anointed in his steade, among his sonnes shall offer it: It is the Lordes ordinance for euer, it shall be burnt altogether.
 For euery meate offring of the Priest shall be burnt altogether, it shall not be eaten.
+Furthermore, the Lord spake vnto Moses, saying,
+Speake vnto Aaron, and vnto his sonnes, and say, This is the Lawe of the sinne offering, In the place where the burnt offring is killed, shall the sinne offring be killed before the Lord, for it is most holy.
+The Priest that offreth this sinne offring, shall eate it: in the holy place shall it be eaten, in the court of ye Tabernacle of the Congregation.
+Whatsoeuer shall touch the flesh thereof shalbe holy: and when there droppeth of the blood thereof vpon a garment, thou shalt wash that whereon it droppeth in the holy place.
+Also the earthen pot that it is sodden in, shalbe broken, but if it be sodden in a brasen pot, it shall both be scoured and washed with water.
+All the males among the Priestes shall eate thereof, for it is most holy.
+But no sinne offering, whose blood is brought into the Tabernacle of the Congregation to make reconciliation in the holy place, shalbe eaten, but shalbe burnt in the fire.
 Likewise this is the lawe of the trespasse offering, it is most holy.
 In the place where they kill the burnt offering, shall they kill the trespasse offering, and the blood thereof shall he sprinkle rounde about vpon the altar.
 All the fat thereof also shall he offer, the rumpe, and the fat that couereth the inwardes.
@@ -4229,6 +4229,21 @@ So they and all that they had, went down aliue into the pit, and the earth couer
 And all Israel that were about them, fled at the crie of them: for they said, Let vs flee, least the earth swalow vs vp.
 But there came out a fire from the Lord, and consumed the two hundreth and fiftie men that offred the incense.
 And the Lord spake vnto Moses, saying,
+Speake vnto Eleazar, the sonne of Aaron the Priest, that he take vp the censers out of the burning, and scatter the fire beyond the altar: for they are halowed,
+The censers, I say, of these sinners, that destroyed themselues: and let them make of them broade plates for a couering of the Altar: for they offered them before the Lord, therefore they shalbe holy, and they shall be a signe vnto the children of Israel.
+Then Eleazar the Priest tooke the brasen censers, which they, that were burnt, had offred, and made broade plates of them for a couering of the Altar.
+It is a remembrance vnto the children of Israel, that no stranger which is not of the seede of Aaron, come neere to offer incense before the Lord, that he be not like Korah and his company, as the Lord said to him by the hand of Moses.
+But on the morowe all the multitude of the children of Israel murmured against Moses and against Aaron, saying, Ye haue killed the people of the Lord.
+And when the Congregation was gathered against Moses and against Aaron, then they turned their faces toward the Tabernacle of the Congregation: and beholde, the cloude couered it, and the glory of the Lord appeared.
+Then Moses and Aaron were come before the Tabernacle of the Congregation.
+And the Lord spake vnto Moses, saying,
+Get you vp from among this Congregation: for I wil consume them quickly: then they fell vpon their faces.
+And Moses said vnto Aaron, Take the censer and put fire therein of the Altar, and put therein incense, and goe quickly vnto the Congregation, and make an atonement for them: for there is wrath gone out from the Lord: the plague is begunne.
+Then Aaron tooke as Moses commanded him, and ranne into the middes of the Congregation, and beholde, the plague was begun among the people, and hee put in incense, and made an atonement for the people.
+And when hee stoode betweene the dead, and them that were aliue, the plague was stayed.
+So they died of this plague fourtene thousande and seuen hundreth, beside them that dyed in the conspiracie of Korah.
+And Aaron went againe vnto Moses before the doore of the Tabernacle of the Congregation, and the plague was stayed.
+And the Lord spake vnto Moses, saying,
 Speake vnto the children of Israel, and take of euery one of them a rod, after the house of their fathers, of all their princes according to the familie of their fathers, euen twelue rods: and thou shalt write euery mans name vpon his rod.
 And write Aarons name vpon the rod of Leui: for euery rodde shalbe for the head of the house of their fathers.
 And thou shalt put them in the Tabernacle of the Congregation, before the Arke of the Testimonie, where I wil declare my selfe to you.
@@ -4241,21 +4256,6 @@ After, the Lord said vnto Moses, Bring Aarons rod againe before the Testimonie t
 So Moses did as the Lord had commanded him: so did he.
 And the children of Israel spake vnto Moses, saying, Behold, we are dead, we perish, we are all lost:
 Whosoeuer commeth neere, or approcheth to the Tabernacle of the Lord, shall dye: shall we be consumed and dye?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 And the Lord sayd vnto Aaron, Thou, and thy sonnes and thy fathers house with thee, shall beare the iniquitie of the Sanctuarie: both thou and thy sonnes with thee shall beare the iniquitie of your Priestes office.
 And bring also with thee thy brethren of the tribe of Leui of ye familie of thy father, which shalbe ioyned with thee, and minister vnto thee: but thou, and thy sonnes with thee shall minister before the Tabernacle of the Testimonie:
 And they shall keepe thy charge, euen the charge of all the Tabernacle: but they shall not come neere the instruments of the Sanctuary, nor to the altar, lest they die, both they and you:
@@ -4647,6 +4647,7 @@ But yee shall offer a burnt offering, a sacrifice made by fire for a sweete sauo
 Their meate offring and their drinke offrings for the bullocke, for the ramme, and for the lambes according to their nomber, after the maner,
 And an hee goat for a sinne offring, beside the continuall burnt offring, and his meate offring, and his drinke offring.
 These things ye shall do vnto the Lord in your feastes, beside your vowes, and your free offrings, for your burnt offrings, and for your meate offrings, and for your drinke offrings and for your peace offrings.
+
 Then Moses spake vnto the children of Israel according to all that the Lord had commanded him,
 Moses also spake vnto the heads of ye tribes concerning the children of Israel, saying, This is the thing which the Lord hath commanded,
 Whosoeuer voweth a vow vnto the Lord, or sweareth an othe to binde him selfe by a bonde, he shall not breake his promise, but shall do according to al that proceedeth out of his mouth.
@@ -4662,8 +4663,7 @@ And her husband hath heard it, and helde his peace cocerning her, not disalowing
 But if her husband disanulled them, the same day that he heard them, nothing that proceeded out of her lippes concerning her vowes or concerning her bondes, shall stand in effect: for her husband hath disanulled them: and the Lord will forgiue her.
 So euery vowe, and euery othe or bonde, made to humble the soule, her husband may stablish it, or her husband may breake it.
 But if her husband holde his peace concerning her from day to day, then he stablisheth al her vowes and all her bondes which shee hath made: hee hath confirmed them because he held his peace concerning her the same day that hee hearde them.
-But if he breake them after that he hath heard them, then shall he beare her iniquitie.
-These are the ordinances which the Lord commanded Moses, betweene a man and his wife, and betweene the father and his daughter, being young in her fathers house.
+But if he breake them after that he hath heard them, then shall he beare her iniquitie. These are the ordinances which the Lord commanded Moses, betweene a man and his wife, and betweene the father and his daughter, being young in her fathers house.
 And the Lord spake vnto Moses, saying,
 Reuenge the children of Israel of the Midianites, and afterwarde shalt thou be gathered vnto thy people.
 And Moses spake to the people, saying, Harnesse some of you vnto warre, and let them goe against Midian, to execute the vengeance of the Lord against Midian.
@@ -5271,6 +5271,7 @@ Take heede, and heare all these woordes which I commaund thee, that it may goe w
 When the Lord thy God shall destroy the nations before thee, whither thou goest to possesse them, and thou shalt possesse them and dwell in their lande,
 Beware, lest thou be taken in a snare after them, after that they be destroied before thee, and lest thou aske after their gods, saying, Howe did these nations serue their gods, that I may doe so likewise?
 Thou shalt not doe so vnto the Lord thy God: for al abomination, which the Lord hateth, haue they done vnto their gods: for they haue burned both their sonnes and their daughters with fire to their gods.
+Therefore whatsoeuer I command you, take heede you doe it: thou shalt put nothing thereto, nor take ought therefrom.
 If there arise amog you a prophet or a dreamer of dreames, (and giue thee a signe or wonder,
 And the signe and the wonder, which hee hath tolde thee, come to passe) saying, Let vs go after other gods, which thou hast not knowen, and let vs serue them,
 Thou shalt not hearken vnto the wordes of the prophet, or vnto that dreamer of dreames: for the Lord your God prooueth you, to knowe whether ye loue the Lord your God with al your heart, and with all your soule.
@@ -5289,7 +5290,6 @@ Thou shalt euen slay the inhabitants of that citie with the edge of the sworde: 
 And thou shalt gather all the spoyle of it into the middes of the streete thereof, and burne with fire the citie and all the spoyle thereof euery whit, vnto the Lord thy God: and it shall be an heape for euer: it shall not be built againe.
 And there shall cleaue nothing of ye damned thing to thine hand, that the Lord may turne from the fiercenes of his wrath, and shewe thee mercie, and haue compassion on thee and multiplie thee, as he hath sworne vnto thy fathers:
 When thou shalt obey the voyce of the Lord thy God, and keepe all his commandements which I command thee this day, that thou do that which is right in the eyes of the Lord thy God.
-
 Ye are the children of the Lord your God. Ye shall not cut yourselues, nor make you any baldnesse betweene your eyes for the dead.
 For thou art an holy people vnto ye Lord thy God, and the Lord hath chosen thee to be a precious people vnto himselfe, aboue all the people that are vpon the earth.
 Thou shalt eate no maner of abomination.
@@ -5499,6 +5499,7 @@ And vnto the mayd thou shalt do nothing, because there is in the mayde no cause 
 For he found her in the fieldes: the betrothed mayde cryed, and there was no man to succour her.
 If a man finde a mayde that is not betrothed, and take her, and lye with her, and they be founde,
 Then the man that lay with her, shall giue vnto the maydes father fiftie shekels of siluer: and she shalbe his wife, because he hath humbled her: he can not put her away all his life.
+No man shall take his fathers wife, nor shall vncouer his fathers skirt.
 None that is hurt by bursting, or that hath his priuie member cut off, shall enter into the Congregation of the Lord.
 A bastard shall not enter into the Congregation of the Lord: euen to his tenth generation shall he not enter into the Congregation of the Lord.
 The Ammonites and the Moabites shall not enter into the Congregation of the Lord: euen to their tenth generation shall they not enter into the Congregation of the Lord for euer,
@@ -5524,7 +5525,6 @@ But when thou absteinest from vowing, it shalbe no sinne vnto thee.
 That which is gone out of thy lippes, thou shalt keepe and performe, as thou hast vowed it willingly vnto the Lord thy God: for thou hast spoken it with thy mouth.
 When thou commest vnto thy neighbours vineyard, then thou mayest eate grapes at thy pleasure, as much as thou wilt: but thou shalt put none in thy vessell.
 When thou commest into thy neighbours corne thou mayest plucke the eares with thine hand, but thou shalt not moue a sickle to thy neighbours corne.
-
 When a man taketh a wife, and marrieth her, if so be shee finde no fauour in his eyes, because hee hath espyed some filthinesse in her, then let him write her a bill of diuorcement, and put it in her hand, and send her out of his house.
 And when she is departed out of his house, and gone her way, and marrie with an other man,
 And if the latter husband hate her, and write her a letter of diuorcement, and put it in her hand, and send her out of his house, or if the latter man die which tooke her to wife:
@@ -5679,7 +5679,6 @@ Also among these nations thou shalt finde no rest, neither shall the sole of thy
 And thy life shall hang before thee, and thou shalt feare both night and day, and shalt haue none assurance of thy life.
 In the morning thou shalt say, Woulde God it were euening, and at the euening thou shalt say, Would God it were morning, for ye feare of thine heart, which thou shalt feare, and for the sight of thine eyes, which thou shalt see.
 And the Lord shall bring thee into Egypt againe with shippes by the way, whereof I saide vnto thee, Thou shalt see it no more againe: and there yee shall sell your selues vnto your enemies for bondmen and bondwomen, and there shalbe no byer.
-
 These are the wordes of the couenant which the Lord commanded Moses to make with the children of Israel in the lande of Moab beside the couenant which hee had made with them in Horeb.
 And Moses called all Israel, and said vnto them, Ye haue seene all that the Lord did before your eyes in the lande of Egypt vnto Pharaoh and vnto all his seruantes, and vnto all his lande,
 The great tentations which thine eyes haue seene, those great miracles and wonders:
@@ -5708,6 +5707,7 @@ And they shall answere, Because they haue forsaken the couenant of the Lord God 
 And went and serued other gods and worshipped them: euen gods which they knewe not, and which had giuen them nothing,
 Therefore the wrath of the Lord waxed hot against this land, to bring vpon it euery curse that is written in this booke.
 And ye Lord hath rooted them out of their land in anger, and in wrath, and in great indignation, and hath cast them into another land, as appeareth this day.
+The secret things belong to the Lord our God, but the things reueiled belong vnto vs, and to our children for euer, that we may doe all the wordes of this Lawe.
 Nowe when all these things shall come vpon thee, either the blessing or the curse which I haue set before thee, and thou shalt turne into thine heart, among all the nations whither the Lord thy God hath driuen thee,
 And shalt returne vnto the Lord thy God, and obey his voyce in all that I commaund thee this day: thou, and thy children with all thine heart and with all thy soule,
 Then the Lord thy God wil cause thy captiues to returne, and haue compassion vpon thee, and wil returne, to gather thee out of all the people, where the Lord thy God had scattered thee.
@@ -7771,6 +7771,7 @@ And Ionathan cryed after the boy, Make speede, haste and stand not still: and Io
 But the boy knewe nothing: onely Ionathan and Dauid knew the matter.
 Then Ionathan gaue his bowe and arrowes vnto the boy that was with him, and sayd vnto him, Goe, carrie them into the citie.
 Assoone as the boy was gone, Dauid arose out of a place that was towarde the South, and fel on his face to the ground, and bowed him selfe three times: and they kissed one another, and wept both twaine, till Dauid exceeded.
+
 Therefore Ionathan said to Dauid, Goe in peace: that which we haue sworne both of vs in the Name of the Lord, saying, The Lord be betweene me and thee, and betweene my seede and betweene thy seede, let it stand for euer.
 Then came Dauid to Nob, to Ahimelech the Priest, and Ahimelech was astonied at the meeting of Dauid, and saide vnto him, Why art thou alone, and no man with thee?
 And Dauid saide to Ahimelech the Priest, The King hath commanded mee a certaine thing, and hath sayd vnto me, Let no man know whereabout I sende thee, and what I haue commanded thee: and I haue appointed my seruants to such and such places.
@@ -7787,7 +7788,6 @@ And Dauid considered these wordes, and was sore afraide of Achish the King of Ga
 And hee changed his behauiour before them, and fayned him selfe mad in their handes, and scrabled on the doores of the gate, and let his spettel fall downe vpon his beard.
 Then said Achish vnto his seruants, Lo, ye see the man is beside him selfe, wherefore haue ye brought him to me?
 Haue I neede of mad men, that ye haue brought this fellowe to play the mad man in my presence? shall he come into mine house?
-
 Dauid therefore departed thence, and saued him selfe in the caue of Adullam: and when his brethren and all his fathers house heard it, they went downe thither to him.
 And there gathered vnto him all men that were in trouble and all men that were in dette, and all those that were vexed in minde, and he was their prince, and there were with him about foure hundreth men.
 And Dauid went thence to Mizpeh in Moab, and said vnto the King of Moab, I pray thee, let my father and my mother come and abide with you, till I knowe what God wil doe for me.
@@ -7839,6 +7839,7 @@ Saul also and his men went to seeke him, and they told Dauid: wherefore he came 
 And Saul and his men went on the one side of the mountaine, and Dauid and his men on the other side of the mountaine: and Dauid made haste to get from the presence of Saul: for Saul and his men compassed Dauid and his men round about, to take them.
 But there came a messenger to Saul, saying, Haste thee, and come: for the Philistims haue inuaded the land.
 Wherefore Saul returned from pursuing Dauid, and went against the Philistims. Therefore they called that place, Sela-hammahlekoth.
+
 And Dauid went thence, and dwelt in holdes at En-gedi.
 When Saul was turned from ye Philistims, they told him, saying, Behold, Dauid is in the wildernes of En-gedi.
 Then Saul tooke three thousande chosen men out of all Israel, and went to seeke Dauid and his men vpon the rocks among the wilde goates.
@@ -7860,8 +7861,7 @@ And sayd to Dauid, Thou art more righteous then I: for thou hast rendred me good
 And thou hast shewed this day, that thou hast dealt well with me: forasmuch as when the Lord had closed me in thine hands, thou killedst me not.
 For who shall finde his enemie, and let him depart free? wherefore the Lord render thee good for that thou hast done vnto me this day.
 For now behold, I know that thou shalt be King, and that the kingdome of Israel shall be stablished in thine hand.
-Sweare now therfore vnto me by the Lord, that thou wilt not destroy my seede after me, and that thou wilt not abolish my name out of my fathers house.
-So Dauid sware vnto Saul, and Saul went home: but Dauid and his men went vp vnto ye hold.
+Sweare now therfore vnto me by the Lord, that thou wilt not destroy my seede after me, and that thou wilt not abolish my name out of my fathers house. So Dauid sware vnto Saul, and Saul went home: but Dauid and his men went vp vnto ye hold.
 Then Samuel dyed, and all Israel assembled, and mourned for him, and buried him in his owne house at Ramah. And Dauid arose and went downe to the wildernes of Paran.
 Now in Maon was a man, who had his possessio in Carmel, and the man was exceeding mightie and had three thousand sheepe, and a thousand goates: and he was shering his sheepe in Carmel.
 The name also of the man was Nabal, and the name of his wife Abigail, and she was a woman of singular wisdome, and beautifull, but the man was churlish, and euil conditioned, and was of the familie of Caleb.
@@ -8511,6 +8511,7 @@ And the King saide, Is the yong man Absalom safe? And Ahimaaz answered, When Ioa
 And the King said vnto him, Turne aside, and stand here. so he turned aside and stoode still.
 And beholde, Cushi came, and Cushi saide, Tidings, my lorde the King: for the Lord hath deliuered thee this day out of the hande of all that rose against thee.
 Then the King saide vnto Cushi, Is the yong man Absalom safe? And Cushi answered, The enemies of my lorde the King, and all that rise against thee to doe thee hurt, be as that yong man is.
+And the King was mooued, and went vp to the chamber ouer the gate, and wept: and as he went, thus he said, O my sonne Absalom, my sonne, my sonne Absalom: woulde God I had dyed for thee, O Absalom, my sonne, my sonne.
 And it was tolde Ioab, Behold, the King weepeth and mourneth for Absalom.
 Therefore the victorie of that day was turned into mourning to all the people: for the people heard say that day, The King soroweth for his sonne.
 And the people went that day into the citie secretly, as people confounded hide them selues when they flee in battell.
@@ -8554,7 +8555,6 @@ Then the King went to Gilgal, and Chimham went with him, and all the people of I
 And behold, all the men of Israel came to the King, and sayd vnto the King, Why haue our brethren the men of Iudah stollen thee away, and haue brought the King and his houshold, and all Dauids men with him ouer Iorden?
 And all the men of Iudah answered the men of Israel, Because the King is neere of kin to vs: and wherefore now be ye angry for this matter? haue we eaten of the Kings cost, or haue wee taken any bribes?
 And the men of Israel answered the men of Iudah, and saide, Wee haue ten partes in the King, and haue also more right to Dauid then ye: Why then did ye despise vs, that our aduise should not bee first had in restoring our King? And the wordes of the men of Iudah were fiercer then the wordes of the men of Israel.
-
 Then there was come thither a wicked man (named Sheba the sonne of Bichri, a man of Iemini) and hee blew the trumpet, and saide, Wee haue no part in Dauid, neither haue we inheritance in the sonne of Ishai: euery man to his tents, O Israel.
 So euery man of Israel went from Dauid and followed Sheba the sonne of Bichri: but the men of Iudah claue fast vnto their King, from Iorden euen to Ierusalem.
 When Dauid then came to his house to Ierusalem, the King tooke the ten women his concubines, that hee had left behinde him to keepe the house, and put them in warde, and fed them, but lay no more with them: but they were enclosed vnto the day of their death, liuing in widowhode.
@@ -8865,6 +8865,20 @@ Iehoshaphat the sonne of Paruah in Issachar.
 Shimei the sonne of Elah in Beniamin:
 Geber the sonne of Vri in the countrey of Gilead, the land of Sihon King of the Amorites, and of Og King of Bashan, and was officer alone in the land.
 Iudah and Israel were many, as the sand of the sea in number, eating, drinking, and making merry.
+And Salomon reigned ouer all kingdomes, from the Riuer vnto the lande of the Philistims, and vnto the border of Egypt, and they brought presents, and serued Salomon all the dayes of his life.
+And Salomons vitailes for one day were thirtie measures of fine floure, and threescore measures of meale:
+Ten fat oxen, and twentie oxen of the pastures, and an hundreth sheepe, beside hartes, and buckes, and bugles, and fat foule.
+For he ruled in all the region on the other side of the Riuer, from Tiphsah euen vnto Azzah, ouer all the Kings on the other side the Riuer: and he had peace round about him on euery side.
+And Iudah and Israel dwelt without feare, euery man vnder his vine, and vnder his fig tree, from Dan, euen to Beer-sheba, all the dayes of Salomon.
+And Salomon had fourtie thousande stalles of horses for his charets, and twelue thousand horsemen.
+And these officers prouided vitaile for king Salomon, and for all that came to King Salomons table, euery man his moneth, and they suffred to lacke nothing.
+Barley also and strawe for the horses and mules brought they vnto the place where the officers were, euery man according to his charge.
+And God gaue Salomon wisdome and vnderstanding exceeding much, and a large heart, euen as the sand that is on the sea shore,
+And Salomons wisdome excelled the wisedome of all the children of the East and all the wisedome of Egypt.
+For he was wiser then any man: yea, then were Ethan the Ezrahite, the Heman, then Chalcol, then Darda the sonnes of Mahol: and he was famous throughout all nations round about.
+And Salomon spake three thousand prouerbs: and his songs were a thousand and fiue.
+And he spake of trees, from the cedar tree that is in Lebanon, euen vnto the hyssope that springeth out of the wall: he spake also of beasts, and of foules, and of creeping thinges, and of fishes.
+And there came of all people to heare the wisedome of Salomon, from all Kings of the earth, which had heard of his wisedome.
 And Hiram King of Tyrus sent his seruants vnto Salomon, (for he had heard, that they had anoynted him King in the roume of his father) because Hiram had euer loued Dauid.
 Also Salomon sent to Hiram, saying,
 Thou knowest that Dauid my father could not build an house vnto the Name of the Lord his God, for the warres which were about him on euery side, vntill the Lord had put them vnder the soles of his feete.
@@ -8883,20 +8897,6 @@ And Salomon had seuentie thousand that bare burdens, and fourescore thousand mas
 Besides the princes, whome Salomon appoynted ouer the worke, euen three thousande and three hundreth, which ruled the people that wrought in the worke.
 And the King commanded them, and they brought great stones and costly stones to make the foundation of the house, euen hewed stones.
 And Salomons workemen, and the workemen of Hiram, and the masons hewed and prepared timber and stones for the buylding of the house.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 And in the foure hundreth and foure score yeere (after the children of Israel were come out of the land of Egypt) and in the fourth yere of the reigne of Salomon ouer Israel, in the moneth Zif, (which is the second moneth) he built the house of the Lord.
 And the house which King Salomon built for the Lord, was three score cubites long, and twentie broade, and thirtie cubites hie.
 And the porch before the Temple of the house was twentie cubites long according to the breadth of the house, and ten cubites broade before the house.
@@ -9524,6 +9524,7 @@ So Ahab slept with his fathers, and Ahaziah his sonne reigned in his stead.
 And Iehoshaphat the sonne of Asa began to reigne vpon Iudah in the fourth yeere of Ahab King of Israel.
 Iehoshaphat was fiue and thirty yere olde, when he began to reigne, and reigned fiue and twentie yeere in Ierusalem. And his mothers name was Azubah the daughter of Shilhi.
 And he walked in all the wayes of Asa his father, and declined not therefrom, but did that which was right in the eyes of the Lord. Neuerthelesse the hie places were not taken away: for the people offred still and burnt incense in the hie places.
+And he walked in all the wayes of Asa his father, and declined not therefrom, but did that which was right in the eyes of the Lord. Neuerthelesse the hie places were not taken away: for the people offred still and burnt incense in the hie places.
 And Iehoshaphat made peace with the King of Israel.
 Concerning the rest of the actes of Iehoshaphat, and his worthy deedes that he did, and his battels which he fought, are they not written in the booke of the Chronicles of the Kings of Iudah?
 And the Sodomites, which remayned in the dayes of his father Asa, he put cleane out of the land.
@@ -9534,7 +9535,6 @@ And Iehoshaphat did sleepe with his fathers, and was buried with his fathers in 
 Ahaziah the sonne of Ahab began to reigne ouer Israel in Samaria, the seuenteenth yeere of Iehoshaphat King of Iudah, and reigned two yeeres ouer Israel.
 But he did euill in the sight of the Lord, and walked in the way of his father, and in the way of his mother, and in the way of Ieroboam the sonne of Nebat, which made Israel to sinne.
 For he serued Baal and worshipped him, and prouoked the Lord God of Israel vnto wrath, according vnto all that his father had done.
-
 Then Moab rebelled against Israel after the death of Ahab:
 And Ahaziah fell thorow the lattesse windowe in his vpper chamber which was in Samaria: so he was sicke: then he sent messengers, to whome he saide, Goe, and enquire of Baal-zebub the God of Ekron, if I shall recouer of this my disease.
 Then the Angel of the Lord said to Eliiah the Tishbite, Arise, and goe vp to meete the messengers of the King of Samaria, and say vnto them, Is it not because there is no God in Israel, that ye goe to enquire of Baal-zebub the god of Ekron?
@@ -9851,6 +9851,7 @@ And Iehoiada made a couenant betweene the Lord, and the King and the people, tha
 Then all the people of the lande went into the house of Baal, and destroyed it with his altars, and his images brake they downe courageously, and slewe Mattan the Priest of Baal before the altars: and the Priest set a garde ouer the house of the Lord.
 Then he tooke the captaines of hudreths, and the other captaines, and the garde, and all the people of the lande: and they brought the King from the house of the Lord, and came by the way of the gate of the garde to the Kings house: and he sate him downe on the throne of the Kings.
 And all the people of the land reioyced, and the citie was in quiet: for they had slaine Athaliah with the sworde beside the Kings house.
+Seuen yeere olde was Iehoash when he began to reigne.
 In the seuenth yere of Iehu Iehoash began to reigne, and reigned fourty yeres in Ierusalem, and his mothers name was Zibiah of Beer-sheba.
 And Iehoash did that which was good in the sight of the Lord all his time that Iehoiada the Priest taught him.
 But the hie places were not taken away: for the people offred yet and burnt incense in the hie places.
@@ -9872,7 +9873,6 @@ And Iehoash King of Iudah tooke all the halowed thinges that Iehoshaphat, and Ie
 Concerning the rest of the acts of Ioash and all that he did, are they not written in the booke of the Chronicles of the Kings of Iudah?
 And his seruants arose and wrought treason, and slewe Ioash in the house of Millo, when he came downe to Silla:
 Euen Iozachar the sonne of Shimeath, and Iehozabad the sonne of Shomer his seruants smote him, and he dyed: and they buried him with his fathers in the citie of Dauid. And Amaziah his sonne reigned in his stead.
-
 In the three and twentieth yeere of Ioash the sonne of Ahaziah King of Iudah, Iehoahaz the sonne of Iehu began to reigne ouer Israel in Samaria, and he reigned seuenteene yeere.
 And he did euil in the sight of the Lord, and followed the sinnes of Ieroboam the sonne of Nebat, which made Israel to sinne, and departed not therefrom.
 And the Lord was angry with Israel, and deliuered them into the hand of Hazael King of Aram, and into the hand of Ben-hadad the sonne of Hazael, all his dayes.
@@ -10456,21 +10456,6 @@ And the children of the halfe tribe of Manasseh dwelt in the land, from Baashan 
 And these were the heads of the housholds of their fathers, euen Epher and Ishi, and Eliel and Azriel, and Ieremiah, and Hodauiah, and Iahdiel, strong men, valiant and famous, heades of the housholdes of their fathers.
 But they transgressed against the God of their fathers, and went a whoring after the gods of the people of the lande, whome God had destroyed before them.
 And the God of Israel stirred vp the spirit of Pul king of Asshur, and the spirite of Tilgath Pilneeser king of Asshur, and he caryed them away: euen the Reubenites and the Gadites, and the halfe tribe of Manasseh, and brought them vnto Halah and Habor, and Hara, and to the riuer Gozan, vnto this day.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 The sonnes of Leui were Gershon, Kohath, and Merari.
 And the sonnes of Kohath, Amram, Izhar, and Hebron, and Vzziel.
 And the children of Amram, Aaron, and Moses and Miriam. And the sonnes of Aaron, Nadab, and Abihu, and Eleazar, and Ithamar.
@@ -10537,6 +10522,21 @@ Vnto the sonnes of Merari according to their families out of the tribe of Reuben
 Thus the children of Israel gaue to the Leuites cities with their suburbes.
 And they gaue by lot out of the tribe of the children of Iudah, and out of the tribe of the children of Simeon, and out of the tribe of the children of Beniamin, these cities, which they called by their names.
 And they of the families of the sonnes of Kohath, had cities and their coastes out of the tribe of Ephraim.
+And they gaue vnto them cities of refuge, Shechem in mount Ephraim, and her suburbes, and Gezer and her suburbes,
+Iokmeam also and her suburbes, and Bethhoron with her suburbes,
+And Aialon and her suburbes, and Gath Rimmon and her suburbes,
+And out of the halfe tribe of Manasseh, Aner and her suburbes, and Bileam and her suburbes, for the families of the remnant of the sonnes of Kohath.
+Vnto the sonnes of Gershom out of the familie of the halfe tribe of Manasseh, Golan in Bashan, and her suburbes, and Ashtaroth with her suburbes,
+And out of the tribe of Issachar, Kedesh and her suburbes, Daberath and her suburbes,
+Ramoth also and her suburbes, and Anem with her suburbes,
+And out of the tribe of Asher, Mashal and her suburbes, and Abdon and her suburbes,
+And Hukok and her suburbs, and Rehob and her suburbes,
+And out of the tribe of Naphtali, Kedesh in Galilea and her suburbes, and Hammon and her suburbes, and Kiriathaim and her suburbes.
+Vnto the rest of the children of Merari were giuen out of ye tribe of Zebulun Rimmon and her suburbes, Tabor and her suburbes,
+And on the other side Iorden by Iericho, euen on the Eastside of Iorden, out of the tribe of Reuben, Bezer in the wildernesse with her suburbes, and Iahzah with her suburbes,
+And Kedemoth with her suburbes, and Mephaath with her suburbes,
+And out of the tribe of Gad Ramoth in Gilead with her suburbes, and Mahanaim with her suburbes,
+And Heshbon with her suburbes, and Iaazer with her suburbes.
 And the sonnes of Issachar were Tola and Puah, Iashub, and Shimron, foure,
 And the sonnes of Tola, Vzzi, and Rephaiah, and Ieriel, and Iahmai, and Iibsam, and Shemuel, heads in the housholdes of their fathers. Of Tola were valiant men of warre in their generations, whose nomber was in the dayes of Dauid two and twentie thousand, and sixe hundreth.
 And the sonne of Vzzi was Izrahaiah, and the sonnes of Izrahaiah, Michael, and Obadiah, and Ioel, and Isshiah, fiue men all princes.
@@ -10726,6 +10726,7 @@ These also are they that came to Dauid to Ziklag, while he was yet kept close, b
 They were weaponed with bowes, and could vse the right and the left hand with stones and with arrowes and with bowes, and were of Sauls brethren, euen of Beniamin.
 The chiefe were Ahiezer, and Ioash the sonnes of Shemaah a Gibeathite, and Ieziel, and Pelet the sonnes of Asinaueth, Berachah and Iehu the Antothite,
 And Ishmaiah the Gibeonite, a valiant man among thirtie, and aboue the thirtie, and Ieremiah, and Iehaziel, and Iohanan, and Ioshabad the Gederathite,
+And Ishmaiah the Gibeonite, a valiant man among thirtie, and aboue the thirtie, and Ieremiah, and Iehaziel, and Iohanan, and Ioshabad the Gederathite,
 Eluzai, and Ierimoth, and Bealiah, and Shemariah, and Shephatiah the Haruphite,
 Elkanah, and Ishiah, and Azariel, and Ioezer, Iashobeam of Hakorehim,
 And Ioelah, and Zebadiah, the sonnes of Ieroham of Gedor,
@@ -10762,7 +10763,6 @@ And of the other side of Iorden of the Reubenites, and of the Gadites, and of th
 All these men of warre that coulde leade an armie, came with vpright heart to Hebron to make Dauid King ouer all Israel: and all the rest of Israel was of one accorde to make Dauid King:
 And there they were with Dauid three dayes, eating and drinking: for their brethren had prepared for them.
 Moreouer they that were neere them vntill Issachar, and Zebulun, and Naphtali brought bread vpon asses, and on camels, and on mules, and on oxen, euen meate, floure, figges, and reisins, and wine and oyle, and beeues and sheepe abundantly: for there was ioy in Israel.
-
 And Dauid counselled with the captaines of thousandes and of hundreths, and with all the gouernours.
 And Dauid said to all the Congregation of Israel, If it seeme good to you, and that it proceedeth of the Lord our God, we will sende to and from vnto our brethren, that are left in all the lande of Israel (for with them are the Priests and the Leuites in the cities and their suburbes) that they may assemble them selues vnto vs.
 And we will bring againe the Arke of our God to vs: for we sought not vnto it in the dayes of Saul.
@@ -11214,7 +11214,6 @@ And Salomon gathered the charets and horesemen: and he had a thousand and foure 
 And the King gaue siluer and gold at Ierusalem as stones, and gaue cedar trees as the wilde figge trees, that are abundantly in the playne.
 Also Salomon had horses brought out of Egypt and fine linen: the Kings marchants receiued the fine linen for a price.
 They came vp also and brought out of Egypt some charet, worth sixe hundreth shekels of siluer, that is an horse for an hundreth and fiftie: and thus they brought horses to all the Kings of the Hittites, and to the Kings of Aram by their meanes.
-
 Then Salomon determined to builde an house for the Name of the Lord, and an house for his kingdome.
 And Salomon tolde out seuentie thousand that bare burdens, and fourescore thousande men to hewe stones in the mountaine, and three thousand and sixe hundreth to ouersee them.
 And Salomon sent to Huram the king of Tyrus, saying, As thou hast done to Dauid my father, and didst sende him cedar trees to buylde him an house to dwell in, so do to me.
@@ -11232,6 +11231,7 @@ The sonne of a woman of the daughters of Dan: and his father was a man of Tyrus,
 Now therefore the wheate and the barley, the oyle and the wine, which my lorde hath spoken of, let him send vnto his seruants.
 And we wil cut wood in Lebanon as much as thou shalt neede, and will bring it to thee in raftes by the sea to Iapho, so thou mayest cary them to Ierusalem.
 And Salomon nombred al the strangers that were in the land of Israel, after the nombring that his father Dauid had nombred them: and they were found an hundreth and three and fiftie thousand, and sixe hundreth.
+And he set seuentie thousande of them to the burden, and fourescore thousande to hewe stones in the mountaine, and three thousande and sixe hundreth ouerseers to cause the people to worke.
 So Salomon began to buyld the house of the Lord in Ierusalem, in mount Moriah which had bene declared vnto Dauid his father, in the place that Dauid prepared in the thresshing floore of Ornan the Iebusite.
 And he beganne to buylde in the seconde moneth and the second day, in the fourth yeere of his reigne.
 And these are the measures, whereon Salomon grounded to buylde the house of God: the length of cubites after the first measure was threescore cubites, and the breadth twenty cubites:
@@ -11478,7 +11478,6 @@ And Abiiah pursued after Ieroboam, and tooke cities from him, euen Beth-el, and 
 And Ieroboam recouered no strength againe in the dayes of Abiiah, but the Lord plagued him, and he dyed.
 So Abiiah waxed mightie, and marryed foureteene wiues, and begate two and twentie sonnes, and sixteene daughters.
 The rest of the actes of Abiiah and his maners and his sayings are written in the storie of the Prophet Iddo.
-
 So Abiiah slept with his fathers, and they buryed him in the citie of Dauid, and Asa his sonne reigned in his steade: in whose dayes the lande was quiet ten yeere.
 And Asa did that was good and right in the eyes of the Lord his God.
 For he tooke away the altars of the strange gods and the hie places, and brake downe the images, and cut downe the groues,
@@ -11493,6 +11492,7 @@ And Asa cryed vnto the Lord his God, and saide, Lord, it is nothing with thee to
 So the Lord smote the Ethiopians before Asa and before Iudah, and the Ethiopians fled.
 And Asa and the people that was with him, pursued them vnto Gerar. And the Ethiopians hoste was ouerthrowen, so that there was no life in them: for they were destroyed before the Lord and before his hoste: and they caryed away a mightie great spoyle.
 And they smote all the cities rounde about Gerar: for the feare of the Lord came vpon them, and they spoyled all the cities, for there was exceeding much spoyle in them.
+Yea, and they smote the tents of cattel, and carried away plentie of sheepe and camels, and returned to Ierusalem.
 Then the Spirite of God came vpon Azariah the sonne of Obed.
 And he went out to meete Asa, and said vnto him, O Asa, and all Iudah, and Beniamin, heare ye me. The Lord is with you, while ye be with him: and if ye seeke him, he wil be founde of you, but if ye forsake him, he will forsake you.
 Nowe for a long season Israel hath bene without the true God, and without Priest to teach and without Lawe.
@@ -12362,12 +12362,6 @@ After them fortified Zadok the sonne of Immer ouer against his house: and after 
 After him fortified Hananiah, the sonne of Shelemiah, and Hanun, the sonne of Zalaph, the sixt, another portion after him fortified Meshullam, the sonne of Berechiah, ouer against his chamber.
 After him fortified Malchiah the goldesmiths sonne, vntil the house of the Nethinims, and of ye marchants ouer against the gate Miphkad, and to the chamber in the corner.
 And betweene the chamber of the corner vnto the sheepegate fortified the goldesmithes and the marchantes.
-
-
-
-
-
-
 But when Sanballat heard that we builded the wall, then was he wroth and sore grieued, and mocked the Iewes,
 And sayde before his brethren and the armie of Samaria, thus he sayde, What doe these weake Iewes? wil they fortifie them selues? wil they sacrifice? will they finish it in a day? will they make the stones whole againe out of the heapes of dust, seeing they are burnt?
 And Tobiah the Ammonite was beside him, and said, Although they buylde, yet if a foxe goe vp, he shall euen breake downe their stonie wall.
@@ -12385,6 +12379,12 @@ Then I behelde, and rose vp, and said vnto the Princes, and to the rulers, and t
 And when our enemies heard that it was knowen vnto vs, then God brought their counsell to nought, and we turned all againe to the wall, euery one vnto his worke.
 And from that day, halfe of the yong men did the labour, and the other halfe part of them helde the speares, and shieldes, and bowes, and habergins: and the rulers stoode behinde all the house of Iudah.
 They that buylded on the wall, and they that bare burdens, and they that laded, did the worke with one hand, and with the other helde the sworde.
+For euery one of the buylders had his sworde girded on his loynes, and so buylded: and he that blewe the trumpet, was beside me.
+Then saide I vnto the Princes, and to the rulers, and to the rest of the people, The worke is great and large, and we are separated vpon the wall, one farre from another.
+In what place therefore ye heare the sound of the trumpet, resort ye thither vnto vs: our God shall fight for vs.
+So we laboured in the worke, and halfe of them helde the speares, from the appearing of the morning, till the starres came foorth.
+And at the same time said I vnto the people, Let euery one with his seruant lodge within Ierusalem, that they may be a watch for vs in the night, and labour in the day.
+So neither I, nor my brethren, nor my seruants, nor the men of the warde, (which followed me) none of vs did put off our clothes, saue euery one put them off for washing.
 Nowe there was a great crie of the people, and of their wiues against their brethren the Iewes.
 For there were that said, We, our sonnes and our daughters are many, therefore we take vp corne, that we may eate and liue.
 And there were that saide, We must gage our landes, and our vineyardes, and our houses, and take vp corne for the famine.
@@ -12490,11 +12490,11 @@ These sought their writing of the genealogies, but it was not founde: therefore 
 And the Tirshatha sayd vnto them, that they should not eate of the most holy, till there rose vp a Priest with Vrim and Thummim.
 All the Congregation together was two and fourtie thousand, three hundreth and threescore,
 Besides their seruantes and their maydes, which were seuen thousand, three hundreth and seuen and thirtie: and they had two hundreth and fiue and fourtie singing men and singing women.
-Their horses were seuen hundreth and sixe and thirtie, and their mules two hundreth and fiue and fourtie.
-The camels foure hundreth and fiue and thirtie, and sixe thousande, seuen hundreth and twentie asses.
+Their horses were seuen hundreth and sixe and thirtie, and their mules two hundreth and fiue and fourtie. The camels foure hundreth and fiue and thirtie, and sixe thousande, seuen hundreth and twentie asses.
 And certaine of the chiefe fathers gaue vnto the worke. The Tirshatha gaue to the treasure, a thousand drammes of golde, fiftie basins, fiue hundreth and thirtie Priests garments.
 And some of the chiefe fathers gaue vnto the treasure of the worke, twentie thousand drams of golde, and two thousande and two hundreth pieces of siluer.
 And the rest of the people gaue twentie thousand drammes of golde, and two thousande pieces of siluer, and three score and seuen Priestes garments.
+And the Priestes, and Leuites, and the porters and the singers and the rest of the people and the Nethinims, and all Israel dwelt in their cities: and when the seuenth moneth came, the children of Israel were in their cities.
 And all the people assembled themselues together, in the streete that was before the watergate, and they spake vnto Ezra the Scribe, that hee would bring the booke of ye Law of Moses, which the Lord had commanded to Israel.
 And Ezra the Priest brought the Lawe before the Congregation both of men and women, and of all that coulde heare and vnderstand it, in the first day of the seuenth moneth,
 And he read therein in the streete that was before the watergate (from the morning vntill the midday) before men and women, and them that vnderstoode it, and the eares of all the people hearkened vnto the booke of the Lawe.
@@ -12550,6 +12550,7 @@ And our kings and our princes, our Priests and our fathers haue not done thy Law
 And they haue not serued thee in their kingdome, and in thy great goodnesse that thou shewedst vnto them, and in the large and fat lande which thou diddest set before them, and haue not conuerted from their euill workes.
 Beholde, we are seruants this day, and the lande that thou gauest vnto our fathers, to eate the fruite thereof, and the goodnesse thereof, beholde, we are seruants therein.
 And it yeeldeth much fruit vnto the kings whom thou hast set ouer vs, because of our sinnes: and they haue dominion ouer our bodyes and ouer our cattell at their pleasure, and we are in great affliction.
+Now because of all this we make a sure couenant, and write it, and our princes, our Leuites and our Priestes seale vnto it.
 Now they that sealed were Nehemiah the Tirshatha the sonne of Hachaliah, and Zidkiiah,
 Seraiah, Azariah, Ieremiah,
 Pashur, Amariah, Malchiah,
@@ -12589,7 +12590,6 @@ And the first borne of our sonnes, and of our cattel, as it is written in the La
 And that we should bring the first fruite of our dough, and our offrings, and the fruite of euery tree, of wine and of oyle, vnto the Priests, to the chambers of the house of our God: and the tithes of our lande vnto the Leuites, that the Leuites might haue the tithes in all the cities of our trauaile.
 And the Priest, the sonne of Aaron shall be with the Leuites, when ye Leuites take tithes, and the Leuites shall bring vp the tenth parte of the tithes vnto the house of our God, vnto the chambers of the treasure house.
 For the children of Israel, and the children of Leui shall bring vp the offerings of the corne, of the wine, and of the oyle, vnto the chabers: and there shalbe the vessels of the Sanctuarie, and the Priestes that minister, and the porters, and the fingers, and we will not forsake the house of our God.
-
 And the rulers of the people dwelt in Ierusalem: the other people also cast lottes, to bring one out of ten to dwel in Ierusalem the holy citie, and nine partes to be in the cities.
 And the people thanked all the men that were willing to dwell in Ierusalem.
 These now are the chiefe of the prouince, that dwelt in Ierusalem, but in the cities of Iudah, euery one dwelt in his owne possession in their cities of Israel, the Priestes and the Leuites, and the Nethinims, and the sonnes of Salomons seruants.
@@ -13890,14 +13890,6 @@ Canst thou cast an hooke into his nose? canst thou perce his iawes with an angle
 Will he make many prayers vnto thee, or speake thee faire?
 Will hee make a couenant with thee? and wilt thou take him as a seruant for euer?
 Wilt thou play with him as with a bird? or wilt thou bynd him for thy maydes?
-Shall the companions baket with him? shall they deuide him among the marchants?
-Canst thou fill the basket with his skinne? or the fishpanier with his head?
-Lay thine hand vpon him: remember the battel, and do no more so.
-Behold, his hope is in vaine: for shall not one perish euen at the sight of him?
-
-
-
-
 None is so fearce that dare stirre him vp. Who is he then that can stand before me?
 Who hath preuented mee that I shoulde make an ende? Al vnder heauen is mine.
 I will not keepe silence concerning his partes, nor his power nor his comely proportion.
@@ -13923,6 +13915,14 @@ He maketh the depth to boyle like a pot, and maketh the sea like a pot of oyntme
 He maketh a path to shine after him: one would thinke the depth as an hoare head.
 In the earth there is none like him: hee is made without feare.
 He beholdeth al hie things: he is a King ouer all the children of pride.
+
+
+
+
+
+
+
+
 
 Then Iob answered the Lord, and sayd,
 I knowe that thou canst doe all things, and that there is no thought hidde from thee.
@@ -13959,6 +13959,7 @@ Thou shalt krush them with a scepter of yron, and breake them in pieces like a p
 Be wise nowe therefore, ye Kings: be learned ye Iudges of the earth.
 Serue the Lord in feare, and reioyce in trembling.
 Kisse the sonne, least he be angry, and ye perish in the way, when his wrath shall suddenly burne. blessed are all that trust in him.
+
 A Psalme of Dauid, when he fled from his sonne Absalom. Lord, howe are mine aduersaries increased? howe many rise against me?
 Many say to my soule, There is no helpe for him in God. Selah.
 But thou Lord art a buckler for me: my glory, and the lifter vp of mine head.
@@ -14049,7 +14050,6 @@ The wicked shall turne into hell, and all nations that forget God.
 For the poore shall not bee alway forgotten: the hope of the afflicted shall not perish for euer.
 Vp Lord: let not man preuaile: let the heathen be iudged in thy sight.
 Put them in feare, O Lord, that the heathen may knowe that they are but men. Selah.
-
 Why standest thou farre off, O Lord, and hidest thee in due time, euen in affliction?
 The wicked with pride doeth persecute the poore: let them be taken in the craftes that they haue imagined.
 For the wicked hath made boast of his owne heartes desire, and the couetous blesseth himselfe: he contemneth the Lord.
@@ -14075,6 +14075,7 @@ The Lord is in his holy palace: the Lordes throne is in the heauen: his eyes wil
 The Lord will try the righteous: but the wicked and him that loueth iniquitie, doeth his soule hate.
 Vpon the wicked he shall raine snares, fire, and brimstone, and stormie tempest: this is the porcion of their cup.
 For the righteous Lord loueth righteousnes: his countenance doeth beholde the iust.
+
 To him that excelleth upon the eight tune. A Psalme of Dauid. Helpe Lord, for there is not a godly man left: for the faithfull are fayled from among the children of men.
 They speake deceitfully euery one with his neighbour, flattering with their lips, and speake with a double heart.
 The Lord cut off all flattering lippes, and the tongue that speaketh proude things:
@@ -14088,7 +14089,6 @@ To him that excelleth. A Psalme of Dauid. Howe long wilt thou forget me, O Lord,
 How long shall I take counsell within my selfe, hauing wearinesse dayly in mine heart? how long shall mine enemie be exalted aboue me?
 Beholde, and heare mee, O Lord my God: lighten mine eyes, that I sleepe not in death:
 Lest mine enemie say, I haue preuailed against him: and they that afflict me, reioyce when I slide.
-But I trust in thy mercie: mine heart shall reioyce in thy saluation: I will sing to the Lord, because he hath delt louingly with me.
 
 To him that excelleth. A Psalme of Dauid. The foole hath said in his heart, There is no God: they haue corrupted, and done an abominable worke: there is none that doeth good.
 The Lord looked downe from heauen vpon the children of men, to see if there were any that would vnderstand, and seeke God.
@@ -14128,6 +14128,7 @@ Like as a lyon that is greedy of pray, and as it were a lyons whelp lurking in s
 Vp Lord, disappoint him: cast him downe: deliuer my soule from the wicked with thy sworde,
 From men by thine hand, O Lord, from men of the world, who haue their portion in this life, whose bellies thou fillest with thine hid treasure: their children haue ynough, and leaue the rest of their substance for their children.
 But I will beholde thy face in righteousnes, and when I awake, I shalbe satisfied with thine image.
+
 To him that excelleth. A Psalme of Dauid the seruant of the Lord, which spake unto the Lord the wordes of this song (in the day that the Lord delivered him for the hande of all this enemies, and form the and of saul) and sayd, I will loue thee dearely, O Lord my strength.
 The Lord is my rocke, and my fortresse, and he that deliuereth me, my God and my strength: in him will I trust, my shield, the horne also of my saluation, and my refuge.
 I will call vpon the Lord, which is worthie to be praysed: so shall I be safe from mine enemies.
@@ -14249,7 +14250,6 @@ For the kingdome is the Lords, and he ruleth among the nations.
 All they that be fat in the earth, shall eate and worship: all they that go downe into the dust, shall bowe before him, euen he that cannot quicken his owne soule.
 Their seede shall serue him: it shalbe counted vnto the Lord for a generation.
 They shall come, and shall declare his righteousnesse vnto a people that shall be borne, because he hath done it.
-
 A Psalme of David. The Lord is my shepheard, I shall not want.
 He maketh me to rest in greene pasture, and leadeth me by the still waters.
 He restoreth my soule, and leadeth me in the paths of righteousnesse for his Names sake.
@@ -14334,6 +14334,7 @@ The voice of the Lord maketh the wildernes to tremble: the Lord maketh the wilde
 The voice of the Lord maketh the hindes to calue, and discouereth the forests: therefore in his Temple doth euery man speake of his glory.
 The Lord sitteth vpon the flood, and the Lord doeth remaine King for euer.
 The Lord shall giue strength vnto his people: the Lord shall blesse his people with peace.
+
 A Psalme or song of the dedication of the house of David. I will magnifie thee, O Lord: for thou hast exalted mee, and hast not made my foe to reioyce ouer me.
 O Lord my God, I cried vnto thee, and thou hast restored me.
 O Lord, thou hast brought vp my soule out of the graue: thou hast reuiued me from them that goe downe into the pit.
@@ -14371,7 +14372,6 @@ Blessed be the Lord: for hee hath shewed his marueilous kindenesse toward me in 
 Though I said in mine haste, I am cast out of thy sight, yet thou heardest the voyce of my prayer, when I cryed vnto thee.
 Loue ye the Lord all his Saintes: for the Lord preserueth the faithfull, and rewardeth abundantly the proud doer.
 All ye that trust in the Lord, be strong, and he shall establish your heart.
-
 A Psalme of David to give instruction. Blessed is he whose wickednes is forgiuen, and whose sinne is couered.
 Blessed is the man, vnto whom the Lord imputeth not iniquitie, and in whose spirite there is no guile.
 When I helde my tongue, my bones consumed, or when I roared all the day,
@@ -14405,6 +14405,7 @@ To deliuer their soules from death, and to preserue them in famine.
 Our soule waiteth for the Lord: for he is our helpe and our shielde.
 Surely our heart shall reioyce in him, because we trusted in his holy Name.
 Let thy mercie, O Lord, be vpon vs, as we trust in thee.
+
 A Psalme of Dauid, when he changed his behauiour before Abimelech, who droue him away, and he departed. I will alway giue thankes vnto the Lord: his praise shalbe in my mouth continually.
 My soule shall glory in the Lord: the humble shall heare it, and be glad.
 Praise ye the Lord with me, and let vs magnifie his Name together.
@@ -14427,7 +14428,6 @@ Great are the troubles of the righteous: but the Lord deliuereth him out of them
 He keepeth all his bones: not one of them is broken.
 But malice shall slay the wicked: and they that hate the righteous, shall perish.
 The Lord redeemeth the soules of his seruants: and none, that trust in him, shall perish.
-
 A Psalme of Dauid. Pleade thou my cause, O Lord, with them that striue with me: fight thou against them, that fight against me.
 Lay hand vpon the shielde and buckler, and stand vp for mine helpe.
 Bring out also the speare and stop the way against them, that persecute me: say vnto my soule, I am thy saluation.
@@ -14456,6 +14456,7 @@ Let them not say in their hearts, O our soule reioyce: neither let them say, We 
 Let them bee confounded, and put to shame together, that reioyce at mine hurt: let them bee clothed with confusion and shame, that lift vp themselues against me.
 But let them be ioyful and glad, that loue my righteousnesse: yea, let them say alway, Let the Lord be magnified, which loueth the prosperitie of his seruant.
 And my tongue shall vtter thy righteousnesse, and thy praise euery day.
+
 To him that excelleth. A Psalme of Dauid, the servant of the Lord. Wickedness sayeth to the wicked man, euen in mine heart, that there is no feare of God before his eyes.
 For hee flattereth himselfe in his owne eyes, while his iniquitie is foud worthy to be hated.
 The wordes of his mouth are iniquitie and deceit: hee hath left off to vnderstand and to doe good.
@@ -14468,7 +14469,6 @@ For with thee is the well of life, and in thy light shall we see light.
 Extend thy louing kindnes vnto them that knowe thee, and thy righteousnesse vnto them that are vpright in heart.
 Let not ye foote of pride come against me, and let not the hand of ye wicked men moue me.
 There they are fallen that worke iniquity: they are cast downe, and shall not be able to rise.
-
 A Psalme of David. Fret not thy selfe because of the wicked men, neither be enuious for the euill doers.
 For they shall soone bee cut downe like grasse, and shall wither as the greene herbe.
 Trust thou in the Lord and do good: dwell in the land, and thou shalt be fed assuredly.
@@ -14509,6 +14509,7 @@ Marke the vpright man, and beholde the iust: for the end of that man is peace.
 But the transgressours shall be destroyed together, and the ende of the wicked shall bee cut off.
 But the saluation of the righteous men shalbe of the Lord: he shalbe their strength in the time of trouble.
 For the Lord shall helpe them, and deliuer them: he shall deliuer them from the wicked, and shall saue them, because they trust in him.
+
 A Psalme of Dauid for remembrance. O Lord, rebuke mee not in thine anger, neither chastise me in thy wrath.
 For thine arrowes haue light vpon me, and thine hand lyeth vpon me.
 There is nothing sound in my flesh, because of thine anger: neither is there rest in my bones because of my sinne.
@@ -14589,12 +14590,12 @@ The Lord will graunt his louing kindenesse in the day, and in the night shall I 
 I wil say vnto God, which is my rocke, Why hast thou forgotten mee? why goe I mourning, when the enemie oppresseth me?
 My bones are cut asunder, while mine enemies reproch me, saying dayly vnto me, Where is thy God?
 Why art thou cast downe, my soule? and why art thou disquieted within mee? waite on God: for I wil yet giue him thankes: he is my present helpe, and my God.
-
 Judge me, O God, and defend my cause against the vnmercifull people: deliuer mee from the deceitfull and wicked man.
 For thou art the God of my strength: why hast thou put me away? why goe I so mourning, when the enemie oppresseth me?
 Sende thy light and thy trueth: let them leade mee: let them bring mee vnto thine holy Mountaine and to thy Tabernacles.
 Then wil I go vnto the altar of God, euen vnto the God of my ioy and gladnes: and vpon the harpe wil I giue thanks vnto thee, O God, my God.
 Why art thou cast downe, my soule? and why art thou disquieted within mee? waite on God: for I will yet giue him thankes, he is my present helpe, and my God.
+
 To him that excelleth. A Psalme to give instruction, committed to the sonnes of Korah. We haue heard with our eares, O God: our fathers haue tolde vs the workes, that thou hast done in their dayes, in the olde time:
 Howe thou hast driuen out the heathen with thine hand, and planted them: how thou hast destroyed the people, and caused them to grow.
 For they inherited not the lande by their owne sworde, neither did their owne arme saue them: but thy right hand, and thine arme and the light of thy countenance, because thou didest fauour them.
@@ -14697,7 +14698,6 @@ For he shall take nothing away when he dieth, neither shall his pompe descende a
 For while he liued, he reioyced himselfe: and men will prayse thee, when thou makest much of thy selfe.
 He shall enter into the generation of his fathers, and they shall not liue for euer.
 Man is in honour, and vnderstandeth not: he is like to beasts that perish.
-
 A Psalme of Asaph. The God of Gods, euen the Lord hath spoken and called the earth from the rising vp of the sunne vnto the going downe thereof.
 Out of Zion, which is the perfection of beautie, hath God shined.
 Our God shall come and shall not keepe silence: a fire shall deuoure before him, and a mightie tempest shall be mooued round about him.
@@ -14721,6 +14721,8 @@ Thou sittest, and speakest against thy brother, and slanderest thy mothers sonne
 These things hast thou done, and I held my tongue: therefore thou thoughtest that I was like thee: but I will reproue thee, and set them in order before thee.
 Oh cosider this, ye that forget God, least I teare you in pieces, and there be none that can deliuer you.
 He that offereth praise, shall glorifie mee: and to him, that disposeth his way aright, will I shew the saluation of God.
+
+
 To him that excelleth. A Psalme of David, when the Prophet Nathan came unto him, after he had gone in to Bath-sheba. Have mercie vpon me, O God, according to thy louing kindnes: according to the multitude of thy compassions put away mine iniquities.
 Wash me throughly from mine iniquitie, and clense me from my sinne.
 For I know mine iniquities, and my sinne is euer before me.
@@ -14752,13 +14754,13 @@ Beholde the man that tooke not God for his strength, but trusted vnto the multit
 But I shall bee like a greene oliue tree in the house of God: for I trusted in the mercie of God for euer and euer.
 I will alway praise thee, for that thou hast done this, and I will hope in thy Name, because it is good before thy Saints.
 
-
 To him that excelleth on Mahalath. A Psalme of David to give instruction. The foole hath saide in his heart, There is no God. they haue corrupted and done abominable wickednes: there is none that doeth good.
 God looked downe from heauen vpon the children of men, to see if there were any that would vnderstand, and seeke God.
 Euery one is gone backe: they are altogether corrupt: there is none that doth good, no not one.
 Doe not the workers of iniquitie knowe that they eate vp my people as they eate bread? they call not vpon God.
 There they were afraide for feare, where no feare was: for God hath scattered the bones of him that besieged thee: thou hast put them to confusion, because God hath cast them off.
 Oh giue saluation vnto Israel out of Zion: when God turneth the captiuitie of his people, then Iaakob shall reioyce, and Israel shalbe glad.
+
 
 To him that excelleth on Neginoth. A Psalme of David, to give instruction. When the Ziphims came and said unto Saul, Is not David hid among us? Save mee, O God, by thy Name, and by thy power iudge me.
 O God, heare my prayer: hearken vnto the wordes of my mouth.
@@ -14767,7 +14769,6 @@ Beholde, God is mine helper: the Lord is with them that vpholde my soule.
 He shall rewarde euill vnto mine enemies: Oh cut them off in thy trueth!
 Then I will sacrifice freely vnto thee: I wil praise thy Name, O Lord, because it is good.
 For he hath deliuered me out of al trouble, and mine eye hath seene my desire vpon mine enemies.
-
 
 To him that excelleth on Neginoth. A Psalme of David to give instruction. Heare my prayer, O God, and hide not thy selfe from my supplication.
 Hearken vnto me, and answere me: I mourne in my prayer, and make a noyse,
@@ -14849,6 +14850,7 @@ They shall runne here and there for meate: and surely they shall not be satisfie
 But I wil sing of thy power, and will prayse thy mercy in the morning: for thou hast bene my defence and refuge in the day of my trouble.
 Vnto thee, O my Strength, wil I sing: for God is my defence, and my mercifull God.
 
+
 To him that excelleth upon Shushan Eduth, or Michtam. A Psalme of David to teach. When he fought against Aram Naharaim, and against Aram Zobah, when Joab returned and slew twelve thousand Edomites in the salt valley. O God, thou hast cast vs out, thou hast scattered vs, thou hast bene angry, turne againe vnto vs.
 Thou hast made the land to tremble, and hast made it to gape: heale the breaches thereof, for it is shaken.
 Thou hast shewed thy people heauy things: thou hast made vs to drinke the wine of giddines.
@@ -14861,7 +14863,6 @@ Who will leade me into the strong citie? who will bring me vnto Edom?
 Wilt not thou, O God, which hadest cast vs off, and didest not go forth, O God, with our armies?
 Giue vs helpe against trouble: for vaine is the helpe of man.
 Through God we shall doe valiantly: for he shall tread downe our enemies.
-
 
 To him that excelleth on Neginoth. A Psalme of David. Heare my cry, O God: giue eare vnto my prayer.
 From the endes of the earth will I crye vnto thee: when mine heart is opprest, bring me vpon the rocke that is higher then I.
@@ -14921,7 +14922,6 @@ Thou waterest abundantly the furrowes thereof: thou causest the raine to descend
 Thou crownest ye yeere with thy goodnesse, and thy steppes droppe fatnesse.
 They drop vpon the pastures of the wildernesse: and the hils shalbe compassed with gladnes.
 The pastures are clad with sheepe: the valleis also shalbe couered with corne: therefore they shoute for ioye, and sing.
-
 To him that excelleth. A song or Psalme. Rejoice in God, all ye inhabitants of the earth.
 Sing forth the glory of his name: make his praise glorious.
 Say vnto God, Howe terrible art thou in thy workes! through the greatnesse of thy power shall thine enemies be in subiection vnto thee.
@@ -14942,6 +14942,7 @@ I called vnto him with my mouth, and he was exalted with my tongue.
 If I regard wickednesse in mine heart, the Lord will not heare me.
 But God hath heard me, and considered the voyce of my prayer.
 Praysed be God, which hath not put backe my prayer, nor his mercie from me.
+
 To him that excelleth on Neginoth. A Psalme or song. God be mercifull vnto vs, and blesse vs, and cause his face to shine among vs. Selah.
 That they may know thy way vpon earth, and thy sauing health among all nations.
 Let the people prayse thee, O God: let all the people prayse thee.
@@ -15028,7 +15029,6 @@ Let them be confounded and put to shame, that seeke my soule: let them bee turne
 Let them be turned backe for a rewarde of their shame, which said, Aha, aha.
 But let all those that seeke thee, be ioyfull and glad in thee, and let all that loue thy saluation, say alwaies, God be praised.
 Nowe I am poore and needie: O God, make haste to me: thou art mine helper, and my deliuerer: O Lord, make no tarying.
-
 In thee, O Lord, I trust: let me neuer be ashamed.
 Rescue mee and deliuer me in thy righteousnes: incline thine eare vnto me and saue me.
 Be thou my strong rocke, whereunto I may alway resort: thou hast giuen commandement to saue me: for thou art my rocke, and my fortresse.
@@ -15124,6 +15124,7 @@ Consider thy couenant: for the darke places of the earth are full of the habitat
 Oh let not the oppressed returne ashamed, but let the poore and needie prayse thy Name.
 Arise, O God: mainteine thine owne cause: remember thy dayly reproche by the foolish man.
 Forget not the voyce of thine enemies: for the tumult of them, that rise against thee, ascendeth continually.
+
 To him that excelleth. Destroy not. A Psalme or song committed toAsaph. We will prayse thee, O God, we will prayse thee, for thy Name is neere: therefore they will declare thy wonderous workes.
 When I shall take a conuenient time, I will iudge righteously.
 The earth and all the inhabitantes thereof are dissolued: but I will establish the pillars of it. Selah.
@@ -15168,7 +15169,6 @@ The cloudes powred out water: the heauens gaue a sounde: yea, thine arrowes went
 The voyce of thy thunder was rounde about: the lightnings lightened the worlde: the earth trembled and shooke.
 Thy way is in the Sea, and thy paths in the great waters, and thy footesteps are not knowen.
 Thou diddest leade thy people like sheepe by the hand of Moses and Aaron.
-
 A Psalme to give instruction committed to Asaph. Heare my doctrine, O my people: incline your eares vnto the wordes of my mouth.
 I will open my mouth in a parable: I will declare high sentences of olde.
 Which we haue heard and knowen, and our fathers haue tolde vs.
@@ -15254,6 +15254,7 @@ Wherefore should the heathen say, Where is their God? let him be knowen among th
 Let the sighing of the prisoners come before thee: according to thy mightie arme preserue the children of death,
 And render to our neighbours seuen folde into their bosome their reproche, wherewith they haue reproched thee, O Lord.
 So wee thy people, and sheepe of thy pasture shall praise thee for euer: and from generation to generation we will set foorth thy praise.
+
 To him that excelleth on Shoshannim Eduth. A Psalme committed to Asaph. Heare, O thou Shepheard of Israel, thou that leadest Ioseph like sheepe: shewe thy brightnes, thou that sittest betweene the Cherubims.
 Before Ephraim and Beniamin and Manasseh stirre vp thy strength, and come to helpe vs.
 Turne vs againe, O God, and cause thy face to shine that we may be saued.
@@ -15290,7 +15291,6 @@ Oh that my people had hearkened vnto me, and Israel had walked in my wayes.
 I would soone haue humbled their enemies, and turned mine hand against their aduersaries.
 The haters of the Lord should haue bene subiect vnto him, and their time should haue endured for euer.
 And God would haue fedde them with the fatte of wheat, and with honie out of the rocke would I haue sufficed thee.
-
 A Psalme committed to Aspah. God standeth in the assemblie of gods: hee iudgeth among gods.
 How long wil ye iudge vniustly, and accept the persons of the wicked? Selah.
 Doe right to the poore and fatherlesse: doe iustice to the poore and needie.
@@ -15299,6 +15299,7 @@ They knowe not and vnderstand nothing: they walke in darkenes, albeit all the fo
 I haue said, Ye are gods, and ye all are children of the most High.
 But ye shall die as a man, and yee princes, shall fall like others.
 O God, arise, therefore iudge thou the earth: for thou shalt inherite all nations.
+
 A song, or Psalme committed to Asaph. Keep not thou silence, O God: bee not still, and cease not, O God.
 For lo, thine enemies make a tumult: and they that hate thee, haue lifted vp the head.
 They haue taken craftie counsell against thy people, and haue consulted against thy secret ones.
@@ -15344,7 +15345,6 @@ Mercie and trueth shall meete: righteousnes and peace shall kisse one another.
 Trueth shall bud out of the earth, and righteousnes shall looke downe from heauen.
 Yea, the Lord shall giue good things, and our land shall giue her increase.
 Righteousnesse shall go before him, and shall set her steps in the way.
-
 A prayer of David. Incline thine eare, O Lord, and heare me: for I am poore and needy.
 Preserue thou my soule, for I am mercifull: my God, saue thou thy seruant, that trusteth in thee.
 Be mercifull vnto me, O Lord: for I crie vpon thee continually.
@@ -15369,6 +15369,7 @@ I will make mention of Rahab and Babel among them that knowe me: beholde Palesti
 And of Zion it shall be sayde, Many are borne in her: and he, euen the most High shall stablish her.
 The Lord shall count, when hee writeth the people, He was borne there. Selah.
 Aswell the singers as the players on instruments shall prayse thee: all my springs are in thee.
+
 A song or Psalme of Heman the Ezrahite to give instruction, committed to the sonnes of Korah for him that excelleth upon Malath Leannoth. O Lord God of my saluation, I cry day and night before thee.
 Let my prayer enter into thy presence: incline thine eare vnto my cry.
 For my soule is filled with euils, and my life draweth neere to the graue.
@@ -15440,7 +15441,6 @@ Lord, where are thy former mercies, which thou swarest vnto Dauid in thy trueth?
 Remember, O Lord, the rebuke of thy seruants, which I beare in my bosome of all the mightie people.
 For thine enemies haue reproched thee, O Lord, because they haue reproched the footesteps of thine Anointed.
 Praised be the Lord for euermore. So be it, euen so be it.
-
 A prayer of Moses, the man of God. Lord, thou hast bene our habitation from generation to generation.
 Before the mountaines were made, and before thou hadst formed the earth, and the world, euen from euerlasting to euerlasting thou art our God.
 Thou turnest man to destruction: againe thou sayest, Returne, ye sonnes of Adam.
@@ -15474,6 +15474,7 @@ Thou shalt walke vpon the lyon and aspe: the yong lyon and the dragon shalt thou
 Because he hath loued me, therefore will I deliuer him: I will exalt him because hee hath knowen my Name.
 He shall call vpon me, and I wil heare him: I will be with him in trouble: I will deliuer him, and glorifie him.
 With long life wil I satisfie him, and shew him my saluation.
+
 A Psalme or song for the Sabbath day. It is a good thing to praise the Lord, and to sing vnto thy Name, O most High,
 To declare thy louing kindenesse in the morning, and thy trueth in the night,
 Vpon an instrument of tenne strings, and vpon the viole with the song vpon the harpe.
@@ -15489,7 +15490,6 @@ The righteous shall flourish like a palme tree, and shall grow like a Cedar in L
 Such as bee planted in the house of the Lord, shall flourish in the courtes of our God.
 They shall still bring foorth fruite in their age: they shall be fat and flourishing,
 To declare that the Lord my rocke is righteous, and that none iniquitie is in him.
-
 The Lord reigneth, and is clothed with maiestie: the Lord is clothed, and girded with power: the world also shall be established, that it cannot be mooued.
 Thy throne is established of olde: thou art from euerlasting.
 The floodes haue lifted vp, O Lord: the floodes haue lifted vp their voyce: the floods lift vp their waues.
@@ -15585,6 +15585,7 @@ Him that priuily slandereth his neighbour, wil I destroy: him that hath a proude
 Mine eyes shalbe vnto the faithfull of the lande, that they may dwell with me: he that walketh in a perfite way, he shall serue me.
 There shall no deceitful person dwell within mine house: he that telleth lyes, shall not remaine in my sight.
 Betimes will I destroy all the wicked of the land, that I may cut off all the workers of iniquitie from the Citie of the Lord.
+
 A prayer of the afflicted, when he shall be in distresse, and pour forth his meditation before the Lord. O Lord, heare my prayer, and let my crye come vnto thee.
 Hide not thy face from me in the time of my trouble: incline thine eares vnto me: when I call, make haste to heare me.
 For my dayes are consumed like smoke, and my bones are burnt like an herthe.
@@ -15613,7 +15614,6 @@ Thou hast aforetime layde the foundation of the earth, and the heauens are the w
 They shall perish, but thou shalt endure: euen they all shall waxe olde as doeth a garment: as a vesture shalt thou change them, and they shall be changed.
 But thou art the same, and thy yeeres shall not fayle.
 The children of thy seruants shall continue, and their seede shall stand fast in thy sight.
-
 A Psalme of David. My soule, prayse thou the Lord, and all that is within me, prayse his holy Name.
 My soule, prayse thou the Lord, and forget not all his benefites.
 Which forgiueth all thine iniquitie, and healeth all thine infirmities.
@@ -15807,6 +15807,7 @@ He powreth contempt vpon princes, and causeth them to erre in desert places out 
 Yet he raiseth vp the poore out of miserie, and maketh him families like a flocke of sheepe.
 The righteous shall see it, and reioyce, and all iniquitie shall stoppe her mouth.
 Who is wise that hee may obserue these things? for they shall vnderstand the louing kindnesse of the Lord.
+
 A song or Psalme of David. O God, mine heart is prepared, so is my tongue: I will sing and giue praise.
 Awake viole and harpe: I will awake early.
 I will praise thee, O Lord, among the people, and I wil sing vnto thee among the nations.
@@ -15820,7 +15821,6 @@ Who will leade mee into the strong citie? who will bring me vnto Edom?
 Wilt not thou, O God, which haddest forsaken vs, and diddest not goe foorth, O God, with our armies?
 Giue vs helpe against trouble: for vaine is the helpe of man.
 Through God we shall doe valiantly: for he shall treade downe our enemies.
-
 To him that excelleth. A Psalme of David. Holde not thy tongue, O God of my praise.
 For the mouth of the wicked, and the mouth full of deceite are opened vpon me: they haue spoken to me with a lying tongue.
 They compassed me about also with words of hatred, and fought against me without a cause.
@@ -16329,6 +16329,7 @@ Doe not I hate them, O Lord, that hate thee? and doe not I earnestly contend wit
 I hate them with an vnfained hatred, as they were mine vtter enemies.
 Try mee, O God, and knowe mine heart: prooue me and know my thoughtes,
 And consider if there be any way of wickednes in me, and leade me in the way for euer.
+
 To him that excelleth. A Psalme of David. Deliuer me, O Lord, from the euill man: preserue me from the cruel man:
 Which imagine euill things in their heart, and make warre continually.
 They haue sharpened their tongues like a serpent: adders poyson is vnder their lips. Selah.
@@ -16342,7 +16343,6 @@ Let coles fal vpon them: let him cast them into the fire, and into the deepe pit
 For the backbiter shall not be established vpon the earth: euill shall hunt the cruell man to destruction.
 I know that the Lord will auenge the afflicted, and iudge the poore.
 Surely the righteous shall prayse thy Name, and the iust shall dwell in thy presence.
-
 A Psalme of David. O Lord, I call vpon thee: haste thee vnto me: heare my voyce, when I cry vnto thee.
 Let my prayer be directed in thy sight as incense, and the lifting vp of mine hands as an euening sacrifice.
 Set a watch, O Lord, before my mouth, and keepe the doore of my lips.
@@ -16353,6 +16353,7 @@ Our bones lye scattered at the graues mouth, as he that heweth wood or diggeth i
 But mine eyes looke vnto thee, O Lord God: in thee is my trust: leaue not my soule destitute.
 Keepe me from the snare, which they haue layde for me, and from the grennes of the workers of iniquitie.
 Let the wicked fall into his nettes together, whiles I escape.
+
 A Psalme of David, to give instruction, and a prayer, when he was in the cave. I cryed vnto the Lord with my voyce: with my voyce I prayed vnto the Lord.
 I powred out my meditation before him, and declared mine affliction in his presence.
 Though my spirit was in perplexitie in me, yet thou knewest my path: in the way wherein I walked, haue they priuily layde a snare for me.
@@ -16360,7 +16361,6 @@ I looked vpon my right hand, and beheld, but there was none that would knowe me:
 Then cryed I vnto thee, O Lord, and sayde, thou art mine hope, and my portion in the land of the liuing.
 Hearken vnto my crye, for I am brought very lowe: deliuer me from my persecuters, for they are too strong for me.
 Bring my soule out of prison, that I may prayse thy Name: then shall the righteous come about me, when thou art beneficiall vnto me.
-
 A Psalme of David. Heare my prayer, O Lord, and hearken vnto my supplication: answer me in thy trueth and in thy righteousnes.
 (And enter not into iudgement with thy seruant: for in thy sight shall none that liueth, be iustified)
 For the enemie hath persecuted my soule: he hath smitten my life downe to the earth: he hath layde me in the darkenes, as they that haue bene dead long agoe:
@@ -17465,8 +17465,7 @@ Better is a poore and wise childe, then an olde and foolish King, which will no 
 For out of the prison he commeth forth to reigne: when as he that is borne in his kingdome, is made poore.
 I behelde all the liuing, which walke vnder the sunne, with the second childe, which shall stand vp in his place.
 There is none ende of all the people, nor of all that were before them, and they that come after, shall not reioyce in him: surely this is also vanitie and vexation of spirit.
-Take heede to thy foote when thou entrest into the House of God, and be more neere to heare then to giue the sacrifice of fooles: for they knowe not that they doe euil.
-Be not rash with thy mouth, nor let thine heart be hastie to vtter a thing before God: for God is in the heauens, and thou art on the earth: therefore let thy wordes be fewe.
+<range>
 For as a dreame commeth by the multitude of businesse: so the voyce of a foole is in the multitude of wordes.
 When thou hast vowed a vowe to God, deferre not to pay it: for he deliteth not in fooles: pay therefore that thou hast vowed.
 It is better that thou shouldest not vowe, then that thou shouldest vow and not pay it.
@@ -17485,6 +17484,7 @@ Also all his dayes hee eateth in darkenes with much griefe, and in his sorowe an
 Beholde then, what I haue seene good, that it is comely to eate, and to drinke, and to take pleasure in all his labour, wherein he traueileth vnder the sunne, the whole nomber of the dayes of his life, which God giueth him: for this is his portion.
 Also to euery man to whom God hath giuen riches and treasures, and giueth him power to eate thereof, and to take his part, and to enioy his labour: this is the gift of God.
 Surely hee will not much remember the dayes of his life, because God answereth to the ioy of his heart.
+
 There is an euill, which I sawe vnder the sunne, and it is much among men:
 A man to whom God hath giuen riches and treasures and honour, and he wanteth nothing for his soule of all that it desireth: but God giueth him not power to eate thereof, but a strange man shall eate it vp: this is vanitie, and this is an euill sicknesse.
 If a man beget an hundreth children and liue many yeeres, and the dayes of his yeeres be multiplied, and his soule be not satisfied with good things, and he be not buried, I say that an vntimely fruite is better then he.
@@ -17694,6 +17694,7 @@ Who is shee that looketh foorth as the morning, fayre as the moone, pure as the 
 I went downe to the garden of nuttes, to see the fruites of the valley, to see if the vine budded, and if the pomegranates flourished.
 I knewe nothing, my soule set me as the charets of my noble people.
 Returne, returne, O Shulamite, returne: returne that we may behold thee. What shall you see in the Shulamite, but as the company of an armie?
+
 Howe beautifull are thy goings with shooes, O princes daughter! the ioynts of thy thighs are like iewels: the worke of the hande of a cunning workeman.
 Thy nauel is as a round cuppe that wanteth not licour: thy belly is as an heape of wheat compassed about with lilies.
 Thy two breastes are as two young roes that are twinnes.
@@ -17707,7 +17708,6 @@ I am my welbeloueds, and his desire is toward mee.
 Come, my welbeloued, let vs go foorth into the fielde: let vs remaine in the villages.
 Let vs get vp early to the vines, let vs see if the vine florish, whether it hath budded the small grape, or whether the pomegranates florish: there will I giue thee my loue.
 The mandrakes haue giuen a smelll, and in our gates are all sweete things, new and olde: my welbeloued, I haue kept them for thee.
-
 Oh that thou werest as my brother that sucked the brestes of my mother: I would finde thee without, I would kisse thee, then they should not despise thee.
 I will leade thee and bring thee into my mothers house: there thou shalt teache me: and I will cause thee to drinke spiced wine, and newe wine of the pomegranate.
 His left hand shalbe vnder mine head, and his right hand shall embrace me.
@@ -17897,7 +17897,6 @@ And when they shall say vnto you, Enquire at them that haue a spirit of diuinati
 To the Law, and to the testimonie, if they speake not according to this worde: it is because there is no light in them.
 Then he that is afflicted and famished, shall go to and from in it: and when he shalbe hungry, he shall euen freat himselfe, and curse his King and his gods, and shall looke vpward.
 And when he shall looke to the earth, beholde trouble, and darkenes, vexation and anguish, and he is driuen to darkenes.
-
 Yet the darkenesse shall not be according to the affliction that it had when at the first hee touched lightly the land of Zebulun and the land of Naphtali, nor afteward when he was more grieuous by the way of the sea beyond Iorden in Galile of the Gentiles.
 The people that walked in darkenes haue seene a great light: they that dwelled in the land of the shadowe of death, vpon them hath the light shined.
 Thou hast multiplied the nation, and not increased their ioye: they haue reioyced before thee according to the ioye in haruest, and as men reioyce when they deuide a spoyle.
@@ -17918,6 +17917,7 @@ Therefore shall the Lord haue no pleasure in their yong men, neither will he hau
 For wickednesse burneth as a fire: it deuoureth the briers and the thornes and will kindle in the thicke places of the forest: and they shall mount vp like the lifting vp of smoke.
 By the wrath of the Lord of hostes shall the land be darkened, and the people shall be as the meate of ye fire: no man shall spare his brother.
 And he shall snatch at the right hand, and be hungrie: and he shall eate on the left hand, and shall not be satisfied: euery one shall eate ye flesh of his owne arme.
+Manasseh, Ephraim: and Ephraim Manasseh, and they both shall be against Iudah yet for all this his wrath is not turned away, but his hand is stretched out still.
 Woe vnto them that decree wicked decrees, and write grieuous things,
 To keepe backe ye poore from iudgement, and to take away the iudgement of the poore of my people, that widowes may be their pray, and that they may spoyle the fatherlesse.
 What will ye doe nowe in the day of visitation, and of destruction, which shall come from farre? to whom will ye flee for helpe? and where will ye leaue your glorie?
@@ -18953,8 +18953,7 @@ Doutles thou art our Father: though Abraham be ignorant of vs, and Israel knowe 
 O Lord, why hast thou made vs to erre from thy wayes? and hardened our heart from thy feare? Returne for thy seruants sake, and for the tribes of thine inheritance.
 The people of thine holinesse haue possessed it, but a litle while: for our aduersaries haue troden downe thy Sanctuarie.
 We haue bene as they, ouer whome thou neuer barest rule, and vpon whom thy Name was not called.
-Oh, that thou wouldest breake the heauens, and come downe, and that the mountaines might melt at thy presence!
-As the melting fire burned, as the fire caused the waters to boyle, (that thou mightest declare thy Name to thy aduersaries) the people did tremble at thy presence.
+Oh, that thou wouldest breake the heauens, and come downe, and that the mountaines might melt at thy presence! As the melting fire burned, as the fire caused the waters to boyle, (that thou mightest declare thy Name to thy aduersaries) the people did tremble at thy presence.
 When thou diddest terrible things, which we looked not for, thou camest downe, and the mountaines melted at thy presence.
 For since the beginning of the world they haue not heard nor vnderstande with the eare, neither hath ye eye seene another God beside thee, which doeth so to him that waiteth for him.
 Thou diddest meete him, that reioyced in thee, and did iustly: they remembred thee in thy wayes: beholde, thou art angrie, for we haue sinned: yet in them is continuance, and we shall be saued.
@@ -18964,6 +18963,7 @@ But now, O Lord, thou art our Father: we are the clay, and thou art our potter, 
 Be not angry, O Lord, aboue measure, neither remember iniquitie for euer: lo, we beseech thee beholde, we are all thy people.
 Thine holy cities lye waste: Zion is a wildernes, and Ierusalem a desart.
 The House of our Sanctuarie and of our glorie, where our fathers praysed thee, is burnt vp with fire and all our pleasant things are wasted.
+Wilt thou holde thy selfe still at these things, O Lord? wilt thou holde thy peace and afflict vs aboue measure?
 I have bene sought of them that asked not: I was found of them that sought me not: I sayd, Beholde me, beholde me, vnto a nation that called not vpon my Name.
 I haue spred out mine handes all the day vnto a rebellious people, which walked in a way that was not good, euen after their owne imaginations:
 A people that prouoked me euer vnto my face: that sacrificeth in gardens, and burneth incense vpon brickes.
@@ -19242,7 +19242,6 @@ Behold, the voice of the cry of the daughter of my people for feare of them of a
 The haruest is past, the sommer is ended, and we are not holpen.
 I am sore vexed for the hurt of ye daughter of my people: I am heauie, and astonishment hath taken me.
 Is there no balme at Gilead? is there no Physition there? Why then is not the health of the daughter of my people recouered.
-
 Oh, that mine head were full of water and mine eyes a fountaine of teares, that I might weepe day and night for the slayne of the daughter of my people.
 Oh, that I had in the wildernes a cottage of wayfaring men, that I might leaue my people, and go from them: for they be all adulterers and an assembly of rebels,
 And they bende their tongues like their bowes for lyes: but they haue no courage for the trueth vpon the earth: for they proceede from euill to worse, and they haue not knowen mee, sayth the Lord.
@@ -19268,6 +19267,7 @@ Speake, thus sayth the Lord, The carkeises of men shall lye, euen as the doung v
 Thus saith the Lord, Let not the wise man glory in his wisedome, nor the strong man glorie in his strength, neyther the riche man glorie in his riches.
 But let him that glorieth, glorie in this, that he vnderstandeth, and knoweth me: for I am the Lord, which shewe mercie, iudgement, and righteousnes in the earth: for in these things I delite, sayth the Lord.
 Beholde, the dayes come, sayth the Lord, that I wil visite all them, which are circumcised with the vncircumcised:
+Egypt and Iudah, and Edom, and the children of Ammon, and Moab, and all the vtmost corners of them that dwell in the wildernesse: for all these nations are vncircumcised, and al the house of Israel are vncircumcised in the heart.
 Heare ye the worde of the Lord that he speaketh vnto you, O house of Israel.
 Thus saith the Lord, Learne not the way of the heathen, and be not afraid for the signes of heauen, though the heathen be afraid of such.
 For the customes of the people are vaine: for one cutteth a tree out of the forest (which is the worke of the handes of the carpenter) with the axe,
@@ -21006,6 +21006,11 @@ I will accept your sweete sauour, when I bring you from the people, and gather y
 And ye shall knowe, that I am the Lord, when I shall bring you into the land of Israel, into the land, for the which I lifted vp mine hande to giue it to your fathers.
 And there shall ye remember your wayes, and all your workes, wherein ye haue bene defiled, and ye shall iudge your selues worthy to be cut off, for all your euils, that ye haue committed.
 And ye shall knowe, that I am the Lord, when I haue respect vnto you for my Names sake, and not after your wicked wayes, nor according to your corrupt workes, O ye house of Israel, saith the Lord God.
+Moreouer, the worde of the Lord came vnto me, saying,
+Sonne of man, set thy face toward the way of Teman, and drop thy word toward the South, and prophecie towarde the forest of the fielde of the South,
+And say to the forest of the South, Heare the worde of the Lord: thus saith the Lord God, Beholde, I will kindle a fire in thee, and it shall deuoure all the greene wood in thee, and all the drie wood: the continuall flame shall not bee quenched, and euery face from the South to the North shall be burnt therein.
+And all flesh shall see, that I the Lord haue kindled it, and it shall not bee quenched. Then saide I, Ah Lord God, they say of me, Doeth not he speake parables?
+
 The word of ye Lord came to me againe, saying,
 Sonne of man, set thy face toward Ierusalem, and drop thy word toward the holy places, and prophecie against the land of Israel.
 And say to the land of Israel, Thus saith the Lord, Beholde, I come against thee, and will drawe my sword out of his sheath, and cut off from thee both the righteous and the wicked.
@@ -21038,11 +21043,6 @@ Whiles they see vanitie vnto thee, and prophecied a lie vnto thee to bring thee 
 Shall I cause it to returne into his sheath? I will iudge thee in the place where thou wast created, euen in the land of thine habitation.
 And I wil powre out mine indignation vpon thee, and will blowe against thee in the fire of my wrath, and deliuer thee into the hand of beastly men, and skilfull to destroy.
 Thou shalt bee in the fire to be deuoured: thy blood shall be in the middes of the lande, and thou shalt be no more remembred: for I the Lord haue spoken it.
-
-
-
-
-
 Moreover, the worde of the Lord came vnto me, saying,
 Now thou sonne of man, wilt thou iudge, wilt thou iudge this bloody citie? wilt thou shew her all her abominations?
 Then say, Thus sayth the Lord God, The citie sheddeth blood in the middes of it, that her time may come, and maketh idols against her selfe to pollute her selfe.
@@ -21904,9 +21904,6 @@ Then the nobles, princes and dukes, and the Kings counsellers came together to s
 Wherefore Nebuchad-nezzar spake and said, Blessed be the God of Shadrach, Meshach and Abednego, who hath sent his Angel, and deliuered his seruants, that put their trust in him, and haue changed the Kings commandement, and yeelded their bodies rather then they would serue or worship any god, saue their owne God.
 Therefore I make a decree, that euery people, nation, and language, which speake any blasphemie against the God of Shadrach, Meshach and Abednego, shalbe drawen in pieces, and their houses shall be made a iakes, because there is no god that can deliuer after this sort.
 Then the King promoted Shadrach, Meshach and Abednego in the prouince of Babel.
-Nebuchad-nezzar King vnto all people, nations and languages, that dwell in all the world, Peace be multiplied vnto you:
-I thought it good to declare the signes and wonders, that the hie God hath wrought toward me.
-How great are his signes, and how mightie are his wonders! his kingdome is an euerlasting kingdome, and his dominion is from generation to generation.
 I Nebuchad-nezzar being at rest in mine house, and flourishing in my palace,
 Saw a dreame, which made me afraide, and the thoughtes vpon my bed, and the visions of mine head troubled me.
 Therefore made I a decree, that they should bring all the wise men of Babel before mee, that they might declare vnto me the interpretation of the dreame.
@@ -21941,6 +21938,9 @@ And at the ende of these dayes I Nebuchad-nezzar lift vp mine eyes vnto heauen, 
 And all the inhabitants of the earth are reputed as nothing: and according to his will he worketh in the armie of heauen, and in the inhabitants of the earth: and none can stay his hand, nor say vnto him, What doest thou?
 At the same time was mine vnderstanding restored vnto me, and I returned to the honour of my kingdome: my glory and my beautie was restored vnto me, and my counsellours and my princes sought vnto me, and I was established in my kingdome, and my glory was augmented toward me.
 Now therefore I Nebuchad-nezzar prayse and extoll and magnifie the King of heauen, whose workes are all trueth, and his wayes iudgement, and those that walke in pride, he is able to abase.
+
+
+
 King Belshazzar made a great feast to a thousand of his princes, and dranke wine before the thousand.
 And Belshazzar whiles he tasted the wine, commanded to bring him the golden and siluer vessels, which his father Nebuchad-nezzar had brought from the Temple in Ierusalem, that the King and his princes, his wiues, and his concubines might drinke therein.
 Then were brought the golden vessels, that were taken out of the Temple of the Lords house at Ierusalem, and the King and his princes, his wiues and his concubines dranke in them.
@@ -21971,6 +21971,7 @@ TEKEL, thou art wayed in the balance, and art found too light.
 PERES, thy kingdome is deuided, and giuen to the Medes and Persians.
 Then at the commandement of Belshazzar they clothed Daniel with purple, and put a chaine of golde about his necke, and made a proclamation concerning him that he should be the third ruler in the kingdome.
 The same night was Belshazzar the King of the Caldeans slaine.
+And Darius of the Medes tooke the kingdome, being threescore and two yeere olde.
 It pleased Darius to set ouer the kingdome an hundreth and twentie gouernours, which should be ouer the whole kingdome,
 And ouer these, three rulers (of whome Daniel was one) that the gouernours might giue accompts vnto them, and the King should haue no domage.
 Now this Daniel was preferred aboue the rulers and gouernours, because the spirit was excellent in him, and the King thought to set him ouer the whole realme.
@@ -21999,7 +22000,6 @@ Afterwarde King Darius wrote, Vnto all people, nations and languages, that dwel 
 I make a decree that in all the dominion of my kingdome, men tremble and feare before the God of Daniel: for he is the liuing God, and remayneth for euer: and his kingdome shall not perish, and his dominion shalbe euerlasting.
 Hee rescueth and deliuereth, and hee worketh signes and wonders in heauen and in earth, who hath deliuered Daniel from the power of the lyons.
 So this Daniel prospered in the reigne of Darius and in the reigne of Cyrus of Persia.
-
 In the first yeere of Belshazzar King of Babel, Daniel sawe a dreame, and there were visions in his head, vpon his bed: then he wrote the dreame, and declared the summe of the matter.
 Daniel spake and saide, I sawe in my vision by night, and behold, the foure windes of the heauen stroue vpon the great sea:
 And foure great beastes came vp from the sea one diuers from another.
@@ -22170,6 +22170,8 @@ She conceiued yet againe, and bare a daughter, and God saide vnto him, Call her 
 Yet I will haue mercie vpon the house of Iudah, and wil saue them by the Lord their God, and wil not saue them by bow, nor by sword nor by battell, by horses, nor by horsemen.
 Nowe when she had wained Lo-ruhamah, shee conceiued, and bare a sonne.
 Then saide God, Call his name Lo-ammi: for yee are not my people: therefore will I not be yours.
+Yet the nomber of the children of Israel shall be as the sande of the sea, which can not be measured nor tolde: and in the place where it was saide vnto them, Yee are not my people, it shall be saide vnto them, Yee are the sonnes of the liuing God.
+Then shall the children of Iudah, and the children of Israel be gathered together, and appoint them selues one head, and they shall come vp out of the land: for great is the day of Izreel.
 Say vnto your brethren, Ammi, and to your sisters, Ruhamah,
 Plead with your mother: plead with her: for she is not my wife, neither am I her husband: but let her take away her fornications out of her sight, and her adulteries from betweene her breasts.
 Lest I strippe her naked, and set her as in the day that shee was borne, and make her as a wildernes, and leaue her like a drie land, and slaie her for thirst.
@@ -22193,8 +22195,6 @@ I will euen marry thee vnto me in faithfulnes, and thou shalt knowe the Lord.
 And in that day I wil heare, saith the Lord, I will euen heare the heauens, and they shall heare the earth,
 And the earth shall heare the corne, and the wine, and the oyle, and they shall heare Izreel.
 And I will sowe her vnto me in the earth, and I will haue mercie vpon her, that was not pitied, and I will say to them which were not my people, Thou art my people. And they shall say, Thou art my God.
-
-
 Then said the Lord to me, Goe yet, and loue a woman (beloued of her husband, and was an harlot) according to the loue of the Lord toward the children of Israel: yet they looked to other gods, and loued the wine bottels.
 So I bought her to me for fifteene pieces of siluer, and for an homer of barlie and an halfe homer of barlie.
 And I said vnto her, Thou shalt abide with me many dayes: thou shalt not play the harlot, and thou shalt be to none other man, and I will be so vnto thee.
@@ -22318,6 +22318,7 @@ Howe shall I giue thee vp, Ephraim? howe shall I deliuer thee, Israel? how shall
 I wil not execute ye fiercenesse of my wrath: I will not returne to destroy Ephraim: for I am God, and not man, the holy one in the middes of thee, and I will not enter into the citie.
 They shall walke after the Lord: he shall roare like a lyon: when hee shall roare, then the children of the West shall feare.
 They shall feare as a sparrow out of Egypt, and as a doue of the lande of Asshur, and I will place them in their houses, sayth the Lord.
+Ephraim copasseth me about with lies, and the house of Israel with deceit: but Iudah yet ruleth with God, and is faithfull with the Saints.
 Ephraim is fed with the winde, and followeth after the East winde: hee increaseth daily lies and destruction, and they do make a couenant with Asshur, and oyle is caried into Egypt.
 The Lord hath also a controuersie with Iudah, and will visite Iaakob, according to his waies: according to his workes, wil he recompence him.
 Hee tooke his brother by the heele in the wombe, and by his strength he had power with God,
@@ -22332,7 +22333,6 @@ Is there iniquitie in Gilead? surely they are vanitie: they sacrifice bullocks i
 And Iaakob fled into the countrey of Aram, and Israel serued for a wife, and for a wife he kept sheepe.
 And by a Prophet the Lord brought Israel out of Egypt, and by a Prophet was he reserued.
 But Ephraim prouoked him with hie places: therefore shall his blood be powred vpon him, and his reproche shall his Lord reward him.
-
 When Ephraim spake, there was trembling: hee exalted him selfe in Israel, but he hath sinned in Baal, and is dead.
 And nowe they sinne more and more, and haue made them molten images of their siluer, and idoles according to their owne vnderstanding: they were all the woorke of the craftesmen: they say one to another whiles they sacrifice a man, Let them kisse the calues.
 Therefore they shall bee as the morning cloude, and as the morning dewe that passeth away, as the chaffe that is driuen with a whirlewind out of the floore, and as the smoke that goeth out of the chimney.
@@ -22348,6 +22348,7 @@ The iniquitie of Ephraim is bound vp: his sinne is hid.
 The sorowes of a trauailing woman shall come vpon him: he is an vnwise sonne, els would he not stande still at the time, euen at the breaking forth of the children.
 I wil redeeme them from the power of the graue: I will deliuer them from death: O death, I wil be thy death: O graue, I will be thy destruction: repentance is hid from mine eyes.
 Though he grewe vp among his brethren, an East winde shall come, euen the winde of the Lord shall come vp from the wildernesse, and drie vp his veine, and his fountaine shalbe dryed vp: he shall spoyle the treasure of all pleasant vessels.
+
 Samaria shalbe desolate: for she hath rebelled against her God: they shall fall by the sworde: their infants shalbe dashed in pieces, and their women with childe shalbe ript.
 O Israel, returne vnto the Lord thy God: for thou hast fallen by thine iniquitie.
 Take vnto you words, and turne to the Lord, and say vnto him, Take away all iniquitie, and receiue vs graciously: so wil we render the calues of our lippes.
@@ -22356,8 +22357,7 @@ I wil heale their rebellion: I wil loue them freely: for mine anger is turned aw
 I will be as the dewe vnto Israel: he shall grow as the lilie and fasten his rootes, as the trees of Lebanon.
 His branches shall spread, and his beautie shalbe as the oliue tree, and his smell as Lebanon.
 They that dwel vnder his shadow, shall returne: they shall reuiue as the corne, and florish as the vine: the sent thereof shalbe as the wine of Lebanon.
-Ephraim shall say, What haue I to doe any more with idoles? I haue heard him, and looked vpon him: I am like a greene firre tree: vpon me is thy fruite founde.
-Who is wise, and he shall vnderstande these things? and prudent, and he shall knowe them? for the wayes of the Lord are righteous, and the iust shall walke in them: but the wicked shall fall therein.
+Ephraim shall say, What haue I to doe any more with idoles? I haue heard him, and looked vpon him: I am like a greene firre tree: vpon me is thy fruite founde. Who is wise, and he shall vnderstande these things? and prudent, and he shall knowe them? for the wayes of the Lord are righteous, and the iust shall walke in them: but the wicked shall fall therein.
 The worde of the Lord that came to Ioel the sonne of Pethuel.
 Heare ye this, O Elders, and hearken ye all inhabitantes of the land, whether such a thing hath bene in your dayes, or yet in the dayes of your fathers.
 Tell you your children of it, and let your children shew to their children, and their children to another generation.
@@ -22405,32 +22405,32 @@ And the barnes shalbe full of wheate, and the presses shall abound with wine and
 And I will render you the yeeres that the grashopper hath eaten, the canker worme and the caterpiller and the palmer worme, my great hoste which I sent among you.
 So you shall eate and be satisfied and praise the Name of the Lord your God, that hath dealt marueilously with you: and my people shall neuer be ashamed.
 Ye shall also know, that I am in the middes of Israel, and that I am the Lord your God and none other, and my people shall neuer be ashamed.
+And afterward will I powre out my Spirit vpon all flesh: and your sonnes and your daughters shall prophecie: your olde men shall dreame dreames, and your yong men shall see visions,
+And also vpon the seruants, and vpon the maydes in those dayes wil I powre my Spirit.
+And I will shewe wonders in the heauens and in the earth: blood and fire, and pillars of smoke.
+The sunne shalbe turned into darkenesse, and the moone into blood, before the great and terrible day of the Lord come.
+But whosoeuer shall call on the Name of the Lord, shalbe saued: for in mount Zion, and in Ierusale shalbe deliuerance, as the Lord hath said, and in the remnant, whom the Lord shall call.
 For beholde, in those dayes and in that time, when I shall bring againe the captiuitie of Iudah and Ierusalem,
 I will also gather all nations, and wil bring them downe into the valley of Iehoshaphat, and will pleade with them there for my people, and for mine heritage Israel, whom they haue scattered among the nations, and parted my land.
 And they haue cast lottes for my people, and haue giuen the childe for the harlot, and sold the girle for wine, that they might drinke.
 Yea, and what haue you to do with me, O Tyrus and Zidon and all the costes of Palestina? will ye render me a recompence? and if ye recompence mee, swiftly and speedily will I render your recompence vpon your head:
 For ye haue taken my siluer and my golde, and haue caried into your temples my goodly and pleasant things.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+The children also of Iudah and the children of Ierusalem haue you solde vnto the Grecians, that ye might send them farre from their border.
+Beholde, I will rayse them out of the place where ye haue sold them, and will render your reward vpon your owne head,
+And I will send your sonnes and your daughters into the hande of the children of Iudah, and they shall sell them to the Sabeans, to a people farre off: for the Lord hath spoken it.
+Publish this among the Gentiles: prepare warre, wake vp the mightie men: let all the men of warre drawe neere and come vp.
+Breake your plowshares into swords, and your sithes into speares: let the weake say, I am strong.
+Assemble your selues, and come all yee heathen and gather your selues together round about: there shall the Lord cast downe the mightie men.
+Let the heathen be wakened, and come vp to the valley of Iehoshaphat: for there will I sit to iudge all the heathen round about.
+Put in your sithes, for the haruest is ripe: come, get you downe, for the winepresse is full: yea, the winepresses runne ouer, for their wickednesse is great.
+O multitude, O multitude, come into the valley of threshing: for the day of the Lord is neere in the valley of threshing.
+The sunne and moone shalbe darkened, and the starres shall withdrawe their light.
+The Lord also shall roare out of Zion, and vtter his voyce from Ierusalem, and the heauens and the earth shall shake, but the Lord wil be the hope of his people, and the strength of the children of Israel.
+So shall ye know that I am the Lord your God dwelling in Zion, mine holy Mountaine: then shall Ierusalem bee holy, and there shall no strangers go thorowe her any more.
+And in that day shall the mountaines drop downe newe wine, and the hilles shall flowe with milke, and al the riuers of Iudah shall runne with waters, and a fountaine shall come forth of the House of the Lord, and shall water the valley of Shittim.
+Egypt shalbe waste, and Edom shall be a desolate wildernesse, for the iniuries of the childre of Iudah, because they haue shed innocent blood in their land.
+But Iudah shall dwell for euer, and Ierusalem from generation to generation.
+For I will clense their blood, that I haue not clensed, and the Lord will dwell in Zion.
 The wordes of Amos, who was among the heardmen at Tecoa, which he sawe vpon Israel, in the dayes of Vzziah king of Iudah, and in the dayes of Ieroboam the sonne of Ioash King of Israel, two yeere before the earthquake.
 And he saide, The Lord shall roare from Zion, and vtter his voyce from Ierusalem, and the dwelling places of the shepheards shall perish, and the top of Carmel shall wither,
 Thus saith the Lord, For three transgressions of Damascus, and for foure I will not turne to it, because they haue threshed Gilead with threshing instruments of yron.
@@ -22614,6 +22614,7 @@ Neuerthelesse, the men rowed to bring it to the lande, but they coulde not: for 
 Wherefore they cryed vnto the Lord, and said, We beseech thee, O Lord, we beseech thee, let vs not perish for this mans life, and lay not vpon vs innocent blood: for thou, O Lord, hast done, as it pleased thee.
 So they tooke vp Ionah, and cast him into the sea, and the sea ceased from her raging.
 Then the men feared the Lord exceedingly, and offered a sacrifice vnto the Lord, and made vowes.
+Nowe the Lord had prepared a great fish to swallowe vp Ionah: and Ionah was in the belly of the fish three dayes, and three nightes.
 Then Ionah prayed vnto the Lord his God out of the fishes belly,
 And said, I cryed in mine affliction vnto the Lord, and he heard me: out of the bellie of hell cryed I, and thou heardest my voyce.
 For thou haddest cast me into the bottome in the middes of the sea, and the floods compassed me about: all thy surges, and all thy waues passed ouer me.
@@ -22624,7 +22625,6 @@ When my soule fainted within me, I remembred the Lord: and my prayer came vnto t
 They that waite vpon lying vanities, forsake their owne mercie.
 But I will sacrifice vnto thee with the voice of thankesgiuing, and will pay that that I haue vowed: saluation is of the Lord.
 And the Lord spake vnto the fish, and it cast out Ionah vpon the dry lande.
-
 And the worde of the Lord came vnto Ionah the seconde time, saying,
 Arise, goe vnto Nineueh that great citie, and preach vnto it the preaching, which I bid thee.
 So Ionah arose and went to Nineueh according to ye word of the Lord: now Nineueh was a great and excellent citie of three dayes iourney.
@@ -22700,7 +22700,6 @@ Sorow and mourne, O daughter Zion, like a woman in trauaile: for nowe shalt thou
 Nowe also many nations are gathered against thee, saying, Zion shalbe condemned and our eye shall looke vpon Zion.
 But they knowe not the thoughtes of the Lord: they vnderstand not his counsell, for he shall gather them as the sheaues in the barne.
 Arise, and thresh, O daughter Zion: for I will make thine horne yron, and I will make thine hooues brasse, and thou shalt breake in pieces many people: and I will consecrate their riches vnto the Lord, and their substance vnto the ruler of the whole worlde.
-
 Nowe assemble thy garisons, O daughter of garisons: he hath layed siege against vs: they shall smite the iudge of Israel with a rod vpon the cheeke.
 And thou Beth-leem Ephrathah art litle to bee among the thousandes of Iudah, yet out of thee shall he come forth vnto me, that shalbe the ruler in Israel: whose goings forth haue bene from the beginning and from euerlasting.
 Therefore will he giue them vp, vntill the time that shee which shall beare, shall trauaile: then the remnant of their brethren shall returne vnto the children of Israel.
@@ -22715,6 +22714,7 @@ And I will cut off the cities of thy land, and ouerthrowe all thy strong holdes.
 And I will cut off thine enchanters out of thine hande: and thou shalt haue no more southsayers.
 Thine idoles also will I cut off, and thine images out of the middes of thee: and thou shalt no more worship the woorke of thine hands.
 And I wil plucke vp thy groues out of the middes of thee: so will I destroy thine enemies.
+And I will execute a vegeance in my wrath and indignation vpon the heathen, which they haue not heard.
 Hearken ye nowe what the Lord sayth, Arise thou, and contende before the mountaines, and let the hilles heare thy voyce.
 Heare ye, O mountaynes, the Lordes quarel, and ye mightie foundations of the earth: for the Lord hath a quarell against his people, and he will pleade with Israel.
 O my people, what haue I done vnto thee? or wherin haue I grieued thee? testifie against me.
@@ -22765,6 +22765,7 @@ There commeth one out of thee that imagineth euill against the Lord, euen a wick
 Thus saith the Lord, Though they be quiet, and also many, yet thus shall they be cut off when he shall passe by: though I haue afflicted thee, I will afflict thee no more.
 For nowe I will breake his yoke from thee, and will burst thy bonds in sunder.
 And the Lord hath giuen a commandement concerning thee, that no more of thy name be sowen: out of the house of thy gods will I cut off the grauen, and the molten image: I will make it thy graue for thee, for thou art vile.
+Beholde vpon the mountaines the feete of him that declareth, and publisheth peace: O Iudah, keepe thy solemne feastes, perfourme thy vowes: for the wicked shall no more passe thorowe thee: he is vtterly cut off.
 The destroyer is come before thy face: keepe the munition: looke to the way: make thy loynes strong: increase thy strength mightily.
 For the Lord hath turned away the glorie of Iaakob, as the glorie of Israel: for the emptiers haue emptied them out, and marred their vine branches.
 The shield of his mightie men is made red: the valiant men are in skarlet: the charets shalbe as in the fire and flames in the day of his preparation, and the firre trees shall tremble.
@@ -22778,7 +22779,6 @@ She is emptie and voyde and waste, and the heart melteth, and the knees smite to
 Where is the dwelling of the lyons, and the pasture of the lyons whelpes? where the lyon, and the lionesse walked, and the lyons whelpe, and none made them afrayde.
 The lyon did teare in pieces ynough for his whelpes, and woryed for his lyonesse, and filled his holes with praye, and his dennes with, spoyle.
 Beholde, I come vnto thee, sayeth the Lord of hostes, and I will burne her charets in the smoke, and the sworde shall deuoure thy yong lyons, and I will cut off thy spoyle from the earth, and the voyce of thy messengers shall no more be heard.
-
 O bloody citie, it is all full of lyes, and robberie: the pray departeth not:
 The noyse of a whippe, and the noyse of the mouing of the wheeles, and the beating of the horses, and the leaping of the charets.
 The horseman lifteth vp both the bright sword, and the glittering speare, and a multitude is slaine, and the dead bodyes are many: there is none ende of their corpses: they stumble vpon their corpses,
@@ -22962,6 +22962,10 @@ So the Angel that communed with me, said vnto me, Crie thou, and speake, Thus sa
 And am greatly angrie against the carelesse heathen: for I was angrie but a litle, and they helped forward the affliction.
 Therefore thus saith the Lord, I wil returne vnto Ierusalem with tender mercie: mine house shall be builded in it, saith the Lord of hostes, and a line shall be stretched vpon Ierusalem.
 Cry yet, and speake, Thus saith the Lord of hostes, My cities shall yet be broken with plentie: the Lord shall yet comfort Zion, and shall yet chuse Ierusalem.
+Then lift I vp mine eyes and sawe, and beholde, foure hornes.
+And I said vnto the Angel that talked with me, What be these? And hee answered me, These are the hornes which haue scattered Iudah, Israel, and Ierusalem.
+And the Lord shewed me foure carpenters.
+Then said I, What come these to doe? And he answered, and said, These are the hornes, which haue scattered Iudah, so that a man durst not lift vp his head: but these are come to fray them, and to cast out the hornes of the Gentiles, which lift vp their horne ouer the land of Iudah, to scatter it.
 I lift vp mine eyes againe and looked, and behold, a man with a measuring line in his hand.
 Then saide I, Whither goest thou? And he saide vnto me, To measure Ierusalem, that I may see what is the breadth thereof, and what is the length thereof.
 And beholde, the Angel that talked with me, went foorth: and another Angel went out to meete him,
@@ -22975,10 +22979,6 @@ Reioyce, and be glad, O daughter Zion: for loe, I come, and will dwell in the mi
 And many nations shall be ioyned to the Lord in that day, and shalbe my people: and I will dwell in the middes of thee, and thou shalt knowe that the Lord of hostes hath sent me vnto thee.
 And the Lord shall inherite Iudah his portion in the holy lande, and shall chuse Ierusalem againe.
 Let all flesh be still before the Lord: for he is raised vp out of his holy place.
-
-
-
-
 And he shewed mee Iehoshua the hie Priest, standing before the Angel of the Lord, and Satan stoode at his right hand to resist him.
 And the Lord said vnto Satan, The Lord reprooue thee, O Satan: euen the Lord that hath chosen Ierusalem, reprooue thee. Is not this a brand taken out of the fire?
 Nowe Iehoshua was clothed with filthie garments, and stoode before the Angel.
@@ -23205,12 +23205,12 @@ Therefore wee count the proude blessed: euen they that worke wickednesse, are se
 Then spake they that feared the Lord, euery one to his neighbour, and the Lord hearkened and heard it, and a booke of remembrance was written before him for them that feared the Lord, and that thought vpon his Name.
 And they shall be to me, sayeth the Lord of hostes, in that day that I shall do this, for a flocke, and I will spare them, as a man spareth his owne sonne that serueth him.
 Then shall you returne, and discerne betweene the righteous and wicked, betweene him that serueth God, and him that serueth him not.
-
-
-
-
-
-
+For behold, the day commeth that shall burne as an ouen, and all the proude, yea, and all that doe wickedly, shall be stubble, and the day that commeth, shall burne them vp, sayeth the Lord of hostes, and shall leaue them neither roote nor branche.
+But vnto you that feare my Name, shall the sunne of righteousnesse arise, and health shall be vnder his wings, and ye shall goe forth, and growe vp as fat calues.
+And ye shall treade downe the wicked: for they shall be dust vnder the soles of your feete in the day that I shall doe this, sayeth the Lord of hostes.
+Remember the lawe of Moses my seruant, which I commanded vnto him in Horeb for all Israel with the statutes and iudgements.
+Beholde, I will sende you Eliiah the Prophet before the comming of the great and fearefull day of the Lord.
+And he shall turne the heart of the fathers to the children, and the heart of the children to their fathers, lest I come and smite the earth with cursing.
 The booke of the generation of Jesus Christ the sonne of Dauid, the sonne of Abraham.
 Abraham begate Isaac. And Isaac begate Iacob. And Iacob begat Iudas and his brethren.
 And Iudas begate Phares, and Zara of Thamar. And Phares begate Esrom. And Esrom begate Aram.
@@ -27691,7 +27691,7 @@ Seeing then that no man can speake against these things, ye ought to be appeased
 For yee haue brought hither these men, which haue neither committed sacrilege, neither doe blaspheme your goddesse.
 Wherefore, if Demetrius and the craftes men which are with him, haue a matter against any man, the lawe is open, and there are Deputies: let them accuse one another.
 But if ye inquire any thing cocerning other matters, it may be determined in a lawful assembly.
-For we are euen in ieopardie to be accused of this dayes sedition, for as much as there is no cause, whereby we may giue a reason of this concourse of people.
+For we are euen in ieopardie to be accused of this dayes sedition, for as much as there is no cause, whereby we may giue a reason of this concourse of people. And when he had thus spoken, hee let the assembly depart.
 Nowe after the tumult was appeased, Paul called the disciples vnto him, and embraced them, and departed to goe into Macedonia.
 And when hee had gone through those parts, and had exhorted them with many words, he came into Grecia.
 And hauing taried there three moneths, because the Iewes layde waite for him, as hee was about to saile into Syria, hee purposed to returne through Macedonia.

@@ -926,6 +926,7 @@ Und Laban sprach weiter zu Jakob: Siehe, das ist der Haufe, und das ist das Mal,
 Derselbe Haufe sei Zeuge, und das Mal sei auch Zeuge, wenn ich herüberfahre zu dir oder du herüberfährst zu mir über diesen Haufen und dies Mal, zu beschädigen.
 Der Gott Abrahams und der Gott Nahors, der Gott ihres Vaters sei Richter zwischen uns.
 Und Jakob schwur ihm bei der Furcht seines Vaters Isaak. Und Jakob opferte auf dem Berge und lud seine Brüder zum Essen. Und da sie gegessen hatten, blieben sie auf dem Berge über Nacht.
+[32:1] Des Morgens aber stand Laban früh auf, küßte seine Kinder und Töchter und segnete sie und zog hin und kam wieder an seinen Ort.
 [32:2] Jakob aber zog seinen Weg; und es begegneten ihm die Engel Gottes.
 [32:3] Und da er sie sah, sprach er: Es sind Gottes Heere; und hieß die Stätte Mahanaim.
 [32:4] Jakob aber schickte Boten vor sich her zu seinem Bruder Esau ins Land Seir, in die Gegend Edoms,
@@ -958,7 +959,6 @@ Und Jakob schwur ihm bei der Furcht seines Vaters Isaak. Und Jakob opferte auf d
 [32:31] Und Jakob hieß die Stätte Pniel; denn ich habe Gott von Angesicht gesehen, und meine Seele ist genesen.
 [32:32] Und als er an Pniel vorüberkam, ging ihm die Sonne auf; und er hinkte an seiner Hüfte.
 [31:33] Daher essen die Kinder Israel keine Spannader auf dem Gelenk der Hüfte bis auf den heutigen Tag, darum daß die Spannader an dem Gelenk der Hüfte Jakobs angerührt ward.
-
 Jakob hob seine Augen auf und sah seinen Bruder Esau kommen mit vierhundert Mann. Und er teilte seine Kinder zu Lea und Rahel und zu den beiden Mägden
 und stellte die Mägde mit ihren Kindern vornean und Lea mit ihren Kindern hernach und Rahel mit Joseph zuletzt.
 Und er ging vor ihnen her und neigte sich siebenmal auf die Erde, bis er zu seinem Bruder kam.
@@ -1709,10 +1709,6 @@ Und die ägyptischen Zauberer taten auch also mit ihrem Beschwören. Also ward d
 Und Pharao wandte sich und ging heim und nahm's nicht zu Herzen.
 Aber alle Ägypter gruben nach Wasser um den Strom her, zu trinken; denn das Wasser aus dem Strom konnten sie nicht trinken.
 Und das währte sieben Tage lang, daß der HERR den Strom schlug.
-
-
-
-
 [7:26] Der HERR sprach zu Mose: Gehe hinein zu Pharao und sprich zu ihm: So sagt der HERR: Laß mein Volk, daß mir's diene.
 [7:27] Wo du dich weigerst, siehe, so will ich all dein Gebiet mit Fröschen plagen,
 [7:28] daß der Strom soll von Fröschen wimmeln; die sollen heraufkriechen und kommen in dein Haus, in deine Schlafkammer, auch in die Häuser deiner Knechte, unter dein Volk, in deine Backöfen und in deine Teige;
@@ -1741,6 +1737,10 @@ Und das währte sieben Tage lang, daß der HERR den Strom schlug.
 [8:22] Mose sprach: Das taugt nicht, daß wir also tun; denn wir würden der Ägypter Greuel opfern unserm Gott, dem HERRN; siehe, wenn wir der Ägypter Greuel vor ihren Augen opferten, würden sie uns nicht steinigen?
 [8:23] Drei Tagereisen wollen wir gehen in die Wüste und dem HERRN, unserm Gott, opfern, wie er uns gesagt hat.
 [8:24] Pharao sprach: Ich will euch lassen, daß ihr dem HERRN, eurem Gott, opfert in der Wüste; allein, daß ihr nicht ferner zieht; und bittet für mich.
+[8:25] Mose sprach: Siehe, wenn ich hinaus von dir komme, so will ich den HERRN bitten, daß dies Ungeziefer von Pharao und seinen Knechten und seinem Volk genommen werde morgen des Tages; allein täusche mich nicht mehr, daß du das Volk nicht lassest, dem HERRN zu opfern.
+[8:26] Und Mose ging hinaus von Pharao und bat den HERRN.
+[8:27] Und der HERR tat, wie Mose gesagt hatte, und schaffte das Ungeziefer weg von Pharao, von seinen Knechten und von seinem Volk, daß nicht eines übrigblieb.
+[8:27] Aber Pharao verhärtete sein Herz auch dieses Mal und ließ das Volk nicht.
 Der HERR sprach zu Mose: Gehe hinein zu Pharao und sprich zu ihm: Also sagt der HERR, der Gott der Hebräer: Laß mein Volk, daß sie mir dienen.
 Wo du dich des weigerst und sie weiter aufhältst,
 siehe, so wird die Hand des HERRN sein über dein Vieh auf dem Felde, über Pferde, über Esel, über Kamele, über Ochsen, über Schafe, mit einer sehr schweren Pestilenz.
@@ -2112,7 +2112,6 @@ So jemand eine Grube auftut oder gräbt eine Grube und deckt sie nicht zu, und e
 so soll's der Herr der Grube mit Geld dem andern wiederbezahlen; das Aas aber soll sein sein.
 Wenn jemandes Ochse eines andern Ochsen stößt, daß er stirbt, so sollen sie den lebendigen Ochsen verkaufen und das Geld teilen und das Aas auch teilen.
 Ist's aber kund gewesen, daß der Ochse zuvor stößig war, und sein Herr hat ihn nicht verwahrt, so soll er einen Ochsen für den andern vergelten und das Aas haben.
-
 [21:37] Wenn jemand einen Ochsen oder ein Schaf stiehlt und schlachtet's oder verkauft's, der soll fünf Ochsen für einen Ochsen wiedergeben und vier Schafe für ein Schaf.
 [22:1] Wenn ein Dieb ergriffen wird, daß er einbricht, und wird dabei geschlagen, daß er stirbt, so soll man kein Blutgericht über jenen lassen gehen.
 [22:2] Ist aber die Sonne über ihn aufgegangen, so soll man das Blutgericht gehen lassen. Es soll aber ein Dieb wiedererstatten; hat er nichts, so verkaufe man ihn um seinen Diebstahl.
@@ -2143,6 +2142,7 @@ Ist's aber kund gewesen, daß der Ochse zuvor stößig war, und sein Herr hat ih
 [22:27] Den “Göttern” sollst du nicht fluchen, und den Obersten in deinem Volk nicht lästern.
 [22:28] Deiner Frucht Fülle und Saft sollst du nicht zurückhalten. Deinen ersten Sohn sollst du mir geben.
 [22:29] So sollst du auch tun mit deinem Ochsen und Schafe. Sieben Tage laß es bei seiner Mutter sein, am achten Tag sollst du mir's geben.
+[22:30] Ihr sollt heilige Leute vor mir sein; darum sollt ihr kein Fleisch essen, das auf dem Felde von Tieren zerrissen ist, sondern es vor die Hunde werfen.
 Du sollst falscher Anklage nicht glauben, daß du einem Gottlosen Beistand tust und ein falscher Zeuge seist.
 Du sollst nicht folgen der Menge zum Bösen und nicht also verantworten vor Gericht, daß du der Menge nach vom Rechten weichest.
 Du sollst den Geringen nicht beschönigen in seiner Sache.
@@ -2848,13 +2848,6 @@ Dazu was er gesündigt hat an dem Geweihten, soll er wiedergeben und den fünfte
 Wenn jemand sündigt und tut wider irgend ein Gebot des HERRN, was er nicht tun sollte, und hat's nicht gewußt, der hat sich verschuldet und ist einer Missetat schuldig
 und soll bringen einen Widder von der Herde ohne Fehl, der eines Schuldopfers wert ist, zum Priester; der soll ihm versöhnen, was er versehen hat und wußte es nicht, so wird's ihm vergeben.
 Das ist das Schuldopfer; verschuldet hat er sich an dem HERRN.
-
-
-
-
-
-
-
 [5:20] Und der HERR redete mit Mose und sprach:
 [5:21] Wenn jemand sündigen würde und sich damit an dem Herrn vergreifen, daß er seinem Nebenmenschen ableugnet, was ihm dieser befohlen hat, oder was ihm zu treuer Hand getan ist, oder was er sich mit Gewalt genommen oder mit Unrecht an sich gebracht,
 [5:22] oder wenn er, was verloren ist, gefunden hat, und leugnet solches und tut einen falschen Eid über irgend etwas, darin ein Mensch wider seinen Nächsten Sünde tut;
@@ -2878,6 +2871,13 @@ Das ist das Schuldopfer; verschuldet hat er sich an dem HERRN.
 [6:14] In der Pfanne mit Öl sollst du es machen und geröstet darbringen; und in Stücken gebacken sollst du solches opfern zum süßen Geruch dem HERRN.
 [6:15] Und der Priester, der unter seinen Söhnen an seiner Statt gesalbt wird, soll solches tun; das ist ein ewiges Recht. Es soll dem HERRN ganz verbrannt werden;
 [6:16] denn alles Speisopfer eines Priesters soll ganz verbrannt und nicht gegessen werden.
+[6:17] Und der HERR redete mit Mose und sprach:
+[6:18] Sage Aaron und seinen Söhnen und sprich: Dies ist das Gesetz des Sündopfers. An der Stätte, da du das Brandopfer schlachtest, sollst du auch das Sündopfer schlachten vor dem HERRN; das ist ein Hochheiliges.
+[6:19] Der Priester, der das Sündopfer tut, soll's essen an heiliger Stätte, im Vorhof der Hütte des Stifts.
+[6:20] Niemand soll sein Fleisch anrühren, er sei denn geweiht. Und wer von seinem Blut ein Kleid besprengt, der soll das besprengte Stück waschen an heiliger Stätte.
+[6:21] Und den Topf, darin es gekocht ist, soll man zerbrechen. Ist's aber ein eherner Topf, so soll man ihn scheuern und mit Wasser spülen.
+[6:22] Was männlich ist unter den Priestern, die sollen davon essen; denn es ist ein Hochheiliges.
+[6:23] Aber all das Sündopfer, des Blut in die Hütte des Stifts gebracht wird, zu versöhnen im Heiligen, soll man nicht essen, sondern mit Feuer verbrennen.
 Und dies ist das Gesetz des Schuldopfers. Ein Hochheiliges ist es.
 An der Stätte, da man das Brandopfer schlachtet, soll man auch das Schuldopfer schlachten und sein Blut auf dem Altar umhersprengen.
 Und all sein Fett soll man opfern, den Schwanz und das Fett, welches das Eingeweide bedeckt,
@@ -4228,6 +4228,21 @@ und tat ihren Mund auf und verschlang sie mit ihren Häusern, mit allen Menschen
 und sie fuhren hinunter lebendig in die Hölle mit allem, was sie hatten, und die Erde deckte sie zu, und kamen um aus der Gemeinde.
 Und ganz Israel, das um sie her war, floh vor ihrem Geschrei; denn sie sprachen: daß uns die Erde nicht auch verschlinge!
 Dazu fuhr das Feuer aus von dem HERRN und fraß die zweihundertundfünfzig Männer, die das Räuchwerk opferten.
+[17:1] Und der HERR redete mit Mose und sprach:
+[17:2] Sage Eleasar, dem Sohn Aarons, des Priesters, daß er die Pfannen aufhebe aus dem Brand und streue das Feuer hin und her;
+[17:3] denn die Pfannen solcher Sünder sind dem Heiligtum verfallen durch ihre Seelen. Man schlage sie zu breiten Blechen, daß man den Altar damit überziehe; denn sie sind geopfert vor dem HERRN und geheiligt und sollen den Kindern Israel zum Zeichen sein.
+[17:4] Und Eleasar, der Priester, nahm die ehernen Pfannen, die die Verbrannten geopfert hatten und schlug sie zu Blechen, den Altar zu überziehen,
+[17:5] zum Gedächtnis der Kinder Israel, daß nicht jemand Fremdes sich herzumache, der nicht ist des Samens Aarons, zu opfern Räuchwerk vor dem HERRN, auf daß es ihm nicht gehe wie Korah und seiner Rotte, wie der HERR ihm geredet hatte durch Mose.
+[17:6] Des andern Morgens aber murrte die ganze Gemeinde der Kinder Israel wider Mose und Aaron, und sprachen: Ihr habt des HERRN Volk getötet.
+[17:7] Und da sich die Gemeinde versammelte wider Mose und Aaron, wandten sie sich zu der Hütte des Stifts. Und siehe, da bedeckte es die Wolke, und die Herrlichkeit des HERRN erschien.
+[17:8] Und Mose und Aaron gingen herzu vor die Hütte des Stifts.
+[17:9] Und der HERR redete mit Mose und sprach:
+[17:10] Hebt euch aus dieser Gemeinde; ich will sie plötzlich vertilgen! Und sie fielen auf ihr Angesicht.
+[17:11] Und Mose sprach zu Aaron: Nimm die Pfanne und tue Feuer darein vom Altar und lege Räuchwerk darauf und gehe eilend zu der Gemeinde und versöhne sie; denn das Wüten ist von dem HERRN ausgegangen, und die Plage ist angegangen.
+[17:12] Und Aaron nahm wie ihm Mose gesagt hatte, und lief mitten unter die Gemeinde (und siehe, die Plage war angegangen unter dem Volk) und räucherte und versöhnte das Volk
+[17:13] und stand zwischen den Toten und den Lebendigen. Da ward der Plage gewehrt.
+[17:14] Derer aber, die an der Plage gestorben waren, waren vierzehntausend und siebenhundert, ohne die, so mit Korah starben.
+[17:15] Und Aaron kam wieder zu Mose vor die Tür der Hütte des Stifts, und der Plage ward gewehrt.
 [17:16] Und der HERR redete mit Mose und sprach:
 [17:17] Sage den Kindern Israel und nimm von ihnen zwölf Stecken, von Jeglichem Fürsten seines Vaterhauses einen, und schreib eines jeglichen Namen auf seinen Stecken.
 [17:18] Aber den Namen Aarons sollst du schreiben auf den Stecken Levis. Denn je für ein Haupt ihrer Vaterhäuser soll ein Stecken sein.
@@ -4241,21 +4256,6 @@ Dazu fuhr das Feuer aus von dem HERRN und fraß die zweihundertundfünfzig Männ
 [17:26] Mose tat wie ihm der HERR geboten hatte.
 [17:27] Und die Kinder Israel sprachen zu Mose: Siehe, wir verderben und kommen um; wir werden alle vertilgt und kommen um.
 [17:28] Wer sich naht zur Wohnung des HERRN, der stirbt. Sollen wir denn ganz und gar untergehen?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Und der HERR sprach zu Aaron: Du und deine Söhne und deines Vaters Haus mit dir sollt die Missetat des Heiligtums tragen; und du und deine Söhne mit dir sollt die Missetat eures Priestertums tragen.
 Aber deine Brüder des Stammes Levis, deines Vaters, sollst du zu dir nehmen, daß sie bei dir seien und dir dienen; du aber und deine Söhne mit dir vor der Hütte des Zeugnisses.
 Und sie sollen deines Dienstes und des Dienstes der ganzen Hütte warten. Doch zu dem Gerät des Heiligtums und zu dem Altar sollen sie nicht nahen, daß nicht beide, sie und ihr, sterbet;
@@ -4647,6 +4647,7 @@ und sollt Brandopfer opfern zum Opfer des süßen Geruchs dem HERRN: einen Farre
 samt ihren Speisopfern und Trankopfern zu den Farren, zu den Widdern und zu den Lämmern in ihrer Zahl, wie es recht ist;
 dazu einen Bock zum Sündopfer, außer dem täglichen Brandopfer mit seinem Speisopfer und mit ihrem Trankopfer.
 Solches sollt ihr dem HERRN tun auf eure Feste, außerdem, was ihr gelobt und freiwillig gebt zu Brandopfern, Speisopfern, Trankopfern und Dankopfern.
+[30:1] Und Mose sagte den Kindern Israel alles, was ihm der HERR geboten hatte.
 [30:2] Und Mose redete mit den Fürsten der Stämme der Kinder Israel und sprach: das ist's, was der HERR geboten hat:
 [30:3] Wenn jemand dem HERRN ein Gelübde tut oder einen Eid schwört, daß er seine Seele verbindet, der soll sein Wort nicht aufheben, sondern alles tun, wie es zu seinem Munde ist ausgegangen.
 [30:4] Wenn ein Weib dem HERRN ein Gelübde tut und sich verbindet, solange sie in ihres Vaters Hause und ledig ist,
@@ -4663,7 +4664,6 @@ Solches sollt ihr dem HERRN tun auf eure Feste, außerdem, was ihr gelobt und fr
 [30:15] wenn er dazu schweigt von einem Tag zum andern, so bekräftigt er alle ihre Gelübde und Verbündnisse, die sie auf sich hat, darum daß er geschwiegen hat des Tages, da er's hörte;
 [30:16] wird er's aber aufheben, nachdem er's gehört hat, so soll er ihre Missetat tragen.
 [30:17] Das sind die Satzungen, die der HERR dem Mose geboten hat zwischen Mann und Weib, zwischen Vater und Tochter, solange sie noch ledig ist in ihres Vaters Hause.
-
 Und der HERR redete mit Mose und sprach:
 Räche die Kinder Israel an den Midianitern, daß du darnach dich sammelst zu deinem Volk.
 Da redete Mose mit dem Volk und sprach: Rüstet unter euch Leute zum Heer wider die Midianiter, daß sie den HERRN rächen an den Midianitern,
@@ -5271,6 +5271,7 @@ Sieh zu, und höre alle diese Worte, die ich dir gebiete, auf daß dir's wohl ge
 Wenn der HERR, dein Gott, vor dir her die Heiden ausrottet, daß du hinkommst, ihr Land einzunehmen, und es eingenommen hast und darin wohnst,
 so hüte dich, daß du nicht in den Strick fallest ihnen nach, nachdem sie vertilgt sind vor dir, und nicht fragst nach ihren Göttern und sprichst: Wie diese Völker haben ihren Göttern gedient, also will ich auch tun.
 Du sollst nicht also dem HERRN, deinem Gott, tun; denn sie haben ihren Göttern getan alles, was dem HERRN ein Greuel ist und was er haßt, denn sie haben auch ihre Söhne und Töchter mit Feuer verbrannt ihren Göttern.
+[13:1] Alles, was ich euch gebiete, das sollt ihr halten, daß ihr darnach tut. Ihr sollt nichts dazutun noch davontun.
 Wenn ein Prophet oder Träumer unter euch wird aufstehen und gibt dir ein Zeichen oder Wunder,
 und das Zeichen oder Wunder kommt, davon er dir gesagt hat, und er spricht: Laß uns andern Göttern folgen, die ihr nicht kennt, und ihnen dienen;
 so sollst du nicht gehorchen den Worten des Propheten oder Träumers; denn der HERR, euer Gott, versucht euch, daß er erfahre, ob ihr ihn von ganzem Herzen liebhabt.
@@ -5289,7 +5290,6 @@ so sollst du die Bürger derselben Stadt schlagen mit des Schwertes Schärfe und
 Und allen ihren Raub sollst du sammeln mitten auf die Gasse und mit Feuer verbrennen, die Stadt und allen ihren Raub miteinander, dem HERRN, deinem Gott, daß sie auf einem Haufen liege ewiglich und nie wieder gebaut werde.
 Und laß nichts von dem Bann an deiner Hand hangen, auf daß der HERR von dem Grimm seines Zorns abgewendet werde und gebe dir Barmherzigkeit und erbarme sich deiner und mehre dich, wie er den Vätern geschworen hat;
 darum daß du der Stimme des HERRN, deines Gottes, gehorcht hast, zu halten alle seine Gebote, die ich dir heute gebiete, daß du tust, was recht ist vor den Augen des HERRN, deines Gottes.
-
 Ihr seid die Kinder des HERRN, eures Gottes; ihr sollt euch nicht Male stechen noch kahl scheren über den Augen über einem Toten.
 Denn du bist ein heiliges Volk dem HERRN, deinem Gott; und der HERR hat dich erwählt, daß du sein Eigentum seist, aus allen Völkern, die auf Erden sind.
 Du sollst keine Greuel essen.
@@ -5499,6 +5499,7 @@ und der Dirne sollst du nichts tun; denn sie hat keine Sünde des Todes wert get
 Denn er fand sie auf dem Felde, und die verlobte Dirne schrie, und war niemand, der ihr half.
 Wenn jemand an eine Jungfrau kommt, die nicht verlobt ist, und ergreift sie und schläft bei ihr, und es findet sich also,
 so soll, der bei ihr geschlafen hat, ihrem Vater fünfzig Silberlinge geben und soll sie zum Weibe haben, darum daß er sie geschwächt hat; er kann sie nicht lassen sein Leben lang.
+[23:1] Niemand soll seines Vaters Weib nehmen und nicht aufdecken seines Vaters Decke.
 [23:2] Es soll kein Zerstoßener noch Verschnittener in die Gemeinde des HERRN kommen.
 [23:3] Es soll auch kein Hurenkind in die Gemeinde des HERRN kommen, auch nach dem zehnten Glied, sondern soll allewege nicht in die Gemeinde des HERRN kommen.
 [23:4] Die Ammoniter und Moabiter sollen nicht in die Gemeinde des HERRN kommen, auch nach dem zehnten Glied; sondern sie sollen nimmermehr hineinkommen,
@@ -5524,7 +5525,6 @@ so soll, der bei ihr geschlafen hat, ihrem Vater fünfzig Silberlinge geben und 
 [23:24] Aber was zu deinen Lippen ausgegangen ist, sollst du halten und darnach tun, wie du dem HERRN, deinem Gott, freiwillig gelobt hast, was du mit deinem Munde geredet hast.
 [23:25] Wenn du in deines Nächsten Weinberg gehst, so magst du Trauben essen nach deinem Willen, bis du satt hast; aber du sollst nichts in dein Gefäß tun
 [23:26] Wenn du in die Saat deines Nächsten gehst, so magst du mit der Hand Ähren abrupfen; aber mit der Sichel sollst du nicht darin hin und her fahren.
-
 Wenn jemand ein Weib nimmt und ehelicht sie, und sie nicht Gnade findet vor seinen Augen, weil er etwas schändliches an ihr gefunden hat, so soll er einen Scheidebrief schreiben und ihr in die Hand geben und sie aus seinem Haus entlassen.
 Wenn sie dann aus seinem Hause gegangen ist und hingeht und wird eines andern Weib,
 und der andere ihr auch gram wird und einen Scheidebrief schreibt und ihr in die Hand gibt und sie aus seinem Hause läßt, oder so der andere Mann stirbt, der sie zum Weibe genommen hatte:
@@ -5679,7 +5679,6 @@ Dazu wirst du unter denselben Völkern kein bleibend Wesen haben, und deine Fuß
 daß dein Leben wird vor dir schweben. Nacht und Tag wirst du dich fürchten und deines Lebens nicht sicher sein.
 Des Morgens wirst du sagen: Ach, daß es Abend wäre! des Abends wirst du sagen: Ach, das es Morgen wäre! vor Furcht deines Herzens, die dich schrecken wird, und vor dem, was du mit deinen Augen sehen wirst.
 Und der HERR wird dich mit Schiffen wieder nach Ägypten führen, den Weg, davon ich gesagt habe: Du sollst ihn nicht mehr sehen. Und ihr werdet daselbst euren Feinden zu Knechten und Mägden verkauft werden, und wird kein Käufer dasein.
-
 [28:69] Dies sind die Worte des Bundes, den der HERR dem Mose geboten hat zu machen mit den Kindern Israel in der Moabiter Lande, zum andernmal, nachdem er denselben mit ihnen gemacht hatte am Horeb.
 Und Mose rief das ganze Israel und sprach zu ihnen; Ihr habt gesehen alles, was der HERR getan hat in Ägypten vor euren Augen dem Pharao mit allen seinen Knechten und seinem ganzen Lande,
 die großen Versuchungen, die deine Augen gesehen haben, daß es große Zeichen und Wunder waren.
@@ -5708,6 +5707,7 @@ So wird man sagen: Darum daß sie den Bund des HERRN, des Gottes ihrer Väter, v
 und sind hingegangen und haben andern Göttern gedient und sie angebetet (solche Götter, die sie nicht kennen und die er ihnen nicht verordnet hat),
 darum ist des HERRN Zorn ergrimmt über dies Land, daß er über sie hat kommen lassen alle Flüche, die in diesem Buch geschrieben stehen;
 und der HERR hat sie aus ihrem Lande gestoßen mit großem Zorn, Grimm und Ungnade und hat sie in ein ander Land geworfen, wie es steht heutigestages.
+Das Geheimnis ist des HERRN, unsers Gottes; was aber offenbart ist, das ist unser und unserer Kinder ewiglich, daß wir tun sollen alle Worte dieses Gesetzes.
 Wenn nun über dich kommt dies alles, es sei der Segen oder der Fluch, die ich dir vorgelegt habe, und du in dein Herz gehst, wo du unter den Heiden bist, dahin dich der HERR, dein Gott, verstoßen hat,
 und bekehrst dich zu dem HERRN, deinem Gott, daß du seiner Stimme gehorchest, du und deine Kinder, von ganzem Herzen und von ganzer Seele, in allem, was ich dir heute gebiete,
 so wird der HERR, dein Gott, dein Gefängnis wenden und sich deiner erbarmen und wird dich wieder versammeln aus allen Völkern, dahin dich der HERR, dein Gott, verstreut hat.
@@ -7772,6 +7772,7 @@ Und der Knabe wußte nichts darum; allein Jonathan und David wußten um die Sach
 Da gab Jonathan seine Waffen seinem Knaben und sprach zu ihm: Gehe hin und trage sie in die Stadt.
 Da der Knabe hineinkam, stand David auf vom Ort gegen Mittag und fiel auf sein Antlitz zur Erde und beugte sich dreimal nieder, und sie küßten sich miteinander und weinten miteinander, David aber am allermeisten.
 Und Jonathan sprach zu David: Gehe hin mit Frieden! Was wir beide geschworen haben im Namen des HERRN und gesagt: Der HERR sei zwischen mir und dir, zwischen meinem Samen und deinem Samen, das bleibe ewiglich. [21:1] Und Jonathan machte sich auf und kam in die Stadt.
+Und Jonathan sprach zu David: Gehe hin mit Frieden! Was wir beide geschworen haben im Namen des HERRN und gesagt: Der HERR sei zwischen mir und dir, zwischen meinem Samen und deinem Samen, das bleibe ewiglich. [21:1] Und Jonathan machte sich auf und kam in die Stadt.
 David aber kam gen Nobe zum Priester Ahimelech. Und Ahimelech entsetzte sich, da er David entgegenging, und sprach zu ihm: Warum kommst du allein und ist kein Mann mit dir?
 David sprach zu Ahimelech, dem Priester: Der König hat mir eine Sache befohlen und sprach zu mir: Laß niemand wissen, warum ich dich gesandt habe und was ich dir befohlen habe. Denn ich habe auch meine Leute an den und den Ort beschieden.
 Hast du nun etwas unter deiner Hand, ein Brot oder fünf, die gib mir in meine Hand, oder was du findest.
@@ -7787,7 +7788,6 @@ Und David nahm die Rede zu Herzen und fürchtete sich sehr vor Achis, dem König
 und verstellte seine Gebärde vor ihnen und tobte unter ihren Händen und stieß sich an die Tür am Tor, und sein Geifer floß ihm in den Bart.
 Da sprach Achis zu seinen Knechten: Siehe, ihr seht, daß der Mann unsinnig ist; warum habt ihr ihn zu mir gebracht?
 Habe ich der Unsinnigen zu wenig, daß ihr diesen herbrächtet, daß er neben mir rasete? Sollte der in mein Haus kommen?
-
 David ging von dannen und entrann in die Höhle Adullam. Da das seine Brüder hörten und das ganze Haus seines Vaters, kamen sie zu ihm hinab dahin.
 Und es versammelten sich zu ihm allerlei Männer, die in Not und Schulden und betrübten Herzens waren; und er war ihr Oberster, daß bei vierhundert Mann bei ihm waren.
 Und David ging von da gen Mizpe in der Moabiter Land und sprach zu der Moabiter König: Laß meinen Vater und meine Mutter bei euch aus und ein gehen, bis ich erfahre, was Gott mit mir tun wird.
@@ -7839,6 +7839,7 @@ Da nun Saul hinzog mit seinen Männern, zu suchen, ward's David angesagt; und er
 Und Saul mit seinen Männern ging an einer Seite des Berge, David mit seinen Männern an der anderen Seite des Berges. Da David aber eilte, dem Saul zu entgehen, da umringte Saul samt seinen Männern David und seine Männer, daß er sie griffe.
 Aber es kam ein Bote zu Saul und sprach: Eile und komm! denn die Philister sind ins Land gefallen.
 Da kehrte sich Saul von dem Nachjagen Davids und zog hin, den Philistern entgegen; daher heißt man den Ort Sela-Mahlekoth (das heißt Scheidefels).
+[24:1] Und David zog hinauf von dannen und barg sich auf den Berghöhen zu Engedi.
 Da nun Saul wiederkam von den Philistern, ward ihm gesagt: Siehe, David ist in der Wüste Engedi.
 Und Saul nahm dreitausend junger Mannschaft aus ganz Israel und zog hin, David samt seinen Männern zu suchen auf den Felsen der Gemsen.
 Und da er kam zu den Schafhürden am Wege, war daselbst eine Höhle, und Saul ging hinein seine Füße zu decken. David aber und seine Männer saßen hinten in der Höhle.
@@ -7861,7 +7862,6 @@ Wie sollte jemand seinen Feind finden und ihn lassen einen guten Weg gehen? Der 
 Nun siehe, ich weiß, daß du König werden wirst, und das Königreich Israel wird in deiner Hand bestehen:
 so schwöre mir nun bei dem HERRN, daß du nicht ausrottest meinen Samen nach mir und meinen Namen nicht austilgest von meines Vaters Hause.
 Und David schwur Saul. Da zog Saul heim; David aber mit seinen Männern machte sich hinauf auf die Berghöhe.
-
 Und Samuel starb; und das ganze Israel versammelte sich und trug Leid um ihn, und sie begruben ihn in seinem Hause zu Rama. David aber machte sich auf und zog hinab in die Wüste Pharan.
 Und es war ein Mann zu Maon und sein Wesen zu Karmel; und der Mann war sehr großen Vermögens und hatte dreitausend Schafe und tausend Ziegen. Und es begab sich eben, daß er seine Schafe schor zu Karmel.
 Und er hieß Nabal; sein Weib aber hieß Abigail und war ein Weib von guter Vernunft und schön von Angesicht; der Mann aber war hart und boshaft in seinem Tun und war einer von Kaleb.
@@ -8511,6 +8511,7 @@ Der König aber sprach: Geht es auch wohl dem Knaben Absalom? Ahimaaz sprach: Ic
 Der König sprach: Gehe herum und tritt daher. Und er ging herum und stand allda.
 Siehe, da kam Chusi und sprach: Hier gute Botschaft, mein Herr König! Der HERR hat dir heute Recht verschafft von der Hand aller, die sich wider dich auflehnten.
 Der König aber sprach zu Chusi: Geht es dem Knaben Absalom auch wohl? Chusi sprach: Es müsse allen Feinden meines Herrn Königs gehen, wie es dem Knaben geht, und allen, die sich wider ihn auflehnen, übel zu tun.
+Da ward der König traurig und ging hinauf auf den Söller im Tor und weinte, und im Gehen sprach er also: Mein Sohn Absalom! mein Sohn, mein Sohn Absalom! Wollte Gott, ich wäre für dich gestorben! O Absalom, mein Sohn, mein Sohn!
 Und es ward Joab angesagt: Siehe, der König weint und trägt Leid um Absalom.
 Und es ward aus dem Sieg des Tages ein Leid unter dem ganzen Volk; denn das Volk hatte gehört des Tages, daß sich der König um seinen Sohn bekümmerte.
 Und das Volk stahl sich weg an dem Tage in die Stadt, wie sich ein Volk wegstiehlt, das zu Schanden geworden ist, wenn's im Streit geflohen ist.
@@ -8554,7 +8555,6 @@ Und der König zog hinüber gen Gilgal, und Chimham zog mit ihm. Und alles Volk 
 Und siehe, da kamen alle Männer Israels zum König und sprachen zu ihm: Warum haben dich unsre Brüder, die Männer Juda's, gestohlen und haben den König und sein Haus über den Jordan geführt und alle Männer Davids mit ihm?
 Da antworteten die von Juda denen von Israel: Der König gehört uns nahe zu; was zürnt ihr darum? Meint ihr, daß wir von dem König Nahrung und Geschenke empfangen haben?
 So antworteten dann die von Israel denen von Juda und sprachen: Wir haben zehnmal mehr beim König, dazu auch bei David, denn ihr. Warum hast du mich denn so gering geachtet? Und haben wir nicht zuerst davon geredet, uns unsern König zu holen? Aber die von Juda redeten härter denn die von Israel.
-
 Es traf sich aber, daß daselbst ein heilloser Mann war, der hieß Seba, ein Sohn Bichris, ein Benjaminiter; der blies die Posaune und sprach: Wir haben keinen Teil an David noch Erbe am Sohn Isais. Ein jeglicher hebe sich zu seiner Hütte, o Israel!
 Da fiel von David jedermann in Israel, und sie folgten Seba, dem Sohn Bichris. Aber die Männer Juda's hingen an ihrem König vom Jordan an bis gen Jerusalem.
 Da aber der König David heimkam gen Jerusalem, nahm er die zehn Kebsweiber, die er hatte zurückgelassen, das Haus zu bewahren, und tat sie in eine Verwahrung und versorgte sie; aber er ging nicht zu ihnen ein. Und sie waren also verschlossen bis an ihren Tod und lebten als Witwen.
@@ -8865,6 +8865,20 @@ Josaphat, der Sohn Paruahs, in Isaschar;
 Simei, der Sohn Elas, in Benjamin;
 Geber, der Sohn Uris, im Lande Gilead, im Lande Sihons, des Königs der Amoriter und Ogs, des Königs von Basan (ein Amtmann war in demselben Lande).
 Juda aber und Israel, deren war viel wie der Sand am Meer, und sie aßen und tranken und waren fröhlich.
+[5:1] Also war Salomo ein Herr über alle Königreiche, von dem Strom an bis zu der Philister Lande und bis an die Grenze Ägyptens, die ihm Geschenke zubrachten und ihm dienten sein Leben lang.
+[5:2] Und Salomo mußte täglich zur Speisung haben dreißig Kor Semmelmehl, sechzig Kor anderes Mehl,
+[5:3] zehn gemästete Rinder und zwanzig Weiderinder und hundert Schafe, ausgenommen Hirsche und Rehe und Gemsen und gemästetes Federvieh.
+[5:4] Denn er herrschte im ganzen Lande diesseit des Stromes, von Tiphsah bis gen Gaza, über alle Könige diesseit des Stromes, und hatte Frieden von allen seinen Untertanen umher,
+[5:5] daß Juda und Israel sicher wohnten, ein jeglicher unter seinem Weinstock und unter seinem Feigenbaum, von Dan bis gen Beer-Seba, solange Salomo lebte.
+[5:6] Und Salomo hatte vierzigtausend Wagenpferde und zwölftausend Reisige.
+[5:7] Und die Amtleute versorgten den König Salomo und alles, was zum Tisch des Königs gehörte, ein jeglicher in seinem Monat, und ließen nichts fehlen.
+[5:8] Auch Gerste und Stroh für die Rosse und Renner brachten sie an den Ort, da er war, ein jeglicher nach seinem Befehl.
+[5:9] Und Gott gab Salomo sehr große Weisheit und Verstand und reichen Geist wie Sand, der am Ufer des Meeres liegt,
+[5:10] daß die Weisheit Salomos größer war denn aller, die gegen Morgen wohnen, und aller Ägypter Weisheit.
+[5:11] Und er war weiser denn alle Menschen, auch weiser denn Ethan, der Esrahiter, Heman, Chalkol und Darda, die Söhne Mahols, und war berühmt unter allen Heiden umher.
+[5:12] Und er redete dreitausend Sprüche, und seine Lieder waren tausendundfünf.
+[5:13] Und er redete von Bäumen, von der Zeder an auf dem Libanon bis an Isop, der aus der Wand wächst. Auch redete er von Vieh, von Vögeln, von Gewürm und von Fischen.
+[5:14] Und es kamen aus allen Völkern, zu hören die Weisheit Salomos, von allen Königen auf Erden, die von seiner Weisheit gehört hatten.
 Und Hiram, der König zu Tyrus, sandte seine Knechte zu Salomo; denn er hatte gehört, daß sie ihn zum König gesalbt hatten an seines Vaters Statt. Denn Hiram liebte David sein Leben lang.
 Und Salomo sandte zu Hiram und ließ ihm sagen:
 Du weißt, daß mein Vater David nicht konnte bauen ein Haus dem Namen des HERRN, seines Gottes, um des Krieges willen, der um ihn her war, bis sie der HERR unter seiner Füße Sohlen gab.
@@ -8883,20 +8897,6 @@ Und Salomo hatte siebzigtausend, die Last trugen, und achtzigtausend, die da Ste
 ohne die obersten Amtleute Salomos, die über das Werk gesetzt waren: dreitausenddreihundert, welche über das Volk herrschten, das da am Werk arbeitete.
 und der König gebot, daß sie große und köstliche Steine ausbrächen, gehauene Steine zum Grund des Hauses.
 Und die Bauleute Salomos und die Bauleute Hirams und die Gebaliter hieben aus und bereiteten zu Holz und Steine, zu bauen das Haus.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Im vierhundertachtzigsten Jahr nach dem Ausgang der Kinder Israel aus Ägyptenland, im vierten Jahr des Königreichs Salomo über Israel, im Monat Siv, das ist der zweite Monat, ward das Haus des HERRN gebaut.
 Das Haus aber, das der König Salomo dem HERRN baute, war sechzig Ellen lang, zwanzig Ellen breit und dreißig Ellen hoch.
 Und er baute eine Halle vor dem Tempel, zwanzig Ellen lang nach der Breite des Hauses und zehn Ellen breit vor dem Hause her.
@@ -9524,6 +9524,7 @@ Also entschlief Ahab mit seinen Vätern; und sein Sohn Ahasja ward König an sei
 Und Josaphat, der Sohn Asas, ward König über Juda im vierten Jahr Ahabs, des Königs Israels,
 und war fünfunddreißig Jahre alt, da er König ward, und regierte fünfundzwanzig Jahre zu Jerusalem. Seine Mutter hieß Asuba, eine Tochter Silhis. [22:43] Und er wandelte in allem Wege seines Vaters Asa und wich nicht davon; und er tat was dem HERRN wohl gefiel.
 [22:44] Doch tat er die Höhen nicht weg, und das Volk opferte und räucherte noch auf den Höhen.
+[22:44] Doch tat er die Höhen nicht weg, und das Volk opferte und räucherte noch auf den Höhen.
 [22:45] Und er hatte Frieden mit dem König Israels.
 [22:46] Was aber mehr von Josaphat zu sagen ist und seine Macht, was er getan und wie er gestritten hat, siehe das ist geschrieben in der Chronik der Könige Juda's.
 [22:47] Auch tat er aus dem Lande, was noch übrige Hurer waren, die zu der Zeit seines Vaters Asa waren übriggeblieben.
@@ -9534,7 +9535,6 @@ und war fünfunddreißig Jahre alt, da er König ward, und regierte fünfundzwan
 [22:52] Ahasja, der Sohn Ahabs, ward König über Israel zu Samaria im siebzehnten Jahr Josaphats, des Königs Juda's, und regierte über Israel zwei Jahre;
 [22:53] und er tat, was dem HERRN übel gefiel, und wandelte in dem Wege seines Vaters und seiner Mutter und in dem Wege Jerobeams, des Sohnes Nebats, der Israel sündigen machte,
 [22:54] und diente Baal und betete ihn an und erzürnte den HERRN, den Gott Israels, wie sein Vater tat.
-
 Es fielen aber die Moabiter ab von Israel, da Ahab tot war.
 Und Ahasja fiel durch das Gitter in seinem Söller zu Samaria und ward krank; und sandte Boten und sprach zu ihnen: Geht hin und fragt Baal-Sebub, den Gott zu Ekron, ob ich von dieser Krankheit genesen werde.
 Aber der Engel des HERRN redete mit Elia, dem Thisbiter: Auf! und begegne den Boten des Königs zu Samaria und sprich zu ihnen: Ist denn nun kein Gott in Israel, daß ihr hingehet, zu fragen Baal-Sebub, den Gott Ekrons?
@@ -9851,6 +9851,7 @@ Da machte Jojada einen Bund zwischen dem HERRN und dem König und dem Volk, daß
 Da ging alles Volk des Landes in das Haus Baals und brachen ihre Altäre ab und zerbrachen seine Bildnisse gründlich, und Matthan, den Priester Baals, erwürgten sie vor den Altären. Der Priester aber bestellte die Ämter im Hause des HERRN
 und nahm die Obersten über hundert und die Leibwächter und die Trabanten und alles Volk des Landes, und sie führten den König hinab vom Hause des HERRN und kamen durchs Tor der Trabanten zum Königshause; und er setzte sich auf der Könige Stuhl.
 Und alles Volk im Lande war fröhlich, und die Stadt war still. Athalja aber töteten sie mit dem Schwert in des Königs Hause.
+[12:1] Und Joas war sieben Jahre alt, da er König ward.
 Im siebenten Jahr Jehus ward Joas König, und regierte vierzig Jahre zu Jerusalem. Seine Mutter hieß Zibja von Beer-Seba.
 Und Joas tat, was recht war und dem HERRN wohl gefiel, solange ihn der Priester Jojada lehrte,
 nur, daß sie die Höhen nicht abtaten; denn das Volk opferte und räucherte noch auf den Höhen.
@@ -9872,7 +9873,6 @@ nahm Joas, der König Juda's, all das Geheiligte, das seine Väter Josaphat, Jor
 Was aber mehr von Joas zu sagen ist und alles, was er getan hat, das ist geschrieben in der Chronik der Könige Juda's,
 Und seine Knechte empörten sich und machten einen Bund und schlugen ihn im Haus Millo, da man hinabgeht zu Silla.
 Denn Josachar, der Sohn Simeaths, und Josabad, der Sohn Somers, seine Knechte, schlugen ihn tot. Und man begrub ihn mit seinen Vätern in der Stadt Davids. Und Amazja, sein Sohn, ward König an seiner Statt.
-
 Im dreiundzwanzigsten Jahr des Joas, des Sohnes Ahasjas, des Königs Juda's, ward Joahas, der Sohn Jehus, König über Israel zu Samaria siebzehn Jahre;
 und er tat, was dem HERRN übel gefiel, und wandelte nach den Sünden Jerobeams, des Sohnes Nebats, der Israel sündigen machte, und ließ nicht davon.
 Und des HERRN Zorn ergrimmte über Israel, und er gab sie in die Hand Hasaels, des Königs von Syrien, und Benhadads, des Sohnes Hasaels, die ganze Zeit.
@@ -10456,21 +10456,6 @@ Die Kinder aber des halben Stammes Manasse wohnten im Lande von Basan an bis gen
 Und diese waren die Häupter ihrer Vaterhäuser: Epher, Jesei, Eliel, Asriel, Jeremia, Hodavja, Jahdiel, gewaltige Männer und berühmte Häupter in ihren Vaterhäusern.
 Und da sie sich an dem Gott ihrer Väter versündigten und abfielen zu den Götzen der Völker im Lande, die Gott vor ihnen vertilgt hatte,
 erweckte der Gott Israels den Geist Phuls, des Königs von Assyrien, und den Geist Thilgath-Pilnesers, des Königs von Assyrien; der führte weg die Rubeniter, Gaditer und den halben Stamm Manasse und brachte sie gen Halah und an den Habor und gen Hara und an das Wasser Gosan bis auf diesen Tag.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 [5:27] Die Kinder Levis waren: Gerson, Kahath und Merari.
 [5:28] Die Kinder aber Kahaths waren: Amram, Jizhar, Hebron und Usiel.
 [5:29] Die Kinder Amrams waren: Aaron, Mose und Mirjam. Die Kinder Aaron waren Nadab, Abihu, Eleasar und Ithamar.
@@ -10537,6 +10522,21 @@ Den Kindern Merari nach ihren Geschlechtern wurden durch das Los aus dem Stamm R
 Und die Kinder Israel gaben den Leviten die Städte mit ihren Vorstädten,
 nämlich durchs Los aus dem Stamm der Kinder Juda und aus dem Stamm der Kinder Simeon und aus dem Stamm der Kinder Benjamin die Städte, die sie mit Namen bestimmten.
 Aber den Geschlechtern der Kinder Kahath wurden Städte ihres Gebietes aus dem Stamm Ephraim.
+So gaben sie nun ihnen, dem Geschlecht der andern Kinder Kahath, die Freistädte: Sichem auf dem Gebirge Ephraim, Geser,
+Jokmeam, Beth-Horon,
+Ajalon und Gath-Rimmon mit ihren Vorstädten.
+Dazu aus dem halben Stamm Manasse: Aner und Bileam mit ihren Vorstädten.
+Aber den Kindern Gerson gaben sie aus dem Geschlecht des halben Stammes Manasse: Golan in Basan und Astharoth mit ihren Vorstädten.
+Aus dem Stamm Isaschar: Kedes, Dabrath,
+Ramoth und Anem mit ihren Vorstädten.
+Aus dem Stamm Asser: Masal, Abdon,
+Hukok und Rehob mit ihren Vorstädten.
+Aus dem Stamm Naphthali: Kedes in Galiläa, Hammon und Kirjathaim mit ihren Vorstädten.
+Den andern Kindern Merari gaben sie aus dem Stamm Sebulon: Rimmono und Thabor mit ihren Vorstädten;
+und jenseit des Jordans gegenüber Jericho, gegen der Sonne Aufgang am Jordan, aus dem Stamm Ruben: Bezer in der Wüste, Jahza,
+Kedemoth und Mephaat mit ihren Vorstädten.
+Aus dem Stamm Gad: Ramoth in Gilead, Mahanaim,
+Hesbon und Jaser mit ihren Vorstädten.
 Die Kinder Isaschars waren: Thola, Phua, Jasub und Simron, die vier.
 Die Kinder aber Tholas waren: Usi, Rephaja, Jeriel, Jahemai, Jibsam und Samuel, Häupter in ihren Vaterhäusern von Thola und gewaltige Männer in ihrem Geschlecht, an der Zahl zu Davids Zeiten zweiundzwanzigtausend und sechshundert.
 Die Kinder Usis, waren: Jisrahja. Aber die Kinder Jisrahjas waren: Michael, Obadja, Joel und Jissia, die fünf, und alle waren Häupter.
@@ -10726,6 +10726,7 @@ Auch kamen zu David gen Ziklag, da er noch abgesondert war vor Saul, dem Sohn de
 mit Bogen gerüstet, geschickt mit beiden Händen, auf Steine und auf Pfeile und Bogen: von den Brüdern Sauls, die aus Benjamin waren:
 der Vornehmste Ahieser und Joas, die Kinder Saamas, des Gibeathiters, Jesiel und Pelet, die Kinder Asmaveths, Baracha und Jehu, der Anathothiter,
 Jismaja, der Gibeoniter, gewaltig unter den dreißig und über die dreißig. Jeremia, Jahasiel, Johanan, Josabad, der Gederathither,
+Jismaja, der Gibeoniter, gewaltig unter den dreißig und über die dreißig. Jeremia, Jahasiel, Johanan, Josabad, der Gederathither,
 Eleusai, Jerimoth, Bealja, Semarja, Sephatja, der Harophiter,
 Elkana, Jissia, Asareel, Joeser, Jasobeam, die Korahiter,
 Joela und Sebadja, die Kinder Jerohams von Gedor.
@@ -10762,7 +10763,6 @@ von jenseit des Jordans, von den Rubenitern, Gaditern und dem halben Stamm Manas
 Alle diese Kriegsleute, die das Heer ordneten, kamen von ganzem Herzen gen Hebron, David zum König zu machen über ganz Israel. Auch war alles andere Israel eines Herzens, daß man David zum König machte.
 Und sie waren daselbst bei David drei Tage, aßen und tranken; denn ihre Brüder hatten für sie zubereitet.
 Auch welche die nächsten um sie waren, bis hin an Isaschar, Sebulon und Naphthali, die brachten Brot auf Eseln, Kamelen, Maultieren und Rindern, Speise von Mehl, Kuchen von Feigen und Rosinen, Wein, Öl, Rinder, Schafe die Menge; denn es war Freude in Israel.
-
 Und David hielt einen Rat mit den Hauptleuten über tausend und über hundert und mit allen Fürsten
 und sprach zu der ganzen Gemeinde Israel: Gefällt es euch und ist's vom HERRN, unserm Gott, so laßt uns allenthalben ausschicken zu unsern andern Brüdern in allen Landen Israels und mit ihnen zu den Priestern und Leviten in den Städten, da sie Vorstädte haben, daß sie zu uns versammelt werden,
 und laßt uns die Lade unsers Gottes zu uns wieder holen; denn zu den Zeiten Sauls fragten wir nicht nach ihr.
@@ -11214,7 +11214,6 @@ Und Salomo sammelte sich Wagen und Reiter, daß er zuwege brachte tausendundvier
 Und der König machte, daß des Silbers und Goldes so viel war zu Jerusalem wie die Steine und der Zedern wie die Maulbeerbäume in den Gründen.
 Und man brachte Salomo Rosse aus Ägypten und allerlei Ware; und die Kaufleute des Königs kauften die Ware
 und brachten's aus Ägypten heraus, je einen Wagen um sechshundert Silberlinge, ein Roß um hundertfünfzig. Also brachten sie auch allen Königen der Hethiter und den Königen von Syrien.
-
 [1:18] Und Salomo gedachte zu bauen ein Haus dem Namen des HERRN und ein Haus seines Königreichs.
 Und Salomo zählte ab siebzigtausend, die da Last trugen, und achtzigtausend, die da Steine hieben auf dem Berge, und dreitausend und sechshundert Aufseher über sie.
 Und Salomo sandte zu Huram, dem König zu Tyrus, und ließ ihm sagen: Wie du mit meinem Vater David tatest und ihm sandtest Zedern, daß er sich ein Haus baute, darin er wohnte.
@@ -11232,6 +11231,7 @@ So sende ich nun einen weisen Mann, der Verstand hat, Huram, meinen Meister
 So sende nun mein Herr Weizen, Gerste, Öl und Wein seinen Knechten, wie er geredet hat;
 so wollen wir das Holz hauen auf dem Libanon, wieviel es not ist, und wollen's auf Flößen bringen im Meer gen Japho; von da magst du es hinauf gen Jerusalem bringen.
 Und Salomo zählte alle Fremdlinge im Lande Israel nach dem, daß David, sein Vater, sie gezählt hatte; und wurden gefunden hundert und fünfzigtausend dreitausend und sechshundert.
+Und er machte aus denselben siebzigtausend Träger und achtzigtausend Hauer auf dem Berge und dreitausend sechshundert Aufseher, die das Volk zum Dienst anhielten.
 Und Salomo fing an zu bauen das Haus des HERRN zu Jerusalem auf dem Berge Morija, der David, seinem Vater, gezeigt war, welchen David zubereitet hatte zum Raum auf der Tenne Ornans, des Jebusiters.
 Er fing aber an zu bauen im zweiten Monat am zweiten Tage im vierten Jahr seines Königreiches.
 Und also legte Salomo den Grund, zu bauen das Haus Gottes: die Länge sechzig Ellen nach altem Maß, die Weite zwanzig Ellen.
@@ -11478,7 +11478,6 @@ Und Abia jagte Jerobeam nach und gewann ihm Städte ab: Beth-El mit seinen Ortsc
 daß Jerobeam fürder nicht zu Kräften kam, solange Abia lebte. Und der HERR plagte ihn, daß er starb.
 Abia aber ward mächtig, und er nahm vierzig Weiber und zeugte zweiundzwanzig Söhne und sechzehn Töchter.
 Was aber mehr von Abia zu sagen ist und seine Wege und sein Tun, das ist geschrieben in der Historie des Propheten Iddo.
-
 [13:23] Und Abia entschlief mit seinen Vätern, und sie begruben ihn in der Stadt Davids. Und Asa, sein Sohn, war König an seiner Statt. Zu dessen Zeiten war das Land still zehn Jahre.
 Und Asa tat, was recht war und dem HERRN, seinem Gott, wohl gefiel,
 und tat weg die fremden Altäre und die Höhen und zerbrach die Säulen und hieb die Ascherahbilder ab
@@ -11493,6 +11492,7 @@ Und Asa rief an den HERRN, seinen Gott, und sprach: HERR, es ist bei dir kein Un
 Und der HERR schlug die Mohren vor Asa und vor Juda, daß sie flohen.
 Und Asa samt dem Volk, das bei ihm war, jagte ihnen nach bis gen Gerar. Und die Mohren fielen, daß ihrer keiner lebendig blieb; sondern sie wurden geschlagen vor dem HERRN und vor seinem Heerlager. Und sie trugen sehr viel Raub davon.
 Und er schlug alle Städte um Gerar her; denn die Furcht des HERRN kam über sie. Und sie beraubten alle Städte; denn es war viel Raub darin.
+Auch schlugen sie die Hütten des Viehs und führten weg Schafe die Menge und Kamele und kamen wieder gen Jerusalem.
 Und auf Asarja, den Sohn Odeds, kam der Geist Gottes.
 Der ging hinaus Asa entgegen und sprach zu ihm: Höret mir zu, Asa und ganz Juda und Benjamin. Der HERR ist mit euch, weil ihr mit ihm seid; und wenn ihr ihn sucht, wird er sich von euch finden lassen. Werdet ihr aber ihn verlassen, so wird er euch auch verlassen.
 Es werden aber viel Tage sein in Israel, daß kein rechter Gott, kein Priester, der da lehrt, und kein Gesetz sein wird.
@@ -12362,12 +12362,6 @@ Nach dem baute Zadok, der Sohn Immers, gegenüber seinem Hause. Nach ihm baute S
 Nach ihm baute Hananja, der Sohn Selemjas, und Hanun, der Sohn Zalaphs, der sechste, ein anderes Stück. Nach ihm baute Mesullam, der Sohn Berechjas, gegenüber seiner Kammer.
 Nach ihm baute Malchia, der Sohn des Goldschmieds, bis an das Haus der Tempelknechte und der Krämer, gegenüber dem Ratstor und bis an den Söller an der Ecke.
 Und zwischen dem Söller und dem Schaftor bauten die Goldschmiede und die Krämer.
-
-
-
-
-
-
 [3:33] Da aber Saneballat hörte, daß wir die Mauer bauten, ward er zornig und sehr entrüstet und spottete der Juden
 [3:34] und sprach vor seinen Brüdern und den Mächtigen zu Samaria: Was machen die ohnmächtigen Juden? Wird man sie so lassen? Werden sie opfern? Werden sie es diesen Tag vollenden? Werden sie die Steine lebendig machen, die Schutthaufen und verbrannt sind?
 [3:35] Aber Tobia, der Ammoniter, neben ihm sprach: Laß sie nur bauen; wenn Füchse hinaufzögen, die zerrissen wohl ihre steinerne Mauer.
@@ -12385,6 +12379,12 @@ Und ich besah es und machte mich auf und sprach zu den Ratsherren und Obersten u
 Da aber unsre Feinde hörten, daß es uns kund war geworden und Gott ihren Rat zunichte gemacht hatte, kehrten wir alle wieder zur Mauer, ein jeglicher zu seiner Arbeit.
 Und es geschah von hier an, daß der Jünglinge die Hälfte taten die Arbeit, die andere Hälfte hielten die Spieße, Schilde, Bogen und Panzer. Und die Obersten standen hinter dem ganzen Hause Juda,
 die da bauten an der Mauer. Und die da Last trugen von denen, die ihnen aufluden, mit einer Hand taten sie die Arbeit, und mit der andern hielten sie die Waffe.
+Und ein jeglicher, der da baute, hatte sein Schwert an seine Lenden gegürtet und baute also; und der mit der Posaune blies, war neben mir.
+Und ich sprach zu den Ratsherren und Obersten und zum andern Volk: Das Werk ist groß und weit, und wir sind zerstreut auf der Mauer, ferne voneinander.
+An welchem Ort ihr nun die Posaune tönen hört, dahin versammelt euch zu uns. Unser Gott wird für uns streiten.
+So arbeiteten wir am Werk, und ihre Hälfte hielt die Spieße von dem Aufgang der Morgenröte, bis die Sterne hervorkamen.
+Auch sprach ich zu der Zeit zum Volk: Ein jeglicher bleibe mit seinen Leuten über Nacht zu Jerusalem, daß sie uns des Nachts der Hut und des Tages der Arbeit warten.
+Aber ich und meine Brüder und meine Leute und die Männer an der Hut hinter mir, wir zogen unsere Kleider nicht aus; ein jeglicher ließ das Baden anstehen.
 Und es erhob sich ein großes Geschrei des Volkes und ihrer Weiber wider ihre Brüder, die Juden.
 Und waren etliche, die da sprachen: Unserer Söhne und Töchter sind viel; laßt uns Getreide nehmen und essen, daß wir leben.
 Aber etliche sprachen: Laßt uns unsre Äcker, Weinberge und Häuser versetzen und Getreide nehmen in der Teuerung.
@@ -12490,11 +12490,11 @@ Diese suchten ihr Geburtsregister; und da sie es nicht fanden, wurden sie untüc
 Und der Landpfleger sprach zu ihnen, sie sollten nicht essen vom Hocheiligen, bis daß ein Priester aufkäme mit dem Licht und Recht.
 Der ganzen Gemeinde wie ein Mann waren zweiundvierzigtausend und dreihundertundsechzig,
 ausgenommen ihre Knechte und Mägde; derer waren siebentausend dreihundert und siebenunddreißig, dazu zweihundert und fünfundvierzig Sänger und Sängerinnen.
-Und sie hatten siebenhundert und sechsunddreißig Rosse, zweihundert und fünfundvierzig Maultiere,
-vierhundert und fünfunddreißig Kamele, sechstausend siebenhundert und zwanzig Esel.
+Und sie hatten siebenhundert und sechsunddreißig Rosse, zweihundert und fünfundvierzig Maultiere, vierhundert und fünfunddreißig Kamele, sechstausend siebenhundert und zwanzig Esel.
 Und etliche Obersten der Vaterhäuser gaben zum Werk. Der Landpfleger gab zum Schatz tausend Goldgulden, fünfzig Becken, fünfhundert und dreißig Priesterröcke.
 Und etliche Obersten der Vaterhäuser gaben zum Schatz fürs Werk zwanzigtausend Goldgulden, zweitausend und zweihundert Pfund Silber.
 Und das andere Volk gab zwanzigtausend Goldgulden und zweitausend Pfund Silber und siebenundsechzig Priesterröcke.
+Und die Priester und die Leviten, die Torhüter, die Sänger und die vom Volk und die Tempelknechte und ganz Israel setzten sich in ihre Städte.
 Da nun herzukam der siebente Monat und die Kinder Israel in ihren Städten waren, versammelte sich das ganze Volk wie ein Mann auf die breite Gasse vor dem Wassertor und sprachen zu Esra, dem Schriftgelehrten, daß er das Buch des Gesetzes Mose's holte, das der HERR Israel geboten hat.
 Und Esra, der Priester, brachte das Gesetz vor die Gemeinde, Männer und Weiber und alle, die es vernehmen konnten, am ersten Tage des siebenten Monats
 und las daraus auf der breiten Gasse, die vor dem Wassertor ist, vom lichten Morgen an bis auf den Mittag, vor Mann und Weib und wer's vernehmen konnte. Und des ganzen Volkes Ohren waren zu dem Gesetz gekehrt.
@@ -12550,6 +12550,7 @@ Und unsre Könige, Fürsten, Priester und Väter haben nicht nach deinem Gesetz 
 Und sie haben dir nicht gedient in ihrem Königreich und in deinen großen Gütern, die du ihnen gabst, und in dem weiten und fetten Lande, das du ihnen dargegeben hast, und haben sich nicht bekehrt von ihrem bösen Wesen.
 Siehe, wir sind heutigestages Knechte, und in dem Lande, das du unsern Vätern gegeben hast, zu essen seine Früchte und Güter, siehe, da sind wir Knechte.
 Und sein Ertrag mehrt sich den Königen, die du über uns gesetzt hast um unsrer Sünden willen; und sie herrschen über unsre Leiber und unser Vieh nach ihrem Willen, und wir sind in großer Not.
+[10:1] Und in diesem allem machen wir einen festen Bund und schreiben und lassen's unsere Fürsten, Leviten und Priester versiegeln.
 Die Versiegler aber waren: Nehemia, der Landpfleger, der Sohn Hachaljas, und Zedekia,
 Seraja, Asarja, Jeremia,
 Pashur, Amarja, Malchia,
@@ -12589,7 +12590,6 @@ und die Erstlinge unsrer Söhne und unsres Viehs, wie es im Gesetz geschrieben s
 Auch wollen wir bringen das Erste unsres Teiges und unsre Hebopfer und Früchte von allerlei Bäumen, Most und Öl den Priestern in die Kammern am Hause unsres Gottes und den Zehnten unsres Landes den Leviten, daß die Leviten den Zehnten haben in allen Städten unsres Ackerwerks.
 Und der Priester, der Sohn Aarons, soll mit den Leviten sein, wenn sie den Zehnten nehmen, daß die Leviten den Zehnten ihrer Zehnten heraufbringen zum Hause unsres Gottes in die Kammern im Vorratshause.
 Denn die Kinder Israel und die Kinder Levi sollen die Hebe des Getreides, Mosts und Öls herauf in die Kammern bringen. Daselbst sind die Gefäße des Heiligtums und die Priester, die da dienen, und die Torhüter und Sänger. So wollen wir das Haus unsres Gottes nicht verlassen.
-
 Und die Obersten des Volks wohnten zu Jerusalem. Das andere Volk aber warf das Los darum, daß unter zehn ein Teil gen Jerusalem, in die heilige Stadt, zöge zu wohnen, und neun Teile in den Städten wohnten.
 Und das Volk segnete alle die Männer, die willig waren, zu Jerusalem zu wohnen.
 Dies sind die Häupter in der Landschaft, die zu Jerusalem und in den Städten Juda's wohnten. (Sie wohnten aber ein jeglicher in seinem Gut, das in ihren Städten war: nämlich Israel, Priester, Leviten, Tempelknechte und die Kinder der Knechte Salomos.)
@@ -13890,14 +13890,6 @@ Er liegt gern im Schatten, im Rohr und im Schlamm verborgen.
 Das Gebüsch bedeckt ihn mit seinem Schatten, und die Bachweiden umgeben ihn.
 Siehe, er schluckt in sich den Strom und achtet's nicht groß; läßt sich dünken, er wolle den Jordan mit seinem Munde ausschöpfen.
 Fängt man ihn wohl vor seinen Augen und durchbohrt ihm mit Stricken seine Nase?
-
-
-
-
-
-
-
-
 [40:25] Kannst du den Leviathan ziehen mit dem Haken und seine Zunge mit einer Schnur fassen?
 [40:26] Kannst du ihm eine Angel in die Nase legen und mit einem Stachel ihm die Backen durchbohren?
 [40:27] Meinst du, er werde dir viel Flehens machen oder dir heucheln?
@@ -13924,6 +13916,14 @@ Fängt man ihn wohl vor seinen Augen und durchbohrt ihm mit Stricken seine Nase?
 [41:16] Sein Herz ist so hart wie ein Stein und so fest wie ein unterer Mühlstein.
 [41:17] Wenn er sich erhebt, so entsetzen sich die Starken; und wenn er daherbricht, so ist keine Gnade da.
 [41:18] Wenn man zu ihm will mit dem Schwert, so regt er sich nicht, oder mit Spieß, Geschoß und Panzer.
+[41:19] Er achtet Eisen wie Stroh, und Erz wie faules Holz.
+[41:20] Kein Pfeil wird ihn verjagen; die Schleudersteine sind ihm wie Stoppeln.
+[41:21] Die Keule achtet er wie Stoppeln; er spottet der bebenden Lanze.
+[41:22] Unten an ihm sind scharfe Scherben; er fährt wie mit einem Dreschwagen über den Schlamm.
+[41:23] Er macht, daß der tiefe See siedet wie ein Topf, und rührt ihn ineinander, wie man eine Salbe mengt.
+[41:24] Nach ihm leuchtet der Weg; er macht die Tiefe ganz grau.
+[41:25] Auf Erden ist seinesgleichen niemand; er ist gemacht, ohne Furcht zu sein.
+[41:26] Er verachtet alles, was hoch ist; er ist ein König über alles stolze Wild.
 Und Hiob antwortete dem HERRN und sprach:
 Ich erkenne, daß du alles vermagst, und nichts, das du dir vorgenommen, ist dir zu schwer.
 “Wer ist der, der den Ratschluß verhüllt mit Unverstand?” Darum bekenne ich, daß ich habe unweise geredet, was mir zu hoch ist und ich nicht verstehe.
@@ -13959,6 +13959,7 @@ Du sollst sie mit einem eisernen Zepter zerschlagen; wie Töpfe sollst du sie ze
 So lasset euch nun weisen, ihr Könige, und lasset euch züchtigen, ihr Richter auf Erden!
 Dient dem HERRN mit Furcht und freut euch mit Zittern!
 Küßt den Sohn, daß er nicht zürne und ihr umkommt auf dem Wege; denn sein Zorn wird bald entbrennen. Aber wohl allen, die auf ihn trauen!
+
 Ein Psalm Davids, da er floh vor seinem Sohn Absalom. Ach HERR, wie sind meiner Feinde so viel und setzen sich so viele wider mich!
 Viele sagen von meiner Seele: Sie hat keine Hilfe bei Gott. (Sela.)
 Aber du, HERR, bist der Schild für mich und der mich zu Ehren setzt und mein Haupt aufrichtet.
@@ -14049,7 +14050,6 @@ Ach daß die Gottlosen müßten zur Hölle gekehrt werden, alle Heiden, die Gott
 Denn er wird des Armen nicht so ganz vergessen, und die Hoffnung der Elenden wird nicht verloren sein ewiglich.
 HERR, stehe auf, daß die Menschen nicht Oberhand haben; laß alle Heiden vor dir gerichtet werden!
 Gib ihnen, HERR, einen Meister, daß die Heiden erkennen, daß sie Menschen sind. (Sela.)
-
 HERR, warum trittst du so ferne, verbirgst dich zur Zeit der Not?
 Weil der Gottlose Übermut treibt, muß der Elende leiden; sie hängen sich aneinander und erdenken böse Tücke.
 Denn der Gottlose rühmt sich seines Mutwillens, und der Geizige sagt dem Herrn ab und lästert ihn.
@@ -14075,6 +14075,7 @@ Der HERR ist in seinem heiligen Tempel, des HERRN Stuhl ist im Himmel; seine Aug
 Der HERR prüft den Gerechten; seine Seele haßt den Gottlosen und die gerne freveln.
 Er wird regnen lassen über die Gottlosen Blitze, Feuer und Schwefel und wird ihnen ein Wetter zum Lohn geben.
 Der HERR ist gerecht und hat Gerechtigkeit lieb; die Frommen werden schauen sein Angesicht.
+
 Ein Psalm Davids, vorzusingen, auf acht Saiten. Hilf, HERR! die Heiligen haben abgenommen, und der Gläubigen ist wenig unter den Menschenkindern.
 Einer redet mit dem andern unnütze Dinge; sie heucheln und lehren aus uneinigem Herzen.
 Der HERR wolle ausrotten alle Heuchelei und die Zunge, die da stolz redet,
@@ -14088,8 +14089,7 @@ Ein Psalm Davids, vorzusingen. HERR, wie lange willst du mein so gar vergessen? 
 Wie lange soll ich sorgen in meiner Seele und mich ängsten in meinem Herzen täglich? Wie lange soll sich mein Feind über mich erheben?
 Schaue doch und erhöre mich, HERR, mein Gott! Erleuchte meine Augen, daß ich nicht dem Tode entschlafe,
 daß nicht mein Feind rühme, er sei mein mächtig geworden, und meine Widersacher sich nicht freuen, daß ich niederlage.
-Ich hoffe aber darauf, daß du so gnädig bist; mein Herz freut sich, daß du so gerne hilfst.
-Ich will dem HERRN singen, daß er so wohl an mir tut.
+<range>
 Ein Psalm Davids, vorzusingen. Die Toren sprechen in ihrem Herzen: Es ist kein Gott. Sie taugen nichts und sind ein Greuel mit ihrem Wesen; da ist keiner, der Gutes tue.
 Der HERR schaut vom Himmel auf der Menschen Kinder, daß er sehe, ob jemand klug sei und nach Gott frage.
 Aber sie sind alle abgewichen und allesamt untüchtig; da ist keiner, der Gutes tue, auch nicht einer.
@@ -14128,6 +14128,7 @@ gleichwie ein Löwe, der des Raubes begehrt, wie ein junger Löwe, der in der H�
 HERR, mache dich auf, überwältige ihn und demütige ihn, errette meine Seele von dem Gottlosen mit deinem Schwert,
 von den Leuten mit deiner Hand, HERR, von den Leuten dieser Welt, welche ihr Teil haben in ihrem Leben, welchen du den Bauch füllst mit deinem Schatz, die da Söhne die Fülle haben und lassen ihr übriges ihren Kindern.
 Ich aber will schauen dein Antlitz in Gerechtigkeit; ich will satt werden, wenn ich erwache, an deinem Bilde.
+
 Ein Psalm, vorzusingen, Davids, des Knechtes des HERRN, welcher hat dem Herrn die Worte dieses Liedes geredet zur Zeit, da ihn der HERR errettet hatte von der Hand aller seiner Feinde und von der Hand Sauls, und sprach: Herzlich lieb habe ich dich, HERR, meine Stärke!
 HERR, mein Fels, meine Burg, mein Erretter, mein Gott, mein Hort, auf den ich traue, mein Schild und Horn meines Heils und mein Schutz!
 Ich rufe an den HERRN, den Hochgelobten, so werde ich von meinen Feinden erlöst.
@@ -14249,9 +14250,8 @@ Denn des HERRN ist das Reich, und er herrscht unter den Heiden.
 Alle Fetten auf Erden werden essen und anbeten; vor ihm werden die Kniee beugen alle, die im Staub liegen, und die, so kümmerlich leben.
 Er wird einen Samen haben, der ihm dient; vom Herrn wird man verkündigen zu Kindeskind.
 Sie werden kommen und seine Gerechtigkeit predigen dem Volk, das geboren wird, daß er's getan hat.
-
 Ein Psalm Davids. Der HERR ist mein Hirte; mir wird nichts mangeln.
-Er weidet mich auf grüner Aue und führet mich zum frischen Wasser.
+Er weidet mich auf einer grünen Aue und führet mich zum frischen Wasser.
 Er erquicket meine Seele; er führet mich auf rechter Straße um seines Namens willen.
 Und ob ich schon wanderte im finstern Tal, fürchte ich kein Unglück; denn du bist bei mir, dein Stecken und dein Stab trösten mich.
 Du bereitest vor mir einen Tisch im Angesicht meiner Feinde. Du salbest mein Haupt mit Öl und schenkest mir voll ein.
@@ -14334,6 +14334,7 @@ Die Stimme des HERRN erregt die Wüste; der HERR erregt die Wüste Kades.
 Die Stimme des HERRN erregt die Hinden und entblößt die Wälder; und in seinem Tempel sagt ihm alles Ehre.
 Der HERR sitzt, eine Sintflut anzurichten; und der HERR bleibt ein König in Ewigkeit.
 Der HERR wird seinem Volk Kraft geben; der HERR wird sein Volk segnen mit Frieden.
+
 Ein Psalm, zu singen von der Einweihung des Hauses, von David. Ich preise dich, HERR; denn du hast mich erhöht und lässest meine Feinde sich nicht über mich freuen.
 HERR, mein Gott, da ich schrie zu dir, machtest du mich gesund.
 HERR, du hast meine Seele aus der Hölle geführt; du hast mich lebend erhalten, da jene in die Grube fuhren.
@@ -14371,7 +14372,6 @@ Gelobt sei der HERR, daß er hat eine wunderbare Güte mir bewiesen in einer fes
 Denn ich sprach zu meinem Zagen: Ich bin von deinen Augen verstoßen. Dennoch hörtest du meines Flehens Stimme, da ich zu dir schrie.
 Liebet den HERRN, alle seine Heiligen! Die Gläubigen behütet der HERR und vergilt reichlich dem, der Hochmut übt.
 Seid getrost und unverzagt, alle, die ihr des HERRN harret!
-
 Eine Unterweisung Davids. Wohl dem, dem die Übertretungen vergeben sind, dem die Sünde bedeckt ist!
 Wohl dem Menschen, dem der HERR die Missetat nicht zurechnet, in des Geist kein Falsch ist!
 Denn da ich's wollte verschweigen, verschmachteten meine Gebeine durch mein täglich Heulen.
@@ -14405,6 +14405,7 @@ daß er ihre Seele errette vom Tode und ernähre sie in der Teuerung.
 Unsre Seele harrt auf den HERRN; er ist unsre Hilfe und Schild.
 Denn unser Herz freut sich sein, und wir trauen auf seinen heiligen Namen.
 Deine Güte, HERR, sei über uns, wie wir auf dich hoffen.
+
 Ein Psalm Davids, da er seine Gebärde verstellte vor Abimelech, als der ihn von sich trieb und er wegging. Ich will den HERRN loben allezeit; sein Lob soll immerdar in meinem Munde sein.
 Meine Seele soll sich rühmen des HERRN, daß es die Elenden hören und sich freuen.
 Preiset mit mir den HERRN und laßt uns miteinander seinen Namen erhöhen.
@@ -14427,7 +14428,6 @@ Der Gerechte muß viel Leiden; aber der HERR hilft ihm aus dem allem.
 Er bewahrt ihm alle seine Gebeine, daß deren nicht eins zerbrochen wird.
 Den Gottlosen wird das Unglück töten; und die den Gerechten hassen, werden Schuld haben.
 Der HERR erlöst die Seele seiner Knechte; und alle, die auf ihn trauen, werden keine Schuld haben.
-
 Ein Psalm Davids. HERR, hadere mit meinen Haderern; streite wider meine Bestreiter.
 Ergreife Schild und Waffen und mache dich auf, mir zu helfen!
 Zücke den Spieß und schütze mich gegen meine Verfolger! Sprich zu meiner Seele: Ich bin deine Hilfe!
@@ -14456,6 +14456,7 @@ Laß sie nicht sagen in ihrem Herzen: “Da, da! das wollten wir.” Laß sie ni
 Sie müssen sich schämen und zu Schanden werden alle, die sich meines Übels freuen; sie müssen mit Schande und Scham gekleidet werden, die sich gegen mich rühmen.
 Rühmen und freuen müssen sich, die mir gönnen, daß ich recht behalte, und immer sagen: Der HERR sei hoch gelobt, der seinem Knechte wohlwill.
 Und meine Zunge soll reden von deiner Gerechtigkeit und dich täglich preisen.
+
 Ein Psalm Davids, des Knechtes des HERRN, vorzusingen. Es ist aus Grund meines Herzens von der Gottlosen Wesen gesprochen, daß keine Gottesfurcht bei ihnen ist.
 Sie schmücken sich untereinander selbst, daß sie ihre böse Sache fördern und andere verunglimpfem.
 Alle ihre Worte sind schädlich und erlogen; sie lassen sich auch nicht weisen, daß sie Gutes täten;
@@ -14468,7 +14469,6 @@ Denn bei dir ist die Quelle des Lebens, und in deinem Licht sehen wir das Licht.
 Breite deine Güte über die, die dich kennen, und deine Gerechtigkeit über die Frommen.
 Laß mich nicht von den Stolzen untertreten werden, und die Hand der Gottlosen stürze mich nicht;
 sondern laß sie, die Übeltäter, daselbst fallen, daß sie verstoßen werden und nicht bleiben mögen.
-
 Ein Psalm Davids. Erzürne dich nicht über die Bösen; sei nicht neidisch auf die Übeltäter.
 Denn wie das Gras werden sie bald abgehauen, und wie das grüne Kraut werden sie verwelken.
 Hoffe auf den HERRN und tue Gutes; bleibe im Lande und nähre dich redlich.
@@ -14509,6 +14509,7 @@ Bleibe fromm und halte dich recht; denn solchem wird's zuletzt wohl gehen.
 Die Übertreter aber werden vertilgt miteinander, und die Gottlosen werden zuletzt ausgerottet.
 Aber der HERR hilft den Gerechten; der ist ihre Stärke in der Not.
 Und der HERR wird ihnen beistehen und wird sie erretten; er wird sie von dem Gottlosen erretten und ihnen helfen; denn sie trauen auf ihn.
+
 Ein Psalm Davids, zum Gedächtnis. HERR, strafe mich nicht in deinem Zorn und züchtige mich nicht in deinem Grimm.
 Denn deine Pfeile stecken in mir, und deine Hand drückt mich.
 Es ist nichts Gesundes an meinem Leibe vor deinem Drohen und ist kein Friede in meinen Gebeinen vor meiner Sünde.
@@ -14589,12 +14590,12 @@ Der HERR hat des Tages verheißen seine Güte, und des Nachts singe ich ihm und 
 Ich sage zu Gott, meinem Fels: Warum hast du mein vergessen? Warum muß ich so traurig gehen, wenn mein Feind mich drängt?
 Es ist als ein Mord in meinen Gebeinen, daß mich meine Feinde schmähen, wenn sie täglich zu mir sagen: Wo ist nun dein Gott?
 Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken, daß er meines Angesichts Hilfe und mein Gott ist.
-
 Richte mich, Gott, und führe meine Sache wider das unheilige Volk und errette mich von den falschen und bösen Leuten.
 Denn du bist der Gott meine Stärke; warum verstößest du mich? Warum lässest du mich so traurig gehen, wenn mich mein Feind drängt?
 Sende dein Licht und deine Wahrheit, daß sie mich leiten und bringen zu deinem heiligen Berg und zu deiner Wohnung,
 daß ich hineingehe zum Altar Gottes, zu dem Gott, der meine Freude und Wonne ist, und dir, Gott, auf der Harfe danke, mein Gott.
 Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken, daß er meines Angesichts Hilfe und mein Gott ist.
+
 Eine Unterweisung der Kinder Korah, vorzusingen. Gott, wir haben's mit unsern Ohren gehört, unsre Väter haben's uns erzählt, was du getan hast zu ihren Zeiten vor alters.
 Du hast mit deiner Hand die Heiden vertrieben, aber sie hast du eingesetzt; du hast die Völker verderbt, aber sie hast du ausgebreitet.
 Denn sie haben das Land nicht eingenommen durch ihr Schwert, und ihr Arm half ihnen nicht, sondern deine Rechte, dein Arm und das Licht deines Angesichts; denn du hattest Wohlgefallen an ihnen.
@@ -14697,7 +14698,6 @@ Denn er wird nichts in seinem Sterben mitnehmen, und seine Herrlichkeit wird ihm
 Er tröstet sich wohl dieses guten Lebens, und man preiset's, wenn einer sich gütlich tut;
 aber doch fahren sie ihren Vätern nach und sehen das Licht nimmermehr.
 Kurz, wenn ein Mensch in Ansehen ist und hat keinen Verstand, so fährt er davon wie ein Vieh.
-
 Ein Psalm Asaphs. Gott, der HERR, der Mächtige, redet und ruft der Welt vom Aufgang der Sonne bis zu ihrem Niedergang.
 Aus Zion bricht an der schöne Glanz Gottes.
 Unser Gott kommt und schweigt nicht. Fressend Feuer geht vor ihm her und um ihn her ist ein großes Wetter.
@@ -14721,6 +14721,8 @@ Du sitzest und redest wider deinen Bruder; deiner Mutter Sohn verleumdest du.
 Das tust du, und ich schweige; da meinst du, ich werde sein gleichwie du. Aber ich will dich strafen und will dir's unter Augen stellen.
 Merket doch das, die ihr Gottes vergesset, daß ich nicht einmal hinraffe und sei kein Retter da.
 Wer Dank opfert, der preiset mich; und da ist der Weg, daß ich ihm zeige das Heil Gottes.”
+
+
 Ein Psalm Davids, vorzusingen; da der Prophet Nathan zu ihm kam, als er war zu Bath-Seba eingegangen. Gott, sei mir gnädig nach deiner Güte und tilge meine Sünden nach deiner großen Barmherzigkeit.
 Wasche mich wohl von meiner Missetat und reinige mich von meiner Sünde.
 Denn ich erkenne meine Missetat, und meine Sünde ist immer vor mir.
@@ -14752,13 +14754,13 @@ Und die Gerechten werden es sehen und sich fürchten und werden sein lachen:
 Ich aber werde bleiben wie ein grüner Ölbaum im Hause Gottes, verlasse mich auf Gottes Güte immer und ewiglich.
 Ich danke dir ewiglich, denn du kannst's wohl machen; ich will harren auf deinen Namen, denn deine Heiligen haben Freude daran.
 
-
 Eine Unterweisung Davids, im Chor umeinander vorzusingen. Die Toren sprechen in ihrem Herzen: Es ist kein Gott. Sie taugen nichts und sind ein Greuel geworden in ihrem bösen Wesen; das ist keiner, der Gutes tut.
 Gott schaut vom Himmel auf der Menschen Kinder, daß er sehe, ob jemand klug sei, der nach Gott frage.
 Aber sie sind alle abgefallen und allesamt untüchtig; da ist keiner, der Gutes tue, auch nicht einer.
 Wollen denn die Übeltäter sich nicht sagen lassen, die mein Volk fressen, daß sie sich nähren? Gott rufen sie nicht an.
 Da fürchten sie sich aber, wo nichts zu fürchten ist; denn Gott zerstreut die Gebeine derer, die dich belagern. Du machst sie zu Schanden; denn Gott verschmäht sie.
 Ach daß Hilfe aus Zion über Israel käme und Gott sein gefangen Volk erlösete! So würde sich Jakob freuen und Israel fröhlich sein.
+
 
 Eine Unterweisung Davids, vorzusingen, auf Saitenspiel; da die von Siph kamen und sprachen zu Saul: David hat sich bei uns verborgen. Hilf mir, Gott, durch deinen Namen und schaffe mir Recht durch deine Gewalt.
 Gott, erhöre mein Gebet, vernimm die Rede meines Mundes.
@@ -14767,7 +14769,6 @@ Siehe, Gott steht mir bei, der Herr erhält meine Seele.
 Er wird die Bosheit meinen Feinden bezahlen. Verstöre sie durch deine Treue!
 So will ich dir ein Freudenopfer tun und deinen Namen, HERR, danken, daß er so tröstlich ist.
 Denn du errettest mich aus aller meiner Not, daß mein Auge an meinen Feinden Lust sieht.
-
 
 Eine Unterweisung Davids, vorzusingen, auf Saitenspiel. Gott, erhöre mein Gebet und verbirg dich nicht vor meinem Flehen.
 Merke auf mich und erhöre mich, wie ich so kläglich zage und heule,
@@ -14849,6 +14850,7 @@ Sie laufen hin und her um Speise und murren, wenn sie nicht satt werden.
 Ich aber will von deiner Macht singen und des Morgens rühmen deine Güte; denn du bist mir Schutz und Zuflucht in meiner Not.
 Ich will dir, mein Hort, lobsingen; denn du, Gott, bist mein Schutz und mein gnädiger Gott.
 
+
 Ein gülden Kleinod Davids, vorzusingen; von der Rose des Zeugnisses, zu lehren; da er gestritten hatte mit den Syrern zu Mesopotamien und mit den Syrern von Zoba; da Joab umkehrte und schlug der Edomiter im Salztal zwölftausend. Gott, der du uns verstoßen und zerstreut hast und zornig warst, tröste uns wieder.
 Der du die Erde bewegt und zerrissen hast, heile ihre Brüche, die so zerschellt ist.
 Denn du hast deinem Volk Hartes erzeigt; du hast uns einen Trunk Weins gegeben, daß wir taumelten;
@@ -14861,7 +14863,6 @@ Wer will mich führen in die feste Stadt? Wer geleitet mich bis nach Edom?
 Wirst du es nicht tun, Gott, der du uns verstößest und ziehest nicht aus, Gott, mit unserm Heer?
 Schaffe uns Beistand in der Not; denn Menschenhilfe ist nichts nütze.
 Mit Gott wollen wir Taten tun. Er wird unsre Feinde untertreten.
-
 
 Ein Psalm Davids, vorzusingen, auf Saitenspiel. Höre, Gott, mein Schreien und merke auf mein Gebet!
 Hienieden auf Erden rufe ich zu dir, wenn mein Herz in Angst ist, du wollest mich führen auf einen hohen Felsen.
@@ -14921,7 +14922,6 @@ Du tränkest seine Furchen und feuchtest sein Gepflügtes; mit Regen machst du e
 Du krönst das Jahr mit deinem Gut, und deine Fußtapfen triefen von Fett.
 Die Weiden in der Wüste sind auch fett, daß sie triefen, und die Hügel sind umher lustig.
 Die Anger sind voll Schafe, und die Auen stehen dick mit Korn, daß man jauchzet und singet.
-
 Ein Psalmlied, vorzusingen. Jauchzet Gott, alle Lande!
 Lobsinget zu Ehren seinem Namen; rühmet ihn herrlich!
 Sprechet zu Gott: “Wie wunderbar sind deine Werke! es wird deinen Feinden fehlen vor deiner großen Macht.
@@ -14942,6 +14942,7 @@ Zu ihm rief ich mit meinem Munde, und pries ihn mit meiner Zunge.
 Wo ich Unrechtes vorhätte in meinem Herzen, so würde der Herr nicht hören;
 aber Gott hat mich erhört und gemerkt auf mein Flehen.
 Gelobt sei Gott, der mein Gebet nicht verwirft noch seine Güte von mir wendet.
+
 Ein Psalmlied, vorzusingen, auf Saitenspiel. Gott sei uns gnädig und segne uns; er lasse uns sein Antlitz leuchten (Sela),
 daß man auf Erden erkenne seinen Weg, unter allen Heiden sein Heil.
 Es danken dir, Gott, die Völker; es danken dir alle Völker.
@@ -15028,7 +15029,6 @@ Es müssen sich schämen und zu Schanden werden, die nach meiner Seele stehen; s
 daß sie müssen wiederum zu Schanden werden, die da über mich schreien: “Da, da!”
 Sich freuen und fröhlich müssen sein an dir, die nach dir fragen, und die dein Heil lieben, immer sagen: Hoch gelobt sei Gott!
 Ich aber bin elend und arm. Gott, eile zu mir, denn du bist mein Helfer und Erretter; mein Gott verziehe nicht!
-
 HERR, ich traue auf dich; laß mich nimmermehr zu Schanden werden.
 Errette mich durch deine Gerechtigkeit und hilf mir aus; neige deine Ohren zu mir und hilf mir!
 Sei mir ein starker Hort, dahin ich immer fliehen möge, der du zugesagt hast mir zu helfen; denn du bist mein Fels und meine Burg.
@@ -15124,6 +15124,7 @@ Gedenke an den Bund; denn das Land ist allenthalben jämmerlich verheert, und di
 Laß den Geringen nicht in Schanden davongehen; laß die Armen und Elenden rühmen deinen Namen.
 Mache dich auf, Gott, und führe aus deine Sache; gedenke an die Schmach, die dir täglich von den Toren widerfährt.
 Vergiß nicht des Geschreis deiner Feinde; das Toben deiner Widersacher wird je länger, je größer.
+
 Ein Psalm und Lied Asaphs, daß er nicht umkäme, vorzusingen. Wir danken dir, Gott, wir danken dir und verkündigen deine Wunder, daß dein Name so nahe ist.
 “Denn zu seiner Zeit, so werde ich recht richten.
 Das Land zittert und alle, die darin wohnen; aber ich halte seine Säulen fest.” (Sela.)
@@ -15168,7 +15169,6 @@ Die dicken Wolken gossen Wasser, die Wolken donnerten, und die Strahlen fuhren d
 Es donnerte im Himmel, deine Blitze leuchteten auf dem Erdboden; das Erdreich regte sich und bebte davon.
 Dein Weg war im Meer und dein Pfad in großen Wassern, und man spürte doch deinen Fuß nicht.
 Du führtest dein Volk wie eine Herde Schafe durch Mose und Aaron.
-
 Eine Unterweisung Asaphs. Höre, mein Volk, mein Gesetz; neigt eure Ohren zu der Rede meines Mundes!
 Ich will meinen Mund auftun zu Sprüchen und alte Geschichten aussprechen,
 die wir gehört haben und wissen und unsre Väter uns erzählt haben,
@@ -15254,6 +15254,7 @@ Warum lässest du die Heiden sagen: “Wo ist nun ihr Gott?” Laß unter den He
 Laß vor dich kommen das Seufzen der Gefangenen; nach deinem großen Arm erhalte die Kinder des Todes
 und vergilt unsern Nachbarn siebenfältig in ihren Busen ihr Schmähen, damit sie dich, Herr, geschmäht haben.
 Wir aber, dein Volk und Schafe deiner Weide, werden dir danken ewiglich und verkündigen deinen Ruhm für und für.
+
 Ein Psalm und Zeugnis Asaphs, von den Rosen, vorzusingen. Du Hirte Israels, höre, der du Joseph hütest wie Schafe; erscheine, der du sitzest über dem Cherubim!
 Erwecke deine Gewalt, der du vor Ephraim, Benjamin und Manasse bist, und komm uns zu Hilfe!
 Gott, tröste uns und laß leuchten dein Antlitz; so genesen wir.
@@ -15290,7 +15291,6 @@ Wollte mein Volk mir gehorsam sein und Israel auf meinem Wege gehen,
 so wollte ich ihre Feinde bald dämpfen und meine Hand über ihre Widersacher wenden,
 und denen, die den HERRN hassen, müßte es wider sie fehlen; ihre Zeit aber würde ewiglich währen,
 und ich würde sie mit dem besten Weizen speisen und mit Honig aus dem Felsen sättigen.
-
 Ein Psalm Asaphs. Gott steht in der Gemeinde Gottes und ist Richter unter den Göttern.
 Wie lange wollt ihr unrecht richten und die Person der Gottlosen vorziehen? (Sela.)
 Schaffet Recht dem Armen und dem Waisen und helfet dem Elenden und Dürftigen zum Recht.
@@ -15299,6 +15299,7 @@ Aber sie lassen sich nicht sagen und achten's nicht; sie gehen immer hin im Fins
 Ich habe wohl gesagt: “Ihr seid Götter und allzumal Kinder des Höchsten”;
 aber ihr werdet sterben wie Menschen und wie ein Tyrann zugrunde gehen.
 Gott, mache dich auf und richte den Erdboden; denn du bist Erbherr über alle Heiden!
+
 Ein Psalmlied Asaphs. Gott, schweige doch nicht also und sei doch nicht so still; Gott, halt doch nicht so inne!
 Denn siehe, deine Feinde toben, und die dich hassen, richten den Kopf auf.
 Sie machen listige Anschläge gegen dein Volk und ratschlagen wider deine Verborgenen.
@@ -15344,7 +15345,6 @@ daß Güte und Treue einander begegnen, Gerechtigkeit und Friede sich küssen;
 daß Treue auf der Erde wachse und Gerechtigkeit vom Himmel schaue;
 daß uns auch der HERR Gutes tue und unser Land sein Gewächs gebe;
 daß Gerechtigkeit weiter vor ihm bleibe und im Schwange gehe.
-
 Ein Gebet Davids. HERR, neige deine Ohren und erhöre mich; denn ich bin elend und arm.
 Bewahre meine Seele; denn ich bin heilig. Hilf du, mein Gott, deinem Knechte, der sich verläßt auf dich.
 Herr, sei mir gnädig; denn ich rufe täglich zu dir!
@@ -15369,6 +15369,7 @@ Ich will predigen lassen Rahab und Babel, daß sie mich kennen sollen. Siehe, di
 Man wird zu Zion sagen, daß allerlei Leute darin geboren werden und daß er, der Höchste, sie baue.
 Der HERR wird zählen, wenn er aufschreibt die Völker: “Diese sind daselbst geboren.” (Sela.)
 Und die Sänger wie die im Reigen werden alle in dir singen, eins ums andere.
+
 Ein Psalmlied der Kinder Korah, vorzusingen, von der Schwachheit der Elenden. Eine Unterweisung Hemans, des Esrahiten. HERR, Gott, mein Heiland, ich schreie Tag und Nacht vor dir.
 Laß mein Gebet vor dich kommen; neige deine Ohren zu meinem Geschrei.
 Denn meine Seele ist voll Jammers, und mein Leben ist nahe dem Tode.
@@ -15440,7 +15441,6 @@ Herr, wo ist deine vorige Gnade, die du David geschworen hast in deiner Wahrheit
 Gedenke, Herr, an die Schmach deiner Knechte, die ich trage in meinem Schoß von so vielen Völkern allen,
 mit der, HERR, deine Feinde schmähen, mit der sie schmähen die Fußtapfen deines Gesalbten.
 Gelobt sei der HERR ewiglich! Amen, amen.
-
 Ein Gebet Mose's, des Mannes Gottes. Herr, Gott, du bist unsre Zuflucht für und für.
 Ehe denn die Berge wurden und die Erde und die Welt geschaffen wurden, bist du, Gott, von Ewigkeit zu Ewigkeit,
 der du die Menschen lässest sterben und sprichst: Kommt wieder, Menschenkinder!
@@ -15474,6 +15474,7 @@ Auf Löwen und Ottern wirst du gehen, und treten auf junge Löwen und Drachen.
 “Er begehrt mein, so will ich ihm aushelfen; er kennt meinen Namen, darum will ich ihn schützen.
 Er ruft mich an, so will ich ihn erhören; ich bin bei ihm in der Not; ich will ihn herausreißen und zu Ehren bringen.
 Ich will ihn sättigen mit langem Leben und will ihm zeigen mein Heil.”
+
 Ein Psalmlied auf den Sabbattag. Das ist ein köstlich Ding, dem HERRN danken, und lobsingen deinem Namen, du Höchster,
 des Morgens deine Gnade und des Nachts deine Wahrheit verkündigen
 auf den zehn Saiten und Psalter, mit Spielen auf der Harfe.
@@ -15489,7 +15490,6 @@ Der Gerechte wird grünen wie ein Palmbaum; er wird wachsen wie eine Zeder auf d
 Die gepflanzt sind in dem Hause des HERRN, werden in den Vorhöfen unsers Gottes grünen.
 Und wenn sie gleich alt werden, werden sie dennoch blühen, fruchtbar und frisch sein,
 daß sie verkündigen, daß der HERR so fromm ist, mein Hort, und ist kein Unrecht an ihm.
-
 Der HERR ist König und herrlich geschmückt; der HERR ist geschmückt und hat ein Reich angefangen, soweit die Welt ist, und zugerichtet, daß es bleiben soll.
 Von Anbeginn steht dein Stuhl fest; du bist ewig.
 HERR, die Wasserströme erheben sich, die Wasserströme erheben ihr Brausen, die Wasserströme heben empor die Wellen.
@@ -15585,6 +15585,7 @@ Der seinen Nächsten heimlich verleumdet, den vertilge ich; ich mag den nicht, d
 Meine Augen sehen nach den Treuen im Lande, daß sie bei mir wohnen; und habe gerne fromme Diener.
 Falsche Leute halte ich nicht in meinem Hause; die Lügner gedeihen bei mir nicht.
 Jeden Morgen will ich vertilgen alle Gottlosen im Lande, daß ich alle Übeltäter ausrotte aus der Stadt des HERRN.
+
 Ein Gebet des Elenden, so er betrübt ist und seine Klage vor dem HERRN ausschüttet. HERR, höre mein Gebet und laß mein Schreien zu dir kommen!
 Verbirg dein Antlitz nicht vor mir in der Not, neige deine Ohren zu mir; wenn ich dich anrufe, so erhöre mich bald!
 Denn meine Tage sind vergangen wie ein Rauch, und meine Gebeine sind verbrannt wie ein Brand.
@@ -15613,7 +15614,6 @@ Du hast vormals die Erde gegründet, und die Himmel sind deiner Hände Werk.
 Sie werden vergehen, aber du bleibest. Sie werden veralten wie ein Gewand; sie werden verwandelt wie ein Kleid, wenn du sie verwandeln wirst.
 Du aber bleibest, wie du bist, und deine Jahre nehmen kein Ende.
 Die Kinder deiner Knechte werden bleiben, und ihr Same wird vor dir gedeihen.
-
 Ein Psalm Davids. Lobe den HERRN, meine Seele, und was in mir ist, seinen heiligen Namen!
 Lobe den HERRN, meine Seele, und vergiß nicht, was er dir Gutes getan hat:
 der dir alle deine Sünden vergibt und heilet alle deine Gebrechen,
@@ -15807,6 +15807,7 @@ Er schüttete Verachtung auf die Fürsten und ließ sie irren in der Wüste, da 
 und schützte den Armen vor Elend und mehrte sein Geschlecht wie eine Herde.
 Solches werden die Frommen sehen und sich freuen; und aller Bosheit wird das Maul gestopft werden.
 Wer ist weise und behält dies? So werden sie merken, wie viel Wohltaten der HERR erzeigt.
+
 Ein Psalmlied Davids. Gott, es ist mein rechter Ernst; ich will singen und dichten, meine Ehre auch.
 Wohlauf, Psalter und Harfe! Ich will in der Frühe auf sein.
 Ich will dir danken, HERR, unter den Völkern; ich will dir lobsingen unter den Leuten.
@@ -15820,7 +15821,6 @@ Wer will mich führen in eine feste Stadt? Wer wird mich leiten bis nach Edom?
 Wirst du es nicht tun, Gott, der du uns verstößest und ziehest nicht aus, Gott, mit unserm Heer?
 Schaffe uns Beistand in der Not; denn Menschenhilfe ist nichts nütze.
 Mit Gott wollen wir Taten tun; er wird unsre Feinde untertreten.
-
 Ein Psalm Davids, vorzusingen. Gott, mein Ruhm, schweige nicht!
 Denn sie haben ihr gottloses und falsches Maul gegen mich aufgetan und reden wider mich mit falscher Zunge;
 und sie reden giftig wider mich allenthalben und streiten wider mich ohne Ursache.
@@ -16329,6 +16329,7 @@ Ich hasse ja, HERR, die dich hassen, und es verdrießt mich an ihnen, daß sie s
 Ich hasse sie im rechten Ernst; sie sind mir zu Feinden geworden.
 Erforsche mich, Gott, und erfahre mein Herz; prüfe mich und erfahre, wie ich's meine.
 Und siehe, ob ich auf bösem Wege bin, und leite mich auf ewigem Wege.
+
 Ein Psalm Davids, vorzusingen. Errette mich, HERR, von den bösen Menschen; behüte mich vor den freveln Leute,
 die Böses gedenken in ihrem Herzen und täglich Krieg erregen.
 Sie schärfen ihre Zunge wie eine Schlange; Otterngift ist unter ihren Lippen. (Sela.)
@@ -16342,7 +16343,6 @@ Er wird Strahlen über sie schütten; er wird sie mit Feuer tief in die Erde sch
 Ein böses Maul wird kein Glück haben auf Erden; ein frevler, böser Mensch wird verjagt und gestürzt werden.
 Denn ich weiß, daß der HERR wird des Elenden Sache und der Armen Recht ausführen.
 Auch werden die Gerechten deinem Namen danken, und die Frommen werden vor deinem Angesicht bleiben.
-
 Ein Psalm Davids. HERR, ich rufe zu dir; eile zu mir; vernimm meine Stimme, wenn ich dich anrufe.
 Mein Gebet müsse vor dir Taugen wie ein Räuchopfer, mein Händeaufheben wie ein Abendopfer.
 HERR, behüte meinen Mund und bewahre meine Lippen.
@@ -16353,6 +16353,7 @@ Unsere Gebeine sind zerstreut bis zur Hölle, wie wenn einer das Land pflügt un
 Denn auf dich, HERR Herr, sehen meine Augen; ich traue auf dich, verstoße meine Seele nicht.
 Bewahre mich vor dem Stricke, den sie mir gelegt haben, und von der Falle der Übeltäter.
 Die Gottlosen müssen in ihr eigen Netz fallen miteinander, ich aber immer vorübergehen.
+
 Eine Unterweisung Davids, ein Gebet, da er in der Höhle war. Ich schreie zum HERRN mit meiner Stimme; ich flehe zum HERRN mit meiner Stimme;
 ich schütte meine Rede vor ihm aus und zeige an vor ihm meine Not.
 Wenn mein Geist in Ängsten ist, so nimmst du dich meiner an. Sie legen mir Stricke auf dem Wege, darauf ich gehe.
@@ -16360,7 +16361,6 @@ Schaue zur Rechten und siehe! da will mich niemand kennen. Ich kann nicht entfli
 HERR, zu dir schreie ich und sage: Du bist meine Zuversicht, mein Teil im Lande der Lebendigen.
 Merke auf meine Klage, denn ich werde sehr geplagt; errette mich von meinen Verfolgern, denn sie sind mir zu mächtig.
 Führe meine Seele aus dem Kerker, daß ich danke deinem Namen. Die Gerechten werden sich zu mir sammeln, wenn du mir wohltust.
-
 Ein Psalm Davids. HERR, erhöre mein Gebet, vernimm mein Flehen um deiner Wahrheit willen, erhöre mich um deiner Gerechtigkeit willen
 und gehe nicht ins Gericht mit deinem Knechte; denn vor dir ist kein Lebendiger gerecht.
 Denn der Feind verfolgt meine Seele und schlägt mein Leben zu Boden; er legt mich ins Finstere wie die, so längst tot sind.
@@ -17465,7 +17465,6 @@ Ein armes Kind, das weise ist, ist besser denn ein alter König, der ein Narr is
 Es kommt einer aus dem Gefängnis zum Königreich; und einer, der in seinem Königreich geboren ist, verarmt.
 Und ich sah, daß alle Lebendigen unter der Sonne wandelten bei dem andern, dem Kinde, das an jenes Statt sollte aufkommen.
 Und des Volks, das vor ihm ging, war kein Ende und des, das ihm nachging; und wurden sein doch nicht froh. Das ist auch eitel und Mühe um Wind.
-
 [4:17] Bewahre deinen Fuß, wenn du zum Hause Gottes gehst, und komme, daß du hörst. Das ist besser als der Narren Opfer; denn sie wissen nicht, was sie Böses tun.
 Sei nicht schnell mit deinem Munde und laß dein Herz nicht eilen, was zu reden vor Gott; denn Gott ist im Himmel, und du auf Erden; darum laß deiner Worte wenig sein.
 Denn wo viel Sorgen ist, da kommen Träume; und wo viel Worte sind, da hört man den Narren.
@@ -17485,6 +17484,7 @@ Das ist ein böses Übel, daß er hinfährt, wie er gekommen ist. Was hilft's ih
 Sein Leben lang hat er im Finstern gegessen und in großem Grämen und Krankheit und Verdruß.
 So sehe ich nun das für gut an, daß es fein sei, wenn man ißt und trinkt und gutes Muts ist in aller Arbeit, die einer tut unter der Sonne sein Leben lang, das Gott ihm gibt; denn das ist sein Teil.
 Denn welchem Menschen Gott Reichtum und Güter gibt und die Gewalt, daß er davon ißt und trinkt für sein Teil und fröhlich ist in seiner Arbeit, das ist eine Gottesgabe.
+Denn er denkt nicht viel an die Tage seines Lebens, weil Gott sein Herz erfreut.
 Es ist ein Unglück, das ich sah unter der Sonne, und ist gemein bei den Menschen:
 einer, dem Gott Reichtum, Güter und Ehre gegeben hat und mangelt ihm keins, das sein Herz begehrt; und Gott gibt doch ihm nicht Macht, es zu genießen, sondern ein anderer verzehrt es; das ist eitel und ein böses Übel.
 Wenn einer gleich hundert Kinder zeugte und hätte langes Leben, daß er viele Jahre überlebte, und seine Seele sättigte sich des Guten nicht und bliebe ohne Grab, von dem spreche ich, daß eine unzeitige Geburt besser sei denn er.
@@ -17694,6 +17694,7 @@ Aber eine ist meine Taube, meine Fromme, eine ist ihrer Mutter die Liebste und d
 Wer ist, die hervorbricht wie die Morgenröte, schön wie der Mond, auserwählt wie die Sonne, schrecklich wie Heerscharen?
 Ich bin hinab in den Nußgarten gegangen, zu schauen die Sträuchlein am Bach, zu schauen, ob die Granatbäume blühten.
 Ich wußte nicht, daß meine Seele mich gesetzt hatte zu den Wagen Ammi-Nadibs.
+[7:1] Kehre wieder, kehre wieder, o Sulamith! kehre wieder, kehre wieder, daß wir dich schauen! Was sehet ihr an Sulamith? Den Reigen zu Mahanaim.
 Wie schön ist dein Gang in den Schuhen, du Fürstentochter! Deine Lenden stehen gleich aneinander wie zwei Spangen, die des Meisters Hand gemacht hat.
 Dein Schoß ist wie ein runder Becher, dem nimmer Getränk mangelt. Dein Leib ist wie ein Weizenhaufen, umsteckt mit Rosen.
 Deine zwei Brüste sind wie zwei Rehzwillinge.
@@ -17707,7 +17708,6 @@ Mein Freund ist mein, und nach mir steht sein Verlangen.
 Komm, mein Freund, laß uns aufs Feld hinausgehen und auf den Dörfern bleiben,
 daß wir früh aufstehen zu den Weinbergen, daß wir sehen, ob der Weinstock sprosse und seine Blüten aufgehen, ob die Granatbäume blühen; da will ich dir meine Liebe geben.
 Die Lilien geben den Geruch, und über unsrer Tür sind allerlei edle Früchte. Mein Freund, ich habe dir beide, heurige und vorjährige, behalten.
-
 O, daß du mir gleich einem Bruder wärest, der meiner Mutter Brüste gesogen! Fände ich dich draußen, so wollte ich dich küssen, und niemand dürfte mich höhnen!
 Ich wollte dich führen und in meiner Mutter Haus bringen, da du mich lehren solltest; da wollte ich dich tränken mit gewürztem Wein und mit dem Most meiner Granatäpfel.
 Seine Linke liegt unter meinem Haupt, und seine Rechte herzt mich.
@@ -17897,7 +17897,6 @@ Wenn sie aber zu euch sagen: Ihr müßt die Wahrsager und Zeichendeuter fragen, 
 Ja, nach dem Gesetz und Zeugnis! Werden sie das nicht sagen, so werden sie die Morgenröte nicht haben,
 sondern werden im Lande umhergehen, hart geschlagen und hungrig. Wenn sie aber Hunger leiden, werden sie zürnen und fluchen ihrem König und ihrem Gott
 und werden über sich gaffen und unter sich die Erde ansehen und nichts finden als Trübsal und Finsternis; denn sie sind im Dunkel der Angst und gehen irre im Finstern.
-
 [8:23] Doch es wird nicht dunkel bleiben über denen, die in Angst sind. Hat er zur vorigen Zeit gering gemacht das Land Sebulon und das Land Naphthali, so wird er es hernach zu Ehren bringen, den Weg am Meere, das Land jenseit des Jordans, der Heiden Galiläa.
 Das Volk das im Finstern wandelt, sieht ein großes Licht; und über die da wohnen im finstern Lande, scheint es hell.
 Du machst des Volkes viel; du machst groß seine Freude. Vor dir wird man sich freuen, wie man sich freut in der Ernte, wie man fröhlich ist, wenn man Beute austeilt.
@@ -17918,6 +17917,7 @@ Darum kann sich der Herr über die junge Mannschaft nicht freuen noch ihrer Wais
 Denn das gottlose Wesen ist angezündet wie Feuer und verzehrt Dornen und Hecken und brennt wie im dicken Wald und gibt hohen Rauch.
 Im Zorn des HERRN Zebaoth ist das Land verfinstert, daß das Volk ist wie Speise des Feuers; keiner schont des andern.
 Rauben sie zur Rechten, so leiden sie Hunger; essen sie zur Linken, so werden sie nicht satt. Ein jeglicher frißt das Fleisch seines Arms:
+Manasse den Ephraim, Ephraim den Manasse, und sie beide miteinander wider Juda. In dem allem läßt sein Zorn noch nicht ab, seine Hand ist noch ausgereckt.
 Weh den Schriftgelehrten, die ungerechte Gesetze machen und die unrechtes Urteil schreiben,
 auf daß sie die Sache der Armen beugen und Gewalt üben am Recht der Elenden unter meinem Volk, daß die Witwen ihr Raub und die Waisen ihre Beute sein müssen!
 Was wollt ihr tun am Tage der Heimsuchung und des Unglücks, das von fern kommt? Zu wem wollt ihr fliehen um Hilfe? Und wo wollt ihr eure Ehre lassen,
@@ -18953,8 +18953,7 @@ Bist du doch unser Vater; denn Abraham weiß von uns nicht, und Israel kennt uns
 Warum lässest du uns, HERR, irren von deinen Wegen und unser Herz verstocken, daß wir dich nicht fürchten? Kehre wieder um deiner Knechte willen, um der Stämme willen deines Erbes.
 Sie besitzen dein heiliges Volk schier ganz; deine Widersacher zertreten dein Heiligtum.
 Wir sind geworden wie solche, über die du niemals herrschtest und die nicht nach deinem Namen genannt wurden.
-Ach daß du den Himmel zerrissest und führest herab, daß die Berge vor dir zerflössen, wie ein heißes Wasser vom heftigen Feuer versiedet,
-[1b] daß dein Name kund würde unter deinen Feinden und die Heiden vor dir zittern müßten,
+Ach daß du den Himmel zerrissest und führest herab, daß die Berge vor dir zerflössen, wie ein heißes Wasser vom heftigen Feuer versiedet, [1b] daß dein Name kund würde unter deinen Feinden und die Heiden vor dir zittern müßten,
 durch die Wunder, die du tust, deren man sich nicht versieht, daß du herabführest und die Berge vor dir zerflössen!
 Wie denn von der Welt her nicht vernommen ist noch mit Ohren gehört, auch kein Auge gesehen hat einen Gott außer dir, der so wohltut denen, die auf ihn harren.
 Du begegnest dem Fröhlichen und denen, so Gerechtigkeit übten und auf deinen Wegen dein gedachten. Siehe, du zürntest wohl, da wir sündigten und lange darin blieben; uns ward aber dennoch geholfen.
@@ -18964,6 +18963,7 @@ Aber nun, HERR, du bist unser Vater; wir sind der Ton, du bist der Töpfer; und 
 HERR, zürne nicht zu sehr und denke nicht ewig der Sünde. Siehe doch das an, daß wir alle dein Volk sind.
 Die Städte deines Heiligtums sind zur Wüste geworden; Zion ist zur Wüste geworden, Jerusalem liegt zerstört.
 Das Haus unsrer Heiligkeit und Herrlichkeit, darin dich unsre Väter gelobt haben, ist mit Feuer verbrannt; und alles, was wir Schönes hatten, ist zu Schanden gemacht.
+HERR, willst du so hart sein zu solchem und schweigen und uns so sehr niederschlagen?
 Ich werde gesucht von denen, die nicht nach mir fragten; ich werde gefunden von denen, die mich nicht suchten; und zu den Heiden, die meinen Namen nicht anriefen, sage ich: Hier bin ich, hier bin ich!
 Ich recke meine Hand aus den ganzen Tag zu einem ungehorsamen Volk, das seinen Gedanken nachwandelt auf einem Wege, der nicht gut ist.
 Ein Volk, das mich entrüstet, ist immer vor meinem Angesicht, opfert in den Gärten und räuchert auf den Ziegelsteinen,
@@ -19242,7 +19242,6 @@ Siehe, die Tochter meines Volks wird schreien aus fernem Lande her: “Will denn
 “Die Ernte ist vergangen, der Sommer ist dahin, und uns ist keine Hilfe gekommen.”
 Mich jammert herzlich, daß mein Volk so verderbt ist; ich gräme mich und gehabe mich übel.
 Ist denn keine Salbe in Gilead, oder ist kein Arzt da? Warum ist denn die Tochter meines Volks nicht geheilt?
-
 [8:23] Ach, daß ich Wasser genug hätte in meinem Haupte und meine Augen Tränenquellen wären, daß ich Tag und Nacht beweinen möchte die Erschlagenen in meinem Volk!
 Ach, daß ich eine Herberge hätte in der Wüste, so wollte ich mein Volk verlassen und von ihnen ziehen! Denn es sind eitel Ehebrecher und ein frecher Haufe.
 Sie schießen mit ihren Zungen eitel Lüge und keine Wahrheit und treiben's mit Gewalt im Lande und gehen von einer Bosheit zur andern und achten mich nicht, spricht der HERR.
@@ -19268,6 +19267,7 @@ So spricht der HERR: Sage: Der Menschen Leichname sollen liegen wie der Mist auf
 So spricht der HERR: Ein Weiser rühme sich nicht seiner Weisheit, ein Starker rühme sich nicht seiner Stärke, ein Reicher rühme sich nicht seines Reichtums;
 sondern wer sich rühmen will, der rühme sich des, daß er mich wisse und kenne, daß ich der HERR bin, der Barmherzigkeit, Recht und Gerechtigkeit übt auf Erden; denn solches gefällt mir, spricht der HERR.
 Siehe, es kommt die Zeit, spricht der HERR, daß ich heimsuchen werde alle, die Beschnittenen mit den Unbeschnittenen:
+Ägypten, Juda, Edom, die Kinder Ammon, Moab und alle, die das Haar rundumher abschneiden, die in der Wüste wohnen. Denn alle Heiden haben unbeschnittenen Vorhaut; aber das ganze Israel hat ein unbeschnittenes Herz.
 Höret, was der HERR zu euch vom Hause Israel redet.
 So spricht der HERR: Ihr sollt nicht nach der Heiden Weise lernen und sollt euch nicht fürchten vor den Zeichen des Himmels, wie die Heiden sich fürchten.
 Denn der Heiden Satzungen sind lauter Nichts. Denn sie hauen im Walde einen Baum, und der Werkmeister macht Götter mit dem Beil
@@ -21006,6 +21006,11 @@ Ihr werdet mir angenehm sein mit dem süßen Geruch, wenn ich euch aus den Völk
 Und ihr werdet erfahren, daß ich der HERR bin, wenn ich euch ins Land Israel gebracht habe, in das Land, darüber ich meine Hand aufhob, daß ich's euren Vätern gäbe.
 Daselbst werdet ihr gedenken an euer Wesen und an all euer Tun, darin ihr verunreinigt seid, und werdet Mißfallen haben über eure eigene Bosheit, die ihr getan habt.
 Und werdet erfahren, daß ich der HERR bin, wenn ich mit euch tue um meines Namens willen und nicht nach eurem bösen Wesen und schädlichen Tun, du Haus Israel, spricht der Herr HERR.
+[21:1] Und des HERRN Wort geschah zu mir und sprach:
+[21:2] Du Menschenkind, richte dein Angesicht gegen den Südwind zu und predige gegen den Mittag und weissage wider den Wald im Felde gegen Mittag.
+[21:3] Und sprich zum Walde gegen Mittag: Höre des HERRN Wort! So spricht der Herr HERR: Siehe, ich will in dir ein Feuer anzünden, das soll beide, grüne und dürre Bäume, verzehren, daß man seine Flamme nicht wird löschen können; sondern es soll verbrannt werden alles, was vom Mittag gegen Mitternacht steht.
+[21:4] Und alles Fleisch soll sehen, daß ich, der HERR, es angezündet habe und niemand löschen kann.
+[21:5] Und ich sprach: Ach Herr HERR, sie sagen von mir: Dieser redet eitel Rätselworte.
 Und des HERRN Wort geschah zu mir und sprach:
 Du Menschenkind, richte dein Angesicht wider Jerusalem und predige wider die Heiligtümer und weissage wider das Land Israel
 und sprich zum Lande Israel: So spricht der HERR HERR: Siehe, ich will an dich; ich will mein Schwert aus der Scheide ziehen und will in dir ausrotten beide, Gerechte und Ungerechte.
@@ -21038,11 +21043,6 @@ darum daß du falsche Gesichte dir sagen läßt und Lügen weissagen, damit du a
 Und ob's schon wieder in die Scheide gesteckt würde, so will ich dich doch richten an dem Ort, da du geschaffen, und in dem Lande, da du geboren bist,
 und will meinen Zorn über dich schütten; ich will das Feuer meines Grimmes über dich aufblasen und will dich Leuten, die brennen und verderben können, überantworten.
 Du mußt dem Feuer zur Speise werden, und dein Blut muß im Lande vergossen werden, und man wird dein nicht mehr gedenken; denn ich, der HERR, habe es geredet.
-
-
-
-
-
 Und des HERRN Wort geschah zu mir und sprach:
 Du Menschenkind, willst du nicht strafen die mörderische Stadt und ihr anzeigen alle ihre Greuel?
 Sprich: So spricht der Herr HERR: O Stadt, die du der Deinen Blut vergießest, auf daß deine Zeit komme, und die du Götzen bei dir machst, dadurch du dich verunreinigst!
@@ -21904,9 +21904,6 @@ Und die Fürsten, Herren, Vögte und Räte kamen zusammen und sahen, daß das Fe
 Da fing Nebukadnezar an und sprach: Gelobt sei der Gott Sadrachs, Mesachs und Abed-Negos, der seinen Engel gesandt und seine Knechte errettet hat, die ihm vertraut und des Königs Gebot nicht gehalten, sondern ihren Leib dargegeben haben, daß sie keinen Gott ehren noch anbeten wollten als allein ihren Gott!
 So sei nun dies mein Gebot: Welcher unter allen Völkern, Leuten und Zungen den Gott Sadrachs, Mesachs und Abed-Negos lästert, der soll in Stücke zerhauen und sein Haus schändlich verstört werden. Denn es ist kein andrer Gott, der also erretten kann, als dieser.
 Und der König gab Sadrach, Mesach und Abed-Nego große Gewalt in der Landschaft Babel.
-
-
-
 [3:31] König Nebukadnezar allen Völkern, Leuten und Zungen auf der ganzen Erde: Viel Friede zuvor!
 [3:32] Ich sehe es für gut an, daß ich verkündige die Zeichen und Wunder, so Gott der Höchste an mir getan hat.
 [3:33] Denn seine Zeichen sind groß, und seine Wunder mächtig, und sein Reich ist ein ewiges Reich, und seine Herrschaft währt für und für.
@@ -21941,6 +21938,9 @@ Ehe der König diese Worte ausgeredet hatte, fiel eine Stimme von Himmel: Dir, K
 und man wird dich von den Leuten verstoßen, und sollst bei den Tieren, so auf dem Felde gehen, bleiben; Gras wird man dich essen lassen wie Ochsen, bis über dir sieben Zeiten um sind, auf daß du erkennst, daß der Höchste Gewalt hat über der Menschen Königreiche und gibt sie, wem er will.
 Von Stund an ward das Wort vollbracht über Nebukadnezar, und er ward verstoßen von den Leuten hinweg, und er aß Gras wie Ochsen, und sein Leib lag unter dem Tau des Himmels, und er ward naß, bis sein Haar wuchs so groß wie Adlersfedern und seine Nägel wie Vogelsklauen wurden.
 Nach dieser Zeit hob ich, Nebukadnezar, meine Augen auf gen Himmel und kam wieder zur Vernunft und lobte den Höchsten. Ich pries und ehrte den, der ewiglich lebt, des Gewalt ewig ist und des Reich für und für währt,
+gegen welchen alle, so auf Erden wohnen, als nichts zu rechnen sind. Er macht's, wie er will, mit den Kräften im Himmel und mit denen, so auf Erden wohnen; und niemand kann seiner Hand wehren noch zu ihm sagen: Was machst du?
+Zur selben Zeit kam ich wieder zur Vernunft, auch zu meinen königlichen Ehren, zu meiner Herrlichkeit und zu meiner Gestalt. Und meine Räte und Gewaltigen suchten mich, und ich ward wieder in mein Königreich gesetzt; und ich überkam noch größere Herrlichkeit.
+Darum lobe ich, Nebukadnezar, und ehre und preise den König des Himmels; denn all sein Tun ist Wahrheit, und seine Wege sind recht, und wer stolz ist, den kann er demütigen.
 König Belsazer machte ein herrliches Mahl seinen tausend Gewaltigen und soff sich voll mit ihnen.
 Und da er trunken war, hieß er die goldenen und silbernen Gefäße herbringen, die sein Vater Nebukadnezar aus dem Tempel zu Jerusalem weggenommen hatte, daß der König mit seinen Gewaltigen, mit seinen Weibern und mit seinen Kebsweibern daraus tränken.
 Also wurden hergebracht die goldenen Gefäße, die aus dem Tempel, aus dem Hause Gottes zu Jerusalem, genommen waren; und der König, seine Gewaltigen, seine Weiber und Kebsweiber tranken daraus.
@@ -21971,6 +21971,7 @@ Tekel, das ist: man hat dich in einer Waage gewogen und zu leicht gefunden.
 Peres, das ist: dein Königreich ist zerteilt und den Medern und Persern gegeben.
 Da befahl Belsazer, daß man Daniel mit Purpur kleiden sollte und ihm eine goldene Kette an den Hals geben, und ließ ihm verkündigen, daß er der dritte Herr sei im Königreich.
 Aber in derselben Nacht ward der Chaldäer König Belsazer getötet.
+[6:1] Und Darius aus Medien nahm das Reich ein, da er zweiundsechzig Jahre alt war.
 Und Darius sah es für gut an, daß er über das ganze Königreich setzte hundertzwanzig Landvögte.
 Über diese setzte er drei Fürsten, deren einer Daniel war, welchen die Landvögte sollten Rechnung tun, daß der König keinen Schaden litte.
 Daniel aber übertraf die Fürsten und Landvögte alle, denn es war ein hoher Geist in ihm; darum gedachte der König, ihn über das ganze Königreich zu setzen.
@@ -21999,7 +22000,6 @@ Da ließ der König Darius schreiben allen Völkern, Leuten und Zungen auf der g
 Das ist mein Befehl, daß man in der ganzen Herrschaft meines Königreiches den Gott Daniels fürchten und scheuen soll. Denn er ist der lebendige Gott, der ewiglich bleibt, und sein Königreich ist unvergänglich, und seine Herrschaft hat kein Ende.
 Er ist ein Erlöser und Nothelfer, und er tut Zeichen und Wunder im Himmel und auf Erden. Der hat Daniel von den Löwen erlöst.”
 Und Daniel ward gewaltig im Königreich des Darius und auch im Königreich des Kores, des Persers.
-
 Im ersten Jahr Belsazers, des Königs zu Babel, hatte Daniel einen Traum und Gesichte auf seinem Bett; und er schrieb den Traum auf und verfaßte ihn also:
 Ich, Daniel, sah ein Gesicht in der Nacht, und siehe, die vier Winde unter dem Himmel stürmten widereinander auf dem großen Meer.
 Und vier große Tiere stiegen heraus aus dem Meer, ein jedes anders denn das andere.
@@ -22170,6 +22170,8 @@ Und sie ward abermals schwanger und gebar eine Tochter. Und er sprach zu ihm: He
 Doch will ich mich erbarmen über das Haus Juda und will ihnen helfen durch den HERRN, ihren Gott; ich will ihnen aber nicht helfen durch Bogen, Schwert, Streit, Rosse oder Reiter.
 Und da sie hatte Lo-Ruhama entwöhnt, ward sie wieder schwanger und gebar einen Sohn.
 Und er sprach: Heiße ihn Lo-Ammi; denn ihr seid nicht mein Volk, so will ich auch nicht der Eure sein.
+[2:1] Es wird aber die Zahl der Kinder in Israel sein wie der Sand am Meer, den man weder messen noch zählen kann. Und es soll geschehen an dem Ort, da man zu ihnen gesagt hat: “Ihr seid nicht mein Volk”, wird man zu ihnen sagen: “O ihr Kinder des lebendigen Gottes!”
+[2:2] Denn es werden die Kinder Juda und die Kinder Israel zuhauf kommen und werden sich miteinander an ein Haupt halten und aus dem Lande heraufziehen; denn der Tag Jesreels wird ein großer Tag sein.
 Sagt euren Brüdern, sie seien mein Volk, und zu eurer Schwester, sie sei in Gnaden.
 Sprecht das Urteil über eure Mutter-sie sei nicht mein Weib, und ich will sie nicht haben! -, heißt sie ihre Hurerei von ihrem Angesichte wegtun und ihre Ehebrecherei von ihren Brüsten,
 auf daß ich sie nicht nackt ausziehe und darstelle, wie sie war, da sie geboren ward, und ich sie nicht mache wie ein dürres Land, daß ich sie nicht Durstes sterben lasse
@@ -22193,8 +22195,6 @@ Ja, im Glauben will ich mich mit dir verloben und du wirst den HERRN erkennen.
 Zur selben Zeit, spricht der HERR, will ich erhören, ich will den Himmel erhören und der Himmel soll die Erde erhören,
 und die Erde soll Korn, Most und Öl erhören, und diese sollen Jesreel erhören.
 Und ich will sie mir auf Erden zum Samen behalten und mich erbarmen über die, so in Ungnaden war, und sagen zu dem, das nicht mein Volk war: Du bist mein Volk; und es wird sagen: Du bist mein Gott.
-
-
 Und der HERR sprach zu mir: Gehe noch einmal hin und buhle um ein buhlerisches und ehebrecherisches Weib, wie denn der HERR um die Kinder Israel buhlt, und sie sich doch zu fremden Göttern kehren und buhlen um eine Kanne Wein.
 Und ich ward mit ihr eins um fünfzehn Silberlinge und anderthalb Scheffel Gerste
 und sprach zu ihr: Halt dich als die Meine eine lange Zeit und hure nicht und gehöre keinem andern an; denn ich will mich auch als den Deinen halten.
@@ -22318,6 +22318,7 @@ Was soll ich aus dir machen, Ephraim? Soll ich dich schützen, Israel? Soll ich 
 daß ich nicht tun will nach meinem grimmigen Zorn, noch mich kehren, Ephraim gar zu verderben. Denn ich bin Gott und nicht ein Mensch und bin der Heilige unter dir; ich will aber nicht in die Stadt kommen.
 Alsdann wird man dem HERRN nachfolgen, und er wird brüllen wie ein Löwe; und wenn er wird brüllen, so werden erschrocken kommen die Kinder, so gegen Abend sind.
 Und die in Ägypten werden auch erschrocken kommen wie die Vögel, und die im Lande Assur wie Tauben; und ich will sie in ihre Häuser setzen, spricht der HERR.
+In Ephraim ist allenthalben Lügen wider mich und im Hause Israel falscher Gottesdienst. Aber auch Juda hält nicht fest an Gott und an dem Heiligen, der treu ist.
 Ephraim weidet sich am Winde und läuft dem Ostwind nach und macht täglich der Abgötterei und des Schadens mehr; sie machen mit Assur einen Bund und bringen Balsam nach Ägypten.
 Darum wird der HERR mit Juda rechten und Jakob heimsuchen nach seinem Wesen und ihm vergelten nach seinem Verdienst.
 Er hat in Mutterleibe seinen Bruder an der Ferse gehalten, und in seiner Kraft hat er mit Gott gekämpft.
@@ -22332,7 +22333,6 @@ In Gilead ist Abgötterei, darum werden sie zunichte; und in Gilgal opfern sie O
 Jakob mußte fliehen in das Land Syrien, und Israel mußte um ein Weib dienen, und um ein Weib mußte er hüten.
 Aber hernach führte der HERR Israel aus Ägypten durch einen Propheten und ließ ihn hüten durch einen Propheten.
 Nun aber erzürnt ihn Ephraim durch seine Götzen; darum wird ihr Blut über sie kommen, und ihr HERR wird ihnen vergelten ihre Schmach, die sie ihm antun.
-
 Da Ephraim Schreckliches redete, ward er in Israel erhoben, darnach versündigten sie sich durch Baal und wurden darüber getötet.
 Aber nun machen sie der Sünden viel mehr und aus ihrem Silber Bilder, wie sie es erdenken können, nämlich Götzen, welche doch eitel Schmiedewerk sind. Dennoch predigen sie von denselben: Wer die Kälber küssen will, der soll Menschen opfern.
 Darum werden sie sein wie die Morgenwolke und wie der Tau, der frühmorgens vergeht; ja, wie die Spreu, die von der Tenne verweht wird, und wie der Rauch von dem Schornstein.
@@ -22348,6 +22348,7 @@ Die Missetat Ephraims ist zusammengebunden, und seine Sünde ist behalten.
 Denn es soll ihm wehe werden wie einer Gebärerin. Er ist ein unverständig Kind; denn wenn die Zeit gekommen ist, so will er die Mutter nicht brechen.
 Aber ich will sie erlösen aus der Hölle und vom Tod erretten. Tod, ich will dir ein Gift sein; Hölle ich will dir eine Pestilenz sein. Doch ist der Trost vor meinen Augen verborgen.
 Denn wenn er auch zwischen Brüdern Frucht bringt, so wird doch ein Ostwind des HERRN aus der Wüste herauffahren, daß sein Brunnen vertrocknet und seine Quelle versiegt; und er wird rauben den Schatz alles köstlichen Gerätes.
+[14:1] Samaria wird wüst werden, denn sie sind ihrem Gott ungehorsam; sie sollen durchs Schwert fallen, und ihre jungen Kinder zerschmettert und ihre schwangeren Weiber zerrissen werden.
 Bekehre dich, Israel, zu dem HERR, deinem Gott; denn du bist gefallen um deiner Missetat willen.
 Nehmt diese Worte mit euch und bekehrt euch zum HERRN und sprecht zu ihm: Vergib uns alle Sünde und tue uns wohl; so wollen wir opfern die Farren unsrer Lippen.
 Assur soll uns nicht helfen; wir wollen nicht mehr auf Rossen reiten, auch nicht mehr sagen zu den Werken unsrer Hände: “Ihr seid unser Gott”; sondern laß die Waisen bei dir Gnade finden.
@@ -22357,7 +22358,6 @@ und seine Zweige sich ausbreiten, daß er sei schön wie ein Ölbaum, und soll s
 Und sie sollen wieder unter einem Schatten sitzen; von Korn sollen sie sich nähren und blühen wie der Weinstock; sein Gedächtnis soll sein wie der Wein am Libanon.
 Ephraim, was sollen mir weiter die Götzen? Ich will ihn erhören und führen; ich will sein wie eine grünende Tanne; an mir soll man deine Frucht finden.
 Wer ist weise, der dies verstehe, und klug, der dies merke? Denn die Wege des HERRN sind richtig, und die Gerechten wandeln darin; aber die Übertreter fallen darin.
-
 Dies ist das Wort des HERRN, das geschehen ist zu Joel, dem Sohn Pethuels.
 Höret dies, ihr Ältesten, und merket auf alle Einwohner im Lande, ob solches geschehen sei zu euren Zeiten oder zu eurer Väter Zeiten!
 Saget euren Kindern davon und lasset's eure Kinder ihren Kindern sagen und diese Kinder ihren Nachkommen!
@@ -22405,32 +22405,32 @@ daß die Tenne voll Korn werden und die Keltern Überfluß von Most und Öl habe
 Und ich will euch die Jahre erstatten, welche die Heuschrecken, Käfer, Geschmeiß und Raupen, mein großes Heer, so ich unter euch schickte, gefressen haben;
 daß ihr zu essen genug haben sollt und den Namen des HERRN, eures Gottes, preisen, der Wunder unter euch getan hat; und mein Volk soll nicht mehr zu Schanden werden.
 Und ihr sollt erfahren, daß ich mitten unter Israel sei und daß ich, der HERR, euer Gott sei und keiner mehr; und mein Volk soll nicht mehr zu Schanden werden.
+[3:1] Und nach diesem will ich meinen Geist ausgießen über alles Fleisch, und eure Söhne und Töchter sollen weissagen; eure Ältesten sollen Träume haben, und eure Jünglinge sollen Gesichte sehen;
+[3:2] auch will ich mich zur selben Zeit über Knechte und Mägde meinen Geist ausgießen.
+[3:3] Und ich will Wunderzeichen geben am Himmel und auf Erden: Blut, Feuer und Rauchdampf;
+[3:4] die Sonne soll in Finsternis und der Mond in Blut verwandelt werden, ehe denn der große und schreckliche Tag des HERRN kommt.
+[3:5] Und es soll geschehen, wer des HERRN Namen anrufen wird, der soll errettet werden. Denn auf dem Berge Zion und zu Jerusalem wird eine Errettung sein, wie der HERR verheißen hat, auch bei den andern übrigen, die der HERR berufen wird.
 [4:1] Denn siehe, in den Tagen und zur selben Zeit, wann ich das Gefängnis Juda's und Jerusalems wenden werde,
 [4:2] will ich alle Heiden zusammenbringen und will sie in das Tal Josaphat hinabführen und will mit ihnen daselbst rechten wegen meines Volks und meines Erbteils Israel, weil sie es unter die Heiden zerstreut und sich mein Land geteilt
 [4:3] und das Los um mein Volk geworfen haben; und haben die Knaben um Speise gegeben und die Mägdlein um Wein verkauft und vertrunken.
 [4:4] Und ihr von Tyrus und Sidon und alle Kreise der Philister, was habt ihr mit mir zu tun? Wollt ihr mir trotzen? Wohlan, trotzet ihr mir, so will ich's euch eilend und bald wiedervergelten auf euren Kopf.
 [4:5] Die ihr mein Silber und Gold und meine schönen Kleinode genommen und in eure Tempel gebracht habt,
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[4:6] dazu auch die Kinder Juda und die Kinder Jerusalems verkauft habt den Griechen, auf daß ihr sie ja fern von ihren Grenzen brächtet.
+[4:7] Siehe, ich will sie erwecken aus dem Ort, dahin ihr sie verkauft habt, und will's euch vergelten auf euren Kopf.
+[4:8] Und will eure Söhne und Töchter wiederum verkaufen durch die Kinder Juda; die sollen sie denen in Reicharabien, einem Volk in fernen Landen, verkaufen; denn der HERR hat's geredet.
+[4:9] Rufet dies aus unter den Heiden! Heiliget einen Streit! Erwecket die Starken! Lasset herzukommen und hinaufziehen alle Kriegsleute!
+[4:10] Macht aus euren Pflugscharen Schwerter und aus euren Sicheln Spieße! der Schwache spreche: Ich bin stark!
+[4:11] Rottet euch und kommt her, alle Heiden um und um, und versammelt euch! Daselbst führe du hernieder, HERR, deine Starken!
+[4:12] Die Heiden werden sich aufmachen und heraufkommen zum Tal Josaphat; denn daselbst will ich sitzen, zu richten alle Heiden um und um.
+[4:13] Schlagt die Sichel an, denn die Ernte ist reif; kommt herab, denn die Kelter ist voll, und die Kufen laufen über; denn ihre Bosheit ist groß.
+[4:14] Es werden Haufen über Haufen Volks sein im Tal des Urteils; denn des HERRN Tag ist nahe im Tal des Urteils.
+[4:15] Sonne und Mond werden sich verfinstern, und die Sterne werden ihren Schein verhalten.
+[4:16] Und der HERR wird aus Zion brüllen und aus Jerusalem seine Stimme lassen hören, daß Himmel und Erde beben wird. Aber der HERR wird seinem Volk eine Zuflucht sein und eine Feste den Kindern Israel.
+[4:17] Und ihr sollt es erfahren, daß ich, der HERR, euer Gott, zu Zion auf meinem heiligen Berge wohne. Alsdann wird Jerusalem heilig sein und kein Fremder mehr durch sie wandeln.
+[4:18] Zur selben Zeit werden die Berge von süßem Wein triefen und die Hügel von Milch fließen, und alle Bäche in Juda werden voll Wasser gehen; und wird eine Quelle vom Hause des HERRN herausgehen, die wird das Tal Sittim wässern.
+[4:19] Aber Ägypten soll wüst werden und Edom eine wüste Einöde um den Frevel, an den Kindern Juda begangen, daß sie unschuldig Blut in ihrem Lande vergossen haben.
+[4:20] Aber Juda soll ewiglich bewohnt werden und Jerusalem für und für.
+[4:21] Und ich will ihr Blut nicht ungerächt lassen. Und der HERR wird wohnen zu Zion.
 Dies ist's, was Amos, der unter den Hirten zu Thekoa war, gesehen hat über Israel zur Zeit Usias, des Königs in Juda, und Jerobeams, des Sohnes Joas, des Königs Israels, zwei Jahre vor dem Erdbeben.
 Und er sprach: Der HERR wird aus Zion brüllen und seine Stimme aus Jerusalem hören lassen, daß die Auen der Hirten jämmerlich stehen werden und der Karmel oben verdorren wird.
 So spricht der HERR: Um drei und vier Frevel willen der Damasker will ich ihrer nicht schonen, darum daß sie Gilead mit eisernen Zacken gedroschen haben;
@@ -22614,6 +22614,7 @@ Und die Leute trieben, daß sie wieder zu Lande kämen; aber sie konnten nicht, 
 Da riefen sie zu dem HERRN und sprachen: Ach HERR, laß uns nicht verderben um dieses Mannes Seele willen und rechne uns nicht zu unschuldig Blut! denn du, HERR, tust, wie dir's gefällt.
 Und sie nahmen Jona und warfen ihn ins Meer; das stand das Meer still von seinem Wüten.
 Und die Leute fürchteten den HERR sehr und taten dem HERRN Opfer und Gelübde.
+[2:1] Aber der HERR verschaffte einen großen Fisch, Jona zu verschlingen. Und Jona war im Leibe des Fisches drei Tage und drei Nächte.
 Und Jona betete zu dem HERRN, seinem Gott, im Leibe des Fisches.
 Und sprach: Ich rief zu dem HERRN in meiner Angst, und er antwortete mir; ich schrie aus dem Bauche der Hölle, und du hörtest meine Stimme.
 Du warfest mich in die Tiefe mitten im Meer, daß die Fluten mich umgaben; alle deine Wogen und Wellen gingen über mich,
@@ -22624,7 +22625,6 @@ Da meine Seele bei mir verzagte, gedachte ich an den HERRN; und mein Gebet kam z
 Die da halten an dem Nichtigen, verlassen ihre Gnade.
 Ich aber will mit Dank dir opfern, mein Gelübde will ich bezahlen; denn die Hilfe ist des HERRN.
 Und der HERR sprach zum Fisch, und der spie Jona aus ans Land.
-
 Und es geschah das Wort des HERRN zum andernmal zu Jona und sprach:
 Mache dich auf, gehe in die große Stadt Ninive und predige ihr die Predigt, die ich dir sage!
 Da machte sich Jona auf und ging hin gen Ninive, wie der HERR gesagt hatte. Ninive aber war eine große Stadt vor Gott, drei Tagereisen groß.
@@ -22700,7 +22700,6 @@ Leide doch solch Weh und kreiße, du Tochter Zion, wie eine in Kindsnöten. Denn
 Nun aber werden sich viele Heiden wider dich rotten und sprechen: Sie soll entweiht werden; wir wollen unsere Lust an Zion sehen.
 Aber sie wissen des HERRN Gedanken nicht und merken seinen Ratschlag nicht, daß er sie zuhauf gebracht hat wie Garben auf der Tenne.
 Darum mache dich auf und drisch, du Tochter Zion! Denn ich will dir eiserne Hörner und eherne Klauen machen, und sollst viel Völker zermalmen; so will ich ihr Gut dem HERRN verbannen und ihre Habe dem Herrscher der ganzen Welt.
-
 [4:14] Aber nun, du Kriegerin, rüste dich! denn man wird uns belagern und den Richter Israels mit der Rute auf den Backen schlagen.
 Und du Bethlehem Ephrata, die du klein bist unter den Städten in Juda, aus dir soll mir kommen, der in Israel HERR sei, welches Ausgang von Anfang und von Ewigkeit her gewesen ist.
 Indes läßt er sie plagen bis auf die Zeit, daß die, so gebären soll, geboren habe; da werden dann die übrigen seiner Brüder wiederkommen zu den Kindern Israel.
@@ -22715,6 +22714,7 @@ und will die Städte deines Landes ausrotten und alle deine Festen zerbrechen.
 Und will die Zauberer bei dir ausrotten, daß keine Zeichendeuter bei dir bleiben sollen.
 Ich will deine Bilder und Götzen von dir ausrotten, daß du nicht mehr sollst anbeten deiner Hände Werk.
 Und will deine Ascherabilder zerbrechen und deine Städte vertilgen.
+Und will Rache üben mit Grimm und Zorn an allen Heiden, so nicht gehorchen wollen.
 Höret doch, was der HERR sagt: Mache dich auf und rechte vor den Bergen und laß die Hügel deine Stimme hören!
 Höret, ihr Berge, wie der HERR rechten will, und ihr starken Grundfesten der Erde; denn der HERR will mit seinem Volk rechten und will Israel strafen.
 Was habe ich dir getan, mein Volk, und womit habe ich dich beleidigt? Das sage mir!
@@ -22765,6 +22765,7 @@ Denn von dir ist gekommen der Schalksrat, der Böses wider den HERRN gedachte.
 So spricht der HERR: Sie kommen so gerüstet und mächtig, wie sie wollen, so sollen sie doch umgehauen werden und dahinfahren. Ich habe dich gedemütigt; aber ich will dich nicht wiederum demütigen.
 Alsdann will ich sein Joch, das du trägst, zerbrechen und deine Bande zerreißen.
 Aber wider dich hat der HERR geboten, daß deines Namens kein Same mehr soll bleiben. Vom Hause deines Gottes will ich dich ausrotten, die Götzen und Bilder will ich dir zum Grab machen; denn du bist zunichte geworden.
+[2:1] Siehe, auf den Bergen kommen Füße eines guten Boten, der da Frieden verkündigt! Halte deine Feiertage, Juda, und bezahle deine Gelübde! denn es wird der Arge nicht mehr über dich kommen; er ist ganz ausgerottet.
 Es wird der Zerstreuer wider dich heraufziehen und die Feste belagern. Siehe wohl auf die Straße, rüste dich aufs beste und stärke dich aufs gewaltigste!
 Denn der HERR wird die Pracht Jakobs wiederbringen wie die Pracht Israels; denn die Ableser haben sie abgelesen und ihre Reben verderbt.
 Die Schilde seiner Starken sind rot, sein Heervolk glänzt wie Purpur, seine Wagen leuchten wie Feuer, wenn er sich rüstet; ihre Spieße beben.
@@ -22778,7 +22779,6 @@ Nun muß sie rein abgelesen und geplündert werden, daß ihr Herz muß verzagen,
 Wo ist nun die Wohnung der Löwen und die Weide der jungen Löwen, da der Löwe und die Löwin mit den jungen Löwen wandelten, und niemand durfte sie scheuchen?
 Der Löwe raubte genug für seine Jungen und würgte es für seine Löwinnen; seine Höhlen füllte er mit Raub und seine Wohnung mit dem, was er zerrissen hatte.
 Siehe, ich will an dich, spricht der HERR Zebaoth, und deine Wagen im Rauch anzünden, und das Schwert soll deine jungen Löwen fressen; und will deines Raubens ein Ende machen auf Erden, daß man deiner Boten Stimme nicht mehr hören soll.
-
 Weh der mörderischen Stadt, die voll Lügen und Räuberei ist und von ihrem Rauben nicht lassen will!
 Denn da wird man hören die Geißeln klappen und die Räder rasseln und die Rosse jagen und die Wagen rollen.
 Reiter rücken herauf mit glänzenden Schwertern und blitzenden Spießen. Da liegen viel Erschlagene und große Haufen Leichname, daß ihrer keine Zahl ist und man über die Leichname fallen muß.
@@ -22962,6 +22962,10 @@ Und der Engel, der mit mir redete, sprach zu mir: Predige und sprich: So spricht
 und bin sehr zornig über die stolzen Heiden; denn ich war nur ein wenig zornig, sie aber halfen zum Verderben.
 Darum so spricht der HERR: Ich will mich wieder zu Jerusalem kehren mit Barmherzigkeit, und mein Haus soll darin gebaut werden, spricht der HERR Zebaoth; dazu soll die Zimmerschnur in Jerusalem gezogen werde.
 Und predige weiter und sprich: So spricht der HERR Zebaoth: Es soll meinen Städten wieder wohl gehen, und der HERR wird Zion wieder trösten und wird Jerusalem wieder erwählen.
+[2:1] Und ich hob meine Augen auf und sah, und siehe, da waren vier Hörner.
+[2:2] Und ich sprach zu dem Engel, der mit mir redete: Wer sind diese? Er sprach zu mir: Es sind Hörner, die Juda samt Israel und Jerusalem zerstreut haben.
+[2:3] Und der HERR zeigte mir vier Schmiede.
+[2:4] Da sprach ich: Was sollen die machen? Er sprach: Die Hörner, die Juda so zerstreut haben, daß niemand sein Haupt hat mögen aufheben, sie abzuschrecken sind diese gekommen, daß sie die Hörner der Heiden abstoßen, welche das Horn haben über das Land Juda gehoben, es zu zerstreuen.
 Und ich hob meine Augen auf und sah, und siehe, ein Mann hatte eine Meßschnur in der Hand.
 Und ich sprach: Wo gehst du hin? Er aber sprach zu mir: Daß ich Jerusalem messe und sehe, wie lang und weit es sein soll.
 Und siehe, der Engel, der mit mir redete, ging heraus; und ein anderer Engel ging heraus ihm entgegen
@@ -22975,10 +22979,6 @@ Freue dich und sei fröhlich, du Tochter Zion! denn siehe, ich komme und will be
 Und sollen zu der Zeit viel Heiden zum HERRN getan werden und sollen mein Volk sein; und ich will bei dir wohnen, und sollst erfahren, daß mich der HERR Zebaoth zu dir gesandt hat.
 Und der HERR wird Juda erben als sein Teil in dem heiligen Lande und wird Jerusalem wieder erwählen.
 Alles Fleisch sei still vor dem HERRN; denn er hat sich aufgemacht aus seiner heiligen Stätte.
-
-
-
-
 Und mir ward gezeigt der Hohepriester Josua, stehend vor dem Engel des HERRN; und der Satan stand zu seiner Rechten, daß er ihm widerstünde.
 Und der HERR sprach zu dem Satan: Der HERR schelte dich du Satan! ja, der HERR schelte dich, der Jerusalem erwählt hat! Ist dieser nicht ein Brand, der aus dem Feuer errettet ist?
 Und Josua hatte unreine Kleider an und stand vor dem Engel,
@@ -23205,12 +23205,12 @@ Darum preisen wir die Verächter; denn die Gottlosen nehmen zu; sie versuchen Go
 Aber die Gottesfürchtigen trösten sich untereinander also: Der HERR merkt und hört es, und vor ihm ist ein Denkzettel geschrieben für die, so den HERRN fürchten und an seinen Namen gedenken.
 Sie sollen spricht der HERR Zebaoth, des Tages, den ich machen will, mein Eigentum sein; und ich will ihrer schonen, wie ein Mann seines Sohnes schont, der ihm dient.
 Und ihr sollt dagegen wiederum den Unterschied sehen, was für ein Unterschied sei zwischen dem Gerechten und dem Gottlosen, und zwischen dem, der Gott dient, und dem, der ihm nicht dient.
-
-
-
-
-
-
+[3:19] Denn siehe, es kommt ein Tag, der brennen soll wie ein Ofen; da werden alle Verächter und Gottlosen Stroh sein, und der künftige Tag wird sie anzünden, spricht der HERR Zebaoth, und wird ihnen weder Wurzel noch Zweige lassen.
+[3:20] Euch aber, die ihr meinen Namen fürchtet, soll aufgehen die Sonne der Gerechtigkeit und Heil unter ihren Flügeln; und ihr sollt aus und eingehen und hüpfen wie die Mastkälber.
+[3:21] Ihr werdet die Gottlosen zertreten; denn sie sollen Asche unter euren Füßen werden des Tages, den ich machen will, spricht der HERR Zebaoth.
+[3:22] Gedenkt des Gesetzes Mose's, meines Knechtes, das ich ihm befohlen habe auf dem Berge Horeb an das ganze Israel samt den Geboten und Rechten.
+[3:23] Siehe, ich will euch senden den Propheten Elia, ehe denn da komme der große und schreckliche Tag des HERRN.
+[3:24] Der soll das Herz der Väter bekehren zu den Kindern und das Herz der Kinder zu ihren Vätern, daß ich nicht komme und das Erdreich mit dem Bann schlage.
 Dies ist das Buch von der Geburt Jesu Christi, der da ist ein Sohn Davids, des Sohnes Abrahams.
 Abraham zeugte Isaak. Isaak zeugte Jakob. Jakob zeugte Juda und seine Brüder.
 Juda zeugte Perez und Serah von Thamar. Perez zeugte Hezron. Hezron zeugte Ram.
@@ -27691,7 +27691,7 @@ Weil das nun unwidersprechlich ist, so sollt ihr ja stille sein und nichts Unbed
 Ihr habt diese Menschen hergeführt, die weder Tempelräuber noch Lästerer eurer Göttin sind.
 Hat aber Demetrius und die mit ihm sind vom Handwerk, an jemand einen Anspruch, so hält man Gericht und sind Landvögte da; lasset sie sich untereinander verklagen.
 Wollt ihr aber etwas anderes handeln, so mag man es ausrichten in einer ordentlichen Gemeinde.
-Denn wir stehen in der Gefahr, daß wir um diese heutige Empörung verklagt möchten werden, da doch keine Sache vorhanden ist, womit wir uns solches Aufruhrs entschuldigen könnten.
+Denn wir stehen in der Gefahr, daß wir um diese heutige Empörung verklagt möchten werden, da doch keine Sache vorhanden ist, womit wir uns solches Aufruhrs entschuldigen könnten. [19:40] Und da er solches gesagt, ließ er die Gemeinde gehen.
 Da nun die Empörung aufgehört, rief Paulus die Jünger zu sich und segnete sie und ging aus, zu reisen nach Mazedonien.
 Und da er diese Länder durchzogen und sie ermahnt hatte mit vielen Worten, kam er nach Griechenland und verzog allda drei Monate.
 Da aber ihm die Juden nachstellten, als er nach Syrien wollte fahren, beschloß er wieder umzuwenden durch Mazedonien.

@@ -926,6 +926,7 @@ Dacă vei chinui pe fiicele mele, sau dacă vei lua alte soţii pe lângă fiice
 Această movilă fie mărturie şi acest stâlp fie mărturie, că nu voi trece peste această movilă la tine şi că nu vei trece peste această movilă şi peste acest stâlp la mine, pentru a face rău.
 Dumnezeul lui Avraam şi Dumnezeul lui Nahor, Dumnezeul Tatălui lor, să judece între noi. Şi Iacob a jurat pe teama tatălui său Isaac.
 Atunci Iacob a oferit sacrificii pe munte şi a chemat pe fraţii săi să mănânce pâine şi au mâncat pâine şi au rămas toată noaptea pe munte.
+Şi devreme dimineaţa Laban s-a ridicat şi a sărutat pe fiii săi şi pe fiicele sale şi i-a binecuvântat; şi Laban a plecat şi s-a întors la locul său.
 Şi Iacob a plecat pe calea sa şi l-au întâlnit îngerii lui Dumnezeu.
 Şi când Iacob i-a văzut, a spus: Aceasta este oştirea lui Dumnezeu; şi a pus numele acelui loc, Mahanaim.
 Şi Iacob a trimis mesageri înaintea lui la Esau, fratele său, până în ţara lui Seir, ţinutul lui Edom.
@@ -958,7 +959,6 @@ Iar el a spus: Numele tău nu se va mai numi Iacob, ci Israel: căci ca un prin�
 Şi Iacob a chemat numele locului, Peniel, pentru că: Am văzut pe Dumnezeu faţă în faţă şi viaţa mea este păstrată.
 Şi în timp ce trecea de Peniel, soarele a răsărit peste Iacob, iar el şchiopăta din coapsa lui.
 De aceea copiii lui Israel nu mănâncă din tendonul care s-a scurtat, care este peste adâncitura coapsei, până în această zi, pentru că el a atins adâncitura coapsei lui Iacob în tendonul care s-a scurtat.
-
 Şi Iacob şi-a ridicat ochii şi a privit şi, iată, Esau venea şi cu el veneau patru sute de bărbaţi. Şi a împărţit copiii Leei şi Rahelei şi celor două roabe.
 Şi a pus roabele şi copiii lor în frunte şi pe Leea şi copiii ei după şi pe Rahela şi Iosif ultimii.
 Şi a trecut înaintea lor şi s-a aplecat până la pământ de şapte ori, până când a ajuns aproape de fratele său.
@@ -1709,10 +1709,6 @@ Astfel vorbește DOMNUL: În aceasta vei cunoaște că eu sunt DOMNUL: iată, vo
 Și Faraon s-a întors și a mers în casa lui, dar nici la aceasta nu și-a pus inima.
 Și toți egiptenii au săpat de jur împrejurul râului pentru apă ca să bea, pentru că nu puteau bea din apa din râu.
 Și s-au împlinit șapte zile, după ce DOMNUL lovise râul.
-
-
-
-
 Și DOMNUL i-a vorbit lui Moise: Du-te la Faraon și spune-i: Astfel vorbește DOMNUL: Lasă poporul meu să plece, ca să îmi servească.
 Și dacă tu refuzi să îi lași să plece, iată, voi lovi tot cuprinsul tău cu broaște;
 Și râul va aduce broaște din abundență, care vor urca și vor veni în casa ta și în camera ta de dormit și pe patul tău și în casa servitorilor tăi și pe poporul tău și în cuptoarele tale și în covețile tale.
@@ -1741,6 +1737,10 @@ Altfel, dacă tu nu vei lăsa poporul meu să plece, iată, voi trimite roiuri d
 Și Moise a spus: Nu se cuvine să facem astfel; căci DOMNULUI Dumnezeul nostru îi vom sacrifica urâciunea egiptenilor; iată, vom sacrifica urâciunea egiptenilor înaintea ochilor lor și nu vor arunca cu pietre în noi?
 Vom merge trei zile de călătorie în pustie și vom sacrifica DOMNULUI Dumnezeul nostru, așa cum el ne-a poruncit.
 Și Faraon a spus: Vă voi lăsa să plecați, ca să sacrificați DOMNULUI Dumnezeul vostru, în pustie; numai să nu mergeți foarte departe. Rugați-vă pentru mine.
+Și Moise a spus: Iată, eu ies de la tine și voi ruga pe DOMNUL ca roiurile de muște să se depărteze de la Faraon, de la servitorii săi și de la poporul său, mâine; dar Faraon să nu se mai poarte înșelător, nelăsând poporul să plece să sacrifice DOMNULUI.
+Și Moise a ieșit de la Faraon și l-a implorat pe DOMNUL.
+Și DOMNUL a făcut conform cuvântului lui Moise; și el a îndepărtat roiurile de muște de la Faraon, de la servitorii săi și de la poporul lui; nu a rămas niciuna.
+Și Faraon și-a împietrit inima și de această dată și a refuzat să lase poporul să plece.
 Atunci DOMNUL i-a spus lui Moise: Intră la Faraon și spune-i: Astfel vorbește DOMNUL Dumnezeul evreilor: Lasă poporul meu să plece ca să îmi servească.
 Căci dacă refuzi să îi lași să plece și îi vei ține pe loc,
 Iată, mâna DOMNULUI este asupra vitelor tale din câmp, asupra cailor, asupra măgarilor, asupra cămilelor, asupra boilor și asupra oilor tale: va fi o ciumă foarte apăsătoare.
@@ -2112,7 +2112,6 @@ Dacă boul va împinge un servitor sau o servitoare, proprietarul va da stăpân
 Proprietarul gropii îl va plăti și va da bani proprietarului acelora; și vita moartă va fi a lui.
 Și dacă boul unui bărbat vatămă boul altuia, astfel încât moare, atunci vor vinde boul viu și vor împărți banii de la el; și boul mort de asemenea ei îl vor împărți.
 Și dacă este cunoscut că acel bou obișnuia să împingă mai demult iar proprietarul lui nu l-a ținut înăuntru, el cu siguranță va plăti bou pentru bou; și boul mort va fi al lui.
-
 Dacă un bărbat va fura un bou, sau o oaie și îl va ucide, sau îl va vinde; va restitui cinci boi pentru un bou și patru oi pentru o oaie.
 Dacă un hoț este găsit spărgând și este lovit așa că el moare, să nu se verse sânge pentru el.
 Dacă soarele a răsărit deja peste el, să se verse sânge pentru el, pentru că el trebuia să facă restituire deplină; dacă nu are nimic, să fie vândut pentru furtul lui.
@@ -2143,6 +2142,7 @@ Pentru că doar aceasta îi este acoperitoare, îi este haină pentru pielea lui
 Să nu ocărești dumnezeii, nici să nu blestemi pe conducătorul poporului tău.
 Nu întârzia să oferi din primele tale roade culese și din musturile tale, întâiul născut dintre fiii tăi dă-mi-l mie.
 Tot așa să faci cu boii tăi și cu oile tale: șapte zile să fie cu mama lui; în ziua a opta dă-mi-l mie.
+Și fiți oameni sfinți pentru mine; nu mâncați vreo carne sfâșiată, de fiare în câmp; aruncați-o la câini.
 Să nu ridici vorbire falsă; nu da mâna ta cu cel stricat pentru a fi martor nedrept.
 Să nu urmezi o mulțime pentru a face rău; nici nu vorbi într-o cauză abătându-te după mulți ca să strâmbi judecata,
 Nici nu favoriza un om sărac în cauza lui.
@@ -2848,13 +2848,6 @@ Dacă un suflet face o fărădelege și păcătuiește din ignoranță, în lucr
 Și dacă un suflet păcătuiește și face oricare din aceste lucruri care sunt interzise, prin poruncile DOMNULUI, a fi făcute; chiar dacă nu a știut, totuși este vinovat și va purta nelegiuirea sa.
 Și să aducă preotului un berbec, fără cusur, din turmă cu prețuirea ta, ca ofrandă pentru fărădelege; și preotul să facă ispășire pentru el referitor la ignoranța lui, în care a greșit și despre care nu a știut și păcatul îi va fi iertat.
 Aceasta este ofrandă pentru fărădelege, a încălcat negreșit împotriva DOMNULUI.
-
-
-
-
-
-
-
 Și DOMNUL i-a vorbit lui Moise, spunând:
 Dacă un suflet păcătuiește și face o fărădelege împotriva DOMNULUI și minte pe aproapele său în ceea ce i-a fost încredințat să păstreze, sau în părtășie, sau într-un lucru luat prin violență, sau și-a înșelat aproapele;
 Sau a găsit ceea ce era pierdut și minte referitor la aceasta și jură în mod fals, în oricare din toate acestea, pe care omul le face, păcătuind în acestea,
@@ -2878,6 +2871,13 @@ Acesta este darul lui Aaron și al fiilor săi, pe care să îl aducă DOMNULUI 
 Într-o tavă să fie făcut cu untdelemn, și când este copt să îl aduci înăuntru, și bucățile coapte din darul de mâncare să le oferi ca aromă dulce DOMNULUI.
 Și preotul, dintre fiii lui, care este uns în locul lui, să îl aducă, acesta este un statut pentru totdeauna adus DOMNULUI, să fie ars în întregime.
 Pentru ca fiecare dar de mâncare, pentru preot, să fie ars în întregime, acesta să nu fie mâncat.
+Și DOMNUL i-a vorbit lui Moise, zicând:
+Vorbește lui Aaron și fiilor săi, spunând: Aceasta este legea ofrandei pentru păcat: În locul unde ofranda arsă este înjunghiată, să fie și ofranda pentru păcat înjunghiată, înaintea DOMNULUI, ea este preasfântă.
+Preotul, care o aduce pentru păcat să o mănânce, în locul sfânt să fie mâncată, în curtea tabernacolului întâlnirii.
+Orice va atinge carnea acesteia să fie sfânt; și când este stropit din sângele ei peste orice haină, tu să speli ce a fost stropit în locul sfânt.
+Dar vasul de lut în care aceasta este fiartă să fie spart; și dacă este fiartă într-o oală de aramă, aceasta să fie deopotrivă frecată și clătită în apă.
+Toți cei de parte bărbătească dintre preoți să o mănânce, aceasta este preasfântă.
+Și nicio ofrandă pentru păcat, din care este adus sânge în tabernacolul întâlnirii pentru a face împăcare cu el în locul sfânt, să nu fie mâncată, să fie arsă în foc.
 În același fel aceasta este legea ofrandei pentru fărădelege, este preasfântă.
 În locul unde ei înjunghie ofranda arsă, acolo să înjunghie ofranda pentru fărădelege, și sângele ei să îl stropească peste altar de jur împrejur.
 Și să aducă din aceasta toată grăsimea ei; noada și grăsimea care acoperă măruntaiele,
@@ -4229,6 +4229,21 @@ Ei și tot ce le-a aparținut, au coborât de vii în groapă și pământul s-a
 Și tot Israelul care a fost de jur împrejurul lor a fugit la țipătul lor, căci au spus: Nu cumva pământul să ne înghită și pe noi.
 Și a ieșit un foc de la DOMNUL și a mistuit pe cei două sute cincizeci de bărbați care au oferit tămâie.
 Și DOMNUL i-a vorbit lui Moise, spunând:
+Vorbește-i lui Eleazar, fiul preotului Aaron, să ridice cenușarele din foc și împrăștie tu focul din ele, pentru că ele sunt sfințite.
+Cenușarele acestor păcătoși păcătuind împotriva propriilor suflete, să le facă tăvi late ca acoperământ al altarului, fiindcă le-au oferit înaintea DOMNULUI, de aceea sunt sfințite; și ele vor fi un semn tuturor copiilor lui Israel.
+Și preotul Eleazar, a luat cenușarele de aramă, cu care au oferit cei ce au fost arși; și au fost făcute tăvi late ca acoperământ al altarului;
+Pentru a fi o amintire copiilor lui Israel, ca niciun străin, care nu este din sămânța lui Aaron, să nu se apropie să ofere tămâie înaintea DOMNULUI; ca să nu fie asemenea lui Core și cetei sale, precum DOMNUL i-a spus prin mâna lui Moise.
+Dar a doua zi toată adunarea copiilor lui Israel a cârtit împotriva lui Moise și Aaron, spunând: Ați ucis poporul DOMNULUI.
+Și s-a întâmplat, când adunarea s-a strâns împotriva lui Moise și împotriva lui Aaron, că au privit la tabernacolul întâlnirii; și, iată, norul l-a acoperit și gloria DOMNULUI a apărut.
+Și Moise și Aaron au venit înaintea tabernacolului întâlnirii.
+Și DOMNUL i-a vorbit lui Moise, spunând:
+Ridicați-vă din mijlocul acestei adunări, ca să îi mistui într-o clipită. Iar ei au căzut cu fețele lor la pământ.
+Și Moise i-a spus lui Aaron: Ia un cenușar și pune foc din altar în el și pune tămâie deasupra și mergi repede la adunare și fă ispășire pentru ei, fiindcă a ieșit furie de la DOMNUL; a început plaga.
+Și Aaron a luat precum Moise i-a poruncit și a alergat în mijlocul adunării; și, iată, plaga începuse prin popor; și el a pus tămâie și a făcut ispășire pentru popor.
+Și a stat între cei morți și cei vii; și plaga a fost oprită.
+Acum cei ce au murit prin plagă au fost paisprezece mii șapte sute, pe lângă cei ce au murit din cauza lucrului făcut de Core.
+Și Aaron s-a întors la Moise la ușa tabernacolului întâlnirii și plaga a fost oprită.
+Și DOMNUL i-a vorbit lui Moise, spunând:
 Vorbește copiilor lui Israel și ia de la fiecare dintre ei un toiag conform casei părinților lor, dintre toți prinții lor conform casei părinților lor douăsprezece toiege; scrie numele fiecărui bărbat pe toiagul său.
 Și să scrii numele lui Aaron pe toiagul lui Levi, pentru ca un singur toiag să fie pentru capul casei părinților lor.
 Și să le pui în tabernacolul întâlnirii înaintea mărturiei, unde mă voi întâlni cu voi.
@@ -4241,21 +4256,6 @@ Vorbește copiilor lui Israel și ia de la fiecare dintre ei un toiag conform ca
 Și Moise a făcut precum DOMNUL i-a poruncit, astfel a făcut.
 Și copiii lui Israel i-au spus lui Moise, zicând: Iată, murim, pierim, pierim cu toții.
 Oricine se apropie de tabernacolul DOMNULUI va muri; vom muri cu toții?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Și DOMNUL i-a spus lui Aaron: Tu și fiii tăi și casa tatălui tău cu tine veți purta nelegiuirea sanctuarului; și tu și fiii tăi cu tine veți purta nelegiuirea preoției voastre.
 Și pe frații tăi de asemenea din tribul lui Levi, tribul tatălui tău, să îi aduci cu tine, ca să se alăture ție și să îți servească, dar tu și fiii tăi cu tine să serviți înaintea tabernacolului mărturiei.
 Iar ei să păzească însărcinarea ta și însărcinarea întregului tabernacol, numai să nu se apropie de vasele sanctuarului și de altar, ca nici ei și nici voi de asemenea, să nu muriți.
@@ -4647,6 +4647,7 @@ Ci să aduceți ofrandă arsă, ofrandă făcută prin foc, de o aromă dulce DO
 Darul lor de mâncare și darurile lor de băutură pentru tauri, pentru berbeci și pentru miei, să fie conform cu numărul lor, conform rânduielii;
 Și un țap ca ofrandă pentru păcat; pe lângă ofranda arsă, neîncetată, și darul ei de mâncare și darul ei de băutură.
 Aceste lucruri să le faceți DOMNULUI în sărbătorile voastre rânduite, pe lângă promisiunile voastre și ofrandele de bună voie, pentru ofrandele voastre arse și pentru darurile voastre de mâncare și pentru darurile voastre de băutură și pentru ofrandele voastre de pace.
+Și Moise a spus copiilor lui Israel conform cu tot ceea ce DOMNUL i-a poruncit lui Moise.
 Și Moise a vorbit căpeteniilor triburilor referitor la copiii lui Israel, spunând: Acesta este lucrul pe care DOMNUL l-a poruncit.
 Dacă un bărbat face o promisiune DOMNULUI, sau face un jurământ ca să își lege sufletul cu o legătură; să nu rupă cuvântul său, să facă conform cu tot ceea ce iese din gura lui.
 Dacă de asemenea o femeie face o promisiune DOMNULUI și se leagă cu o legătură, fiind în casa tatălui ei, în tinerețea ei,
@@ -4663,7 +4664,6 @@ Fiecare promisiune și fiecare legătură prin legământ pentru a chinui suflet
 Dar dacă soțul ei deja a păstrat tăcerea față de ea, de la o zi la alta, atunci el întemeiază toate promisiunile ei, sau toate legăturile ei, care sunt asupra ei; el le confirmă, deoarece a păstrat tăcerea față de ea în ziua în care le-a auzit.
 Dar dacă el, în orice fel, le zădărnicește după ce le-a auzit, atunci el să poarte nelegiuirea ei.
 Acestea sunt statutele pe care DOMNUL le-a poruncit lui Moise, între un bărbat și soția sa, între tată și fiica sa, fiind în tinerețea ei în casa tatălui ei.
-
 Și DOMNUL i-a vorbit lui Moise, spunând:
 Răzbună pe copiii lui Israel asupra madianiților; și după aceasta vei fi adunat la poporul tău.
 Și Moise a vorbit poporului, spunând: Înarmați-vă câțiva dintre voi pentru război și ei să meargă împotriva madianiților și să răzbune pe DOMNUL asupra lui Madian.
@@ -5271,6 +5271,7 @@ Ia aminte şi ascultă toate aceste cuvinte pe care ţi le poruncesc, ca să î�
 Când DOMNUL Dumnezeul tău va stârpi dinaintea ta naţiunile la care mergi să le stăpâneşti şi să le alungi şi să locuieşti în ţara lor,
 Ia seama la tine însuţi să nu fii prins în cursă urmându-le lor, după ce vor fi nimicite dinaintea ta; şi să nu întrebi de dumnezeii lor, spunând: Cum au servit naţiunile acestea dumnezeilor lor? Tot astfel voi face şi eu.
 Tu să nu faci astfel DOMNULUI Dumnezeul tău, pentru că tot ce este urâciune înaintea DOMNULUI, ce urăşte el, ei au făcut dumnezeilor lor; căci chiar pe fiii lor şi pe fiicele lor i-au ars în foc pentru dumnezeii lor.
+Luaţi seama să faceţi orice lucru vă poruncesc, să nu adăugaţi la el, nici să nu scădeţi din el.
 Dacă se ridică printre voi un profet sau un visător de vise şi îţi dă un semn sau o minune,
 Şi se întâmplă semnul sau minunea despre care ţi-a vorbit, spunând: Să mergem după alţi dumnezei, pe care nu i-ai cunoscut şi să le servim,
 Să nu dai ascultare la cuvintele acelui profet sau acelui visător de vise, pentru că DOMNUL Dumnezeul vostru vă încearcă, pentru a şti dacă îl iubiţi pe DOMNUL Dumnezeul vostru cu toată inima voastră şi cu tot sufletul vostru.
@@ -5289,7 +5290,6 @@ Să loveşti pe locuitorii acelei cetăţi cu ascuţişul sabiei, distrugând-o 
 Şi să aduni toată prada ei în mijlocul străzii ei şi să arzi cu foc cetatea şi toată prada ei în întregime, pentru DOMNUL Dumnezeul tău şi ea să fie o movilă pentru totdeauna, să nu se mai construiască din nou.
 Şi nimic din lucrul blestemat să nu se lipească de mâna ta, ca DOMNUL să se întoarcă din înverşunarea furiei sale şi să îţi arate milă şi să aibă compasiune de tine şi să te înmulţească, precum a jurat părinţilor tăi;
 Când vei da ascultare la vocea DOMNULUI Dumnezeul tău, ca să păzeşti toate poruncile lui pe care ţi le poruncesc astăzi, ca să faci ce este drept în ochii DOMNULUI Dumnezeul tău.
-
 Voi sunteţi copiii DOMNULUI Dumnezeul vostru, să nu vă faceţi tăieturi, nici să nu faceţi chelie între ochi pentru un mort.
 Pentru că tu eşti un popor sfânt pentru DOMNUL Dumnezeul tău şi pe tine te-a ales să îi fii un popor deosebit, mai mult decât toate naţiunile care sunt pe faţa pământului.
 Să nu mănânci niciun lucru urâcios.
@@ -5499,6 +5499,7 @@ Dar fetei să nu îi faci nimic, asupra fetei nu este păcat demn de moarte, că
 Pentru că a găsit-o în câmp şi fata logodită a strigat şi nu a fost nimeni să o salveze.
 Dacă un bărbat găseşte o fată fecioară, care nu este logodită, şi o apucă şi se culcă cu ea şi sunt găsiţi,
 Atunci bărbatul care s-a culcat cu ea să dea tatălui fetei cincizeci de şekeli de argint şi ea să îi fie soţie, pentru că a înjosit-o, nu o poate lăsa în toate zilele sale.
+Un bărbat să nu ia pe soţia tatălui său, nici să nu ridice învelitoarea patului tatălui său.
 Cel care este rănit la testicule, sau îşi are mădularul retezat, să nu intre în adunarea DOMNULUI.
 Un bastard să nu intre în adunarea DOMNULUI, chiar până la a zecea generaţie a lui să nu intre în adunarea DOMNULUI.
 Un amonit sau moabit să nu intre în adunarea DOMNULUI, chiar până la a zecea generaţie a lor să nu intre în adunarea DOMNULUI, pentru totdeauna;
@@ -5524,7 +5525,6 @@ Dar dacă te vei feri să promiţi, nu va fi păcat în tine.
 Ceea ce a ieşit de pe buzele tale să ţii şi să împlineşti, adică o ofrandă de bunăvoie, precum ai promis DOMNULUI Dumnezeul tău, pe care ai promis-o cu gura ta.
 Când intri în via aproapelui tău poţi să mănânci struguri să te saturi după plăcerea ta; dar să nu pui în vasul tău.
 Când intri în holda aproapelui tău poţi să smulgi spicele cu mâna ta, dar să nu pui secera în holda aproapelui tău.
-
 Când un bărbat şi-a luat o soţie şi s-a căsătorit cu ea şi se întâmplă că ea nu găseşte favoare înaintea ochilor lui, pentru că el a găsit în ea ceva necurăţie, să îi scrie o carte de divorţ şi să i-o dea în mână şi să o trimită afară din casa lui.
 Şi după ce ea a plecat din casa lui, poate să se ducă şi să fie soţia altui bărbat.
 Şi dacă soţul de pe urmă o urăşte şi îi scrie o carte de divorţ şi i-o dă în mână şi o trimite afară din casa lui, sau dacă moare soţul de pe urmă, care şi-a luat-o de soţie,
@@ -5679,7 +5679,6 @@ De asemenea, fiecare boală şi fiecare plagă, care nu este scrisă în cartea 
 Şi viaţa ta va atârna în îndoială înaintea ta, şi te vei teme noaptea şi ziua şi nu vei avea siguranţă pentru viaţa ta,
 Dimineaţa vei spune: De ar fi seară! Şi seara vei spune: De ar voi Dumnezeu să fie dimineaţă! De teama inimii tale, de care te vei teme, şi de priveliştea, pe care ochii tăi o vor vedea.
 Şi DOMNUL te va întoarce în Egipt cu corăbii, pe calea despre care ţi-am vorbit: Să nu o mai vezi; şi acolo veţi fi vânduţi duşmanilor voştri ca robi şi roabe şi nimeni nu vă va cumpăra.
-
 Acestea sunt cuvintele legământului, pe care DOMNUL a poruncit lui Moise, ca să îl facă cu copiii lui Israel în ţara Moabului, în afară de legământul pe care l-a făcut cu ei în Horeb.
 Şi Moise a chemat pe tot Israelul şi le-a spus: Aţi văzut tot ce a făcut DOMNUL înaintea ochilor voştri în ţara Egiptului, lui Faraon şi tuturor servitorilor lui şi întregii lui ţări;
 Marile ispite pe care ochii tăi le-au văzut, semnele şi acele mari miracole,
@@ -5708,6 +5707,7 @@ Atunci ei vor spune: Pentru că au părăsit legământul DOMNULUI Dumnezeul pă
 Fiindcă au mers şi au servit altor dumnezei şi li s-au închinat, dumnezei pe care ei nu i-au cunoscut şi el nu li i-a dat,
 Şi mânia DOMNULUI s-a aprins împotriva acestei ţări, ca să aducă asupra ei toate blestemele care sunt scrise în această carte,
 Şi DOMNUL i-a dezrădăcinat din ţara lor în furie şi în mânie şi cu mare indignare şi i-a aruncat într-o altă ţară, ca în ziua aceasta.
+Lucrurile tainice aparţin DOMNULUI Dumnezeul nostru, dar cele revelate ne aparţin nouă şi copiilor noştri pentru totdeauna, ca să împlinim toate cuvintele acestei legi.
 Şi se va întâmpla, după ce vor veni peste tine toate lucrurile acestea, binecuvântarea şi blestemul, pe care le-am pus înaintea ta şi ţi le vei aminti printre toate naţiunile la care te va împrăştia DOMNUL Dumnezeul tău,
 Şi te vei întoarce la DOMNUL Dumnezeul tău şi vei asculta de vocea lui conform cu tot ce îţi poruncesc eu astăzi, cu toată inima ta şi cu tot sufletul tău, tu şi copiii tăi,
 Atunci DOMNUL Dumnezeul tău va întoarce pe captivii tăi şi va avea milă de tine şi te va întoarce şi te va aduna din nou dintre toate naţiunile, printre care te va fi împrăştiat DOMNUL Dumnezeul tău.
@@ -7772,6 +7772,7 @@ Dar băiatul nu știa nimic; numai Ionatan și David cunoșteau lucrul acesta.
 Și Ionatan a dat armele sale băiatului său și i-a spus: Du-te, du-le în cetate.
 Și imediat ce băiatul a plecat, David s-a ridicat dintr-un loc dinspre sud și a căzut cu fața la pământ și s-a plecat de trei ori; și s-au sărutat unul pe altul și au plâns unul cu altul, până când David l-a întrecut.
 Și Ionatan i-a spus lui David: Du-te în pace, pentru că am jurat amândoi în numele DOMNULUI, spunând: DOMNUL să fie între mine și tine și între sămânța mea și sămânța ta pentru totdeauna. Și s-a ridicat și a plecat; și Ionatan a mers în cetate.
+Și Ionatan i-a spus lui David: Du-te în pace, pentru că am jurat amândoi în numele DOMNULUI, spunând: DOMNUL să fie între mine și tine și între sămânța mea și sămânța ta pentru totdeauna. Și s-a ridicat și a plecat; și Ionatan a mers în cetate.
 Atunci David a venit la Nob, la preotul Ahimelec; și Ahimelec s-a îngrozit la întâlnirea cu David și i-a spus: De ce ești singur și niciun om cu tine?
 Și David i-a spus preotului Ahimelec: Împăratul mi-a poruncit un lucru și mi-a spus: Să nu știe niciun om despre lucrul pentru care te trimit și ce ți-am poruncit; și am rânduit pe servitorii mei în cutare și cutare loc.
 De aceea acum, ce ai la îndemână? Dă-mi cinci pâini în mâna mea, sau ce se găsește.
@@ -7787,7 +7788,6 @@ Astfel preotul i-a dat pâinea sfințită, pentru că nu era acolo altă pâine 
 Și și-a schimbat purtarea înaintea lor și s-a prefăcut nebun în mâinile lor și zgâria ușile porții și lăsa să îi curgă scuipatul pe barbă.
 Atunci Achiș a spus servitorilor săi: Iată, vedeți că omul este nebun, pentru ce atunci l-ați adus la mine?
 Am eu nevoie de oameni nebuni, că ați adus pe acesta să facă pe nebunul în prezența mea? Să intre acesta în casa mea?
-
 De aceea David a plecat de acolo și a scăpat în peștera Adulam; și când frații săi și toată casa tatălui său au auzit, au coborât acolo la el.
 Și toți cei strâmtorați și toți datornicii și toți nemulțumiții s-au adunat la el; și el a devenit căpetenie peste ei; și erau cu el cam patru sute de bărbați.
 Și David a plecat de acolo la Mițpa, în Moab; și a spus împăratului Moabului: Lasă pe tatăl meu și pe mama mea, te rog, să vină și să stea cu voi, până când voi ști ce va face Dumnezeu pentru mine.
@@ -7839,6 +7839,7 @@ Vedeți de aceea și cunoașteți toate locurile lui de pândă unde se ascunde 
 Și Saul mergea pe partea aceasta a muntelui și David și oamenii săi pe cealaltă parte a muntelui și David se grăbea să scape, de teama lui Saul, pentru că Saul și oamenii săi l-au încercuit pe David și pe oamenii săi ca să îi prindă.
 Dar a venit un mesager la Saul, spunând: Grăbește-te și vino, pentru că filistenii au invadat țara.
 De aceea Saul s-a întors de la urmărirea lui David și a mers împotriva filistenilor, de aceea au numit locul acela Sela-Hamahlecota.
+Și David s-a urcat de acolo și a locuit în întăriturile din En-Ghedi.
 Și s-a întâmplat, când s-a întors Saul de la urmărirea filistenilor, că i s-a spus, zicând: Iată, David este în pustiul En-Ghedi.
 Atunci Saul a luat trei mii de bărbați aleși din tot Israelul și a mers să îl caute pe David și pe oamenii săi pe stâncile caprelor sălbatice.
 Și a venit la staulele oilor lângă drum, unde era o peșteră; și Saul a intrat să își acopere picioarele și David și oamenii săi au rămas pe laturile peșterii.
@@ -7861,7 +7862,6 @@ Căci dacă un om găsește pe dușmanul său, îl va lăsa să meargă cu bine?
 Și acum, iată, știu bine că vei fi într-adevăr împărat și că împărăția lui Israel va fi întemeiată, în mâna ta.
 Jură-mi de aceea acum pe DOMNUL, că nu vei stârpi sămânța mea după mine și că nu vei nimici numele meu din casa tatălui meu.
 Și David i-a jurat lui Saul. Și Saul a mers acasă; dar David și oamenii săi s-au urcat în fortăreață.
-
 Și Samuel a murit; și toți israeliții s-au adunat și l-au plâns și l-au înmormântat în casa lui, la Rama. Și David s-a ridicat și a coborât în pustiul Paran.
 Și era în Maon un bărbat, a cărui averi erau în Carmel; și acest bărbat era foarte bogat și avea trei mii de oi și o mie de capre; și își tundea oile în Carmel.
 Și numele bărbatului era Nabal; și numele soției sale, Abigail; și ea era o femeie cu o bună înțelegere și cu o înfățișare frumoasă; dar bărbatul era arogant și rău în lucrurile sale; și el era din casa lui Caleb.
@@ -8511,6 +8511,7 @@ Dar orice ar fi, a spus el, lasă-mă să alerg. Și Ioab i-a spus: Aleargă. At
 Și împăratul i-a spus: Dă-te la o parte și stai în picioare aici. Și s-a dat la o parte și a stat în picioare pe loc.
 Și, iată, a venit Cuși; și Cuși a spus: Am vești pentru domnul meu, împăratul; fiindcă DOMNUL te-a răzbunat în această zi de toți cei care se ridicaseră împotriva ta.
 Și împăratul i-a spus lui Cuși: Este tânărul Absalom în siguranță? Și Cuși a răspuns: Dușmanii domnului meu împăratul și toți cei care se ridică împotriva ta pentru a te vătăma, fie precum este acel tânăr.
+Și împăratul a fost foarte mișcat și a urcat sus în camera de deasupra porții și a plâns; și pe când mergea, spunea astfel: O, fiul meu Absalom, fiul meu, fiul meu Absalom! De ar fi voit Dumnezeu, aș fi murit pentru tine. O, Absalom, fiul meu, fiul meu!
 Și i s-a spus lui Ioab: Iată, împăratul plânge și jelește după Absalom.
 Și victoria în acea zi a fost prefăcută în jale pentru tot poporul; fiindcă poporul a auzit spunându-se în acea zi cum împăratul era mâhnit pentru fiul său.
 Și poporul s-a furișat în acea zi înăuntrul cetății, cum se furișează un popor care este rușinat când fuge în bătălie.
@@ -8554,7 +8555,6 @@ Atunci împăratul a mers la Ghilgal și Chimham a mers cu el; și tot poporul l
 Și, iată, toți bărbații lui Israel au venit la împărat și i-au spus: De ce te-au furat frații noștri, bărbații lui Iuda, și au adus pe împărat și casa lui și pe toți oamenii lui David cu el, peste Iordan?
 Și toți bărbații lui Iuda au răspuns bărbaților lui Israel: Pentru că împăratul ne este rudă apropiată; de ce atunci v-ați mâniat din cauza acestui lucru? Am mâncat noi ceva pe cheltuiala împăratului? Sau ne-a dat el vreun dar?
 Și bărbații lui Israel au răspuns bărbaților lui Iuda și au spus: Noi avem zece părți la împărat și de asemenea mai mult drept în David decât voi; de ce atunci ne-ați disprețuit, încât sfatul nostru să nu fie cel dintâi în aducerea înapoi a împăratului nostru? Și cuvintele bărbaților lui Iuda au fost mai aspre decât cuvintele bărbaților lui Israel.
-
 Și s-a întâmplat să fie acolo un om al lui Belial, al cărui nume era Șeba, fiul lui Bicri, un beniamit; și el a sunat din trâmbiță și a spus: Noi nu avem parte în David, nici nu avem moștenire în fiul lui Isai; fiecare om la corturile sale, Israele.
 Astfel, fiecare bărbat din Israel a încetat să meargă după David și l-au urmat pe Șeba, fiul lui Bicri; dar bărbații lui Iuda s-au lipit de împăratul lor, de la Iordan chiar până la Ierusalim.
 Și David a venit acasă în Ierusalim; și împăratul a luat pe cele zece femei concubinele lui, pe care le lăsase pentru a păzi casa și le-a pus sub pază și le-a hrănit, dar nu a intrat la ele. Astfel ele au fost închise până în ziua morții lor, trăind în văduvie.
@@ -8865,6 +8865,20 @@ Iosafat, fiul lui Paruah, în Isahar;
 Şimei, fiul lui Ela, în Beniamin;
 Gheber, fiul lui Uri, era în ţara Galaad, în ţara lui Sihon, împăratul amoriţilor, şi a lui Og, împăratul Basanului, şi el era singurul ofiţer în ţară.
 Iuda şi Israel erau mulţi, ca nisipul care este lângă mare ca mulţime, mâncând şi bând şi bucurându-se.
+Şi Solomon a domnit peste toate împărăţiile de la râu până la ţara filistenilor şi până la graniţa Egiptului; ei au adus daruri şi i-au servit lui Solomon în toate zilele vieţii sale.
+Şi proviziile lui Solomon pentru o zi erau treizeci de măsuri de floarea făinii şi şaizeci de măsuri de făină,
+Zece boi graşi şi douăzeci de boi de pe păşuni şi o sută de oi, în afară de cerbi şi de căprioare şi de ciute şi de păsări îngrăşate.
+Pentru că el avea stăpânire peste toată regiunea de această parte a râului: de la Tifsah chiar până la Gaza, peste toţi împăraţii de această parte a râului; şi avea pace în fiecare parte de jur împrejurul lui.
+Şi Iuda şi Israel au locuit în siguranţă, fiecare sub via sa şi sub smochinul său, de la Dan până la Beer-Şeba, în toate zilele lui Solomon.
+Şi Solomon avea patruzeci de mii de iesle de cai pentru carele sale şi douăsprezece mii de călăreţi.
+Şi acei ofiţeri se îngrijeau de merinde pentru împăratul Solomon şi pentru toţi cei care veneau la masa împăratului Solomon, fiecare în luna sa; nu le lipsea nimic.
+Orz de asemenea şi paie pentru cai şi dromaderi le aduceau la locul unde erau ofiţerii, fiecare conform poruncii lui.
+Şi Dumnezeu i-a dat lui Solomon înţelepciune şi foarte multă înţelegere şi o inimă largă, ca nisipul care este pe ţărmul mării.
+Şi înţelepciunea lui Solomon a întrecut înţelepciunea tuturor copiilor ţării din est şi toată înţelepciunea Egiptului.
+Pentru că el era mai înţelept decât toţi oamenii; decât Etan ezrahitul şi Heman şi Calcol şi Darda, fiii lui Mahol; şi faima lui era în toate naţiunile de jur împrejur.
+Şi a rostit trei mii de proverbe; şi cântările lui au fost o mie cinci.
+Şi a vorbit despre copaci, de la cedrul care este în Liban chiar până la isopul care răsare din zid; a vorbit de asemenea despre animale şi despre păsări şi despre târâtoare şi despre peşti.
+Şi au venit dintre toate popoarele să audă înţelepciunea lui Solomon, de la toţi împăraţii pământului, care auziseră de înţelepciunea lui.
 Şi Hiram, împăratul Tirului, i-a trimis pe servitorii săi la Solomon, pentru că auzise că îl unseseră împărat în locul tatălui său; căci Hiram îl iubise întotdeauna pe David.
 Şi Solomon a trimis la Hiram, spunând:
 Cunoşti că David, tatăl meu, nu a putut să construiască o casă pentru numele DOMNULUI Dumnezeul său din cauza războaielor care erau în jurul său de fiecare parte, până când DOMNUL i-a pus sub talpa picioarelor sale.
@@ -8883,20 +8897,6 @@ Astfel Hiram i-a dat lui Solomon lemne de cedru şi lemne de brad conform cu toa
 În afară de mai marii ofiţeri ai lui Solomon care erau peste lucrare, el avea trei mii trei sute, care conduceau poporul care lucra în lucrare.
 Şi împăratul a poruncit şi ei au adus pietre mari, pietre de preţ şi pietre cioplite, pentru a pune temelia casei.
 Şi constructorii lui Solomon şi constructorii lui Hiram şi pietrarii le-au cioplit; astfel ei au pregătit lemnele şi pietrele pentru a construi casa.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Şi s-a întâmplat în al patru sute optzecilea an după ce copiii lui Israel au ieşit din ţara Egiptului, în al patrulea an al domniei lui Solomon peste Israel, în luna Ziv, care este a doua lună, că el a început construirea casei DOMNULUI.
 Şi casa pe care împăratul Solomon a construit-o pentru DOMNUL, lungimea acesteia era de şaizeci de coţi şi lăţimea acesteia de douăzeci de coţi şi înălţimea acesteia de treizeci de coţi.
 Şi porticul în faţa templului casei era de douăzeci de coţi în lungime, conform lăţimii casei; şi de zece coţi era lăţimea acestuia în faţa casei.
@@ -9524,6 +9524,7 @@ Astfel, Ahab a adormit cu părinţii săi; şi Ahazia, fiul său, a domnit în l
 Şi Iosafat, fiul lui Asa, a început să domnească peste Iuda în al patrulea an al lui Ahab, împăratul lui Israel.
 Iosafat avea treizeci şi cinci de ani când a început să domnească şi a domnit douăzeci şi cinci de ani în Ierusalim. Şi numele mamei lui era Azuba, fiica lui Şilhi.
 Şi el a umblat în toate căile lui Asa, tatăl său; şi nu s-a abătut de la împlinirea lor, făcând ceea ce era drept în ochii DOMNULUI; totuşi înălţimile nu au fost îndepărtate, fiindcă poporul încă oferea şi ardea tămâie pe înălţimi.
+Şi el a umblat în toate căile lui Asa, tatăl său; şi nu s-a abătut de la împlinirea lor, făcând ceea ce era drept în ochii DOMNULUI; totuşi înălţimile nu au fost îndepărtate, fiindcă poporul încă oferea şi ardea tămâie pe înălţimi.
 Şi Iosafat a făcut pace cu împăratul lui Israel.
 Şi restul faptelor lui Iosafat şi puterea sa pe care a arătat-o şi cum s-a războit, nu sunt ele scrise în cartea cronicilor împăraţilor lui Iuda?
 Şi rămăşiţa de sodomiţi, care rămăsese din zilele tatălui său, Asa, a alungat-o din ţară.
@@ -9534,7 +9535,6 @@ Atunci i-a spus Ahazia, fiul lui Ahab, lui Iosafat: Să meargă servitorii mei c
 Ahazia, fiul lui Ahab, a început să domnească peste Israel în Samaria în anul al şaptesprezecelea al lui Iosafat, împăratul lui Iuda, şi a domnit doi ani peste Israel.
 Şi el a făcut ce este rău în ochii DOMNULUI şi a umblat în calea tatălui său şi în calea mamei sale şi în calea lui Ieroboam, fiul lui Nebat, care făcuse pe Israel să păcătuiască;
 Fiindcă a servit lui Baal şi i s-a închinat şi l-a provocat la mânie pe DOMNUL Dumnezeul lui Israel, conform cu tot ce făcuse tatăl său.
-
 Și după moartea lui Ahab, Moab s-a răzvrătit împotriva lui Israel.
 Și Ahazia a căzut printre zăbrele în camera lui de sus care era în Samaria și s-a îmbolnăvit; și a trimis mesageri și le-a spus: Duceți-vă, întrebați pe Baal-Zebub, dumnezeul Ecronului, dacă mă voi reface din această boală.
 Dar îngerul DOMNULUI i-a spus lui Ilie tișbitul: Ridică-te, urcă-te să întâmpini pe mesagerii împăratului Samariei și spune-le: Nu pentru că nu este Dumnezeu în Israel, mergeți voi să întrebați pe Baal-Zebub, dumnezeul Ecronului?
@@ -9851,6 +9851,7 @@ Dar preotul Iehoiada a poruncit căpeteniilor peste o sută și ofițerilor oșt
 Și tot poporul țării a intrat în casa lui Baal și au dărâmat-o; altarele lui și chipurile lui le-au spart în bucăți și l-au ucis pe Matan, preotul lui Baal, înaintea altarelor. Și preotul a rânduit ofițeri peste casa DOMNULUI.
 Și a luat pe conducătorii peste o sută și pe căpetenii și garda și tot poporul țării; și l-au coborât pe împărat de la casa DOMNULUI și au venit pe calea porții gărzii casei împăratului. Și el a șezut pe tronul împăraților.
 Și tot poporul țării s-a bucurat și cetatea era liniștită; și pe Atalia o uciseseră cu sabia lângă casa împăratului.
+Ioas era în vârstă de șapte ani când a început să domnească.
 În anul al șaptelea al lui Iehu, Ioas a început să domnească; și el a domnit patruzeci de ani în Ierusalim. Și numele mamei lui era Țibia, din Beer-Șeba.
 Și Ioas a făcut ceea ce era drept înaintea ochilor DOMNULUI în toate zilele în care l-a instruit Iehoiada preotul.
 Dar înălțimile nu au fost îndepărtate; poporul încă sacrifica și ardea tămâie pe înălțimi.
@@ -9872,7 +9873,6 @@ Atunci Hazael, împăratul Siriei, s-a urcat și a luptat împotriva Gatului și
 Și restul faptelor lui Ioas și tot ce a făcut, nu sunt ele scrise în cartea cronicilor împăraților lui Iuda?
 Și servitorii lui s-au ridicat și au uneltit și l-au ucis pe Ioas în casa Milo, care coboară la Sila.
 Fiindcă Iozacar, fiul lui Șimeat, și Iozabad, fiul lui Șomer, servitorii săi, l-au lovit și el a murit; și l-au îngropat cu părinții săi în cetatea lui David; și Amația, fiul său, a domnit în locul său.
-
 În anul al douăzeci și treilea al lui Ioas, fiul lui Ahazia, împăratul lui Iuda, Ioahaz, fiul lui Iehu, a început să domnească peste Israel, în Samaria, și a domnit șaptesprezece ani.
 Și a făcut ce este rău înaintea ochilor DOMNULUI și a urmat păcatele lui Ieroboam, fiul lui Nebat, care a făcut pe Israel să păcătuiască; nu s-a depărtat de ele.
 Și mânia DOMNULUI s-a aprins împotriva lui Israel, și el i-a dat în mâna lui Hazael, împăratul Siriei, și în mâna lui Ben-Hadad, fiul lui Hazael, în toate zilele lor.
@@ -10456,21 +10456,6 @@ Fiindcă au căzut mulți uciși, deoarece războiul era de la Dumnezeu. Și au 
 Și aceștia erau capii casei părinților lor, chiar Efer și Ișei și Eliel și Azriel și Ieremia și Hodavia și Iahdiel, războinici viteji, bărbați faimoși și capi ai casei părinților lor.
 Și au încălcat legea împotriva Dumnezeului părinților lor și au mers curvind după dumnezeii poporului țării, pe care Dumnezeu l-a nimicit înaintea lor.
 Și Dumnezeul lui Israel a stârnit duhul lui Pul, împăratul Asiriei, și duhul lui Tilgat-Pilneser, împăratul Asiriei, și i-a dus, chiar pe rubeniți și pe gadiți și jumătatea tribului lui Manase și i-a adus la Halah și la Habor și la Hara și la râul Gozan, până în această zi.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Fiii lui Levi: Gherșon, Chehat și Merari.
 Și fiii lui Chehat: Amram, Ițehar și Hebron și Uziel.
 Și copiii lui Amram: Aaron și Moise și Miriam. De asemenea fiii lui Aaron: Nadab și Abihu, Eleazar și Itamar.
@@ -10537,6 +10522,21 @@ Fiilor lui Merari le-a fost dat prin sorț, prin toate familiile lor, din tribul
 Și copiii lui Israel au dat leviților aceste cetăți cu toate împrejurimile lor.
 Și le-au dat prin sorț din tribul copiilor lui Iuda și din tribul copiilor lui Simeon și din tribul copiilor lui Beniamin, aceste cetăți, care sunt numite pe numele lor.
 Și rămășița familiilor fiilor lui Chehat avea cetăți din ținuturile lor din tribul lui Efraim.
+Și le-au dat, dintre cetățile de scăpare, Sihem în muntele Efraim cu împrejurimile ei; au dat de asemenea Ghezer cu împrejurimile ei,
+Și Iochmeam cu împrejurimile ei și Bet-Horon cu împrejurimile ei,
+Și Aialon cu împrejurimile ei și Gat-Rimon cu împrejurimile ei;
+Și din jumătatea tribului lui Manase: Aner cu împrejurimile ei și Bileam cu împrejurimile ei, pentru familia din rămășița fiilor lui Chehat.
+Fiilor lui Gherșom li s-au dat din familia jumătății tribului lui Manase, Golan în Basan cu împrejurimile ei și Aștarot cu împrejurimile ei;
+Și din tribul lui Isahar: Chedeș cu împrejurimile ei, Dabarat cu împrejurimile ei;
+Și Ramot cu împrejurimile ei și Anem cu împrejurimile ei;
+Și din tribul lui Așer: Mașal cu împrejurimile ei și Abdon cu împrejurimile ei;
+Și Hucoc cu împrejurimile ei și Rehob cu împrejurimile ei;
+Și din tribul lui Neftali: Chedeș, în Galileea, cu împrejurimile ei și Hamon cu împrejurimile ei și Chiriataim cu împrejurimile ei.
+Restului copiilor lui Merari le-a fost dat din tribul lui Zabulon: Rimon cu împrejurimile ei, Tabor cu împrejurimile ei;
+Și de partea cealaltă a Iordanului lângă Ierihon, pe partea de est a Iordanului, le-a fost dat din a tribului lui Ruben, Bețer în pustiu cu împrejurimile ei și Iahța cu împrejurimile ei,
+Chedemot, de asemenea, cu împrejurimile ei și Mefaat cu împrejurimile ei;
+Și din tribul lui Gad: Ramot în Galaad cu împrejurimile ei și Mahanaim cu împrejurimile ei,
+Și Hesbon cu împrejurimile ei și Iaezer cu împrejurimile ei.
 Și fiii lui Isahar erau: Tola și Pua, Iașub și Șimron, patru.
 Și fiii lui Tola: Uzi și Refaia și Ieriel și Iahmai și Ibsam și Șemuel, capii casei tatălui lor, din Tola au fost războinici viteji în generațiile lor; al căror număr era în zilele lui David douăzeci și două de mii șase sute.
 Și fiii lui Uzi: Izrahia; și fiii lui Izrahia: Mihail și Obadia și Ioel, Ișia, cinci, cu toții bărbați de seamă.
@@ -10726,6 +10726,7 @@ Eliel și Obed și Iaasiel, mesobaitul.
 Erau înarmați cu arcuri și puteau folosi și mâna dreaptă și cea stângă în aruncare de pietre și trăgând săgeți din arc, erau dintre frații lui Saul, al lui Beniamin.
 Mai marele era Ahiezer, apoi Ioaș, fiii lui Șemaa din Ghibea; și Ieziel și Pelet, fiii lui Azmavet; și Beraca și Iehu, antotitul;
 Și Ismaia din Gabaon, un războinic printre cei treizeci și peste cei treizeci; și Ieremia și Iahaziel și Iohanan și Iozabad din Ghederot,
+Și Ismaia din Gabaon, un războinic printre cei treizeci și peste cei treizeci; și Ieremia și Iahaziel și Iohanan și Iozabad din Ghederot,
 Eluzai și Ierimot și Bealia și Șemaria și Șefatia harofitul,
 Elcana și Iesia și Azareel și Ioezer și Iașobeam, coreiți,
 Și Ioela și Zebadia, fiii lui Ieroham din Ghedor.
@@ -10762,7 +10763,6 @@ Din Zabulon, cei care au pornit la bătălie, deprinși la război, cu toate une
 Toți acești bărbați de război, care puteau sta umăr la umăr, au venit cu toată inima la Hebron, pentru a-l face pe David împărat peste tot Israelul; și de asemenea tot restul Israelului erau într-o singură inimă pentru a-l face pe David împărat.
 Și acolo au fost cu David trei zile, mâncând și bând; fiindcă frații lor le pregătiseră.
 Mai mult, cei care erau aproape de ei, spre Isahar și Zabulon și Neftali, au adus pâine pe măgari și pe cămile și pe catâri și pe boi și carne, mâncare, turte de smochine și grămezi de stafide și vin și untdelemn și boi și oi din abundență, fiindcă era bucurie în Israel.
-
 Și David s-a sfătuit cu căpeteniile miilor și a sutelor și cu fiecare conducător.
 Și David a spus întregii adunări a lui Israel: Dacă vi se pare bine și dacă este de la DOMNUL Dumnezeul nostru, să trimitem peste tot la frații noștri de jur împrejur, care sunt rămași în toată țara lui Israel și cu ei de asemenea la preoți și la leviți care sunt în cetățile și împrejurimile lor, să se adune la noi;
 Și să aducem din nou chivotul Dumnezeului nostru la noi, fiindcă nu am cerut sfat de la el în zilele lui Saul.
@@ -11214,7 +11214,6 @@ Atunci Solomon a venit de la înălțimea care era la Gabaon, de dinaintea taber
 Și împăratul a făcut argintul și aurul la Ierusalim la fel ca pietrele, și cedrii i-a făcut ca pe sicomorii care sunt în vale, din abundență.
 Și Solomon a avut cai aduși din Egipt și in împletit, comercianții împăratului primeau inul împletit cu un preț.
 Și au mers și au adus din Egipt un car pentru șase sute de șekeli de argint și un cal pentru o sută cincizeci; și astfel au adus ei cai pentru toți împărații hitiților și pentru împărații Siriei, prin mijloacele lor.
-
 Și Solomon a hotărât să construiască o casă pentru numele DOMNULUI și o casă pentru împărăția sa.
 Și Solomon a numărat șaptezeci de mii de bărbați să poarte sarcini și optzeci de mii să cioplească piatră la munte și trei mii șase sute să îi supravegheze.
 Și Solomon a trimis la Hiram, împăratul Tirului, spunând: Așa cum te-ai purtat cu David, tatăl meu, și i-ai trimis cedri să își construiască o casă în care să locuiască, tot astfel poartă-te cu mine.
@@ -11232,6 +11231,7 @@ Fiul unei femei dintre fiicele lui Dan, și tatăl său a fost un bărbat din Ti
 Și, de aceea, grâul și orzul, untdelemnul și vinul, despre care domnul meu a vorbit, să îl trimită servitorilor săi;
 Și vom tăia lemn din Liban, cât de mult ai nevoie; și ți-l vom aduce pe plute, pe mare, la Iafo; și tu îl vei duce până la Ierusalim.
 Și Solomon a numărat pe toți străinii care erau în țara lui Israel, după numărătoarea cu care David, tatăl său, i-a numărat; și s-au găsit o sută cincizeci și trei de mii șase sute.
+Și a pus pe șaptezeci de mii dintre ei să fie purtători de sarcini și optzeci de mii să fie cioplitori, la munte, și trei mii șase sute supraveghetori, să pună poporul la muncă.
 Atunci Solomon a început construirea casei DOMNULUI la Ierusalim, pe muntele Moria, unde DOMNUL i s-a arătat lui David, tatăl său, în locul pe care David l-a pregătit în aria lui Ornan iebusitul.
 Și a început să construiască în a doua zi a lunii a doua, în al patrulea an al domniei lui.
 Și în acestea Solomon a fost instruit pentru construirea casei lui Dumnezeu: lungimea în coți, după prima măsură, era șaizeci de coți și lățimea douăzeci de coți;
@@ -11478,7 +11478,6 @@ Astfel copiii lui Israel au fost supuși de acea dată și copiii lui Iuda au î
 Și Ieroboam nu a mai avut putere în zilele lui Abiia; și DOMNUL l-a lovit și el a murit.
 Dar Abiia s-a întărit și s-a căsătorit cu paisprezece soții și a născut douăzeci și doi de fii și șaisprezece fiice.
 Și restul faptelor lui Abiia și căile lui și spusele lui, sunt scrise în istoria profetului Ido.
-
 Astfel Abiia a adormit cu părinții săi și l-au îngropat în cetatea lui David; și Asa, fiul său, a domnit în locul său. În zilele lui, țara a fost liniștită zece ani.
 Și Asa a făcut ceea ce era bine și drept în ochii DOMNULUI Dumnezeul său,
 Căci a îndepărtat altarele dumnezeilor străini și înălțimile și a spart statuile și a retezat dumbrăvile;
@@ -11493,6 +11492,7 @@ Atunci Asa a ieșit împotriva lui și s-a desfășurat pentru bătălie în val
 Astfel DOMNUL a lovit pe etiopieni înaintea lui Asa și înaintea lui Iuda, și etiopienii au fugit.
 Și Asa și poporul care era cu el i-au urmărit până la Gherar; și mulți dintre etiopieni au fost doborâți, încât nu și-au mai recăpătat puterea, fiindcă au fost nimiciți înaintea DOMNULUI și înaintea oștirii sale; iar ei au dus multă pradă.
 Și au lovit toate cetățile din jurul Gherarului, fiindcă frica de DOMNUL a venit peste ei; și au prădat toate cetățile, căci era foarte multă pradă în ele.
+Au lovit de asemenea corturile vitelor și au dus oi și cămile din abundență și s-au întors la Ierusalim.
 Și Duhul lui Dumnezeu a venit peste Azaria, fiul lui Oded;
 Și el a ieșit să îl întâmpine pe Asa și i-a spus: Ascultați-mă, Asa și tot Iuda și Beniamin! DOMNUL este cu voi, cât timp sunteți cu el; și dacă îl căutați, el va fi găsit de voi; dar dacă îl părăsiți, el vă va părăsi.
 Și pentru o lungă perioadă, Israel a fost fără adevăratul Dumnezeu și fără un preot învățător și fără lege.
@@ -12362,12 +12362,6 @@ După ei a reparat Țadoc, fiul lui Imer, în dreptul casei lui. După el a repa
 După el au reparat Hanania, fiul lui Șelemia, și Hanun al șaselea fiu al lui Țalaf, o altă bucată. După el a reparat Meșulam, fiul lui Berechia, în dreptul camerei lui.
 După el a reparat Malchiia, fiul aurarului, până la locul netinimilor și al comercianților, în dreptul porții Mifcad și până la urcușul colțului.
 Și între urcușul colțului, la poarta oilor, au reparat aurarii și comercianții.
-
-
-
-
-
-
 Dar s-a întâmplat că, atunci când Sanbalat a auzit că noi am construit zidul, s-a înfuriat și s-a aprins mult și a batjocorit pe iudei.
 Și a vorbit înaintea fraților săi și a armatei Samariei și a spus: Ce fac acești iudei slabi? Se vor întări ei? Vor sacrifica ei? Vor termina ei într-o zi? Vor reînvia ei pietrele din grămezile de moloz care sunt arse?
 Și Tobia amonitul era lângă el și a spus: Ceea ce ei construiesc dacă doar o vulpe s-ar urca, ar dărâma zidul lor de piatră.
@@ -12385,6 +12379,12 @@ De aceea am pus în locurile mai de jos în spatele zidului și în locurile mai
 Și s-a întâmplat, când dușmanii noștri au auzit că ni s-a făcut cunoscut și că Dumnezeu făcuse sfatul lor de nimic, că noi ne-am întors cu toții la zid, fiecare la lucrarea sa.
 Și s-a întâmplat, de atunci înainte, că jumătate din servitorii mei lucrau în lucrare și cealaltă jumătate din ei purtau deopotrivă sulițele, scuturile și arcurile și armurile; și conducătorii erau în spatele întregii case a lui Iuda.
 Cei care construiau zidul și cei care purtau poveri, cu cei care încărcau, fiecare cu o mână lucra în lucrare și cu cealaltă ținea o armă.
+Deoarece cei care construiau, fiecare își avea sabia lui încinsă la șold și astfel construia. Și cel care suna din trâmbiță era lângă mine.
+Și am spus nobililor și conducătorilor și restului poporului: Lucrarea este mare și întinsă și noi suntem împrăștiați pe zid, departe unul de altul.
+Oriunde veți auzi sunetul trâmbiței, să vă adunați într-acolo la noi; Dumnezeul nostru va lupta pentru noi.
+Astfel noi munceam în lucrare; și jumătate din ei purtau sulițele de la ridicarea dimineții până când stelele apăreau.
+Tot astfel în acel timp am spus poporului: Fiecare cu servitorul său să găzduiască în Ierusalim, ca noaptea să ne fie gardă, și ziua să muncească.
+Astfel nici eu, nici frații mei, nici servitorii mei, nici bărbații de gardă care mă urmau, niciunul dintre noi nu ne-am dezbrăcat de hainele noastre, fiecare se dezbrăca doar pentru spălare.
 Și a fost un strigăt mare al poporului și al soțiilor lor împotriva fraților lor iudei.
 Fiindcă erau unii care spuneau: Noi, fiii noștri și fiicele noastre, suntem mulți; de aceea trebuie să luăm grâne pentru ei, ca să mâncăm și să trăim.
 Erau de asemenea unii care spuneau: Noi am ipotecat pământurile noastre, viile noastre și casele noastre, ca să cumpărăm grâne, din cauza foametei.
@@ -12490,11 +12490,11 @@ Aceștia și-au căutat înregistrarea printre cei care au fost socotiți prin g
 Și Tirșata le-a spus să nu mănânce din lucrurile preasfinte, până nu va sta în picioare un preot cu Urim și Tumim.
 Toată adunarea împreună era de patruzeci și două de mii trei sute șaizeci,
 În afară de servitorii lor și de servitoarele lor, dintre care erau șapte mii trei sute treizeci și șapte; și aveau două sute patruzeci și cinci de cântăreți și cântărețe.
-Caii lor, șapte sute treizeci și șase; catârii lor, două sute patruzeci și cinci;
-Cămilele lor, patru sute treizeci și cinci; șase mii șapte sute douăzeci de măgari.
+Caii lor, șapte sute treizeci și șase; catârii lor, două sute patruzeci și cinci; Cămilele lor, patru sute treizeci și cinci; șase mii șapte sute douăzeci de măgari.
 Și unii dintre mai marii părinților au dat pentru lucrare. Tirșata a dat pentru tezaur o mie de drahme de aur, cincizeci de oale, cinci sute treizeci de haine preoțești.
 Și unii dintre mai marii părinților au dat pentru tezaurul lucrării douăzeci de mii de drahme de aur și două mii două sute de mine de argint.
 Și ceea ce restul poporului a dat a fost douăzeci de mii de drahme de aur și două mii două sute de mine de argint și șaizeci și șapte de haine preoțești.
+Astfel preoții și leviții și portarii și cântăreții și unii din popor și netinimii și tot Israelul au locuit în cetățile lor; și când a venit luna a șaptea, copiii lui Israel erau în cetățile lor.
 Și tot poporul s-a adunat ca un singur om, în strada, care era în fața porții apelor; și ei i-au vorbit lui Ezra, scribul, să aducă el cartea legii lui Moise, pe care DOMNUL o poruncise lui Israel.
 Și Ezra, preotul, a adus legea înaintea adunării, atât a bărbaților cât și a femeilor și a tuturor celor care puteau auzi cu înțelegere, în cea dintâi zi a lunii a șaptea.
 Și a citit din ea în fața străzii care era înaintea porții apelor de dimineață până la amiază, înaintea bărbaților și a femeilor și a celor care puteau înțelege; și urechile întregului popor erau atente la cartea legii.
@@ -12550,6 +12550,7 @@ Nici împărații noștri, prinții noștri, preoții noștri, nici părinții n
 Fiindcă ei nu ți-au servit în împărăția lor și în marea ta bunătate pe care le-ai dat-o și în țara cea întinsă și grasă pe care ai dat-o înaintea lor, nici nu s-au întors de la lucrările lor rele.
 Iată, noi suntem servitori în această zi; și în țara pe care ai dat-o părinților noștri să mănânce rodul ei și bunătățile ei, iată, noi suntem servitori în ea;
 Și aceasta dă mult venit împăraților pe care i-ai pus peste noi din cauza păcatelor noastre; de asemenea ei au stăpânire peste trupurile noastre și peste vitele noastre după plăcerea lor și noi suntem în mare strâmtorare.
+Și pentru toate acestea noi facem un legământ statornic și îl scriem; și prinții noștri, leviții și preoții noștri îl sigilează.
 Acum, cei care l-au sigilat au fost: Neemia Tirșata, fiul lui Hacalia, și Zedechia,
 Seraia, Azaria, Ieremia,
 Pașhur, Amaria, Malchiia,
@@ -12589,7 +12590,6 @@ De asemenea pe întâii născuți ai fiilor noștri și ai vitelor noastre, prec
 Și ca să aducem cele dintâi roade ale aluatului nostru și ofrandele noastre și rodul a tot felul de pomi, din vin și din untdelemn, la preoți, în camerele casei Dumnezeului nostru; și zeciuielile pământului nostru leviților, ca ei, leviții, să poată avea zeciuielile în toate cetățile aratului nostru.
 Și preotul, fiul lui Aaron, să fie cu leviții când leviții iau zeciuieli; și leviții să aducă zeciuiala zeciuielilor la casa Dumnezeului nostru, în camere, la casa tezaurului.
 Căci copiii lui Israel și copiii lui Levi vor aduce darul din grâne, din vin nou și din untdelemn, în camere, unde sunt vasele sanctuarului și preoții care servesc și portarii și cântăreții; și nu vom părăsi casa Dumnezeului nostru.
-
 Și conducătorii poporului locuiau la Ierusalim; restul poporului de asemenea au aruncat sorți, pentru a aduce pe unul din zece să locuiască în Ierusalim cetatea sfântă și nouă părți să locuiască în alte cetăți.
 Și poporul a binecuvântat pe toți oamenii, care s-au oferit de bunăvoie să locuiască la Ierusalim.
 Acum, aceștia sunt mai marii provinciei care au locuit în Ierusalim; dar în cetățile lui Iuda au locuit fiecare în stăpânirea sa în cetățile lor, adică, Israel, preoții, și leviții și netinimii și copiii servitorilor lui Solomon.
@@ -13031,7 +13031,7 @@ Ce este omul să îl preamărești? Și să îți apleci inima peste el?
 Cât timp nu te vei depărta de mine, nici nu mă vei lăsa în pace până ce îmi voi fi înghițit scuipatul?
 Am păcătuit, ce să îți fac, păzitorule de oameni? De ce m-ai pus ca semn împotriva ta, astfel încât sunt o povară pentru mine însumi?
 Și de ce nu îmi ierți fărădelegea și nu îmi iei nelegiuirea? Căci acum voi dormi în țărână; și mă vei căuta dimineața, dar nu voi mai fi.
-A tunci Bildad șuhitul a răspuns și a zis:
+Atunci Bildad șuhitul a răspuns și a zis:
 Cât vei mai vorbi aceste lucruri? Și cât timp vor fi cuvintele gurii tale ca un vânt puternic?
 Pervertește Dumnezeu judecata? Sau pervertește Atotputernicul dreptatea?
 Dacă ai tăi copii au păcătuit împotriva lui și el i-a lepădat pentru fărădelegea lor;
@@ -13120,7 +13120,7 @@ Poți tu prin cercetare să găsești pe Dumnezeu? Poți afla până la desăvâ
 Este la fel de înaltă ca cerul; ce poți tu face? Mai adâncă decât iadul; ce poți tu cunoaște?
 Măsura ei este mai lungă decât pământul și mai largă decât marea.
 Dacă el retează și închide, sau adună, atunci cine îl poate împiedica?
-Pentru că el cunoaște oamenii deșerți și vede stricăciunea; nu va lua el aminte la ea?
+Pentru că el cunoaște oamenii deșerți și vede stricăciunea; nu va lua el aminte la ea ?
 Căci omul deșert ar fi înțelept, deși omul se naște ca mânzul unei măgărițe sălbatice.
 Dacă îți pregătești inima și îți întinzi mâinile spre el,
 Dacă este nelegiuire în mâna ta, pune-o departe și să nu locuiască stricăciunea în corturile tale.
@@ -13828,7 +13828,7 @@ Apele sunt ascunse precum cu o piatră și fața adâncului este înghețată.
 Poți tu lega dulcile influențe ale Pleiadelor, sau poți dezlega legăturile Orionului?
 Poți scoate Mazarotul la timpul său? Sau poți conduce Arcturus cu fiii săi?
 Cunoști tu rânduielile cerului, poți așeza domnia lui pe pământ?
-Îți poți ridica vocea până la nori, ca mulțime de ape să te acopere?
+Îți poți ridica vocea până la nori, ca mulțime de ape să te acopere ?
 Poți trimite fulgere, ca să meargă și să îți spună: Iată-ne?
 Cine a pus înțelepciune în rărunchi, sau cine a dat înțelegere inimii?
 Cine poate număra norii în înțelepciune, sau cine poate opri burdufurile cerului,
@@ -13890,14 +13890,6 @@ Se întinde sub copacii umbroși, la adăpostul trestiei și al mlaștinilor.
 Copacii umbroși îl acoperă cu umbra lor; sălciile pârâului îl înconjoară.
 Iată, bea un râu și nu se grăbește; se încrede că poate seca Iordanul în gura sa.
 El îl ia la ochi; nasul lui străpunge prin capcane.
-
-
-
-
-
-
-
-
 Poți trage afară leviatanul cu un cârlig, sau limba lui cu o frânghie ce o lași jos?
 Poți pune un cârlig în nasul lui, sau să găurești falca lui cu o țeapă?
 Își va înmulți el multe cereri către tine, îți va vorbi blând?
@@ -13924,6 +13916,14 @@ Straturile cărnii sale sunt alipite împreună, ele sunt ferme în ele însele;
 Inima lui este la fel de fermă ca o piatră; da, așa de tare ca o bucată din piatra de jos a morii.
 Când se ridică, cei puternici se tem, ei se purifică din cauza distrugerii.
 Sabia celui ce îl lovește nu ține, nici sulița, nici lancea, nici tunica de zale.
+El consideră fierul ca paiul și arama ca lemnul putred.
+Săgeata nu îl pune pe fugă; pietrele de praștie sunt prefăcute de el în miriște.
+Lăncile sunt socotite ca miriște, el râde la scuturarea suliței.
+Pietre ascuțite sunt sub el; el împrăștie lucruri ascuțite peste mlaștină.
+El face adâncul să fiarbă ca o oală; el face marea asemenea unui vas de unsoare.
+El face după el să strălucească o cărare; cineva ar gândi că adâncul este cărunt.
+Pe pământ nu este nimic asemenea lui, făcut să nu aibă frică.
+El privește toate lucrurile înalte; este împărat peste toți copiii mândriei.
 Atunci Iov i-a răspuns DOMNULUI și a zis:
 Știu că poți face totul și că niciun gând nu poate fi ținut de la tine.
 Cine este cel ce ascunde sfatul fără cunoaștere? De aceea am spus ce nu am înțeles; lucruri prea minunate pentru mine, pe care nu le-am cunoscut.
@@ -13959,6 +13959,7 @@ Tu îi vei zdrobi cu un toiag de fier și îi vei sparge în bucăți ca pe vasu
 De aceea fiți înțelepți împăraților; instruiți-vă voi judecători ai pământului.
 Serviți DOMNULUI cu teamă și bucurați-vă tremurând.
 Sărutați pe Fiul ca să nu se mânie și să pieriți pe cale, când furia lui abia s-a aprins. Binecuvântați sunt toți cei ce își pun încrederea în el.
+
 DOAMNE, cât s-au înmulțit cei ce mă tulbură! Mulți sunt cei ce se ridică împotriva mea.
 Mulți spun despre sufletul meu: Nu este ajutor pentru el la Dumnezeu. Selah.
 Dar tu, DOAMNE, ești un scut pentru mine; gloria mea și cel ce îmi înalță capul.
@@ -14049,7 +14050,6 @@ Cei stricați vor fi întorși în iad împreună cu toate națiunile care uită
 Căci cei nevoiași nu vor fi uitați întotdeauna; speranța celor săraci nu va pieri pentru totdeauna.
 Ridică-te, DOAMNE, să nu învingă omul; să fie judecați păgânii înaintea ta.
 Umple-i de groază, DOAMNE, ca națiunile să știe că ele însele sunt doar oameni. Selah.
-
 De ce stai departe, DOAMNE? De ce te ascunzi în timpuri de necaz?
 Cel stricat, în mândria lui, persecută pe sărac, să fie ei prinși în planurile pe care și le-au închipuit.
 Fiindcă cel stricat se fălește cu dorința inimii lui și binecuvântează pe cel lacom, pe care DOMNUL îl detestă.
@@ -14075,6 +14075,7 @@ DOMNUL este în templul său sfânt, tronul DOMNULUI este în cer; ochii lui pri
 DOMNUL încearcă pe cel drept, dar pe cel stricat și pe cel ce iubește violența, sufletul lui îi urăște.
 Peste cei stricați el va ploua cu capcane, foc și pucioasă și o groaznică furtună, aceasta va fi partea paharului lor.
 Căci DOMNUL cel drept iubește dreptatea, înfățișarea lui privește pe cei integri.
+
 Ajută DOAMNE, fiindcă cel evlavios se duce, fiindcă dispar cei credincioși dintre copiii oamenilor.
 Ei vorbesc deșertăciune, fiecare cu aproapele său, ei vorbesc cu buze lingușitoare și cu o inimă prefăcută.
 DOMNUL va stârpi toate buzele lingușitoare și limba care vorbește lucruri trufașe,
@@ -14088,8 +14089,7 @@ Până când vei uita de mine, DOAMNE? Pentru totdeauna? Până când îți vei 
 Până când voi ține sfat în sufletul meu, având zilnic întristare în inima mea? Până când va fi înălțat peste mine dușmanul meu?
 Ia aminte și ascultă-mă, DOAMNE Dumnezeul meu; luminează-mi ochii, ca nu cumva să dorm somnul morții;
 Ca nu cumva să spună dușmanul meu: L-am învins, și cei ce mă tulbură să se bucure când sunt clătinat.
-Dar m-am încrezut în mila ta, inima mea se va bucura în salvarea ta.
-Voi cânta DOMNULUI, pentru că mi-a făcut mult bine.
+<range>
 Nebunul a spus în inima lui: Nu este Dumnezeu. Sunt corupți și au făcut fapte scârboase, niciunul nu face binele.
 DOMNUL a privit din cer peste copiii oamenilor, să vadă dacă sunt unii care înțeleg și caută pe Dumnezeu.
 Toți s-au abătut, toți împreună s-au murdărit, nu este niciunul care să facă binele, nu, niciunul măcar.
@@ -14128,6 +14128,7 @@ Asemenea unui leu lacom de prada lui și precum un leu tânăr pândind în locu
 Ridică-te, DOAMNE, dezamăgește-l, aruncă-l jos, eliberează sufletul meu de cel stricat, care este sabia ta,
 De oamenii care sunt mâna ta, DOAMNE, de oamenii lumii, care își au partea în această viață și a căror pântece îl umpli cu comoara ta ascunsă; ei sunt plini de copii și își lasă restul averii la pruncii lor.
 Cât despre mine, îți voi privi fața în dreptate; mă voi sătura, când mă trezesc, cu chipul tău.
+
 Te voi iubi, DOAMNE, tăria mea.
 DOMNUL este stânca mea și fortăreața mea și eliberatorul meu; Dumnezeul meu, tăria mea, în care mă voi încrede; pavăza mea și cornul salvării mele și turnul meu înalt.
 Voi chema pe DOMNUL, care este demn de laudă, astfel voi fi salvat din mâna dușmanilor mei.
@@ -14249,14 +14250,13 @@ Pentru că împărăția este a DOMNULUI și el este guvernatorul peste națiuni
 Toți cei grași pe pământ vor mânca și se vor închina, toți cei ce coboară în țărână se vor pleca înaintea lui și nimeni nu își poate ține în viață sufletul.
 O sămânță îi va servi, îi va fi socotită Domnului ca generație.
 Ei vor veni și vor vesti dreptatea lui unui popor ce se va naște, că el a făcut aceasta.
-
 DOMNUL este păstorul meu, nu voi duce lipsă de nimic.
 El mă culcă în pășuni verzi, mă conduce lângă ape liniștite.
 El îmi înviorează sufletul, mă conduce în cărările dreptății din cauza numelui său.
 Chiar dacă umblu prin valea umbrei morții, nu mă voi teme de niciun rău, căci tu ești cu mine; toiagul tău și nuiaua ta, ele mă mângâie.
 Tu întinzi masa înaintea mea în fața dușmanilor mei; îmi ungi capul cu untdelemn; și paharul meu se revarsă.
 Da, bunătatea și îndurarea mă vor urma în toate zilele vieții mele și voi locui în casa DOMNULUI pentru totdeauna.
-AL DOMNULUI este pământul și plinătatea lui, lumea și cei ce locuiesc în ea.
+Al DOMNULUI este pământul și plinătatea lui, lumea și cei ce locuiesc în ea.
 Fiindcă l-a fondat peste mări și l-a întemeiat peste potopuri.
 Cine va urca la muntele DOMNULUI? Sau cine se va ridica la locul său sfânt?
 Cel ce are mâini nevinovate și o inimă pură; cel ce nu și-a înălțat sufletul spre deșertăciune, nici nu a jurat înșelător.
@@ -14334,6 +14334,7 @@ Vocea DOMNULUI cutremură pustia; DOMNUL cutremură pustia Cades.
 Vocea DOMNULUI face cerboaicele să fete și dezgolește pădurile, și în templul lui fiecare vorbește despre gloria sa.
 DOMNUL șade peste potop; da, DOMNUL șade Împărat pentru totdeauna.
 DOMNUL va da putere poporului său; DOMNUL va binecuvânta pe poporul său cu pace.
+
 Te voi preamări, DOAMNE, fiindcă m-ai înălțat și nu i-ai lăsat pe dușmanii mei să se bucure de mine.
 DOAMNE Dumnezeul meu, am strigat către tine și m-ai vindecat.
 DOAMNE, ai ridicat sufletul meu din mormânt; m-ai ținut în viață, ca să nu cobor în groapă.
@@ -14371,7 +14372,6 @@ Binecuvântat fie DOMNUL, fiindcă mi-a arătat minunata lui bunătate într-o c
 Și am spus în graba mea: Sunt stârpit dinaintea ochilor tăi, totuși ai auzit vocea cererilor mele când am strigat către tine.
 Iubiți pe DOMNUL, voi toți sfinții lui, fiindcă DOMNUL păstrează pe cei credincioși și răsplătește din plin pe înfăptuitorul mândru.
 Încurajați-vă și el vă va întări inima, voi toți care sperați în DOMNUL.
-
 Binecuvântat este cel a cărui fărădelege este iertată, al cărui păcat este acoperit.
 Binecuvântat este omul căruia DOMNUL nu îi impută nelegiuirea și în al cărui duh nu este viclenie.
 Când tăceam, oasele mele îmbătrâneau prin răcnetul meu cât era ziua de lungă.
@@ -14405,6 +14405,7 @@ Pentru a scăpa sufletul lor de la moarte și pentru a-i ține în viață pe ti
 Sufletul nostru așteaptă pe DOMNUL, el este ajutorul nostru și scutul nostru.
 Da, inima noastră se va bucura în el, pentru că ne-am încrezut în numele lui sfânt.
 Mila ta, DOAMNE, să fie peste noi, după cum sperăm în tine.
+
 Voi binecuvânta pe DOMNUL întotdeauna, lauda lui va fi continuu în gura mea.
 Sufletul meu se va făli în DOMNUL, cei umili vor asculta și se vor veseli.
 Preamăriți pe DOMNUL împreună cu mine, și împreună să înălțăm numele lui.
@@ -14427,7 +14428,6 @@ Multe sunt nenorocirile celui drept, dar DOMNUL îl eliberează din toate.
 El păzește toate oasele lui, niciunul din ele nu este frânt.
 Răul îl va ucide pe cel stricat și cei ce urăsc pe cel drept vor fi pustiiți.
 DOMNUL răscumpără sufletul servitorilor săi și niciunul dintre cei ce se încred în el nu va fi pustiit.
-
 Pledează în cauza mea, DOAMNE, cu cei ce se ceartă cu mine, luptă-te împotriva celor ce luptă împotriva mea.
 Apucă scut și platoșă și ridică-te în ajutorul meu.
 Scoate de asemenea lancea și închide calea înaintea celor ce mă persecută; spune sufletului meu: Eu sunt salvarea ta.
@@ -14456,6 +14456,7 @@ Să nu spună în inimile lor: Ah, astfel ne-ar plăcea; să nu spună: L-am în
 Să fie rușinați și încurcați împreună cei ce se bucură la vătămarea mea, să fie îmbrăcați cu rușine și dezonoare cei ce se preamăresc împotriva mea.
 Să se veselească și să strige de bucurie cei ce se desfată în cauza mea dreaptă; da, să spună ei continuu: DOMNUL să fie preamărit, el care are plăcere în prosperitatea servitorului său.
 Și limba mea va vorbi despre dreptatea ta și despre lauda ta toată ziua.
+
 Fărădelegea celui stricat spune înăuntrul inimii mele, că nu este teamă de Dumnezeu înaintea ochilor lui.
 Pentru că el se flatează în propriii lui ochi, până când nelegiuirea lui se arată demnă de ură.
 Cuvintele gurii lui sunt nelegiuire și înșelătorie, el a încetat a fi înțelept și a face bine.
@@ -14468,7 +14469,6 @@ Căci la tine este fântâna vieții, în lumina ta vom vedea lumină.
 O, prelungește bunătatea ta iubitoare celor ce te cunosc și dreptatea ta celor integri în inimă.
 Nu lăsa piciorul mândriei să vină împotriva mea și nu lăsa mâna celor stricați să mă alunge.
 Acolo sunt căzuți lucrătorii nelegiuirii, sunt aruncați jos și nu vor fi în stare să se ridice.
-
 Nu te îngrijora din cauza făcătorilor de rău, nici nu fi invidios împotriva lucrătorilor nelegiuirii.
 Căci degrabă vor fi cosiți ca iarba și se vor ofili ca iarba verde.
 Încrede-te în DOMNUL și fă binele; astfel vei locui în țară și într-adevăr vei fi hrănit.
@@ -14509,6 +14509,7 @@ Totuși a trecut și, iată, el nu mai este, da, l-am căutat, dar nu a putut fi
 Dar călcătorii de lege vor fi nimiciți împreună, sfârșitul celor stricați va fi stârpit.
 Dar salvarea celor drepți este a DOMNULUI, el este puterea lor în timpul tulburării.
 Și DOMNUL îi va ajuta și îi va elibera; îi va elibera de cei stricați și îi va salva pentru că se încred în el.
+
 DOAMNE, nu mă mustra în furia ta, nici nu mă pedepsi în nemulțumirea ta încinsă.
 Fiindcă săgețile tale se înfig adânc în mine și mâna ta mă apasă tare.
 Nu este sănătate în carnea mea din cauza mâniei tale; nici nu este odihnă în oasele mele din cauza păcatului meu.
@@ -14589,12 +14590,12 @@ Totuși DOMNUL va porunci bunătatea sa iubitoare în timpul zilei și noaptea c
 Voi spune lui Dumnezeu stânca mea: De ce m-ai uitat? De ce umblu jelind sub oprimarea dușmanului?
 Precum cu o sabie în oasele mele dușmanii mei mă ocărăsc, în timp ce îmi spun zilnic: Unde este Dumnezeul tău?
 De ce ești doborât, sufletul meu? Și de ce ești neliniștit în mine? Speră în Dumnezeu, căci încă îl voi lăuda, pe el, care este sănătatea înfățișării mele și Dumnezeul meu.
-
 Judecă-mă, Dumnezeule, și pledează în cauza mea împotriva unei națiuni neevlavioase; O, eliberează-mă de omul înșelător și nedrept.
 Pentru că tu ești Dumnezeul puterii mele, de ce mă lepezi? De ce umblu jelind sub oprimarea dușmanului?
 O, trimite lumina ta și adevărul tău să mă conducă; ele să mă ducă la muntele tău cel sfânt și la tabernacolele tale.
 Atunci voi merge la altarul lui Dumnezeu, la Dumnezeul meu cu multă veselie; da, cu harpă te voi lăuda, Dumnezeule, Dumnezeul meu.
 De ce ești doborât, sufletul meu? Și de ce ești neliniștit în mine? Speră în Dumnezeu, căci încă eu îl voi lăuda, pe el, sănătatea înfățișării mele și Dumnezeul meu.
+
 Noi am auzit cu urechile noastre, Dumnezeule, părinții noștri ne-au spus ce lucrare ai făcut în zilele lor, în timpurile din vechime.
 Cum ai alungat pe păgâni cu mâna ta și i-ai sădit; cum ai chinuit popoarele și le-ai alungat.
 Căci nu prin sabia lor au luat țara în stăpânire, nici brațul lor nu i-a salvat, ci dreapta ta și brațul tău și lumina înfățișării tale, deoarece le-ai arătat favoare.
@@ -14697,7 +14698,6 @@ Căci nu va duce nimic cu el când moare, gloria sa nu va coborî după el.
 Deși în timp ce a trăit și-a binecuvântat sufletul, și oamenii te vor lăuda când îți faci bine,
 El va merge la generația părinților săi; ei nu vor vedea niciodată lumină.
 Omul în onoare și fără înțelegere este ca animalele care pier.
-
 Dumnezeul cel puternic, DOMNUL, a vorbit și a chemat pământul de la răsăritul soarelui până la apusul lui.
 Dumnezeu a strălucit din Sion, desăvârșirea frumuseții.
 Dumnezeul nostru va veni și nu va tăcea, un foc va mistui înaintea lui și va fi o mare furtună împrejurul lui.
@@ -14721,6 +14721,8 @@ Când ai văzut un hoț, te-ai învoit cu el și ai fost părtaș cu adulterii.
 Ai făcut acestea iar eu am tăcut; te-ai gândit că am fost întru totul ca tine, dar te voi mustra și voi pune lucrurile în ordine înaintea ochilor tăi.
 Acum luați aminte la aceasta, voi, care uitați pe Dumnezeu, ca să nu vă sfâșii și să nu fie nimeni să vă elibereze.
 Oricine oferă laudă mă glorifică; și celui ce își rânduiește purtarea îi voi arăta salvarea lui Dumnezeu.
+
+
 Ai milă de mine, Dumnezeule, conform bunătății tale iubitoare, conform mulțimii îndurărilor tale blânde șterge fărădelegile mele.
 Spală-mă pe deplin de nelegiuirea mea și curăță-mă de păcatul meu.
 Căci îmi recunosc fărădelegile și păcatul meu este totdeauna înaintea mea.
@@ -14752,13 +14754,13 @@ Iată, acesta este bărbatul care nu a făcut din Dumnezeu puterea lui, ci s-a �
 Dar eu sunt ca un măslin verde în casa lui Dumnezeu; mă încred în mila lui Dumnezeu pentru totdeauna și întotdeauna.
 Te voi lăuda pentru totdeauna, pentru că ai făcut aceasta, și voi aștepta numele tău, pentru că este bun înaintea sfinților tăi.
 
-
 Nebunul a spus în inima lui: Nu este Dumnezeu. Corupți sunt ei și au făcut nelegiuiri scârboase, nu este niciunul care face binele.
 Dumnezeu a privit din cer peste copiii oamenilor, să vadă dacă este vreunul care să înțeleagă, care să caute pe Dumnezeu.
 Fiecare a mers înapoi, toți împreună au devenit murdari; nu este niciunul care să facă binele, niciunul măcar.
 Nu au lucrătorii nelegiuirii cunoaștere? Cei care mănâncă pe poporul meu cum mănâncă pâine nu au chemat pe Dumnezeu.
 Acolo unde nu era spaimă, au fost ei în mare spaimă, fiindcă Dumnezeu a împrăștiat oasele celui ce așază tabăra împotriva ta, tu i-ai făcut de rușine pentru că Dumnezeu i-a disprețuit.
 O, de ar veni salvarea lui Israel din Sion! Când Dumnezeu aduce înapoi pe poporul său din captivitate, Iacob se va bucura și Israel se va veseli.
+
 
 Salvează-mă, Dumnezeule, prin numele tău și judecă-mă prin puterea ta.
 Ascultă-mi rugăciunea, Dumnezeule; deschide urechea la cuvintele gurii mele.
@@ -14767,7 +14769,6 @@ Iată, Dumnezeu este ajutorul meu, Domnul este cu cei ce îmi susțin sufletul.
 Va întoarce răul asupra dușmanilor mei, stârpește-i în adevărul tău.
 De bunăvoie îți voi sacrifica ție; voi lăuda numele tău, DOAMNE, fiindcă este bun.
 Căci el m-a eliberat din toată tulburarea și ochiul meu și-a văzut dorința împlinită asupra dușmanilor mei.
-
 
 Deschide urechea la rugăciunea mea, Dumnezeule; și nu te ascunde de cererea mea.
 Dă-mi atenție și ascultă-mă; jelesc în plângerea mea și fac zgomot,
@@ -14849,6 +14850,7 @@ Să rătăcească în sus și în jos după mâncare și să poarte pică dacă 
 Dar eu voi cânta despre puterea ta; da, dimineața, voi cânta despre mila ta, căci ai fost apărarea mea și locul meu de scăpare în ziua tulburării mele.
 Puterea mea, ție îți voi cânta, căci Dumnezeu este apărarea mea și Dumnezeul milei mele.
 
+
 Dumnezeule, ne-ai lepădat, ne-ai împrăștiat, ai fost nemulțumit; întoarce-te din nou spre noi.
 Ai cutremurat pământul; l-ai despicat, vindecă-i spărturile, căci se zguduie.
 Ai arătat poporului tău lucruri grele, ne-ai făcut să bem vinul înmărmuririi.
@@ -14861,7 +14863,6 @@ Cine mă va duce în cetatea cea tare? Cine mă va conduce în Edom?
 Nu voiești tu, Dumnezeule, care ne-ai lepădat? Și tu, Dumnezeule, care nu ai ieșit cu armatele noastre?
 Dă-ne ajutor în timp de tulburare, fiindcă zadarnic este ajutorul omului.
 Prin Dumnezeu vom lucra vitejește, căci el va călca în picioare pe dușmanii noștri.
-
 
 Ascultă strigătul meu, Dumnezeule; dă atenție la rugăciunea mea.
 De la marginea pământului voi striga către tine, când inima îmi este copleșită, condu-mă la stânca ce este mai înaltă decât mine.
@@ -14921,7 +14922,6 @@ Tu adăpi brazdele lui, îi așezi bulgării; îl înmoi cu ploi, îi binecuvân
 Tu încoronezi anul cu bunătatea ta și cărările tale picură grăsime.
 Ele picură peste pășunile pustiei și colinele se bucură de fiecare parte.
 Pășunile sunt îmbrăcate cu turme; văile de asemenea sunt acoperite cu grâne; da, ele strigă de bucurie și cântă.
-
 Înălțați sunet de bucurie către Dumnezeu, tot pământul.
 Cântați onoarea numelui său, faceți glorioasă lauda lui.
 Spuneți lui Dumnezeu: Ce înfricoșător ești tu în lucrările tale! Prin măreția puterii tale dușmanii tăi ți se vor supune.
@@ -14942,6 +14942,7 @@ Către el am strigat cu gura mea și el a fost preamărit cu limba mea.
 Dacă iau aminte la nelegiuire în inima mea, Domnul nu mă va asculta.
 Dar, într-adevăr, Dumnezeu m-a auzit; a dat atenție la vocea rugăciunii mele.
 Binecuvântat fie Dumnezeu, care nu a respins rugăciunea mea, nici mila lui de la mine.
+
 Dumnezeu să fie milostiv cu noi și să ne binecuvânteze; și să facă să strălucească fața lui peste noi; Selah.
 Ca să fie cunoscută calea ta pe pământ, sănătatea ta salvatoare printre toate națiunile.
 Să te laude popoarele, Dumnezeule; să te laude toate popoarele.
@@ -15028,7 +15029,6 @@ Să fie rușinați și încurcați cei ce îmi caută sufletul, să fie întorș
 Să fie întorși înapoi ca o recompensă a rușinii lor cei ce spun: Aha, aha!
 Să se bucure toți cei ce te caută și să se veselească în tine și să spună continuu cei ce iubesc salvarea ta: Dumnezeu să fie preamărit.
 Dar eu sunt sărac și nevoiaș, grăbește-te la mine, Dumnezeule, tu ajutorul meu și scăparea mea; DOAMNE, nu întârzia.
-
 În tine, DOAMNE, îmi pun încrederea, să nu fiu dat niciodată de rușine!
 Eliberează-mă în dreptatea ta și lasă-mă să scap, apleacă-ți urechea spre mine și salvează-mă.
 Fii tu locuința mea tare, la care să alerg întotdeauna; ai dat poruncă să mă salvezi, căci tu ești stânca mea și fortăreața mea.
@@ -15124,6 +15124,7 @@ Respectă legământul, căci locurile întunecate ale pământului sunt pline d
 Nu lăsa pe cel oprimat să se întoarcă rușinat; cel sărac și nevoiaș să laude numele tău.
 Ridică-te, Dumnezeule, pledează în cauza ta; amintește-ți cum omul nebun te ocărăște zilnic.
 Nu uita vocea dușmanilor tăi, tumultul acelora ce se ridică împotriva ta crește continuu.
+
 Ție Dumnezeule, îți aducem mulțumiri, ție îți aducem mulțumiri; lucrările tale minunate vestesc că numele tău este aproape.
 Când voi primi adunarea voi judeca cu integritate.
 Pământul și toți locuitorii lui sunt topiți; eu susțin stâlpii lui. Selah.
@@ -15168,7 +15169,6 @@ Norii au revărsat apă, cerurile au trimis un sunet; săgețile tale de asemene
 Vocea tunetului tău a fost în cer, fulgerele au luminat lumea, pământul a tremurat și s-a zguduit.
 Calea ta este în mare și cărarea ta în apele mari și urmele pașilor tăi nu sunt cunoscute.
 Ți-ai condus poporul ca pe o turmă prin mâna lui Moise și a lui Aaron.
-
 Deschide urechea, poporul meu, la legea mea, aplecați-vă urechile la cuvintele gurii mele.
 Îmi voi deschide gura în parabolă, voi rosti vorbe adânci din vechime,
 Pe care noi le-am auzit și le-am cunoscut și pe care părinții noștri ni le-au spus.
@@ -15254,6 +15254,7 @@ De ce să spună păgânii: Unde este Dumnezeul lor? Să fie el cunoscut printre
 Să ajungă geamătul prizonierului înaintea ta; conform măreției puterii tale păstrează pe cei ce sunt rânduiți să moară.
 Și întoarce vecinilor noștri de șapte ori în sânul lor, ocara lor, cu care te-au ocărât, Doamne.
 Așa că noi, poporul tău și oile pășunii tale, îți vom aduce mulțumiri pentru totdeauna, vom vesti lauda ta din generație în generație.
+
 Deschide urechea Păstorul lui Israel, tu, care conduci pe Iosif ca pe o turmă; tu, care locuiești între heruvimi, strălucește!
 Stârnește-ți puterea înaintea lui Efraim și Beniamin și Manase și vino, salvează-ne.
 Întoarce-ne, Dumnezeule, și fă să strălucească fața ta; și vom fi salvați.
@@ -15290,7 +15291,6 @@ O, dacă poporul meu mi-ar fi dat ascultare și Israel ar fi umblat în căile m
 Îndată aș fi supus pe dușmanii lor și mi-aș fi întors mâna împotriva potrivnicilor lor.
 Cei ce îl urăsc pe DOMNUL i s-ar fi supus, iar timpul lor ar fi dăinuit pentru totdeauna.
 El i-ar fi hrănit de asemenea cu grăsimea grâului, și te-aș fi săturat cu miere din stâncă.
-
 Dumnezeu stă în picioare în adunarea celor puternici; el judecă printre dumnezei.
 Până când veți judeca nedrept și veți părtini pe cei stricați? Selah.
 Apărați pe sărac și pe cei fără tată, faceți dreptate celui nenorocit și nevoiaș.
@@ -15299,6 +15299,7 @@ Ei nu știu, nici nu vor înțelege; umblă înainte în întuneric, toate funda
 Eu am spus: Sunteți dumnezei; și toți sunteți fii ai celui Preaînalt.
 Dar veți muri ca oameni și veți cădea ca unul dintre prinți.
 Ridică-te, Dumnezeule, judecă pământul, căci vei moșteni toate națiunile.
+
 Nu păstra tăcere, Dumnezeule, nu tăcea și nu te liniști, Dumnezeule.
 Căci, iată, dușmanii tăi fac tumult și cei ce te urăsc au înălțat capul.
 Au ținut sfat viclean împotriva poporului tău și s-au înțeles împotriva celor ascunși ai tăi.
@@ -15344,7 +15345,6 @@ Mila și adevărul s-au întâlnit; dreptatea și pacea s-au sărutat.
 Adevărul va țâșni din pământ și dreptatea va privi din cer.
 Da, DOMNUL va da ce este bun; și țara noastră își va da venitul.
 Dreptatea va merge înaintea lui; și ne va așeza pe calea pașilor săi.
-
 Apleacă-ți urechea, DOAMNE, ascultă-mă, căci sunt sărac și nevoiaș.
 Păstrează-mi sufletul, pentru că sunt sfânt, tu, Dumnezeul meu, salvează pe servitorul tău care se încrede în tine.
 Fii milostiv cu mine, Doamne, căci zilnic strig către tine.
@@ -15369,6 +15369,7 @@ Voi aminti despre Rahab și Babilon celor ce mă cunosc, iată, Filistia și Tir
 Și despre Sion se va spune: Acesta și acela s-a născut în ea, și însuși cel preaînalt o va întemeia.
 DOMNUL va număra, când va înscrie poporul, că acesta s-a născut acolo. Selah.
 Tot așa cântăreții și instrumentiștii vor fi acolo, toate izvoarele mele sunt în tine.
+
 DOAMNE Dumnezeul salvării mele, am strigat zi și noapte înaintea ta,
 Să ajungă rugăciunea mea înaintea ta, apleacă-ți urechea la strigătul meu,
 Fiindcă sufletul meu este plin de tulburări și viața mea se apropie de mormânt.
@@ -15440,7 +15441,6 @@ Doamne, unde sunt bunătățile tale iubitoare de mai înainte, pe care le-ai ju
 Amintește-ți, Doamne, ocara servitorilor tăi; că port în sânul meu ocara tuturor oamenilor tari;
 Ocara cu care dușmanii tăi au ocărât, DOAMNE; cu care au ocărât pașii unsului tău.
 Binecuvântat fie DOMNUL pentru totdeauna. Amin și Amin.
-
 Doamne, ai fost locuința noastră în toate generațiile.
 Înainte ca munții să se nască, sau chiar înainte să fi format pământul și lumea, chiar din veșnicie în veșnicie, tu ești Dumnezeu.
 Tu întorci pe om la nimicire și spui: Întoarceți-vă, copiii oamenilor.
@@ -15474,6 +15474,7 @@ Vei călca pe leu și viperă, pe leul tânăr și pe dragon îi vei călca în 
 Pentru că și-a pus dragostea în mine, de aceea îl voi scăpa, îl voi așeza în înalt, deoarece a cunoscut numele meu.
 Mă va chema și îi voi răspunde, voi fi cu el în tulburare; îl voi elibera și îl voi onora.
 Cu viață lungă îl voi sătura și îi voi arăta salvarea mea.
+
 Este un lucru bun să aduci mulțumiri DOMNULUI și să cânți laude numelui tău, cel Preaînalt,
 Să se arate bunătatea ta iubitoare dimineața și credincioșia ta în fiecare noapte;
 Pe un instrument cu zece coarde și pe psalterion, pe harpa cu sunet solemn.
@@ -15489,7 +15490,6 @@ Cel drept va înflori ca palmierul, va crește ca un cedru în Liban.
 Cei sădiți în casa DOMNULUI vor înflori în curțile Dumnezeului nostru.
 Ei vor aduce rod și la bătrânețe; vor fi grași și înfloritori;
 Ca să arate că DOMNUL este integru; el este stânca mea și nu este nedreptate în el.
-
 DOMNUL domnește, el este îmbrăcat cu maiestate; DOMNUL este îmbrăcat cu putere, cu care s-a încins el însuși; lumea de asemenea este întemeiată, ca să nu fie mișcată.
 Tronul tău este întemeiat din vechime, tu ești din eternitate.
 Potopurile au înălțat, DOAMNE, potopurile și-au înălțat vocile; potopurile își înalță valurile.
@@ -15585,6 +15585,7 @@ Pe oricine defăimează pe ascuns pe aproapele său îl voi stârpi, pe cel ce a
 Ochii mei vor fi peste cei credincioși din țară, ca să locuiască cu mine; cel ce umblă pe o cale desăvârșită, acela mă va servi.
 Cel ce lucrează înșelăciune nu va locui înăuntrul casei mele, cel ce spune minciuni nu va rămâne înaintea ochilor mei.
 La revărsatul zorilor voi nimici pe toți stricații din țară, ca să stârpesc pe toți înfăptuitorii stricați din cetatea DOMNULUI.
+
 Ascultă-mi rugăciunea, DOAMNE, și să ajungă strigătul meu până la tine.
 Nu îți ascunde fața de la mine în ziua tulburării; apleacă-ți urechea spre mine, în ziua când chem, răspunde-mi repede.
 Căci zilele mele sunt mistuite ca fumul și oasele mele sunt arse ca un tăciune.
@@ -15613,7 +15614,6 @@ Din vechime tu ai pus temelia pământului, și cerurile sunt lucrarea mâinilor
 Ele vor pieri, dar tu vei dăinui, da, toate se vor învechi precum o haină; ca pe un veșmânt le vei schimba și vor fi schimbate;
 Dar tu ești același și anii tăi nu vor avea sfârșit.
 Copiii servitorilor tăi vor dăinui, și sămânța lor va fi întemeiată, înaintea ta.
-
 Binecuvântează pe DOMNUL, sufletul meu și tot ce este înăuntrul meu, să binecuvânteze numele lui sfânt.
 Binecuvântează pe DOMNUL, sufletul meu, și nu uita niciuna din binefacerile lui,
 El, care iartă toate nelegiuirile tale, care vindecă toate bolile tale,
@@ -15807,6 +15807,7 @@ El varsă dispreț peste prinți și îi face să rătăcească în pustie, unde
 Totuși din nenorocire el așază pe cel sărac în înalt și îi face familii ca o turmă.
 Cei drepți vor vedea aceasta și se vor bucura și toată nelegiuirea își va închide gura.
 Oricine este înțelept și va lua seama la aceste lucruri, aceia vor înțelege bunătatea iubitoare a DOMNULUI.
+
 Dumnezeule, inima mea este hotărâtă; voi cânta și voi da laudă, chiar cu gloria mea.
 Trezește-te, psalterion și harpă, eu însumi mă voi trezi devreme.
 Te voi lăuda, DOAMNE, printre popoare și îți voi cânta laude printre națiuni.
@@ -15820,7 +15821,6 @@ Cine mă va duce în cetatea cea tare? Cine mă va conduce în Edom?
 Nu voiești tu, Dumnezeule, care ne-ai lepădat? Și nu voiești tu, Dumnezeule, să mergi înainte cu oștirile noastre?
 Dă-ne ajutor în timpul tulburării, fiindcă zadarnic este ajutorul omului.
 Prin Dumnezeu vom lucra vitejește, căci el va călca în picioare pe dușmanii noștri.
-
 Nu tăcea, Dumnezeul laudei mele,
 Pentru că gura celui stricat și gura celui înșelător sunt deschise împotriva mea, au vorbit împotriva mea cu o limbă mincinoasă.
 M-au încercuit de asemenea cu vorbe de ură și au luptat împotriva mea fără motiv.
@@ -15971,7 +15971,7 @@ Tu ne-ai poruncit să ținem stăruitor preceptele tale.
 O, de ar fi fost căile mele rânduite să țină statutele tale!
 Atunci nu mă voi rușina când voi respecta toate poruncile tale.
 Te voi lăuda cu o inimă dreaptă, după ce voi învăța judecățile tale drepte.
-Voi ține statutele tale, nu mă părăsi de tot. ב BET
+Voi ține statutele tale, nu mă părăsi de tot.
 Cu ce își va curăți un tânăr calea? Ținând seama la ea conform cuvântului tău.
 Cu întreaga mea inimă te-am căutat, nu mă lăsa să rătăcesc de la poruncile tale.
 Cuvântul tău l-am ascuns în inima mea, ca să nu păcătuiesc împotriva ta.
@@ -15979,7 +15979,7 @@ Binecuvântat ești tu, DOAMNE, învață-mă statutele tale.
 Cu buzele mele am vestit toate judecățile gurii tale.
 M-am bucurat în calea mărturiilor tale, cât în toate bogățiile.
 Voi medita la preceptele tale și voi lua seama la căile tale.
-Mă voi desfăta în statutele tale, nu voi uita cuvântul tău. ג GIMEL
+Mă voi desfăta în statutele tale, nu voi uita cuvântul tău.
 Fă mult bine servitorului tău, ca să trăiesc și să țin cuvântul tău.
 Deschide-mi ochii să văd lucrurile minunate din legea ta.
 Eu sunt străin pe pământ, nu ascunde poruncile tale de mine.
@@ -15987,7 +15987,7 @@ Sufletul meu se frânge de dorința pe care o are pentru judecățile tale tot t
 Tu ai mustrat pe cei mândri, care sunt blestemați, care rătăcesc de la poruncile tale.
 Îndepărtează de mine ocara și disprețul, fiindcă am păzit mărturiile tale.
 Prinți de asemenea au șezut și au vorbit împotriva mea, dar servitorul tău a meditat la statutele tale.
-Mărturiile tale de asemenea sunt desfătarea mea și sfătuitorii mei. ד DALET
+Mărturiile tale de asemenea sunt desfătarea mea și sfătuitorii mei.
 Sufletul meu se lipește de țărână, dă-mi viață conform cuvântului tău.
 Eu am vestit căile mele și tu m-ai ascultat, învață-mă statutele tale.
 Fă-mă să înțeleg calea preceptelor tale, astfel voi vorbi despre minunatele tale lucrări.
@@ -15995,7 +15995,7 @@ Sufletul meu se topește de întristare, întărește-mă conform cuvântului t�
 Îndepărtează de la mine calea minciunii și dă-mi cu har legea ta.
 Eu am ales calea adevărului, am pus judecățile tale înaintea mea.
 M-am lipit de mărturiile tale, DOAMNE, nu mă da de rușine.
-Voi alerga pe calea poruncilor tale, când îmi vei lărgi inima. ה HE
+Voi alerga pe calea poruncilor tale, când îmi vei lărgi inima.
 Învață-mă, DOAMNE, calea statutelor tale și o voi ține până la sfârșit.
 Dă-mi înțelegere și voi ține legea ta; da, o voi păzi cu întreaga mea inimă.
 Fă-mă să merg pe cărarea poruncilor tale, căci în ea îmi găsesc plăcere.
@@ -16003,7 +16003,7 @@ Apleacă-mi inima la mărturiile tale și nu la poftire.
 Abate ochii mei de la a privi deșertăciune; și dă-mi viață pe calea ta.
 Întemeiază cuvântul tău servitorului tău, care este devotat temerii de tine.
 Abate ocara mea de care mă tem, fiindcă judecățile tale sunt bune.
-Iată, am tânjit după preceptele tale, dă-mi viață în dreptatea ta. ו VAV
+Iată, am tânjit după preceptele tale, dă-mi viață în dreptatea ta.
 Lasă de asemenea îndurările tale și salvarea ta să vină la mine, DOAMNE, conform cuvântului tău.
 Astfel voi avea cu ce să răspund celui ce mă ocărăște, căci mă încred în cuvântul tău.
 Și nu lua cuvântul adevărului cu totul din gura mea, pentru că am sperat în judecățile tale.
@@ -16011,7 +16011,7 @@ Astfel voi ține legea ta continuu pentru totdeauna și întotdeauna.
 Și voi umbla în libertate, căci eu caut preceptele tale.
 Voi vorbi despre mărturiile tale de asemenea în fața împăraților și nu mă voi rușina.
 Și mă voi desfăta în poruncile tale, pe care le-am iubit.
-Mâinile mele de asemenea le voi înălța spre poruncile tale, pe care le-am iubit; și voi medita la statutele tale. ז ZAYIN
+Mâinile mele de asemenea le voi înălța spre poruncile tale, pe care le-am iubit; și voi medita la statutele tale.
 Amintește servitorului tău cuvântul, în care m-ai făcut să sper.
 Acesta îmi este mângâierea în necazul meu, căci cuvântul tău mi-a dat viață.
 Cei mândri m-au luat mult în derâdere, totuși nu m-am abătut de la legea ta.
@@ -16019,7 +16019,7 @@ Mi-am amintit de judecățile tale din vechime, DOAMNE, și m-am mângâiat.
 Groaza m-a cuprins din cauza celor stricați care părăsesc legea ta.
 Statutele tale au fost cântările mele în casa călătoriei mele.
 Noaptea mi-am amintit de numele tău, DOAMNE, și am ținut legea ta.
-Aceasta am avut, pentru că am ținut preceptele tale. ח HET
+Aceasta am avut, pentru că am ținut preceptele tale.
 Tu ești partea mea, DOAMNE, am spus că voi ține cuvintele tale.
 Am implorat favoarea ta cu întreaga mea inimă, fii milostiv față de mine conform cuvântului tău.
 M-am gândit la căile mele și mi-am întors picioarele spre mărturiile tale.
@@ -16027,7 +16027,7 @@ M-am grăbit și nu am întârziat să țin poruncile tale.
 Cetele celor stricați m-au jefuit, dar eu nu am uitat legea ta.
 La miezul nopții mă voi scula să îți aduc mulțumiri datorită judecăților tale drepte.
 Sunt tovarăș tuturor celor ce se tem de tine și celor ce țin preceptele tale.
-Pământul, DOAMNE, este plin de mila ta, învață-mă statutele tale. ט TET
+Pământul, DOAMNE, este plin de mila ta, învață-mă statutele tale.
 Tu te-ai purtat bine cu servitorul tău, DOAMNE, conform cuvântului tău.
 Învață-mă judecată bună și cunoaștere, căci am crezut poruncile tale.
 Înainte să fiu chinuit am rătăcit, dar acum am ținut cuvântul tău.
@@ -16035,7 +16035,7 @@ Tu ești bun și faci bine; învață-mă statutele tale.
 Cei mândri au născocit o minciună împotriva mea, dar voi ține preceptele tale cu întreaga mea inimă.
 Inima lor este grasă ca unsoarea; dar eu mă desfăt în legea ta.
 Este bine pentru mine că am fost chinuit, ca să învăț statutele tale.
-Legea gurii tale este mai bună pentru mine decât mii de bucăți de aur și argint. י IOD
+Legea gurii tale este mai bună pentru mine decât mii de bucăți de aur și argint.
 Mâinile tale m-au făcut și m-au modelat, dă-mi înțelegere, ca să învăț poruncile tale.
 Cei ce se tem de tine se vor veseli când mă vor vedea, deoarece am sperat în cuvântul tău.
 Știu, DOAMNE, că judecățile tale sunt drepte și că tu în credincioșie m-ai chinuit.
@@ -16043,7 +16043,7 @@ Fie, te rog, bunătatea ta milostivă mângâierea mea, conform cuvântului tău
 Să vină la mine îndurările tale blânde, ca să trăiesc, fiindcă legea ta este desfătarea mea.
 Rușinați fie cei mândri, căci s-au purtat pervers cu mine fără motiv, dar eu voi medita la preceptele tale.
 Să se întoarcă la mine cei ce se tem de tine și cei ce au cunoscut mărturiile tale.
-Inima mea să fie desăvârșită în statutele tale, ca să nu mă rușinez. כ CAF
+Inima mea să fie desăvârșită în statutele tale, ca să nu mă rușinez.
 Sufletul meu se sfârșește după salvarea ta, dar eu sper în cuvântul tău.
 Ochii mei se sfârșesc după cuvântul tău, spunând: Când mă vei mângâia?
 Căci am devenit ca un burduf în fum; totuși eu nu uit statutele tale.
@@ -16051,7 +16051,7 @@ Cât de multe sunt zilele servitorului tău? Când vei face judecată asupra cel
 Pentru mine au săpat gropi cei mândri, care nu sunt după legea ta.
 Toate poruncile tale sunt credincioase, ei mă persecută pe nedrept; ajută-mă.
 Aproape că m-au mistuit de pe pământ; dar eu nu am părăsit preceptele tale.
-Dă-mi viață după bunătatea ta iubitoare; astfel voi ține mărturia gurii tale. ל LAMED
+Dă-mi viață după bunătatea ta iubitoare; astfel voi ține mărturia gurii tale.
 Pentru totdeauna, DOAMNE, cuvântul tău este întemeiat în cer.
 Credincioșia ta este spre toate generațiile, tu ai întemeiat pământul și el dăinuiește.
 Ei dăinuiesc până astăzi conform rânduielilor tale, căci toți sunt servitorii tăi.
@@ -16059,7 +16059,7 @@ Dacă legea ta nu ar fi fost desfătările mele, atunci aș fi pierit în necazu
 Nu voi uita niciodată preceptele tale, căci cu ele mi-ai dat viață.
 Eu sunt al tău, salvează-mă, fiindcă am căutat preceptele tale.
 Cei stricați m-au așteptat pentru a mă nimici, dar eu voi lua aminte la mărturiile tale.
-Am văzut un sfârșit a toată perfecțiunea, dar porunca ta este foarte întinsă. מ MEM
+Am văzut un sfârșit a toată perfecțiunea, dar porunca ta este foarte întinsă.
 Cât de mult iubesc legea ta! Ea este meditația mea toată ziua.
 Prin poruncile tale m-ai făcut mai înțelept decât dușmanii mei, căci ele sunt totdeauna cu mine.
 Am mai multă înțelegere decât toți învățătorii mei, fiindcă mărturiile tale sunt meditația mea.
@@ -16067,7 +16067,7 @@ Am mai multă înțelegere decât toți învățătorii mei, fiindcă mărturiil
 Mi-am înfrânat picioarele de la fiecare cale rea, ca să țin cuvântul tău.
 Nu m-am depărtat de judecățile tale, pentru că tu m-ai învățat.
 Cât de dulci sunt cuvintele tale pentru cerul gurii mele! Mai dulci decât mierea pentru gura mea!
-Prin preceptele tale obțin înțelegere, de aceea urăsc toată calea mincinoasă. נ NUN
+Prin preceptele tale obțin înțelegere, de aceea urăsc toată calea mincinoasă.
 Cuvântul tău este o lampă pentru picioarele mele și o lumină pentru cărarea mea.
 Am jurat că voi ține judecățile tale drepte și le voi împlini.
 Sunt foarte nenorocit; dă-mi viață, DOAMNE, conform cuvântului tău.
@@ -16075,7 +16075,7 @@ Te implor, DOAMNE, primește ofrandele de bunăvoie ale gurii mele și învață
 Sufletul meu este continuu în mâna mea, totuși eu nu uit legea ta.
 Cei stricați mi-au întins o capcană, totuși nu m-am rătăcit de la preceptele tale.
 Mărturiile tale le-am luat ca pe o moștenire pentru totdeauna, fiindcă ele sunt bucuria inimii mele.
-Mi-am aplecat inima să împlinesc statutele tale întotdeauna, până la sfârșit. ס SAMEC
+Mi-am aplecat inima să împlinesc statutele tale întotdeauna, până la sfârșit.
 Urăsc gândurile deșarte, dar iubesc legea ta.
 Tu ești ascunzișul meu și scutul meu, eu sper în cuvântul tău.
 Plecați de la mine, voi făcători de rău, căci voi ține poruncile Dumnezeului meu.
@@ -16083,7 +16083,7 @@ Susține-mă conform cuvântului tău, ca să trăiesc; și nu mă lăsa să fiu
 Susține-mă și voi fi în siguranță și voi respecta statutele tale continuu.
 Tu ai călcat în picioare pe toți cei ce rătăcesc de la statutele tale, pentru că înșelătoria lor este falsitate.
 Tu pui deoparte precum zgura pe toți cei stricați ai pământului, de aceea eu iubesc mărturiile tale.
-Carnea mea tremură de teama de tine; și mă tem de judecățile tale. ע AYIN
+Carnea mea tremură de teama de tine; și mă tem de judecățile tale.
 Eu am făcut judecată și justiție; nu mă lăsa la voia opresorilor mei.
 Fii garant pentru servitorul tău pentru bine, nu lăsa pe cei mândri să mă oprime.
 Ochii mei se sfârșesc după salvarea ta și după cuvântul dreptății tale.
@@ -16091,7 +16091,7 @@ Poartă-te cu servitorul tău conform milei tale și învață-mă statutele tal
 Eu sunt servitorul tău; dă-mi înțelegere, ca să cunosc mărturiile tale.
 Este timpul să lucrezi, DOAMNE, pentru că ei au făcut legea ta fără efect.
 De aceea iubesc poruncile tale mai mult decât aurul; da, mai mult decât aurul pur.
-De aceea socotesc toate preceptele tale ca fiind drepte; și urăsc toată calea mincinoasă. פ PE
+De aceea socotesc toate preceptele tale ca fiind drepte; și urăsc toată calea mincinoasă.
 Mărturiile tale sunt minunate, de aceea sufletul meu le ține.
 Intrarea cuvintelor tale dă lumină; ea dă înțelegere celui simplu.
 Mi-am deschis gura și am sorbit, căci am tânjit după poruncile tale.
@@ -16099,7 +16099,7 @@ Uită-te la mine și fii milostiv cu mine, așa cum ai obișnuit să faci celor 
 Rânduiește-mi pașii în cuvântul tău și nicio nelegiuire să nu domnească asupra mea.
 Eliberează-mă de oprimarea omului, astfel voi ține preceptele tale.
 Fă să strălucească fața ta peste servitorul tău; și învață-mă statutele tale.
-Râuri de ape curg din ochii mei, pentru că ei nu țin legea ta. צ ȚADI
+Râuri de ape curg din ochii mei, pentru că ei nu țin legea ta.
 Drept ești tu, DOAMNE, și integre sunt judecățile tale.
 Mărturiile tale, pe care le-ai poruncit, sunt drepte și foarte credincioase.
 Zelul meu m-a mistuit, pentru că dușmanii mei au uitat cuvintele tale.
@@ -16107,7 +16107,7 @@ Cuvântul tău este foarte pur, de aceea servitorul tău îl iubește.
 Eu sunt mic și disprețuit, totuși nu uit preceptele tale.
 Dreptatea ta este o dreptate veșnică și legea ta este adevărul.
 Tulburare și chin m-au cuprins, totuși poruncile tale sunt desfătările mele.
-Dreptatea mărturiilor tale este veșnică, dă-mi înțelegere și voi trăi. ק KOF
+Dreptatea mărturiilor tale este veșnică, dă-mi înțelegere și voi trăi.
 Am strigat cu întreaga mea inimă; ascultă-mă, DOAMNE, eu voi ține statutele tale.
 Am strigat către tine; salvează-mă și voi ține mărturiile tale.
 Am întâmpinat răsăritul dimineții și am strigat, am sperat în cuvântul tău.
@@ -16115,7 +16115,7 @@ Ochii mei întâmpină gărzile nopții, ca să meditez la cuvântul tău.
 Ascultă-mi vocea conform bunătății tale iubitoare, DOAMNE, dă-mi viață conform judecății tale.
 Se apropie cei ce urmăresc ticăloșie, ei sunt departe de legea ta.
 Tu ești aproape, DOAMNE; și toate poruncile tale sunt adevăr.
-Referitor la mărturiile tale, am știut din vechime că tu le-ai fondat pentru totdeauna. ר REȘ
+Referitor la mărturiile tale, am știut din vechime că tu le-ai fondat pentru totdeauna.
 Ia aminte la necazul meu și eliberează-mă, căci nu uit legea ta.
 Pledează în cauza mea și eliberează-mă, dă-mi viață conform cuvântului tău.
 Salvarea este departe de cei stricați, căci ei nu caută statutele tale.
@@ -16123,7 +16123,7 @@ Mari sunt îndurările tale blânde, DOAMNE, dă-mi viață conform judecățilo
 Mulți sunt persecutorii mei și dușmanii mei; totuși nu mă abat de la mărturiile tale.
 Am privit pe călcătorii de lege și m-am mâhnit, pentru că nu au ținut cuvântul tău.
 Vezi cât iubesc preceptele tale, dă-mi viață, DOAMNE, conform bunătății tale iubitoare.
-Cuvântul tău este adevărat de la început și fiecare din judecățile tale drepte dăinuiește pentru totdeauna. ש ȘIN
+Cuvântul tău este adevărat de la început și fiecare din judecățile tale drepte dăinuiește pentru totdeauna.
 Prinți m-au persecutat fără motiv, dar inima mea se cutremură la cuvântul tău.
 Mă bucur la cuvântul tău, ca unul ce găsește mare pradă.
 Urăsc și detest minciuna, dar iubesc legea ta.
@@ -16131,7 +16131,7 @@ De șapte ori pe zi te laud datorită judecăților tale drepte.
 Multă pace au cei ce iubesc legea ta și nimic nu îi va poticni.
 DOAMNE, eu am sperat în salvarea ta și am împlinit poruncile tale.
 Sufletul meu a ținut mărturiile tale și le iubesc peste măsură.
-Am ținut preceptele tale și mărturiile tale, căci toate căile mele sunt înaintea ta. ת TAV
+Am ținut preceptele tale și mărturiile tale, căci toate căile mele sunt înaintea ta.
 Să se apropie strigătul meu înaintea ta, DOAMNE, dă-mi înțelegere conform cuvântului tău.
 Să ajungă cererea mea înaintea ta, eliberează-mă conform cuvântului tău.
 Buzele mele vor rosti laudă, când mă vei învăța statutele tale.
@@ -16329,6 +16329,7 @@ Nu îi urăsc eu, DOAMNE, pe cei ce te urăsc? Și nu mă mâhnesc pe cei ce se 
 Îi urăsc cu o ură desăvârșită, îi socotesc dușmanii mei.
 Cercetează-mă, Dumnezeule, și cunoaște-mi inima; încearcă-mă și cunoaște-mi gândurile;
 Și vezi dacă este vreo cale stricată în mine și condu-mă pe calea veșnică.
+
 Scapă-mă, DOAMNE, de omul rău; păzește-mă de omul violent,
 Care își închipuie ticăloșii în inimă; continuu se adună pentru război.
 Și-au ascuțit limbile ca un șarpe; veninul viperei este sub buzele lor. Selah.
@@ -16342,7 +16343,6 @@ Să cadă cărbuni aprinși peste ei; să fie aruncați în foc; în gropi adân
 Nu lăsa pe bărbatul vorbitor de rău să fie întemeiat pe pământ; răul va vâna pe omul violent pentru a-l doborî.
 Știu că DOMNUL va susține cauza celui nenorocit și dreptul celor săraci.
 Da, cei drepți vor aduce mulțumiri numelui tău; cei integri vor locui în prezența ta.
-
 DOAMNE, strig către tine, grăbește-te înspre mine; deschide urechea la vocea mea, când strig către tine.
 Să se îndrepte rugăciunea mea înaintea ta ca tămâia; și înălțarea mâinilor mele ca sacrificiul de seară.
 Pune o gardă, DOAMNE, înaintea gurii mele; păzește ușa buzelor mele.
@@ -16353,6 +16353,7 @@ Oasele noastre sunt împrăștiate la gura mormântului, ca și când cineva tai
 Dar ochii mei sunt spre tine, DUMNEZEULE, Doamne; în tine este încrederea mea; nu lăsa sufletul meu pustiit.
 Păzește-mă de capcanele pe care le-au pus pentru mine și de cursele lucrătorilor nelegiuirii.
 Să cadă cei stricați în propriile lor plase, în timp ce eu deodată scap.
+
 Cu vocea mea am strigat către DOMNUL; cu vocea mea mi-am făcut cererea către DOMNUL.
 Mi-am vărsat plângerea înaintea lui; am arătat înaintea lui tulburarea mea.
 Când duhul meu a fost copleșit înăuntrul meu, atunci ai cunoscut cărarea mea. În calea pe care am umblat, ei au pus pe ascuns o capcană pentru mine.
@@ -16360,7 +16361,6 @@ M-am uitat la dreapta mea și am privit, dar nu a fost niciun om care să mă cu
 Am strigat către tine, DOAMNE, am spus: Tu ești locul meu de scăpare și partea mea în țara celor vii.
 Dă atenție strigătului meu, pentru că am fost foarte înjosit, eliberează-mă de persecutorii mei, căci sunt mai puternici decât mine.
 Scoate sufletul meu din închisoare, ca să laud numele tău, cei drepți mă vor înconjura, căci îmi vei face mult bine.
-
 Ascultă rugăciunea mea, DOAMNE, deschide urechea la cererile mele, răspunde-mi în credincioșia și în dreptatea ta.
 Și nu intra la judecată cu servitorul tău, pentru că înaintea ta niciun om viu nu va fi declarat drept.
 Pentru că dușmanul mi-a persecutat sufletul; mi-a doborât viața la pământ; m-a făcut să locuiesc în întuneric, ca pe cei ce sunt demult morți.
@@ -17465,7 +17465,6 @@ Mai bine este un copil sărac și înțelept decât un împărat bătrân și pr
 Căci din închisoare el iese să domnească; după cum la fel cel născut în împărăția sa devine sărac.
 Am luat în considerare pe toți cei vii care umblă sub soare, împreună cu al doilea copil care se va ridica în locul lui.
 Fără sfârșit este tot poporul și toți ce au fost înaintea lor; de asemenea cei ce vor veni mai pe urmă nu se vor bucura de el. Cu adevărat și aceasta este deșertăciune și chinuire a duhului.
-
 Păzește-ți piciorul când mergi în casa lui Dumnezeu și pregătește-te mai bine să asculți decât să aduci sacrificiul proștilor, pentru că ei nu iau în considerare că fac rău.
 Nu fi pripit cu gura ta și nu îți lăsa inima să se grăbească să rostească vreun lucru înaintea lui Dumnezeu, pentru că Dumnezeu este în cer și tu pe pământ; de aceea cuvintele tale să fie puține.
 Pentru că visul vine din mulțimea treburilor, și vocea unui prost se cunoaște prin mulțimea cuvintelor.
@@ -17485,6 +17484,7 @@ Așa cum a ieșit din pântecele mamei lui, gol, se va întoarce pentru a merge 
 Și în toate zilele lui mănâncă în întuneric, și are multă întristare și furie în boala lui.
 Iată, ce am văzut este bine și frumos: ca omul să mănânce și să bea și să se bucure de binele din toată munca sa, pe care o ia sub soare, în toate zilele vieții sale pe care Dumnezeu i-o dă, pentru că aceasta este partea lui.
 Fiecare om de asemenea căruia Dumnezeu i-a dat bogății și avere și i-a dat putere să mănânce din ele și să își ia partea lui și să se bucure în munca lui; acesta este darul lui Dumnezeu.
+Pentru că el nu își va aminti mult zilele vieții sale, pentru că Dumnezeu îi răspunde în bucuria inimii sale.
 Este un rău pe care l-am văzut sub soare și acesta este obișnuit printre oameni:
 Un om căruia Dumnezeu i-a dat bogății, avere și onoare, încât nu îi lipsește nimic pentru sufletul său din tot ce dorește, totuși Dumnezeu nu îi dă putere să mănânce din ele, ci un străin le mănâncă; aceasta este deșertăciune și aceasta este o boală rea.
 Dacă un om naște o sută de copii și trăiește mulți ani, încât zilele anilor lui sunt multe iar sufletul lui nu s-a săturat cu bine și de asemenea nu are îngropare, eu spun, că un făt lepădat este mai bun decât el.
@@ -17694,6 +17694,7 @@ Porumbiţa mea, neîntinata mea este doar una; ea este singură la mama ei, ea e
 Cine este ea, care se iveşte ca dimineaţa, frumoasă ca luna, senină ca soarele şi înfricoşătoare ca o armată cu steaguri?
 Am coborât în grădina nucilor, să văd fructele văii şi să văd dacă viţa a înflorit şi rodiile au înmugurit.
 Înainte de a-mi da seama, sufletul meu m-a făcut precum carele lui Aminadib.
+Întoarce-te, întoarce-te, Sulamito! Întoarce-te, întoarce-te, ca să te privim! Ce veţi vedea în Sulamita? Cum ar fi jocul a două armate.
 Cât de minunate sunt picioarele tale cu sandale, fiică de prinţ! Rotunjimile coapselor tale sunt ca bijuterii, lucrarea mâinilor unui meşteşugar iscusit.
 Buricul tău este ca o cupă rotundă, căruia nu îi lipseşte licoarea; pântecele tău o movilă de grâu înconjurată cu crini.
 Cei doi sâni ai tăi sunt ca două căprioare tinere ce sunt gemene.
@@ -17707,7 +17708,6 @@ Eu sunt a preaiubitului meu şi dorinţa lui este spre mine.
 Vino, preaiubitul meu, să mergem în câmp; să găzduim în sate.
 Să ne urcăm devreme la vii; să vedem dacă viţa înfloreşte, dacă floarea strugurilor se arată şi dacă rodiile înmuguresc; acolo îţi voi da iubirile mele.
 Mandragorele răspândesc miros şi la porţile noastre sunt tot felul de fructe plăcute, noi şi vechi, pe care le-am păstrat pentru tine, preaiubitul meu.
-
 O, de ai fi fost ca fratele meu, care a supt sânii mamei mele! Când te-aş găsi afară, te-aş săruta; da, nu aş fi dispreţuită.
 Te-aş conduce şi te-aş aduce în casa mamei mele, care m-ar învăţa: Te-aş face să bei din vinul înmiresmat din sucul rodiei mele.
 Mâna lui stângă să fie sub capul meu şi mâna lui dreaptă să mă îmbrățișeze.
@@ -17897,7 +17897,6 @@ Iată, eu şi copiii pe care DOMNUL mi i-a dat, suntem pentru a fi însemne şi 
 La lege şi la mărturie; dacă ei nu vorbesc conform acestui cuvânt, este pentru că nu au lumină în ei.
 Şi vor trece prin aceasta greu apăsaţi şi flămânzi; şi se va întâmpla, când vor flămânzi, că se vor îngrijora şi vor blestema pe împăratul lor şi pe Dumnezeul lor privind în sus.
 Şi vor privi spre pământ; şi, iată, tulburare şi întuneric, întunecime a chinului! Şi vor fi alungaţi în întuneric.
-
 Totuşi întunericul nu va fi precum în chinuirea ei, când mai înainte el a chinuit uşor ţara lui Zabulon şi ţara lui Neftali, iar apoi a chinuit-o apăsător pe calea mării, dincolo de Iordan, în Galileea naţiunilor.
 Poporul care umbla în întuneric a văzut o mare lumină; peste cei ce locuiesc în ţara umbrei morţii, a strălucit lumina.
 Tu ai înmulţit naţiunea şi nu ai mărit bucuria; ei se bucură înaintea ta conform bucuriei de la seceriş şi cum se bucură oamenii când împart prada.
@@ -17918,6 +17917,7 @@ De aceea Domnul nu va avea bucurie în tinerii lui, nici nu va avea milă de cei
 Căci stricăciunea arde ca focul, va mânca mărăcinii şi spinii şi va aprinde desişurile pădurii şi se vor ridica precum înălţarea fumului.
 Prin furia DOMNULUI oştirilor este ţara întunecată şi poporul va fi ca mâncare pentru foc, nimeni nu va cruţa pe fratele său.
 Şi el va răpi în dreapta şi tot va fi flămând; şi va mânca în stânga şi tot nu se va sătura; fiecare om se va hrăni cu carnea propriului braţ:
+Manase pe Efraim; şi Efraim pe Manase; şi ei împreună vor fi împotriva lui Iuda. Cu toate acestea mânia lui nu s-a întors, ci mâna lui este încă întinsă.
 Vai celor care rostesc hotărâri nedrepte şi care scriu chinuirea pe care au poruncit-o,
 Pentru a abate pe nevoiaş de la judecată şi pentru a lua dreptatea de la cel sărac al poporului meu, ca văduvele să fie prada lor şi ca ei să jefuiască pe cei fără tată!
 Şi ce veţi face în ziua cercetării şi în pustiirea care va veni de departe? La cine veţi fugi pentru ajutor? Şi unde veţi lăsa gloria voastră?
@@ -18953,8 +18953,7 @@ Fără îndoială tu eşti tatăl nostru, deşi dacă Avraam nu știe despre noi
 DOAMNE, de ce ne-ai făcut să rătăcim de la căile tale şi ne-ai împietrit inima de la frica de tine? Întoarce, de dragul servitorului tău, triburile moştenirii tale.
 Poporul sfinţeniei tale l-a stăpânit doar puţin timp, potrivnicii noştri au călcat sanctuarul tău.
 Noi suntem ai tăi, niciodată nu ai condus peste ei; nu s-au numit după numele tău.
-Ah, de ai voi să rupi cerurile, de ai voi să cobori, ca munţii să curgă înaintea feţei tale.
-Ca atunci când focul ce topeşte arde, focul face apele să fiarbă, pentru a face numele tău cunoscut potrivnicilor tăi, ca naţiunile să tremure înaintea feţei tale!
+Ah, de ai voi să rupi cerurile, de ai voi să cobori, ca munţii să curgă înaintea feţei tale. Ca atunci când focul ce topeşte arde, focul face apele să fiarbă, pentru a face numele tău cunoscut potrivnicilor tăi, ca naţiunile să tremure înaintea feţei tale!
 Când ai făcut lucruri înfricoşătoare pe care nu le-am căutat, ai coborât, munţii au curs înaintea feţei tale.
 Căci de la începutul lumii oamenii nu au auzit, nici nu au dat ascultare, nici ochiul nu a văzut, Dumnezeule, în afară de tine, ce a pregătit pentru cel ce îl aşteaptă.
 Tu întâmpini pe cel ce se bucură şi lucrează dreptate, pe cei ce îşi amintesc de tine în cărările tale; iată, eşti furios; căci am păcătuit; dar în ele este stăruinţă şi noi vom fi salvaţi.
@@ -18964,6 +18963,7 @@ Dar acum, DOAMNE, tu eşti tatăl nostru; noi suntem lutul, iar tu olarul nostru
 Nu te înfuria peste măsură, DOAMNE, nici nu îţi aminti nelegiuirea pentru totdeauna, iată, priveşte, te implorăm, noi suntem toţi poporul tău.
 Cetăţile tale sfinte sunt un pustiu, Sionul este un pustiu, Ierusalimul o pustiire.
 Casa noastră sfântă şi minunată, unde părinţii noştri te-au lăudat, este arsă cu foc, şi toate lucrurile noastre sunt risipite.
+Te vei opri de la aceste lucruri, DOAMNE? Vei tăcea şi ne vei nenoroci peste măsură?
 Sunt căutat de cei ce nu au întrebat de mine; am fost găsit de cei ce nu mă căutau; am spus: Iată-mă, iată-mă, unei naţiuni care nu a fost chemată după numele meu.
 Mi-am întins mâinile toată ziua spre un popor răzvrătit, care umblă într-o cale care nu era bună, după propriile lor gânduri;
 Un popor ce mă provoacă la mânie continuu chiar în faţa mea; care sacrifică în grădini şi arde tămâie pe altare de cărămidă;
@@ -19242,7 +19242,6 @@ Iată, vocea strigătului fiicei poporului meu din cauza celor care locuiesc în
 Secerișul a trecut, vara s-a sfârșit și noi nu suntem salvați.
 Pentru vătămarea fiicei poporului meu sunt eu vătămat; sunt negru; m-a apucat înmărmurirea.
 Nu este balsam în Galaad? Nu este un doctor acolo? De ce atunci, nu se face vindecare fiicei poporului meu?
-
 De s-ar preface în ape, capul meu, și o fântână de lacrimi, ochii mei, ca să plâng zi și noapte pentru cei uciși ai fiicei poporului meu!
 De aș fi avut în pustie un loc de găzduire pentru călători; ca să las pe poporul meu și să plec de la ei! Pentru că ei toți sunt adulteri, o adunare de oameni perfizi.
 Și ei își încordează limbile, arcul lor de minciuni; dar nu sunt viteji pentru adevărul de pe pământ, pentru că merg din rău în rău și nu mă cunosc, spune DOMNUL.
@@ -19268,6 +19267,7 @@ Vorbește: Astfel spune DOMNUL: Chiar trupurile moarte ale oamenilor vor cădea 
 Astfel spune DOMNUL: Să nu se laude înțeleptul cu înțelepciunea lui, nici cel puternic să nu se fălească cu puterea lui, bogatul să nu se fălească în bogățiile lui;
 Ci cel ce se fălește să se fălească cu aceasta: că înțelege și că mă cunoaște, că eu sunt DOMNUL, care lucrez cu bunătate iubitoare, care fac judecată și dreptate pe pământ, pentru că în acestea mă desfătez, spune DOMNUL.
 Iată, vin zilele, spune DOMNUL, că îi voi pedepsi pe toți cei circumciși împreună cu cei necircumciși;
+Egiptul și Iuda și Edom și copiii lui Amon și Moab și toți cei din cele mai îndepărtate colțuri, care locuiesc în pustie, pentru că toate aceste națiuni sunt necircumcise și toată casa lui Israel este necircumcisă în inimă.
 Ascultați cuvântul pe care DOMNUL vi-l vorbește, casă a lui Israel;
 Astfel spune DOMNUL: Nu învățați calea păgânilor și nu vă descurajați la semnele cerurilor, pentru că păgânii sunt îngroziți de ele.
 Pentru că obiceiurile popoarelor sunt deșertăciune, pentru că unul taie un copac din pădure, lucrarea mâinilor meșteșugarului, cu securea.
@@ -20654,7 +20654,7 @@ Dimineața a venit la tine, tu cel care locuiești în țară; a venit timpul, z
 Acum, îmi voi turna în curând furia mea asupra ta și voi împlini mânia mea asupra ta; și conform căilor tale te voi judeca și te voi răsplăti pentru toate urâciunile tale.
 Și ochiul meu nu va cruța, nici nu voi avea milă; te voi răsplăti conform căilor tale și urâciunilor tale, care sunt în mijlocul tău; și veți cunoaște că eu sunt DOMNUL care lovește.
 Iată, ziua, iată, a venit; dimineața a rodit, toiagul a înflorit, mândria a înmugurit.
-Violența s-a ridicat într-un toiag al stricăciunii; nimeni dintre ei nu va rămâne, nici din mulțimea lor, nici vreunul dintre ei; nici nuva fi bocire pentru ei.
+Violența s-a ridicat într-un toiag al stricăciunii; nimeni dintre ei nu va rămâne, nici din mulțimea lor, nici vreunul dintre ei; nici nu va fi bocire pentru ei.
 A venit timpul, ziua se apropie; să nu se bucure cumpărătorul și să nu jelească vânzătorul, căci furie este peste întreaga lor mulțime.
 Pentru că vânzătorul nu se va întoarce la ceea ce este vândut, chiar dacă ei ar fi încă în viață, pentru că viziunea se referă la întreaga lor mulțime, care nu se va întoarce; nici nu se va întări cineva în nelegiuirea vieții lui.
 Ei au sunat din trâmbiță ca să pregătească totul; dar nimeni nu merge la bătălie, pentru că furia mea este peste întreaga lor mulțime.
@@ -20932,7 +20932,7 @@ A dat cu camătă și a luat dobândă, să trăiască unul ca acesta? Nu va tr�
 Acum, iată, dacă el naște un fiu care vede toate păcatele pe care le-a făcut tatăl lui și ia seama și nu face unele ca acestea,
 Nu a mâncat pe munți, nici nu și-a ridicat ochii spre idolii casei lui Israel, nu a pângărit soția aproapelui său,
 Nici nu a oprimat pe cineva, nu a păstrat garanția, nici nu a jefuit prin violență, ci a dat pâinea lui celui flămând și a acoperit pe cel gol cu o haină,
-Ș i-a tras mâna de la cel sărac, nu a primit camătă nici dobândă, a împlinit judecățile mele, a umblat în statutele mele; el nu va muri pentru nelegiuirea tatălui său, va trăi negreșit.
+Și-a tras mâna de la cel sărac, nu a primit camătă nici dobândă, a împlinit judecățile mele, a umblat în statutele mele; el nu va muri pentru nelegiuirea tatălui său, va trăi negreșit.
 Cât despre tatăl său, pentru că a oprimat cu cruzime, a jefuit pe fratele său prin violență și a făcut ceea ce nu este bine în mijlocul poporului său, iată, el va muri în nelegiuirea lui.
 Totuși voi spuneți: De ce? Nu poartă fiul nelegiuirea tatălui? Când fiul a făcut ceea ce este legiuit și drept și a păzit toate statutele mele și le-a împlinit, el va trăi negreșit.
 Sufletul care păcătuiește, acela va muri. Fiul nu va purta nelegiuirea tatălui, nici tatăl nu va purta nelegiuirea fiului: dreptatea celui drept va fi asupra lui însuși și stricăciunea celui stricat va fi asupra lui însuși.
@@ -20987,7 +20987,7 @@ Totuși mi-am retras mâna și am lucrat pentru numele meu, ca acesta să nu fie
 Mi-am ridicat de asemenea mâna pentru ei în pustie, că îi voi împrăștia printre păgâni și îi voi risipi prin țări;
 Pentru că nu au împlinit judecățile mele, ci au disprețuit statutele mele și au murdărit sabatele mele și ochii lor au fost după idolii părinților lor.
 Și de asemenea eu, eu le-am dat statute care nu erau bune și judecăți prin care nu puteau să trăiască;
-Și i-am murdărit în propriile lor daruri, în aceea că ei au făcut să treacă prinfoc pe toți cei care deschid pântecele, ca să îi pustiesc ca ei să știe că eu sunt DOMNUL.
+Și i-am murdărit în propriile lor daruri, în aceea că ei au făcut să treacă prin foc pe toți cei care deschid pântecele, ca să îi pustiesc ca ei să știe că eu sunt DOMNUL.
 De aceea, fiu al omului, vorbește casei lui Israel și spune-le: Astfel spune Domnul DUMNEZEU: Totuși în aceasta părinții voștri m-au blasfemiat, în aceea că fărădelege au făcut împotriva mea.
 După ce i-am adus în țara, pentru care îmi ridicasem mâna că le-o voi da, au văzut fiecare deal înalt și toți copacii stufoși, și acolo au adus sacrificiile lor și acolo și-au prezentat provocarea darului lor; acolo de asemenea și-au pregătit aroma dulce și acolo și-au turnat darurile de băutură.
 Atunci eu le-am spus: Ce este înălțimea la care mergeți? Și până în această zi i s-a pus numele Bama.
@@ -21006,6 +21006,11 @@ Vă voi accepta cu aroma voastră dulce, când vă voi scoate dintre popoare și
 Și veți cunoaște că eu sunt DOMNUL, când vă voi aduce în țara lui Israel, în țara pentru care mi-am ridicat mâna că o voi da părinților voștri.
 Și acolo vă veți aminti de căile voastre și de toate facerile voastre cu care v-ați pângărit; și vă veți detesta înaintea ochilor voștri pentru toate relele voastre pe care le-ați făcut.
 Și veți cunoaște că eu sunt DOMNUL, după ce voi fi lucrat cu voi din cauza numelui meu, nu conform căilor voastre stricate, nici conform facerilor voastre corupte, casă a lui Israel, spune Domnul DUMNEZEU.
+Mai mult, cuvântul DOMNULUI a venit la mine, spunând:
+Fiu al omului, îndreaptă-ți fața spre sud și picură cuvântul tău spre sud și profețește împotriva pădurii câmpiei de sud;
+Și spune pădurii de sud: Ascultă cuvântul DOMNULUI: Astfel spune Domnul DUMNEZEU: Iată, voi aprinde un foc în tine și va mistui fiecare copac verde în tine și fiecare copac uscat; flacăra învăpăiată, nu va fi stinsă și toate fețele de la sud până la nord vor fi arse în el.
+Și toată făptura va vedea că eu, DOMNUL, am aprins-o; nu se va stinge.
+Atunci am spus: Ah, Doamne DUMNEZEULE! Ei spun despre mine: Nu vorbește el în parabole?
 Și cuvântul DOMNULUI a venit la mine, spunând:
 Fiu al omului, îndreaptă-ți fața spre Ierusalim și picură cuvântul tău spre locurile sfinte și profețește împotriva țării lui Israel;
 Și spune țării lui Israel: Astfel spune DOMNUL: Iată, eu sunt împotriva ta și îmi voi scoate sabia din teacă și voi stârpi din tine pe cel drept și pe cel stricat.
@@ -21032,17 +21037,12 @@ La dreapta lui era ghicirea pentru Ierusalim, pentru a rândui căpetenii, să d
 De aceea astfel spune DOMNUL Dumnezeu: Pentru că faceți să fie amintită nelegiuirea voastră, întrucât fărădelegile voastre sunt descoperite, astfel încât în toate facerile voastre, se arată păcatele voastre, pentru că, se amintește de voi, veți fi prinși cu mâna.
 Și tu, prinț profan și stricat al lui Israel, a cărui zi a venit, când nelegiuirea va avea un sfârșit,
 Astfel spune Domnul DUMNEZEU: Scoateți diadema și luați coroana; aceasta nu va mai fi la fel; înălțați pe cel umil și doborâți pe cel înălțat.
-O voi răsturna, răsturna, răsturna; și aceasta nu va mai fi, până nu va veni acela căruia dreptatea îi aparține; și i-o voi dalui.
+O voi răsturna, răsturna, răsturna; și aceasta nu va mai fi, până nu va veni acela căruia dreptatea îi aparține; și i-o voi da lui.
 Iar tu, fiu al omului, profețește și spune: Astfel spune Domnul DUMNEZEU referitor la amoniți și referitor la ocara lor; chiar să spui: Sabia, sabia este scoasă; pentru măcel este lustruită, pentru a mistui din cauza strălucirii;
 În timp ce ei văd deșertăciune pentru tine, în timp ce ei îți ghicesc o minciună, pentru a te aduce pe gâturile celor uciși, a celor stricați, cărora le-a venit ziua, când nelegiuirea lor va avea sfârșit.
 Să o fac să se întoarcă în teacă? Te voi judeca în locul unde ai fost creat, în țara ta de naștere.
 Și îmi voi revărsa indignarea asupra ta, voi sufla împotriva ta în focul mâniei mele și te voi da în mâna unor oameni neghiobi și iscusiți în a nimici.
 Tu vei fi hrană pentru foc; sângele tău va fi în mijlocul țării; nu vei mai fi amintit, pentru că eu DOMNUL, am vorbit.
-
-
-
-
-
 Mai mult, cuvântul DOMNULUI a venit la mine, spunând:
 Și tu, fiu al omului, vei judeca, vei judeca tu cetatea sângeroasă? Da, fă-o să cunoască toate urâciunile ei.
 Atunci să spui: Astfel spune Domnul DUMNEZEU: Cetatea varsă sânge în mijlocul ei, ca să vină timpul ei și își face idoli împotriva ei însăși pentru a se pângări.
@@ -21077,7 +21077,7 @@ De aceea mi-am turnat indignarea asupra lor; i-am mistuit cu focul mâniei mele;
 Cuvântul DOMNULUI a venit din nou la mine, spunând:
 Fiu al omului, erau două femei, fiicele unei singure mame;
 Și ele au comis curvie în Egipt; au comis curvie în tinerețea lor; acolo le-au fost strânși sânii și acolo și-au lovit sânul fecioriei lor.
-Și numele lor erau Ohola, cea mare și Oholiba sora ei; și ele erau ale mele și au născut fii și fiice. Astfel erau numele lor: Samaria este Ohola și Ierusalimuleste Oholiba.
+Și numele lor erau Ohola, cea mare și Oholiba sora ei; și ele erau ale mele și au născut fii și fiice. Astfel erau numele lor: Samaria este Ohola și Ierusalimul este Oholiba.
 Și Ohola a făcut pe curva când era a mea; și s-a aprins după iubiții ei, după asirienii, vecinii ei,
 Care erau îmbrăcați în albastru, căpetenii și conducători, cu toții tineri de dorit, călăreți, călărind pe cai.
 Astfel ea și-a curvit cu aceia, cu toți bărbații aleși ai Asiriei și cu toți după care se aprindea; cu toți idolii lor se pângărea.
@@ -21110,7 +21110,7 @@ Vei fi umplută cu beție și întristare, cu paharul înmărmuririi și a pusti
 Îl vei bea și îl vei goli de tot și îi vei sparge cioburile și îți vei smulge sânii, pentru că eu am vorbit aceasta, spune Domnul DUMNEZEU.
 De aceea astfel spune Domnul DUMNEZEU: Pentru că m-ai uitat și m-ai lepădat înapoia spatelui tău, de aceea poartă-ți și tu desfrânarea și curviile tale.
 DOMNUL mi-a mai spus: Fiu al omului, vei judeca tu pe Ohola și pe Oholiba? Da, vestește-le urâciunile lor;
-Pentru că ele au curvit și sânge este în mâinile lor; și cu idolii lor au comis adulter și de asemenea au făcut pe fiii lor, pe care mi i-au născut, să treacă pentru ele prinfoc, pentru a-i mânca.
+Pentru că ele au curvit și sânge este în mâinile lor; și cu idolii lor au comis adulter și de asemenea au făcut pe fiii lor, pe care mi i-au născut, să treacă pentru ele prin foc, pentru a-i mânca.
 Mai mult, aceasta mi-au făcut: au spurcat sanctuarul meu în aceeași zi și au pângărit sabatele mele.
 Pentru că atunci când au ucis pe copiii lor pentru idolii lor, atunci au intrat în aceeași zi în sanctuarul meu pentru a-l spurca; și, iată, astfel au făcut ei în mijlocul casei mele.
 Și mai mult, ați trimis după bărbați să vină de departe, la care un mesager a fost trimis; și, iată, ei au venit; pentru ei te-ai spălat, ți-ai vopsit ochii și te-ai împodobit cu ornamente,
@@ -21202,7 +21202,7 @@ Bărbații Arvadului cu armata ta erau pe zidurile tale de jur împrejur și gam
 Tarsisul era comerciantul tău din cauza mulțimii tuturor felurilor de bogății; ei au făcut comerț în târgurile tale cu argint, fier, cositor și plumb.
 Iavanul, Tubalul și Meșecul, ei erau comercianții tăi: ei făceau comerț cu sufletele oamenilor și vase de aramă în piața ta.
 Cei din casa Togarmei făceau comerț în târgurile tale cu cai și călăreți și catâri.
-Bărbații Dedanului erau comercianții tăi; multe insule erau marfa mâinii tale; ei îți aduceau colți de fildeș și abanosca dar.
+Bărbații Dedanului erau comercianții tăi; multe insule erau marfa mâinii tale; ei îți aduceau colți de fildeș și abanos ca dar.
 Siria era comerciantul tău datorită mulțimii mărfurilor tale; ei făceau schimb în târgurile tale cu smaralde, purpură și lucrare brodată și in subțire și corali și agate.
 Iuda și țara lui Israel erau comercianții tăi; ei făceau comerț în piața ta cu grâu de Minit și Panag și miere și untdelemn și balsam.
 Damascul era comerciantul tău datorită mulțimii mărfurilor tale, datorită mulțimii tuturor bogățiilor; în vin din Helbon și lână albă.
@@ -21549,13 +21549,13 @@ Nici nu îmi voi mai ascunde fața de la ei, pentru că am turnat duhul meu pest
 Și m-a dus acolo și, iată, un bărbat, a cărui înfățișare era ca înfățișarea aramei, cu o funie de in în mână și o trestie de măsurat; și el stătea în picioare la poartă.
 Și bărbatul mi-a spus: Fiu al omului, privește cu ochii tăi și ascultă cu urechile tale și pune-ți inima spre tot ce îți voi arăta; pentru că ai fost adus aici ca să ți le arăt; vestește casei lui Israel tot ce vezi.
 Și iată, un zid în afara casei de jur împrejur; și în mâna bărbatului o trestie de măsurat lungă de șase coți după cot și de un lat de palmă; astfel el a măsurat lățimea clădirii, o trestie; și înălțimea, o trestie.
-Atunci a venit la poarta care dă spre est și a urcat pe treptele ei; și a măsurat pragul porții, care era o trestie în lățime; și pragul celălaltal porții, și el o trestie în lățime.
+Atunci a venit la poarta care dă spre est și a urcat pe treptele ei; și a măsurat pragul porții, care era o trestie în lățime; și pragul celălalt al porții, și el o trestie în lățime.
 Și fiecare cămăruță era lungă de o trestie și lată de o trestie; și între cămăruțe erau cinci coți; și pragul porții de lângă porticul porții din interior era de o trestie.
 A măsurat de asemenea porticul porții interioare, o trestie.
 Apoi a măsurat porticul porții, opt coți; și stâlpii ei, doi coți; și porticul porții era spre interior.
 Și cămăruțele porții spre est erau trei de o parte și trei de cealaltă parte; toate trei erau de aceeași măsură; și stâlpii aveau aceeași măsură de o parte și de cealaltă.
 Și a măsurat lățimea intrării porții, zece coți; și lungimea porții, treisprezece coți.
-De asemenea distanța dinaintea cămăruțelor era un cot de această parte și distanța de cealaltă parteera un cot; și cămăruțele erau de șase coți de această parte și de șase coți de cealaltă parte.
+De asemenea distanța dinaintea cămăruțelor era un cot de această parte și distanța de cealaltă parte era un cot; și cămăruțele erau de șase coți de această parte și de șase coți de cealaltă parte.
 A măsurat atunci poarta de la acoperișul unei cămăruțe până la acoperișul celeilalte; lățimea era de douăzeci și cinci de coți; era o ușă în fața altei uși.
 A făcut de asemenea stâlpii de șaizeci de coți, chiar lângă stâlpul curții de jur împrejurul porții.
 Și din fața porții de la intrare până în fața porticului porții interioare erau cincizeci de coți.
@@ -21573,7 +21573,7 @@ După aceasta m-a adus spre sud; și iată, o poartă spre sud; și a măsurat s
 Și era o poartă în curtea interioară spre sud; și a măsurat de la poartă la poartă spre sud o sută de coți.
 Și m-a dus în curtea interioară prin poarta de la sud și a măsurat poarta de la sud conform cu aceste măsuri;
 Și cămăruțele ei și stâlpii ei și arcele ei conform cu aceste măsuri; și erau ferestre la ea și la arcele ei, de jur împrejur: era lungă de cincizeci de coți și lată de douăzeci și cinci de coți.
-Și arcele de jur împrejurerau lungi de douăzeci și cinci de coți și late de cinci coți.
+Și arcele de jur împrejur erau lungi de douăzeci și cinci de coți și late de cinci coți.
 Și arcele ei erau spre curtea exterioară; și palmieri erau pe stâlpii ei; și urcarea spre ea avea opt trepte.
 Și m-a dus în curtea interioară spre est și a măsurat poarta conform cu aceste măsuri.
 Și cămăruțele ei și stâlpii ei și arcele ei erau conform cu aceste măsuri; și erau ferestre la ea și la arcele ei de jur împrejur: era lungă de cincizeci de coți și lată de douăzeci și cinci de coți.
@@ -21629,7 +21629,7 @@ Pentru că erau pe cele trei etaje, dar nu aveau stâlpi ca stâlpii curților; 
 Fiindcă lungimea camerelor care erau în curtea exterioară era de cincizeci de coți; și, iată, înaintea templului erau o sută de coți.
 Și sub aceste camere era intrarea dinspre partea de est, precum cineva intră în ele din curtea exterioară.
 Camerele erau în grosimea zidului curții dinspre est, în fața locului despărțit și în fața clădirii.
-Și calea înaintea lorera ca forma camerelor dinspre nord, la fel de lungă ca ele și la fel de lată ca ele; și toate ieșirile lor erau deopotrivă conform cu modelele lor și conform ușilor lor.
+Și calea înaintea lor era ca forma camerelor dinspre nord, la fel de lungă ca ele și la fel de lată ca ele; și toate ieșirile lor erau deopotrivă conform cu modelele lor și conform ușilor lor.
 Și conform ușilor camerelor dinspre sud era o ușă la capătul căii, a căii drept înaintea zidului spre est, precum cineva intră în ele.
 Apoi el mi-a spus: Camerele dinspre nord și camerele dinspre sud, care sunt înaintea locului despărțit, sunt camere sfinte, unde preoții, care se apropie de DOMNUL, vor mânca lucrurile preasfinte; acolo vor pune ei lucrurile preasfinte și darul de mâncare și ofranda pentru păcat și ofranda pentru fărădelege, pentru că locul este sfânt.
 Când preoții intră înăuntru, atunci nu vor ieși din locul sfânt în curtea exterioară, ci acolo își vor pune hainele în care servesc: pentru că ele sunt sfinte; și se vor îmbrăca cu alte haine și se vor apropia de lucrurile pentru popor.
@@ -21783,7 +21783,7 @@ Să fie pentru preoții, care sunt sfințiți, dintre fiii lui Țadoc, care au p
 Și acest dar al țării care este oferit le va fi preasfânt, lângă granița leviților.
 Și în fața graniței preoților, leviții vor avea douăzeci și cinci de mii în lungime și zece mii în lățime; toată lungimea va fi de douăzeci și cinci de mii și lățimea de zece mii.
 Și ei să nu vândă din el, nici să nu îl schimbe, nici să nu înstrăineze roadele dintâi ale țării, pentru că acesta este sfânt pentru DOMNUL.
-Și cele cinci mii, care rămân în lățime în fața celor douăzeci și cinci de mii, să fie unloc care nu este sfânt, pentru cetate, pentru locuințe și pentru împrejurimi; și cetatea să fie în mijlocul său.
+Și cele cinci mii, care rămân în lățime în fața celor douăzeci și cinci de mii, să fie un loc care nu este sfânt, pentru cetate, pentru locuințe și pentru împrejurimi; și cetatea să fie în mijlocul său.
 Și acestea să fie măsurile lui: partea de nord, patru mii cinci sute, și partea de sud, patru mii cinci sute, și partea de est, patru mii cinci sute, și partea de vest, patru mii cinci sute.
 Și împrejurimile cetății să fie spre nord, două sute cincizeci, și spre sud, două sute cincizeci, și spre est, două sute cincizeci, și spre vest, două sute cincizeci.
 Și ceea ce rămâne din lungime în fața darului părții sfinte să fie zece mii spre est și zece mii spre vest; să fie în fața darului părții sfinte; și venitul lui să fie pentru hrana celor ce servesc cetatea.
@@ -21792,10 +21792,10 @@ Tot darul să fie de douăzeci și cinci de mii pe douăzeci și cinci de mii; s
 Și ce rămâne să fie pentru prinț, de o parte și de cealaltă a darului sfânt și a stăpânirii cetății, în fața celor douăzeci și cinci de mii ale darului spre granița de est și spre vest în fața celor douăzeci și cinci de mii spre granița de vest, în fața părților pentru prinț, și aceasta să fie darul sfânt; și sanctuarul casei să fie în mijlocul lui.
 Mai mult, de la stăpânirea leviților și de la stăpânirea cetății, fiind în mijlocul a ceea ce este al prințului, între granița lui Iuda și granița lui Beniamin, să fie pentru prinț.
 Și cât despre restul triburilor, de la latura de est până la latura de vest, Beniamin va avea o parte.
-Și lângă granița lui Beniamin, de la latura de est până la latura de vest, Simeonva avea o parte.
-Și lângă granița lui Simeon, de la latura de est până la latura de vest, Isaharva avea o parte.
+Și lângă granița lui Beniamin, de la latura de est până la latura de vest, Simeon va avea o parte.
+Și lângă granița lui Simeon, de la latura de est până la latura de vest, Isahar va avea o parte.
 Și lângă granița lui Isahar, de la latura de est până la latura de vest, Zabulon va avea o parte.
-Și lângă granița lui Zabulon, de la latura de est până la latura de vest, Gadva avea o parte.
+Și lângă granița lui Zabulon, de la latura de est până la latura de vest, Gad va avea o parte.
 Și lângă granița lui Gad, pe latura de sud spre sud; granița va fi de la Tamar până la apele certei în Cades și la râul spre marea cea mare.
 Aceasta este țara pe care o veți împărți prin sorț triburilor lui Israel ca moștenire, și acestea sunt părțile lor, spune Domnul DUMNEZEU.
 Și acestea sunt ieșirile cetății pe latura de nord, patru mii cinci sute de măsuri.
@@ -21803,10 +21803,10 @@ Aceasta este țara pe care o veți împărți prin sorț triburilor lui Israel c
 Și pe latura de est, patru mii cinci sute; și trei porți, și o poartă a lui Iosif, o poartă a lui Beniamin, o poartă a lui Dan.
 Și pe latura de sud, patru mii cinci sute de măsuri; și trei porți, o poartă a lui Simeon, o poartă a lui Isahar, o poartă a lui Zabulon.
 Pe latura de vest, patru mii cinci sute, cu cele trei porți ale lor; o poartă a lui Gad, o poartă a lui Așer, o poartă a lui Neftali.
-Erau de jur împrejur optsprezece mii de măsuri; și numele cetății din acea ziva fi: DOMNUL este acolo.
+Erau de jur împrejur optsprezece mii de măsuri; și numele cetății din acea zi va fi: DOMNUL este acolo.
 În anul al treilea al domniei lui Ioiachim, împăratul lui Iuda, a venit Nebucadnețar, împăratul Babilonului la Ierusalim și l-a asediat.
 Și Domnul l-a dat pe Ioiachim, împăratul lui Iuda, în mâna lui, cu o parte din vasele casei lui Dumnezeu; pe care le-a dus în țara Șinar la casa dumnezeului său; și a adus vasele în casa tezaurului dumnezeului său.
-Și împăratul i-a vorbit lui Așpenaz, stăpânul famenilor săi, să aducăpe câțiva dintre copiii lui Israel și din sămânța împăratului și a prinților;
+Și împăratul i-a vorbit lui Așpenaz, stăpânul famenilor săi, să aducă pe câțiva dintre copiii lui Israel și din sămânța împăratului și a prinților;
 Copii în care nu era cusur, ci plăcuți la vedere și pricepuți în toată înțelepciunea și iscusiți în cunoaștere și înțelegând știința și să fie în stare să stea în palatul împăratului și pe care să îi învețe învățătura și limba caldeenilor.
 Și împăratul le-a rânduit o porție zilnică din mâncarea împăratului și din vinul pe care l-a băut; astfel hrănindu-i trei ani, ca la sfârșitul acestora să poată sta în fața împăratului.
 Și printre aceștia erau dintre copiii lui Iuda: Daniel, Hanania, Mișael și Azaria;
@@ -21834,12 +21834,12 @@ Dar dacă îmi arătați visul și interpretarea lui, veți primi de la mine dar
 Ei au răspuns din nou și au zis: Să spună împăratul servitorilor săi visul, iar noi vom arăta interpretarea lui.
 Împăratul a răspuns și a zis: Știu sigur că doriți să câștigați timp, deoarece vedeți că lucrul mi-a scăpat.
 Dar dacă nu îmi veți face cunoscut visul, nu este decât o singură hotărâre pentru voi, fiindcă ați pregătit cuvinte mincinoase și corupte pentru a vorbi înaintea mea, până când timpul se schimbă; de aceea spuneți-mi visul și voi cunoaște că puteți să îmi arătați interpretarea lui.
-Caldeenii au răspuns înaintea împăratului și au zis: Nu este om pe pământ care poate arăta acest lucru al împăratului; de aceea nueste nici împărat, nici domn, nici conducător, care să fi cerut astfel de lucruri de la vreun mag sau astrolog sau caldeean.
+Caldeenii au răspuns înaintea împăratului și au zis: Nu este om pe pământ care poate arăta acest lucru al împăratului; de aceea nu este nici împărat, nici domn, nici conducător, care să fi cerut astfel de lucruri de la vreun mag sau astrolog sau caldeean.
 Și este lucru rar ceea ce împăratul cere, și nu este nimeni altul care să îl poată arăta împăratului, cu excepția dumnezeilor, a căror locuință nu este cu carnea.
 Din această cauză împăratul a fost mânios și foarte furios și a poruncit să fie nimiciți toți înțelepții Babilonului.
 Și a ieșit hotărârea ca înțelepții să fie uciși; și căutau pe Daniel și pe tovarășii lui să fie uciși.
 Atunci Daniel a răspuns cu sfat și înțelepciune lui Arioc, căpetenia gărzii împăratului, care ieșise să ucidă pe înțelepții Babilonului;
-El a răspuns și a zis lui Arioc căpetenia împăratului: De ce este hotărârea de la împăratatât de grăbită? Atunci Arioc i-a făcut cunoscut lui Daniel acest lucru.
+El a răspuns și a zis lui Arioc căpetenia împăratului: De ce este hotărârea de la împărat atât de grăbită? Atunci Arioc i-a făcut cunoscut lui Daniel acest lucru.
 Atunci Daniel a intrat și a rugat pe împărat să îi dea timp, iar el îi va arăta împăratului interpretarea.
 Atunci Daniel a mers la casa lui și a făcut lucrul acesta cunoscut lui Hanania, Mișael și Azaria, tovarășii lui,
 Ca ei să ceară îndurări de la Dumnezeul cerului referitor la această taină, ca Daniel și tovarășii lui să nu piară cu restul înțelepților Babilonului.
@@ -21904,9 +21904,6 @@ Atunci Nebucadnețar s-a apropiat de gura cuptorului arzând încins și a vorbi
 Atunci Nebucadnețar a vorbit și a zis: Binecuvântat fie Dumnezeul lui Șadrac, Meșac și Abednego, care a trimis pe îngerul său și a eliberat pe servitorii lui care s-au încrezut în el și au schimbat cuvântul împăratului și și-au dat trupurile, ca să nu servească nici să nu se închine vreunui dumnezeu, cu excepția propriului lor Dumnezeu.
 De aceea dau o hotărâre: Ca fiecare popor, națiune și limbă, care vorbește ceva greșit împotriva Dumnezeului lui Șadrac, Meșac și Abednego, să fie tăiat în bucăți, iar casele lor să fie făcute morman de balegă; deoarece nu este alt Dumnezeu care poate elibera în acest fel.
 Atunci împăratul a promovat pe Șadrac, Meșac și Abednego, în provincia Babilon.
-
-
-
 Împăratul Nebucadnețar, tuturor popoarelor, națiunilor și limbilor, ce locuiesc pe tot pământul: Pacea să vi se înmulțească.
 Am gândit că este bine să arăt semnele și minunile pe care Dumnezeul cel Preaînalt le-a lucrat către mine.
 Cât de mărețe sunt semnele lui! Și cât de puternice sunt minunile lui! Împărăția lui este o împărăție veșnică și domnia lui este din generație în generație.
@@ -21941,6 +21938,9 @@ La sfârșitul a douăsprezece luni umbla prin palatul împărăției Babilonulu
 Și te vor alunga dintre oameni și locuința ta va fi cu fiarele câmpului; te vor face să mănânci iarbă ca boii și șapte timpuri vor trece peste tine, până când vei cunoaște că cel Preaînalt domnește în împărăția oamenilor și o dă oricui voiește.
 În același moment s-a împlinit aceasta peste Nebucadnețar și a fost alungat dintre oameni și a mâncat iarbă ca boii și trupul lui a fost udat cu roua cerului, până când perii lui au crescut ca penele acvilelor și unghiile lui ca ghearele păsărilor.
 Și la sfârșitul zilelor eu, Nebucadnețar, mi-am ridicat ochii spre cer și înțelegerea mi s-a întors și am binecuvântat pe cel Preaînalt și l-am lăudat și l-am onorat pe cel ce trăiește pentru totdeauna, a cărui domnie este o domnie veșnică și împărăția lui este din generație în generație;
+Și toți locuitorii pământului sunt considerați ca nimic; și el face conform voii lui în oștirea cerului și printre locuitorii pământului; și nimeni nu poate opri mâna lui, sau să îi spună: Ce faci?
+În același timp rațiunea mi s-a întors; și pentru gloria împărăției mele, onoarea mea și strălucirea mi s-au întors; și sfătuitorii mei și domnii mei m-au căutat; și am fost întemeiat în împărăția mea și mi s-a adăugat o maiestate aleasă.
+Acum eu Nebucadnețar laud și înalț și onorez pe Împăratul cerului, ale cărui lucrări toate sunt adevăr și căile lui judecată; și pe cei ce umblă în mândrie este în stare să îi doboare.
 Împăratul Belșațar a făcut un mare ospăț pentru o mie dintre domnii lui și a băut vin înaintea celor o mie.
 Belșațar, în timp ce gusta vinul, a poruncit să aducă vasele de aur și argint pe care tatăl său Nebucadnețar le scosese din templul din Ierusalim; pentru ca împăratul și prinții lui, soțiile lui și concubinele lui, să bea din ele.
 Atunci au adus vasele din aur care au fost scoase din templul casei lui Dumnezeu din Ierusalim; și împăratul și prinții lui, soțiile lui și concubinele lui, au băut din ele.
@@ -21971,6 +21971,7 @@ TEKEL: Ești cântărit în balanțe și ești în lipsă.
 PERES: Împărăția ta este divizată și dată mezilor și perșilor.
 Atunci Belșațar a poruncit și l-au îmbrăcat pe Daniel în stacojiu și au pus un lanț din aur la gâtul său și au făcut o proclamație referitoare la el, ca el să fie al treilea domnitor în împărăție.
 În acea noapte a fost ucis Belșațar, împăratul caldeenilor.
+Și Darius, medul, a luat împărăția, fiind aproape de șaizeci și doi de ani.
 I-a plăcut lui Darius să pună peste împărăție o sută douăzeci de prinți, care să fie peste întreaga împărăție;
 Și peste aceștia, trei președinți, dintre care Daniel era primul; ca prinții să le dea socoteală, iar împăratul să nu aibă pagubă.
 Atunci acest Daniel a fost preferat peste președinți și prinți, deoarece un duh ales era în el; și împăratul s-a gândit să îl pună peste întreg domeniul.
@@ -21999,7 +22000,6 @@ Atunci împăratul Darius a scris tuturor popoarelor, națiunilor și limbilor c
 Eu dau o hotărâre: Ca în fiecare domnie a împărăției mele oamenii să tremure și să se teamă înaintea Dumnezeului lui Daniel; căci el este Dumnezeul cel viu și neclintit pentru totdeauna și împărăția sa nu va fi distrusă și domnia lui va fi până la sfârșit.
 El eliberează și salvează și lucrează semne și minuni în cer și pe pământ, el care a eliberat pe Daniel din puterea leilor.
 Și acest Daniel a prosperat sub domnia lui Darius și sub domnia lui Cirus persanul.
-
 În anul întâi al lui Belșațar împărat al Babilonului Daniel a avut un vis și viziuni ale capului său pe patul său; atunci a scris visul și a spus suma acestor lucruri.
 Daniel a vorbit și a spus: Am văzut în viziunea mea în noapte și, iată, cele patru vânturi ale cerului s-au luptat pe marea cea mare.
 Și patru fiare mari au ieșit din mare, diferite una de alta.
@@ -22008,7 +22008,7 @@ Prima era ca un leu și avea aripi de acvilă; am privit până când aripile ei
 După aceasta am privit și, iată, o alta, ca un leopard, care avea pe spatele ei patru aripi ale unei păsări; fiara avea de asemenea patru capete; și i s-a dat dominație.
 După aceasta am văzut în viziunile nopții și, iată, o a patra fiară, înspăimântătoare și vânjoasă și peste măsură de tare; și avea dinți mari de fier; mânca și rupea în bucăți și călca rămășița în picioare; și era diferită de toate fiarele care au fost înaintea ei; și avea zece coarne.
 Am privit cu atenție coarnele și, iată, a ieșit printre ele un alt corn mic, înaintea căruia erau trei dintre primele coarne smulse de la rădăcini; și, iată, în acest corn erau ochi ca ochii omului și o gură vorbind lucruri mari.
-Am privit până când tronurile au fost dărâmate și Bătrânul de zile a șezut, îmbrăcămintea lui era albă ca zăpada și părul capului său ca lâna pură; tronul săuera ca flacăra încinsă și roțile lui ca foc arzând.
+Am privit până când tronurile au fost dărâmate și Bătrânul de zile a șezut, îmbrăcămintea lui era albă ca zăpada și părul capului său ca lâna pură; tronul său era ca flacăra încinsă și roțile lui ca foc arzând.
 Un pârâu încins a curs și a ieșit dinaintea lui; o mie de mii i-au servit și de zece mii de ori zece mii au stat în picioare înaintea lui; judecata a fost ținută și cărțile au fost deschise.
 Am privit atunci din cauza vocii marilor cuvinte pe care cornul le vorbea; am privit până când fiara a fost ucisă și trupul ei nimicit și dat flăcării arzânde.
 Cât despre restul fiarelor, li s-a luat domnia; totuși viețile lor au fost prelungite pentru un anotimp și un timp.
@@ -22091,7 +22091,7 @@ Trupul lui de asemenea era ca berilul și fața lui ca înfățișarea fulgerulu
 Și doar eu, Daniel, am văzut viziunea, fiindcă oamenii care erau cu mine nu au văzut viziunea; dar un mare tremur a căzut peste ei, încât au fugit să se ascundă.
 De aceea am fost lăsat singur și am văzut această mare viziune și nu a rămas tărie în mine, căci frumusețea mea s-a schimbat în mine în putrezire și nu am păstrat tărie în mine.
 Totuși am auzit vocea cuvintelor lui; și când am auzit vocea cuvintelor lui, atunci am fost într-un somn adânc pe fața mea și fața mea spre pământ.
-Și, iată, o mână m-a atins, care m-a așezat pe genunchii mei șipe palmele mâinilor mele.
+Și, iată, o mână m-a atins, care m-a așezat pe genunchii mei și pe palmele mâinilor mele.
 Și el mi-a spus: Daniele, bărbat foarte mult iubit, înțelege cuvintele pe care ți le vorbesc și stai drept în picioare, căci la tine sunt acum trimis. Și după ce mi-a spus acest cuvânt, am stat în picioare tremurând.
 Atunci el mi-a spus: Nu te teme, Daniele: fiindcă din prima zi când ți-ai pus inima să înțelegi și să te disciplinezi înaintea Dumnezeului tău, cuvintele tale au fost auzite, iar eu am venit datorită cuvintelor tale.
 Dar prințul împărăției Persiei mi s-a împotrivit douăzeci și una de zile, dar, iată, Mihail, unul dintre mai marii prinților, a venit să mă ajute; și am rămas acolo cu împărații Persiei.
@@ -22111,7 +22111,7 @@ De asemenea, eu, în anul întâi al lui Darius medul, eu am stat să îl îmbă
 Și la sfârșitul anilor, ei se vor alătura; căci fiica împăratului sudului va veni la împăratul nordului să facă o înțelegere; dar ea nu va păstra puterea brațului; nici nu va sta el în picioare, nici brațul său; ci ea va fi dată și cei care au adus-o și cel care a născut-o și cel care a întărit-o în acele timpuri.
 Dar dintr-un lăstar al rădăcinii ei se va ridica unul în locul lui, care va veni cu armată și va intra în fortăreața împăratului nordului și se va purta rău împotriva lor și va învinge;
 Și de asemenea va duce în Egipt captivi pe dumnezeii lor, cu prinții lor și cu vasele lor prețioase din argint și din aur; și el va dăinui mai mulți ani decât împăratul nordului.
-Astfel împăratul sudului va veni în împărățialui și se va întoarce în propria țară.
+Astfel împăratul sudului va veni în împărăția lui și se va întoarce în propria țară.
 Dar fiii lui vor fi stârniți și vor aduna o mulțime de mari forțe; și unul va veni negreșit și se va revărsa și va trece, atunci se va întoarce și va fi stârnit, până la fortăreața lui.
 Și împăratul sudului va fi împins de amărăciune și va ieși și se va lupta cu el, cu împăratul nordului; și va ridica o mare mulțime; iar mulțimea va fi dată în mâna lui.
 Și după ce va fi luat mulțimea, inima lui se va înălța; și va doborî multe zeci de mii, dar nu va fi întărit prin aceasta.
@@ -22170,6 +22170,8 @@ Astfel el a mers şi a luat pe Gomer, fiica lui Diblaim, care a rămas însărci
 Dar voi avea milă de casa lui Iuda, şi îi voi salva prin DOMNUL Dumnezeul lor, şi nu îi voi salva prin arc, nici prin sabie, nici prin bătălie, nici prin cai şi nici prin călăreţi.
 Şi după ce a înţărcat-o pe Lo-Ruhama, a rămas însărcinată şi a născut un fiu.
 Atunci Dumnezeu a spus: Pune-i numele Lo-Ami, fiindcă voi nu sunteţi poporul meu şi eu nu voi fi Dumnezeul vostru.
+Totuşi numărul copiilor lui Israel va fi ca nisipul mării, care nu se poate măsura nici număra; şi se va întâmpla că, în locul unde li s-a spus: Voi nu sunteţi poporul meu, acolo li se va spune: Sunteţi fiii Dumnezeului cel viu.
+Atunci copiii lui Iuda şi copiii lui Israel se vor aduna şi îşi vor rândui o singură căpetenie şi se vor urca din ţară; fiindcă mare va fi ziua lui Izreel.
 Spuneţi fraţilor voştri: Ami; şi surorilor voastre: Ruhama.
 Certaţi-vă cu mama voastră, certaţi-vă cu ea, căci ea nu este soţia mea, nici eu nu sunt soţul ei; de aceea să pună deoparte curviile ei dinaintea ochilor ei, şi faptele ei de adulter dintre sânii ei;
 Ca nu cumva să o dezbrac de tot şi să o pun ca în ziua în care s-a născut şi să o pustiesc şi să o pun ca pe un pământ uscat şi să o ucid de sete.
@@ -22193,8 +22195,6 @@ Chiar în credincioşie te voi logodi cu mine; şi tu vei cunoaşte pe DOMNUL.
 Şi se va întâmpla în acea zi că, voi asculta, spune DOMNUL, voi asculta cerurile, şi ele vor asculta pământul;
 Şi pământul va asculta grânele şi vinul şi untdelemnul; şi acestea vor asculta pe Izreel.
 Şi o voi semăna pentru mine pe pământ; şi voi avea milă de cea care nu a obţinut milă; şi voi spune celor care nu erau poporul meu: Tu eşti poporul meu; iar ei vor spune: Tu eşti Dumnezeul meu.
-
-
 Atunci DOMNUL mi-a spus: Du-te din nou, iubeşte o femeie iubită de un prieten şi adulteră, iubeşte-o conform cu iubirea DOMNULUI către copiii lui Israel, care privesc la alţi dumnezei şi iubesc ulcioarele de vin.
 Astfel, mi-am cumpărat-o cu cincisprezece arginţi şi pentru un homer de orz şi o jumătate de homer de orz;
 Şi i-am spus: Să rămâi aici pentru mine multe zile; să nu curveşti şi să nu fii pentru alt bărbat; astfel voi fi şi eu pentru tine.
@@ -22318,6 +22318,7 @@ Cum să renunţ la tine, Efraime? Cum să te dau, Israele? Cum să te fac precum
 Nu voi împlini înverşunarea mâniei mele, nu mă voi întoarce să nimicesc pe Efraim, pentru că eu sunt Dumnezeu, şi nu om; Cel Sfânt în mijlocul tău; şi nu voi intra în cetate.
 Ei vor umbla după DOMNUL; el va răcni ca un leu; când va răcni, atunci copiii de la vest vor tremura.
 Vor tremura ca o pasăre din Egipt şi ca un porumbel din ţara Asiriei; şi îi voi pune în casele lor, spune DOMNUL.
+Efraim mă înconjoară cu minciuni şi casa lui Israel cu înşelăciune; dar Iuda încă stăpâneşte cu Dumnezeu şi este credincios împreună cu sfinţii.
 Efraim se hrăneşte cu vânt şi urmăreşte vântul de est; zilnic înmulţeşte minciuni şi pustiire; şi ei fac un legământ cu asirienii, şi untdelemnul este dus în Egipt.
 DOMNUL are de asemenea o ceartă cu Iuda şi va pedepsi pe Iacob conform căilor lui; conform faptelor lui îi va răsplăti.
 În pântece el a apucat de călcâi pe fratele său şi prin tăria lui a avut putere cu Dumnezeu;
@@ -22332,7 +22333,6 @@ Este nelegiuire în Galaad? Într-adevăr ei sunt deşertăciune; în Ghilgal sa
 Şi Iacob a fugit în ţara Siriei şi Israel a servit pentru o soţie, şi pentru o soţie a păzit oi.
 Şi printr-un profet, DOMNUL l-a scos pe Israel din Egipt şi printr-un profet a fost păstrat.
 Efraim l-a provocat amar la mânie; de aceea va lăsa sângele lui asupra lui, şi ocara lui Domnul său o va întoarce la el.
-
 Când Efraim a vorbit tremurând, el s-a înălţat în Israel; dar când s-a făcut vinovat prin Baal, a murit.
 Şi acum ei păcătuiesc tot mai mult, şi şi-au făcut imagini turnate din argintul lor şi idoli conform cu propria lor înţelegere, toate acestea fiind lucrarea meşteşugarilor; ei spun despre ele: Oamenii care sacrifică să sărute vițeii.
 De aceea vor fi ca norul de dimineaţă şi ca roua dimineţii care trece repede, ca pleava care este împinsă din arie de vârtejul de vânt şi ca fumul din horn.
@@ -22348,6 +22348,7 @@ Nelegiuirea lui Efraim este legată; păcatul lui este ascuns.
 Întristările unei femei în travaliu vor veni peste el; el este un fiu neînţelept; fiindcă nu ar trebui să stea mult în locul naşterii copiilor.
 Îi voi răscumpăra din puterea mormântului, îi voi răscumpăra din moarte. Moarte, eu voi fi plăgile tale; mormântule, voi fi nimicirea ta; pocăinţa va fi ascunsă de ochii mei.
 Deşi este roditor între fraţii lui, un vânt de est va veni, vântul DOMNULUI se va ridica din pustie şi izvorul lui se va usca şi fântâna lui va seca; el va prăda tezaurul tuturor vaselor plăcute.
+Samaria va fi pustiită, pentru că s-a răzvrătit împotriva Dumnezeului ei; vor cădea prin sabie; pruncii lor vor fi zdrobiţi în bucăţi şi femeile lor însărcinate vor fi spintecate.
 Israele, întoarce-te la DOMNUL Dumnezeul tău, pentru că ai căzut prin nelegiuirea ta.
 Luaţi cu voi cuvinte şi întoarceţi-vă la DOMNUL; spuneţi-i: Înlătură toată nelegiuirea şi primeşte-ne cu har; astfel vom aduce din nou viţeii buzelor noastre.
 Aşur nu ne va salva; nu vom călări pe cai; nici nu vom mai spune lucrării mâinilor noastre: Voi sunteţi dumnezeii noştri; fiindcă în tine, cel fără tată găseşte milă.
@@ -22357,7 +22358,6 @@ Ramurile lui se vor întinde şi frumuseţea lui va fi ca măslinul şi mirosul 
 Cei ce locuiesc sub umbra lui se vor întoarce; se vor înviora precum grânele şi vor creşte precum viţa, mirosul lor va fi ca al vinului din Liban.
 Efraim va spune: Ce mai am eu a face cu idolii? Eu l-am auzit şi l-am ocrotit; eu sunt ca un brad verde. Din mine iese rodul tău.
 Cine este înţelept şi va înţelege acestea? Cine este priceput şi le va cunoaşte? Căci căile DOMNULUI sunt drepte şi cei drepţi vor umbla în ele; dar călcătorii de lege vor cădea pe ele.
-
 Cuvântul DOMNULUI care a venit la Ioel, fiul lui Petuel.
 Ascultaţi aceasta, voi bătrânilor, şi deschideţi urechea, voi toţi locuitorii ţării. A fost aceasta în zilele voastre sau în zilele părinţilor voştri?
 Spuneţi copiilor voştri despre aceasta şi copiii voştri să spună copiilor lor şi copiii lor unei alte generaţii.
@@ -22405,32 +22405,32 @@ Fiţi veseli, voi copii ai Sionului, şi bucuraţi-vă în DOMNUL Dumnezeul vost
 Şi vă voi da înapoi anii pe care i-a mâncat lăcusta, muşiţa şi omida şi forfecarul, armata mea cea mare pe care am trimis-o printre voi.
 Şi veţi mânca în abundenţă şi vă veţi sătura şi veţi lăuda numele DOMNULUI Dumnezeul vostru, care a lucrat minunat cu voi; şi poporul meu nu se va ruşina niciodată.
 Şi veţi cunoaşte că sunt în mijlocul lui Israel şi că eu sunt DOMNUL Dumnezeul vostru şi niciun altul; şi poporul meu nu se va ruşina niciodată.
+Şi după aceea se va întâmpla că voi turna duhul meu peste toată făptura; şi fiii voştri şi fiicele voastre vor profeţi, bătrânii voştri vor visa vise, tinerii voştri vor avea viziuni;
+Şi de asemenea, în acele zile, voi turna duhul meu peste servitori şi peste servitoare.
+Şi voi arăta minuni în ceruri şi pe pământ: sânge şi foc şi stâlpi de fum.
+Soarele se va schimba în întuneric şi luna în sânge, înainte ca ziua cea mare şi înfricoşătoare a DOMNULUI să vină.
+Şi se va întâmpla, că oricine va chema numele DOMNULUI va fi eliberat, pentru că în muntele Sionului şi în Ierusalim va fi eliberare, precum a spus DOMNUL, şi în rămăşiţa pe care DOMNUL o va chema.
 Fiindcă, iată, în acele zile şi în acel timp, când voi întoarce pe captivii lui Iuda şi ai Ierusalimului,
 Voi aduna de asemenea toate naţiunile şi le voi coborî în valea lui Iosafat şi acolo, cu ele, mă voi judeca pentru poporul meu şi pentru moştenirea mea Israel, pe care ei l-au împrăştiat printre naţiuni şi au împărţit ţara mea.
 Şi au aruncat sorţi pentru poporul meu; şi au dat un băiat pentru o curvă şi au vândut o fată pentru vin ca să bea.
 Da, şi ce aveţi voi a face cu mine, Tirule şi Sidonule, şi toate ţinuturile Palestinei? Doriţi să îmi întoarceţi o răsplată? Şi dacă mă răsplătiţi, repede şi în grabă vă voi întoarce răsplata voastră asupra capului vostru;
 Pentru că aţi luat argintul meu şi aurul meu şi aţi dus în templele voastre lucrurile mele bune şi plăcute;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+De asemenea aţi vândut pe copiii lui Iuda şi pe copiii Ierusalimului grecilor, ca să îi îndepărtaţi mult de graniţa lor.
+Iată, îi voi ridica din locul în care i-aţi vândut şi voi întoarce răsplata voastră asupra capului vostru;
+Şi voi vinde pe fiii voştri şi pe fiicele voastre în mâna copiilor lui Iuda şi ei îi vor vinde sabeenilor, unui popor îndepărtat, pentru că DOMNUL a vorbit aceasta.
+Vestiţi aceasta printre neamuri: Pregătiţi războiul, treziţi pe războinici, să se apropie şi să se urce toţi bărbaţii de război;
+Bateţi fiarele voastre de plug în săbii şi prăjinile voastre de curăţat pomi în suliţe; cel slab să spună: Sunt tare.
+Adunaţi-vă şi veniţi, voi toţi păgânii, strângeţi-vă împreună de jur împrejur; acolo coboară-i pe războinicii tăi, DOAMNE.
+Păgânii să fie treziţi şi să urce la valea lui Iosafat, pentru că acolo voi şedea, ca să judec pe toţi păgânii de jur împrejur.
+Puneţi secera, pentru că secerişul este copt; veniţi, coborâţi, pentru că presa este plină, teascurile se revarsă, pentru că mare este stricăciunea lor.
+Mulţimi, mulţimi în valea hotărârii, pentru că ziua DOMNULUI este aproape în valea hotărârii.
+Soarele şi luna se vor întuneca şi stelele îşi vor retrage strălucirea.
+DOMNUL de asemenea va răcni din Sion şi îşi va înălţa vocea din Ierusalim; şi cerurile şi pământul se vor cutremura; dar DOMNUL va fi speranţa poporului său şi tăria copiilor lui Israel.
+Astfel veţi cunoaşte că eu sunt DOMNUL Dumnezeul vostru locuind în Sion, muntele meu sfânt; atunci Ierusalimul va fi sfânt şi acolo străinii nu vor mai trece prin el.
+Şi se va întâmpla în acea zi că munţii vor picura vin nou şi dealurile vor curge cu lapte şi toate râurile lui Iuda vor curge cu ape şi o fântână va ieşi din casa DOMNULUI şi va uda valea Sitimului.
+Egiptul va fi o pustie şi Edomul va fi o pustie părăsită, din cauza violenţei împotriva copiilor lui Iuda, deoarece au vărsat sânge nevinovat în ţara lor.
+Dar Iuda va locui pentru totdeauna şi Ierusalimul din generaţie în generaţie.
+Fiindcă voi curăţi sângele lor pe care nu l-am curăţit, fiindcă DOMNUL locuieşte în Sion.
 Cuvintele lui Amos, care era dintre stăpânii de oi din Tecoa, pe care le-a văzut, referitor la Israel, în zilele lui Ozia, împăratul lui Iuda, și în zilele lui Ieroboam, fiul lui Ioas, împăratul lui Israel, cu doi ani înaintea cutremurului.
 Și a spus: DOMNUL va răcni din Sion și își va înălța vocea din Ierusalim; și locuințele păstorilor vor jeli și vârful Carmelului se va ofili.
 Astfel spune DOMNUL: Pentru trei fărădelegi ale Damascului și pentru patru, nu voi întoarce pedeapsa lui, pentru că au treierat Galaadul cu unelte de vânturat, de fier;
@@ -22614,6 +22614,7 @@ Totuşi oamenii au vâslit din greu ca să aducă corabia la uscat, dar nu putea
 De aceea au strigat către DOMNUL şi au spus: Te implorăm, DOAMNE, te implorăm, nu ne lăsa să pierim din cauza vieţii acestui om şi nu pune asupra noastră sânge nevinovat! Pentru că tu, DOAMNE, ai făcut cum ai dorit.
 Astfel au luat pe Iona şi l-au aruncat în mare, şi furia mării a încetat.
 Atunci oamenii s-au temut de DOMNUL grozav de tare şi au oferit un sacrificiu DOMNULUI şi au făcut promisiuni.
+Şi DOMNUL pregătise un peşte mare care să înghită pe Iona. Şi Iona a fost în pântecele peştelui trei zile şi trei nopţi.
 Atunci din pântecele peştelui Iona s-a rugat DOMNULUI Dumnezeul său,
 Şi a spus: Din cauza necazului meu am strigat către DOMNUL iar el m-a ascultat; din pântecele iadului am strigat şi mi-ai auzit vocea.
 Pentru că m-ai aruncat în adânc, în mijlocul mărilor, şi potopurile m-au încercuit; toate talazurile tale şi valurile tale au trecut peste mine.
@@ -22624,7 +22625,6 @@ Când sufletul meu a leşinat în mine mi-am amintit de DOMNUL; şi rugăciunea 
 Cei care dau atenţie la deşertăciuni mincinoase îşi părăsesc propria lor milă.
 Dar îţi voi sacrifica cu vocea mulţumirii, voi împlini ceea ce am promis. Salvarea este a DOMNULUI.
 Şi DOMNUL i-a vorbit peştelui şi l-a vărsat pe Iona pe uscat.
-
 Şi cuvântul DOMNULUI a venit la Iona a doua oară, spunând:
 Ridică-te, mergi la Ninive, acea mare cetate, şi predică-i această predicare pe care ţi-o voi porunci.
 Astfel Iona s-a ridicat şi a mers la Ninive, conform cuvântului DOMNULUI. Şi Ninive era o cetate peste măsură de mare, cât o călătorie de trei zile.
@@ -22700,7 +22700,6 @@ Fii în durere și chinuiește-te să naști, tu, fiică a Sionului, ca o femeie
 Acum, de asemenea multe națiuni se adună împotriva ta, care spun: Să fie întinată și ochiul nostru să privească asupra Sionului.
 Dar ei nu cunosc gândurile DOMNULUI, nici nu înțeleg sfatul lui; fiindcă el îi va aduna ca pe niște snopi în arie.
 Ridică-te și treieră, tu, fiică a Sionului; fiindcă voi face cornul tău, fier și voi face copitele tale, aramă; și tu vei zdrobi în bucăți multe popoare, iar eu voi consacra DOMNULUI câștigul lor, și averea lor Domnului întregului pământ.
-
 Acum adună-te în cete, tu, fiică a cetelor; el ne-a asediat; ei vor lovi pe judecătorul lui Israel cu un toiag peste obraz.
 Dar tu, Betleeme Efrata, deși ești mică între miile lui Iuda, totuși din tine îmi va ieși cel care va fi conducător peste Israel, a cărui ieșiri au fost din vechime, din veșnicie.
 De aceea el va renunța la ei, până când cea care este în travaliu a născut: atunci rămășița fraților lui se va întoarce la copiii lui Israel.
@@ -22715,6 +22714,7 @@ Mâna ta se va înălța asupra potrivnicilor tăi și toți dușmanii tăi vor 
 Și voi stârpi vrăjitoriile din mâna ta; și nu vei mai avea ghicitori;
 Chipurile tale cioplite le voi stârpi deopotrivă și stâlpii tăi idolești din mijlocul tău; și nu te vei mai închina lucrării mâinilor tale.
 Și voi smulge dumbrăvile tale de închinare din mijlocul tău, astfel îți voi distruge cetățile.
+Și voi face răzbunare în mânie și furie asupra păgânilor, așa cum ei nu au auzit.
 Auziți acum ce spune DOMNUL: Ridică-te și luptă-te înaintea munților și dealurile să îți audă vocea.
 Auziți, voi, munților, și voi, temelii tari ale pământului, cearta DOMNULUI; fiindcă DOMNUL are o ceartă cu poporul lui și el, cu Israel, se va judeca.
 Poporul meu, ce ți-am făcut eu ție? Și cu ce te-am obosit eu? Adu mărturie împotriva mea.
@@ -22765,6 +22765,7 @@ Este unul ieșit din tine, care își închipuie răul împotriva DOMNULUI, un s
 Astfel spune DOMNUL: Deși sunt liniștiţi și de asemenea mulţi, totuși astfel vor fi ei stârpiţi, când el va trece. Deși te-am chinuit, nu te voi mai chinui.
 Fiindcă acum voi sfărâma jugul lui de pe tine și îţi voi rupe legăturile.
 Și DOMNUL a dat o poruncă referitor la tine, ca numele tău să nu mai fie semănat; din casa dumnezeilor tăi voi stârpi chipul cioplit și chipul turnat; îţi voi săpa mormântul, căci ești nemernic.
+Iată, pe munţi picioarele celui ce aduce vești bune, care vestește pacea! Iudo, ţine-ţi sărbătorile solemne, împlinește-ţi promisiunile, căci cel stricat nu va mai trece prin tine; el este stârpit deplin.
 Cel ce sparge în bucăţi a venit înaintea feţei tale; păzește cetatea întărită, păzește calea, întărește-ţi coapsele, întărește-ţi mult puterea.
 Pentru că DOMNUL a abătut maiestatea lui Iacob, precum maiestatea lui Israel, fiindcă pustiitorii i-au pustiit și le-au stricat viţele.
 Scutul războinicilor lui este înroșit, vitejii sunt în stacojiu; carele vor fi cu torţe arzând în ziua pregătirii sale și brazii vor fi înfricoșător zguduiţi.
@@ -22778,7 +22779,6 @@ Ea este nelocuită și goală și pustiită; și inima se topește și genunchii
 Unde este vizuina leilor și locul de hrană al leilor tineri, unde leul, leul cel bătrân, și puiul de leu a umblat și nimeni nu i-a speriat?
 Leul a sfâșiat în bucăţi destul pentru puii săi și a sugrumat pentru leoaicele sale și și-a umplut gropile cu pradă și vizuinile sale cu animale sfâșiate.
 Iată, eu sunt împotriva ta, spune DOMNUL oștirilor și voi arde carele ei în fum și sabia va mistui pe leii tăi tineri; și îţi voi stârpi prada de pe pământ și vocea mesagerilor tăi nu va mai fi auzită.
-
 Vai cetăţii sângeroase! Este plină toată de minciuni și jefuire; prada nu se depărtează;
 Zgomotul unui bici și zgomotul huruitului roţilor și al cailor galopând și al carelor sărind.
 Călăreţul ridică deopotrivă sabia strălucitoare și suliţa scânteietoare și este o mulţime de uciși și un număr mare de trupuri moarte; și nu este sfârșit al cadavrelor lor; se poticnesc de cadavrele lor;
@@ -22962,6 +22962,10 @@ Astfel îngerul care vorbea cu mine îndeaproape, mi-a zis: Strigă, spunând: A
 Şi mă înfurii pe păgânii care sunt în tihnă; fiindcă eu eram numai puţin înfuriat iar ei au ajutat nenorocirii.
 De aceea astfel spune DOMNUL: M-am întors la Ierusalim cu îndurări; casa mea va fi construită în el, spune DOMNUL oştirilor, şi o frânghie de măsurat va fi întinsă peste Ierusalim.
 Strigă totuşi, spunând: Astfel spune DOMNUL oştirilor: Cetăţile mele, prin prosperitate, vor fi împrăştiate peste tot şi DOMNUL va mângâia încă Sionul şi va alege încă Ierusalimul.
+Atunci mi-am ridicat ochii şi am văzut şi iată, patru coarne.
+Şi am spus îngerului care vorbea cu mine: Ce sunt acestea? Şi el mi-a răspuns: Acestea sunt coarnele care au împrăştiat pe Iuda, pe Israel şi Ierusalimul.
+Şi DOMNUL mi-a arătat patru tâmplari.
+Atunci eu am zis: Ce vin aceştia să facă? Iar el a vorbit, spunând: Acestea sunt coarnele care au împrăştiat pe Iuda, astfel încât niciun om nu şi-a ridicat capul; dar aceştia au venit să le sperie, ca să alunge coarnele neamurilor care şi-au înălţat cornul împotriva ţării lui Iuda pentru a o împrăştia.
 Mi-am ridicat ochii din nou şi am privit şi iată, un om cu o frânghie de măsurat în mâna lui.
 Atunci am spus: Unde mergi? Şi el mi-a zis: Să măsor Ierusalimul, să văd care este lăţimea lui şi care este lungimea lui.
 Şi, iată, îngerul care vorbea cu mine a ieşit şi un alt înger a ieşit să îl întâlnească,
@@ -22975,10 +22979,6 @@ Cântă şi bucură-te, fiică a Sionului, pentru că, iată, eu vin şi voi loc
 Şi multe naţiuni se vor alătura DOMNULUI în acea zi şi vor fi poporul meu; şi eu voi locui în mijlocul tău şi vei cunoaşte că DOMNUL oştirilor m-a trimis la tine.
 Şi DOMNUL va moşteni pe Iuda, partea lui în ţara sfântă; şi din nou va alege Ierusalimul.
 Să tacă toată făptura înaintea DOMNULUI, pentru că el s-a ridicat din locuinţa lui sfântă.
-
-
-
-
 Şi el mi l-a arătat pe Iosua, marele preot, stând în picioare înaintea îngerului DOMNULUI şi pe Satan stând în picioare la dreapta lui, pentru a i se împotrivi.
 Şi DOMNUL i-a spus lui Satan: DOMNUL să te mustre, Satan! Chiar DOMNUL, care a ales Ierusalimul, să te mustre! Nu este acesta un semn de înfierare smuls din foc?
 Şi Iosua era îmbrăcat cu haine murdare şi stătea în picioare înaintea îngerului.
@@ -23205,12 +23205,12 @@ Voi aţi spus: Este zadarnic să servim pe Dumnezeu; şi ce folos este că noi a
 Atunci cei ce s-au temut de DOMNUL au vorbit deseori unul cu altul; şi DOMNUL a dat ascultare şi a auzit aceasta; şi o carte a amintirii a fost scrisă înaintea lui pentru cei ce s-au temut de DOMNUL şi care s-au gândit la numele lui.
 Şi vor fi ai mei, spune DOMNUL oştirilor, în acea zi când îmi pregătesc bijuteriile; şi îi voi cruţa, aşa cum un om cruţă pe propriul fiu care îl serveşte.
 Atunci vă veţi întoarce şi veţi discerne între cel drept şi cel stricat, între cel ce serveşte pe Dumnezeu şi cel ce nu îl serveşte.
-
-
-
-
-
-
+Căci, iată, vine ziua care va arde ca un cuptor; şi toţi cei mândri, da, şi toţi cei ce lucrează cu stricăciune vor fi miriştea; şi ziua care vine îi va arde în întregime, spune DOMNUL oştirilor, astfel încât nu le va lăsa nici rădăcină nici ramură.
+Dar vouă, care vă temeţi de numele meu, vi se va ridica Soarele dreptăţii cu vindecare în aripile lui; şi veţi merge înainte şi veţi creşte ca viţeii din staul.
+Şi veţi călca în picioare pe cei stricaţi, căci vor fi cenuşă sub tălpile picioarelor voastre în ziua în care voi face aceasta, spune DOMNUL oştirilor.
+Amintiţi-vă legea lui Moise, servitorul meu, pe care i-am poruncit-o în Horeb pentru tot Israelul, cu statutele şi judecăţile.
+Iată, vă voi trimite pe profetul Ilie înainte de a veni ziua DOMNULUI cea mare şi înspăimântătoare;
+Şi el va întoarce inima părinţilor la copii şi inima copiilor la părinţii lor, ca nu cumva să vin şi să lovesc pământul cu blestem.
 Cartea nașterii lui Isus Cristos, fiul lui David, fiul lui Avraam.
 Avraam a născut pe Isaac; și Isaac a născut pe Iacob; și Iacob a născut pe Iuda și pe frații lui;
 Și Iuda a născut pe Fares și pe Zara din Tamar; și Fares a născut pe Esrom; și Esrom a născut pe Aram;
@@ -24858,7 +24858,7 @@ Dar el vorbea mai vehement: Dacă ar trebui să mor cu tine, nicidecum nu te voi
 Și s-a dus puțin mai înainte și a căzut la pământ și se ruga ca, dacă ar fi posibil, timpul acesta să treacă de la el.
 Și a spus: Abba, Tată, toate îți sunt posibile; ia de la mine acest pahar; cu toate acestea, nu ce voiesc eu, ci ce voiești tu.
 Și a venit și i-a găsit dormind și i-a spus lui Petru: Simone, dormi? Nu ai putut veghea o oră?
-Vegheați și rugați-vă, ca nu cumva să intrați în ispită. Într-adevăr, duhuleste plin de zel, dar carnea fără putere.
+Vegheați și rugați-vă, ca nu cumva să intrați în ispită. Într-adevăr, duhul este plin de zel, dar carnea fără putere.
 Și din nou s-a dus deoparte și s-a rugat și a spus aceleași cuvinte.
 Și când s-a întors, i-a găsit din nou adormiți, (fiindcă ochii le erau îngreunați) și nu știau ce să îi răspundă.
 Și a venit a treia oară și le-a spus: Dormiți de-acum și odihniți-vă; este destul, a sosit timpul; iată, Fiul omului este trădat în mâinile păcătoșilor.
@@ -27691,7 +27691,7 @@ Văzând așadar că acestea nu pot fi negate, voi ar trebui să stați liniști
 Fiindcă ați adus aici pe acești bărbați, care nu sunt nici jefuitori de biserici, nici blasfematori ai zeiței voastre.
 De aceea dacă Demetrie și meșterii care sunt cu el au ceva împotriva cuiva, judecata este deschisă și sunt proconsuli; să se acuze unul pe altul.
 Dar dacă cereți ceva referitor la alte lucruri, se va rezolva în adunarea legiuită.
-Fiindcă suntem în pericol să fim acuzați pentru tulburarea de azi, nefiind niciun motiv prin care să putem da socoteală despre această îmbulzeală.
+Fiindcă suntem în pericol să fim acuzați pentru tulburarea de azi, nefiind niciun motiv prin care să putem da socoteală despre această îmbulzeală. Și după ce a spus astfel, a dat drumul adunării.
 Iar după ce a încetat tumultul, Pavel a chemat la el pe discipoli și i-a îmbrățișat și a ieșit să plece în Macedonia.
 Iar după ce a traversat părțile acelea și i-a îndemnat cu multe cuvinte, a venit în Grecia,
 Și a rămas trei luni. Și după ce iudeii au complotat împotriva lui, pe când intenționa să navigheze spre Siria, s-a hotărât să se întoarcă prin Macedonia.

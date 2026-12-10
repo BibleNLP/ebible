@@ -926,6 +926,7 @@ Igi bi na hamoi da goea. Amola amo da mae gogolema:ne igi diala.
 Amo igi bi amola igi ilegei da agoane olelesa. Na da di doagala:musa: masea, amo igi bi baligimu da sema bagade. Amola di da nama doagala:musa: ahoasea, amo baligimu da sema bagade.
 A:ibalaha:me ea Gode amola Na:iho ea Gode da anima fofada:su dunu esala.” Amalalu Ya:igobe da Gode (Ema ea eda Aisage da nodone sia:ne gadosu) amo Ea Dioba:le, amo sema noga:le dawa:ma:ne, dafawane ilegele sia:i.
 E da ohe afae fane, gobele salasu hou amo goumia hamone, ea fi dunu amo lolo moma:ne sia:i. Ha:i nanu, ilia amo gasia goumi da:iya esalu.
+Hahabedafa, La:iba:ne da ea aowa huluane amola ea uda mano ilima asigibio nonogonanu, hi diasuga buhagimusa: fisili asi.
 Ya:igobe da logoga ahoanoba, a:igele dunu ilia da ema doaga:i.
 Amo ba:beba:le e amane sia:i, “Amo sogebi da Gode Ea Aligibi Sogebi.” Amaiba:le, e da amo sogebi dio asuli amo Ma:ihana:ime.
 Ya:igobe da sia: adole iasu dunu, ili da e bisimusa:, Iso amo gousa:musa: asunasi. Iso da Idome sogega esalu.
@@ -958,7 +959,6 @@ Ya:igobe da amane sia:i, “Dia dio nama adoma!” Be E bu adole i, “Dia da ab
 Amaiba:le, Ya:igobe da amo sogebiga Biniele dio asuli. E amane sia:i, “Bai na da Gode Ea odagi ba:i dagoi, be na hame bogoi.”
 E da Biniele baligili, eso da heda:i dagoi ba:i. Ea masele momoge dagaiba:le, e da gasuga:igili ahoanu.
 Amaiba:le, musa: amola wali Isala:ili dunu da masele momoge huluane hame naha. Bai Biniele sogega musa: Gode da Ya:igobe (Isala:ili) amo ea masele momoge dagai. (Isala:ili dawa:loma:ne da ‘E da Godema ludusa.”)
-
 Ya:igobe da Iso amola dunu 400 agoane logoga ahoanebe ba:i. Amaiba:le, e da ea mano huluane afafane, Lia, La:isele amola ea gidisedagi uda aduna, amo ouligima:ne ilima i.
 E da gidisedagi uda amola ela mano bisimusa: asunasili, Lia amola ea mano fa:no, amola fa:nodafa La:isele amola Yousefe amola asunasi.
 Ya:igobe da bisili, ea ola gadenene doaga:loba, fesuale agoane osoboga begudui.
@@ -1709,10 +1709,6 @@ Amalalu, Felou ea fefedoasu dunu da amo hou defele hamoi. Amola Felou ea dogo bu
 Be amo baligili, e da sinidigili, amo hou mae dawa:le, hi diasuga bu asi.
 Idibidi dunu da hanodafa manu hamedei ba:beba:le, ilia da hano bega: hano manusa: uli dogosu.
 Hina Gode da Idibidi hano fai. Amalalu, eso fesu da baligi dagoi ba:i.
-
-
-
-
 Amalalu, Hina Gode da Mousesema amane sia:i, “Felouma masa! Ema amane sia:ma, “Hina Gode da amane sia:sa, ‘Na dunu fi di gagui amo Nama nodone sia:ne gadomusa: fisidigima.
 Di da higasea, Na da dia sogega se iasimu. Soge huluane da guama amoga dedeboi dagoi ba:mu.
 Naile Hano da guama amoga nabaidafa ba:mu. Amasea, guama da hano yolesili, dia diasu amola dia debea amoga heda:mu. Ilia da dia eagene ouligisu dunu amola ilia diasuga masunu. Amola ilia dilia ha:i manu ofodo amola gobele nasu amo ganodini ba:mu.
@@ -1741,6 +1737,10 @@ Amalalu, Felou da Mousese amola Elane ema misa:ne sia:i. E da elama amane sia:i,
 Be Mousese da bu adole i, “Agoane hamosea da moloi hame ba:mu. Ninia ohe fi amo gobele salasu hamoma:ne medole legesea, Idibidi dunu da higa:i ba:mu. Amo hou ninia Idibidi dunu ilia siga ba:ma:ne hamosea, ilia da amo hou higa:iba:le, nini igiga gala:le legemu.”
 Logo afae fawane gala. Ninia da eso udiana amo wadela:i hafoga:i soge ganodini ga ahoasea, ninia Hina Gode Ea sia: defele, Ema gobele salasu hamomu.”
 Felou da amane sia:i, “Defea! Dilia Hina Godema gobele salasu hamoma:ne, wadela:i hafoga:i sogega masunu da defea. Be sedagaga mae masa. Amola na fidima:ne Godema sia:ne gadoma.”
+Mousese da bu adole i, “Na da ga ahoasea, na da Hina Godema E da fane amo dima, dia eagene ouligisu dunuma amola dia fi huluane ilima fisili sefasima:ne sia:mu. Be di da ninia fi ilia Hina Godema gobele salasu hamoma:ne masunu logo damumusa:, ninima bu mae ogogoma.”
+Mousese da Felou yolesili asili, Godema sia:ne gadoi.
+Amola Hina Gode da Mousese ea adole ba:su defele hamoi dagoi. Fane huluane da Felou, ea eagene ouligisu dunu amola ea fi dunu huluane yolesi dagoi. Fane afae esalebe da hamedafa ba:i.
+Be Felou da bu eno ea dogo ga:nasi hamoi. E da Isala:ili dunu ga fisili masa:ne hame fisidigi.
 Hina Gode da Mousesema amane sia:i, “Felouma masa! Ema amane adoma, Hibulu dunu ilia Hina Gode da amane sia:sa, Na fi dunu da Nama nodone sia:ne gadomusa:, amo fisidigima.
 Be di da ili fisidigimu higasea,
 Na da dima se nabasu imunu agoane. Na da dia lai gebo huluane amo hosi, dougi, ga:mele, bulamagau, sibi amola goudi ilima olo bagade madelama:ne iasimu.
@@ -2112,7 +2112,6 @@ Dunu afae da uli dogoi amo ea ga:lu fadegasea, o e da uli dogone ga:lu hame figi
 e da ohe ea ouligisu amoma muni dabe defele imunu. Be e da ohe medoi, amo gagumu.
 Dunu afae ea bulamagau gawali da dunu eno ea bulamagau gawali fanelegesea, amo dunu aduna da bulamagau gawali hame bogoi amo bidi lale, muni amo afafane, afae da la:di lamu eno da eno la:di lamu. Ela da bulamagau bogoi amo ea hu dadega:le, la:di la:di lamu.
 Be amo bulamagau gawali da musa: mae fisili, eno bulamagau doagala:musa: dawa:lala ganiaba amola ea ouligisu dunu da gagoi ganodini hame ouligisu, amo dunu da bogoi bulamagau ouligisu dunuma bulamagau gawali esala imunu. Be e da bulamagau bogoi amo manusa: lamu.
-
 Dunu afae da sibi afae o bulamagau afae wamolale amo fanelegesea o bidi lasea, e da bulamagau ouligisu dunuma bulamagau biyale gala dabe bu imunu o sibi ouligisu dunuma sibi biyaduyale agoane dabe bu imunu.
 E da ea wamolai liligi dabe defele bu imunu. Be e da muni o liligi hame galea, dilia amo dunu udigili hawa: hamoma:ne bidi lama:ne iasima. Be sibi o bulamagau e da hame fanelegei o bidilai, ea ouligisu amoga bu samogesea, wamolasu dunu da dabe afae wamolasea, aduna eno dabe imunu. Wamolasu dunu da gasia diasu gadelale, liligi wamolamusa: ganodini ahoasea, nowa dunu da amo wamolasu fanelegesea e da fanelegesu dunu agoane hame ba:mu. Be amo hou esoga hamosea, e da fanelegesu dunu agoane ba:mu.
 <range>
@@ -2143,6 +2142,7 @@ Bai e da ea da:i dogoloma:ne anegagi abula eno hame. E da noga:le golama:ne adi 
 Dilia Gode Ea hou da noga:i hame amane mae sia:ma, amola dilia fi ouligisu dunu ilima gagabusu aligima:ne mae sia:ma.
 Dilia hahawane udigili iasu Na adoi defele Nama ima. Amo da widi, gagoma, waini hano amola olife susuligi. Amola dilia magobo mano Nama ima.
 Dilia bulamagau amola sibi amo ilia magobo mano Nama ima. Magobo mano gawali da ea ame amoga eso fesuale esalumu. Amasea, eso godo amoga amo gawali magobo mano Nama ima.
+Dilia da Na fi esala. Amaiba:le, ohe da ohe sigua amoga gasonabeba:le bogoi, amo ea hu dilia mae moma. Be amo fisili, wa:megili ima.
 Dilia ogogosu sia: amola baligidu sia: mae sia:ma. Dilia giadofale hamosu dunu amo fidimusa:, mae ogogole sia:ma.
 Ogogosu amola wadela:i hamosu dunu ilia idi da moloi hamosu dunu ilia idi baligisia, dilia da ogogosu amola wadela:i hamosu dunu bagohame ilima mae fa:no bobogema. Ilia da ogogobeba:le, moloidafa fofada:su wadela:sea, ilima mae fa:no bobogema.
 Hame gagui dunu da wadela:i hou hamobeba:le fofada:sea, e da liligi hame gaguiba:le, ema baligiliwane mae asigima. Emagale mae fofada:ma.
@@ -2848,13 +2848,6 @@ E da muni o liligi musa: imunusa: ilegei amo huluane imunu. Amola amoga e da 20%
 Nowa dunu da mae dawa:le, Hina Gode Ea hamoma:ne sia:i afae giadofasea, e da wadela:le hamoi dagoi ba:mu, amola e da dabe imunu gala.
 E da ea Wadela:i Hou Gogolema:ne Olofoma:ne Iasu ima:ne, gobele salasu dunu ema sibi o goudi gawali ledo hamedei, amo gaguli misa:mu. Amo ea bidi lamu defei da Isala:ili fi ilia bidi lama:ne sema defele ilegemu. Gobele salasu dunu da wadela:i hou amo dunu da mae dawa:le hamoi amo fadegama:ne, amo ohe gobele salimu. Amasea, amo dunu ea wadela:i hou da gogolema:ne olofoi dagoi ba:mu.
 Amo gobele salasu da amo dunu ea Hina Godema wadela:le hamoi Ema Dabe Ima:ne Iasu agoane ba:mu.”
-
-
-
-
-
-
-
 Hina Gode da amo hagudu dedei hamoma:ne sia:i, amo Mousesema i.
 “Nowa dunu da ea Isala:ili na:iyado dunu ema wadela:le hamosea, e da amo hou hamobeba:le, Hina Godema wadela:le hamosa. Amola e da Hina Godema dabe imunu gala. Amo wadela:i hou da e da inia liligi wamolai o eno dunuma ogogoiba:le ea liligi lai, o eno dunu da hi bu lamusa: ema liligi iasea, e da amo liligi bu hame iaha,
 o eno dunu da liligi fisisia, e da amo liligi ba:sea be ogogole hame ba:i sia:sa.
@@ -2878,6 +2871,13 @@ Elane gobele salasu dunu da ea ilegesu eso amoga Hina Godema falaua gilougala:me
 E da falaua amoga susuligi gilisili agi gobesu agoai amoga gobele, goudale, gala:ine iasu defele Hina Godema imunu. Hina Gode da amo ea gabusiga: hahawane naba.
 Hina Gode da amo hou mae yolesili hamonanumu sia:i. Elane egaga fi dunu huluane amo da gobele salasu hawa: hamoma:ne ilegeiba:le, da amo hou hamonanumu. Amo Gala:ine Iasu huludafa da Hina Godema gobele salimusa:, oloda da:iya gobesima:ne sia:i.
 Gobele salasu dunu da Gala:ine Iasu iabeba:le, e da amo ea la:idi hamedafa manu. Huluanedafa da oloda da:iya, gobesi dagoi ba:mu.
+Hina Gode da Mousesema,
+e da Elane amola egefelalima Wadela:i Hou Gogolema:ne Olofoma:ne Iasu hamoma:ne sia:i hagudu dedei olelema:ne sia:i. Ilia da ohe amo Wadela:i Hou Gogolema:ne Olofoma:ne Iasu medole legesea, oloda ea gagoe (north) la:ididili (amoga ilia da gobeidafa gobele salasu ohe medole legesa) amoga medole legema:ne sia:i. Amo Iasu da hadigidafa iasu.
+Amo ohe gobele salasu dunu da hadigi sogebi (Hina Gode Ea Abula Diasu gagoi) amo ganodini amo ohe manu.
+Be nowa dunu o liligi da amo medole legei ohe ea hu digili ba:sea, e da se nabimu. Bai amo hu da gasa bagade hadigi hamoi dagoi. Be amo ea maga:me da abula amoga foga:gagala:be ba:sea, amo abula hadigi sogebi amo ganodini dodofema:mu.
+Ilia da amo hu osoboga hamoi ofodo ganodini egesea, amo goudama:ne sia:ma. Amola gula ofodo ganodini egesea, amo noga:le dodofema:mu.
+Nowa da gobele salasu fi dunu esalea da amo iasu manu defea. Amo iasu da hadigidafa.
+Be amo ohe ea maga:me mogili Abula Diasu ganodini wadela:i hou fadegama:ne gaguli misi dagoi ba:sea, amo ohe ea hu manu da sema bagade. Huluane gobele salasu hamoma:ne sia:ma.
 Dabe Ima:ne Iasu gobele salasu hou da hadigidafa. Hagudu da ilia hamoma:ne sia:i dedei diala.
 Dilia Dabe Ima:ne Iasu ohe amo oloda ea gagoe (north) la:idi (amoga ilia da gobele salasu ohe medole legesa) amoga medole legele, ea maga:me amo oloda ea la:idi la:idi biyaduyale gala amoga sogaga:la:gaganoma:mu.
 -
@@ -4228,6 +4228,21 @@ Osobo da ela amola elea sosogo fi amola Goula ea fa:no bobogesu dunu amola ilia 
 Amaiba:le, ilia amola ilia liligi huluane da mae bogole, bogoi sogega gudu sa:i. Ilia gudu sa:i dagoloba, osobo ea lafi da bu ga:si. Ilia da bu hamedafa ba:i.
 Isala:ili dunu huluane da disa wesu nababeba:le, hobea:i. Ilia da amane wei, “Hobea:ma! Osobo da nini amola mogosalasa:besa:le, hehenama!”
 Amalalu, Hina Gode da lalu iasi. Amo da nene gadole, dunu250 amo da gabusiga: manoma i, amo huluane nei dagoi.
+Amalalu, Hina Gode da Mousesema amane sia:i,
+“Elia:isa (gobele salasu dunu Elane egefe) ema, e da balase laluoso gasa:le legesu amo dunu laluga nei ilia da:i hodo amo lale, laluoso amo da ilia laluoso gasa:le legesu ganodini diala amo soge enoga afagogoma:ne sia:ma! Bai amo laluoso gasa:le legesu da hadigi ilegei gala.
+Ilia da Hina Gode Ea oloda amoga i dagoiba:le, hadigi hamoi dagoi. Amaiba:le, amo dunu (ilia da wadela:le hamoiba:le medole legei dagoi ba:i) amo ilia laluoso gasa:le legesu lale, dadabili, abenale da:fe hamone, amoga oloda dedebosu hamoma. Amo da Isala:ili dunuma sisasu dawa:loma:ne agoane ba:mu.”
+Amaiba:le, gobele salasu dunu Elia:isa da laluoso gasa:le legesu lale, da:fe abenai hamoma:ne sia:i. Amalalu, ilia da amoga oloda dedeboi dagoi.
+Amo da Isala:ili dunu ilima sisasu agoane ba:i. Sisasu da Elane egaga fi, ilia fawane da Hina Godema gabusiga: manoma ulagima:ne, oloda amoga doaga:mu da defea. Be eno dunu da amai hamonanu, e da Goula amola ea fa:no bobogesu dunu amo wadela:lesi dagoi ba:mu. Amo hou, Hina Gode da Mousesema, e da Elia:isama alofele sia:ma:ne sia:i.
+Eso eno aya amoga, Isala:ili fi dunu huluane da Mousese amola Elane elama egane sia:i, “Alia da Hina Gode Ea fi dunu mogili medole legei.”
+Ilia da Mousese amola Elane elama egane sia:musa: gilisi dagoloba, ilia da Abula Diasu ba:musa: sinidigisia, Mu Mobi Ganumu da Abula Diasu dedeboi amola Hina Gode Esalebe dawa:digima:ne sinenemegi hadigi misi dialebe ba:i.
+Mousese amola Elane da asili, Abula Diasu ea midadi lelu.
+Amola Hina Gode da Mousesema amane sia:i,
+“Masa! Amo dunu yolesima! Na da amogawi wahadafa ili wadela:lesimu!” Mousese amola Elane ela da odagi osoboa beguduli,
+Mousese da Elanema amane sia:i, “Dia laluoso gasa:le legesu lale, oloda amoga laluoso lale, laluoso gasa:le legesu ganodini ligisili, gabusiga: manoma amo laluoso da:iya salima. Amasea hedolowane Isala:ili dunuma gaguli asili, dodofesu hou ilima hamomu. Hedolo! Hina Gode Ea ougi da heda:le, asi dagoi. Olo bagade da dunu fi ganodini mui dagoi.”
+Elane da Mousese ea sia: nababeba:le, ea laluoso gasa:le legesu lale, Isala:ili dunu gilisisu dogoa amo gusu hehenaiya heda:i. E da olo bagade da mui dagoi ba:beba:le, gabusiga: manoma amo laluoso ligisili, dodofesu hou dunu ili dodofema:ne hamoi dagoi.
+Amo hou da olo bagade madelai amo ea logo hedofai. Amalu, Elane da esala dunu la:idi amola bogoi dunu la:idi amoga dogoa lelebe ba:i.
+Dunu da olo bagadeba:le bogogia:i ilia idi da 14,700. Eno da Goula ea lelesuba:le bogoi ili da gilisili hame idi.
+Olo bagade da hedofai dagoi ba:loba, Elane da Mousese Abula Diasu logo holeiga esaloba amogai buhagi.
 Hina Gode da Mousesema amane sia:i,
 “Isala:ili dunuma ilia da dima galiamo fagoyale gala ima:ne sia:ma. Amo galiamo da afae afae Isala:ili fi ouligisu dunu fagoyale gala ilia galiamo agoane. Amo dunu ilia dio afae afae amo galiamo damana dedema.
 Amola galiamo amo da Lifai fi ilia galiamo amoga Elane ea dio dedema. Fi ouligisu dunu afae afae da galiamo afae dialebe ba:mu.
@@ -4241,21 +4256,6 @@ Hina Gode da Mousesema amane sia:i, “Elane ea galiamo amo Gode Ea Gousa:su Sem
 Mousese da Hina Gode Ea hamoma:ne sia:i defele hamoi dagoi.
 Isala:ili dunu da Mousesema amane sia:i, “Ninia da gugunufinisi dagoi.
 Nowa da Abula Diasu gadenene fawane masea, e da bogomu. Amaiba:le ninia huluane da bogogia:mu agoai galebe.”
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Hina Gode da Elanema amane sia:i, “Dunu da Na Abula Diasu ganodini giadofale hawa: hamosea, di amola dia mano amola Lifai dunu da se dabe nabimu. Be dilia gobele salasu hawa: hamosu ganodini giadofale hamosea, di amola dia mano fawane da se dabe iasu ba:mu.
 Dia fi dunu, Lifai dunu, amo di amola dia mano, Abula Diasu hawa: hamosu fidima:ne oule misa.
 Ilia da dia hawa: hamosu noga:le hamoma:ne sia:ma, amola Abula Diasu hawa: hamosu noga:le hamoma:ne sia:ma. Be Hadigi liligi Hadigi Malei Sesei ganodini diala amola Oloda, ilia da hame digili ba:mu. Ilia da amo liligi digili ba:sea, ili amola di, gilisili medole legei dagoi ba:mu.
@@ -4647,6 +4647,7 @@ Hina Godema Wadela:i Hou Dabe Ima:ne Iasu, ha:i manu iasu, E da amo ea gabusiga:
 Iasu huluane amo da eso age amoga gobele sali, amo defele gilisili ima.
 <range>
 Amo huluane da malasu dilia da Gobei Iasu (Wadela:i Hou Dabe Ima:ne Iasu) amola Hina Godema Gala:ine Iasu, Waini Hano Iasu amola Hahawane Gilisili Olofole Iasu dilia da Lolo Nasu Gilisisu ilegei amoga hamoma:ne i. Amo iasu liligi dilia hahawane udigili Iasu amo dilia ilegele sia:i, o udigili imunusa: dawa:sa, amoma gilisima.
+Amaiba:le, Mousese da Hina Gode ema hamoma:ne sia:i liligi huluane, amo Isala:ili dunu ilima alofele adole i.
 Mousese da amo malasu Isala:ili fi ilia ouligisu dunu ilima olelei.
 Dunu da liligi amo Hina Godema imunusa: sia:ne ilegesea o hou afae maedafa hamoma:ne sia:ne ilegesea, e da amo dafawane sia: mae giadofale, hi hamoma:ne sia:i huluane defele hamoma:mu.
 Uda a:fini da ea ada diasu ganodini esalea, e da Hina Godema liligi imunusa: ilegesea o hou afae hame hamomu ilegesea,
@@ -4663,7 +4664,6 @@ Egoa da ea hamomusa: ilegei sia:i o hou afae mae hamomusa: ilegele sia:i amo log
 Be egoa da amo hamomusa: ilegele sia:i nabasea, eso afae aligili, hame hihini sia:i ba:sea, amasea amo uda da ea ilegele sia:i defele hamomusa: sia:ma. Egoa da eso amoga e da ilegele sia:i nabasea, hame hedofama:ne sia:beba:le, e da amo ilegele sia:i da defea fedege agoane sia:i dagoi.
 Be e da fa:no agoane, amo hamomusa: ilegele sia:i liligi logo hedofasea, amo ilegele hamomusa: sia:i da hame hamoi ba:sea, giadofai da egoa ea: fawane amola e da amoga se dabe lamu.
 Hina Gode da Mousesema amo sema i. Amo sema da ilegele hamomusa: sia:i amo da gawa hame fi a:fini da eda diasua esala amola dunuga lai uda, amo elea hou olelesa.
-
 Hina Gode da Mousesema amane sia:i,
 “Midia:ne dunu da Isala:ili fi ilima wadela:le hamoi. Amaiba:le, ilima se dabe iasu ima. Amo hamonanu, di da bogosu ba:mu.”
 Amaiba:le, Mousese da Isala:ili dunu ilima amane sia:i, “Gegemusa: momagema! Dilia da Midia:ne fi doagala:le, amola ilia da Hina Godema wadela:le hamobeba:le, ilima se dabe ima.
@@ -5271,6 +5271,7 @@ Dilia mae yolesili, na hamoma:ne sia:i huluane noga:le nabawane hamoma. Amasea, 
 Dilia da amo dunu fi ilia sogega golili dasea, dilia Hina Gode da amo fi huluane gugunufinisimu. Amasea, dilia amo sogega osobo dogone fimu.
 Hina Gode da amo dunu fi huluane gugunufinisi dagosea, dawa:ma! Dilia da bogosu ba:sa:besa:le, ilia sia:ne gadosu hou mae lalegaguma. Ilia ogogosu ‘gode’ ilima sia:ne gadosu hou amo dilia hamomusa:, mae hogoma.
 Dilia Hina Godema sia:ne gadosea amola nodosea, ilia hou defele mae hamoma. Bai ilia sia:ne gadosu amo ganodini ilia wadela:idafa hou (Gode da amo hou higasa) amo hamosa. Ilia hou afae da ilia da ilila: manolali oloda da:iya laluga gobele sala.
+Na sia:i huluane noga:le nabawane hamoma. Amoga hou eno mae gilisima amola amoga hou eno mae fadegale fasima.
 Dilia da ba:mu! Ba:la:lusu dunu o simasia ba:i amo ea bai dawa:su dunu da musa: hame ba:su hou hamomu dilima olelesea,
 e da dilia eno ogogosu ‘gode’ liligi dilia musa: hame dawa:i ilima nodone fa:no bobogema:ne e da dilima olelesea, amo dunu ea sia: mae nabima. Amola ea sia:i liligi da dafawane doaga:sea, mae nabima.
 Bai Hina Gode da ea ogogosu hou amoga dilia hou ado ba:lala. E da dilia dogo huluane amoma Godema asigima:bela:le ba:ma:ne Hina Gode da agoane ado ba:lala.
@@ -5289,7 +5290,6 @@ amo moilaiga esalebe dunu huluane amola ilia lai gebo huluane fane lelegema. Ili
 Ilia liligi huluane moilai dogoa sogebi amoga gilisili, laluga ulagima. Amasea, diasu huluane Godema gobele salasu hamoma:ne laluga gobesima. Amo moilai da mugului dagoi dialumu - eso huluane dialu bu mae gaguma.
 Gode da amoga gagabusu aligima:ne hamoi dagoiba:le, dilia amoga gagumusa: liligi maedafa lama. Amasea, Gode da ea gia:i bagade ougi yolesili bu dilima asigimu. E da dilima asigimu amola E da dilia aowalali ilima sia:i defele, dilia idi bu bagadewane hamomu.
 Dilia da Ea hamoma:ne sia:i huluane na dilima olelei, amo nabawane hamosea, E da agoane hamomu.
-
 Dilia da Hina Gode Ea Fi dunu. Amaiba:le, dilia dunu bogobeba:le, didiga:sea, dilia da:i gobiheiga mae abigima amola dilia dialuma mae ougelema.
 Dilia da Hina Gode Ea: dunu fi. E da dunu fifi asi gala amo huluane hodole, dilima fawane ilegei dagoi.
 Hina Gode da ha:i manu da ledo gala ilegei galea, amo mae moma.
@@ -5499,6 +5499,7 @@ Be a:fini da wadela:le hame hamoiba:le, ema se mae ima. Amo hou da dunu da eno d
 Bai amo dunu da sogega amo a:fini gugunufinisi. E da dunu eno fidimusa: wei dagoi, be fidisu dunu hame ba:i.
 Be dilia dunu da a:fini (amo da eno dunuga lamusa: hame ilegei) amo gugunufinisi ba:sea,
 e da a:fini ea edama uda lasu bidi (silifa muni fage 50) imunu. Amola e da amo a:fini gasawane gugunufinisiba:le, e da amo a:fini dafawane lamu. E da esalea, amo uda hamedafa fadegamu.
+Dunu da ea eda ea uda ema wadela:musa: doaga:mu da sema bagade. Bai e da ea eda gogosiama:ne gugunufinisisa:besa:le, amo da sema bagade.
 Nowa dunu da ea gulusu danai o ea ewa damuni fasi da Hina Gode Ea fi ilima gilisimu da sema bagade.
 Fa mano da Hina Gode Ea Fi ilima hame gilisimu. Amola amo fa mano ea mano da Gode Ea Fi ilima hame gilisimu.
 A:monaide dunu, Moua:be dunu amola ilia mano amola iligaga fi huluane da Gode Ea Fi ilima afafai dagoi.
@@ -5524,7 +5525,6 @@ Dilia da Godema hou hamomu hame ilegele sia:sea, amo da wadela:i hame.
 Be ilegele sia:sea, dawa:ma! Dilia sia:i liligi noga:le hamoma.
 Di da dunu eno ea waini sagai ganodini logoga ahoasea, dia hanai defele waini fage faili manu da defea. Be waini fage amo faili, dia esa ganodini gaguli masunu da sema bagade.
 Di da dunu eno ea gagoma bugi soge amo ganodini logoga ahoasea, dia loboga gagoma faili manu da defea. Be gagoma gobihei amoga damusia da sema bagade.
-
 Hou eno dawa:ma! Dunu da uda lasea be fa:no ea hou amo ganodini wadela:i ba:sea, e da amo uda fadegamusa: dawa:sa. Amasea, e da uda fadegasu meloa dedene ea udama ianu, ea diasuga fisili masa:ne sia:sa.
 Amo uda da eno dunuma fisia,
 amasea amo dunu da amo uda amola higabeba:le, e amola uda fadegasu meloa dedene, e masa:ne sia:sa. O amo uda egoa ageyadu da bogosea,
@@ -5679,7 +5679,6 @@ Dilia da hahawane helefisu hamedafa ba:mu. Dilisu gaguma:ne, dilia da soge hamed
 Eso huluane, gugunufinisisu da dilima doaga:mu agoai ganumu. Dilia da eso huluane amola gasi huluane bogosa:besa:le, bagade beda:mu.
 Dilia da beda:iba:le, dilia dogo da gologolomu. Dilia da se bagade nabimu. Hahabe dilia da hedolo daeyagima:ne dawa:mu. Be daeya dilia da hahabe hedolo misa:ne dawa:mu.
 Hina Gode da musa: dilia Idibidi sogega hame buhagimu sia:i. Be E da dili dusagai bagade amo ganodini Idibidi sogega bu asunasimu. Amogawi dilisu da udigili hawa: hamomusa:gini, dilia da:i hodo dilia ha lai dunuma bidi lamusa: dawa:mu, be ilia da dili bidi lamu higamu.
-
 Hina Gode da Moua:be soge ganodini Mousesema e da Isala:ili dunuma gousa:su hamoma:ne sia:i. Amo gousa:su E da musa: gousa:su Sainai Goumia hamoi amoga gilisi. Amo gousa:su ea hou da haguduga dedei diala.
 Mousese da Isala:ili dunu huluane gilisima:ne sia:ne, ilima amane sia:i, “Dilia da Hina Gode Ea hou amo Idibidi hina bagade amola ea ouligisu dunu amola ea soge amoma hamoi, ba:i dagoi.
 Dilia da olo bagade, musa: hame ba:su hou amola gasa bagade hou Hina Gode Ea hamoi, amo huluane ba:i.
@@ -5708,6 +5707,7 @@ Amola bu adole iasu da agoane, ‘Bai Hina Gode Ea fi dunu da gousa:su (amo E da
 Ilia eno ogogosu ‘gode’ liligi amo ilia musa: hame dawa:i amola Hina Gode da ilima mae nodone sia:ne gadoma:ne sia:i, amo ogogosu liligi ilima hawa: hamosu.
 Amaiba:le, Hina Gode da Ea fi dunuma ougi galu amola ilima se nabasu amo buga ganodini dedei ilima iasu.
 Hina Gode da gia:i bagade ougi ba:i. E da ougiba:le, ili sogega fadegale, ga fi dunu ilia sogega sefasili, ilia da wali eso amogawi esala.’
+Ninia Hina Gode da liligi mogili wamolegesa. Amo ouligibi hou da Ea:. Be E da Ea Sema amola hamoma:ne sia:i mae wamolegele, ninima olelei, amola nini eso huluane ouligima:ne, ninima i. Amaiba:le ninia amola ninigaga fi da amo sema amola hamoma:ne sia:i mae yolesili nabalumu da defea.”
 Na da wali logo aduna dilima olelei. Afae da Hahawane dogolegele aligima:ne logo, eno da gagabusu aligima:ne logo. Na sia:i liligi da dilima doaga:sea, amola dilia da ga fi (amoga Hina Gode da dili afagogomu) amo ganodini esalea, dilia da logo aduna na da dilima olelei amo bu dawa:mu.
 Dilia amola diligaga fi da Hina Godema bu sinidigisia amola Ea hamoma:ne sia:i na da wali eso dilima olelesa amo noga:le nabawane hamosea,
 amasea dilia Hina Gode da dili gogolema:ne olofomu. E da fifi asi gala amoga E da dili afagogomu, amoga E da bu fadegale, dilia sogega bu oule misini, dili bu hahawane bagade gaguiwane esaloma:ne fidimu.
@@ -7772,6 +7772,7 @@ E da amo ea fedege hame dawa:i. Yonada:ne amola Da:ibidi elesu fawane amo fedege
 Yonada:ne da ea gegesu liligi gigisa:le, goi ema iasisili, moilai fiaga gaguli masa:ne sia:i.
 Goi amo asili fa:no, Da:ibidi da gele gegedole legei baligia gadili amodili misini, muguni bugili, amola mi osoba gudu udiana agoane dia gugudui. Ele galu Da:ibidi amola Yonada:ne da ele gobele nonogosa dinanu. Amola Da:ibidi ea da:i diosu da Yonada:ne ea da:i diosu baligi.
 Amalu, Yonada:ne da Da:ibidima amane sia:i, “Gode da ali ganumu. Hina Gode da di amola na amola digaga fi amola nagaga fi ani dabele, ani hamomusia:ne sema ilegei noga:le ouligima:ne hamoma:mu.” Amalalu, Da:ibidi da asi. Amola Yonada:ne da moilaiga buhagi.
+Amalu, Yonada:ne da Da:ibidima amane sia:i, “Gode da ali ganumu. Hina Gode da di amola na amola digaga fi amola nagaga fi ani dabele, ani hamomusia:ne sema ilegei noga:le ouligima:ne hamoma:mu.” Amalalu, Da:ibidi da asi. Amola Yonada:ne da moilaiga buhagi.
 Da:ibidi da Ahimelege (gobele salasu dunu) Noube moilai bai bagadega esalu, amoga asi. Ahimelege da hisu yaguguli ema gousa:musa: misini, amane adole ba:i, “Di da abuliba:le disuwane goeguda: misibala:?”
 Da:ibidi da bu adole i, “Na da hina bagade ea hamobegawane goeguda: misi. E da na hamoma:ne asunasi we enoma mae sia:ma:ne sia:i. Be na dunu oda ni ilegei sogea nama doaga:ma:ne adosi.
 Di da adi ha:i manu ganabela:? Di da nama agi gobei biyale galea o eno liligi gagui galea, nama ima.”
@@ -7787,7 +7788,6 @@ Da:ibidi da ilia amane sia:dabe nababeba:le, oso dogone beda:i. Amola e da hina 
 Amaiba:le, habogala dunu da e gadenena manebe ba:loba, e da ogogole doulasi elabusu dunu agoane hamosu, amola ilia da e gagulaligili ba:su, be e da bu gagaba:gisu. E da moilai logo ga:su damana udigili dedesu amola lafidi defo sasia:le, mayabo damana bodola:i.
 Amaiba:le, A:igise da ea eagene ouligisu dunu ilima amane sia:i, “Ba:ma! Amo dunu da doulasi dagoi. Dilia da abuliba:le e nama oule misibala:?
 Na da doulasi dunu bagohame ouligisa. Abuliba:le eno agoaiwane nina: diasua guiguda:, nama ougima:ne oule mahabela:?”
-
 Da:ibidi da Ga:de moilaiga hobeale, magufu gelaba Adalame moilai gadenene amoga asi. Ea olalali amola sosogo fi eno da e amogawi esalebe nababeba:le, ilia da ema madelamusa: asi.
 Amola dunu 400 eno, mogili da enoga banenesi, mogili da hame gagui, mogili da enoma dabe imunu gala o hahawane hame esala, ilia Da:ibidima madelale, e da ilia bisilua hamoi.
 Da:ibidi da amo sogebi yolesili, Misiba moilai Moua:be soge ganodini amoga asi. E da Moua:be hina bagade ema amane sia:i, “Dafawane! Dia na ada amola ame ela misini dilimagai esalawane, na da Gode Ea nama adi hamomu ganabela:le, hogoma:ma.”
@@ -7839,6 +7839,7 @@ Solo amola ea dunu da Da:ibidi hogola asi. Be Da:ibidi amo nababeba:le, gele ago
 Solo amola ea dunu da agolo la:idi esalu, amola Da:ibidi da agolo amogawane la:ididili esalebe ba:i. Da:ibidi amola ea dunu da hehenaia hobealebe ba:i. Bai Solo da ili gagulaligimu gadenene ba:i.
 Be amoha, sia:ne iasu dunu da Soloma doaga:le, ema amane sia:i, “Wahadafa buhagima! Filisidini dunu da ninia sogega doagala:le, golili daha.”
 Amaiba:le, Solo da Da:ibidi sefasilalu yolesili, buhagili, Filisidini dunuma gegemusa: asi. Amaiba:le, ilia da amo agolo dio “Afafasu Agolo” asuli.
+Da:ibidi da amo soge yolesili, Enegedi sogega wamoaligimusa: asili, esalu.
 Solo da Filisidini dunuma gegenanu buhagi. Ilia da Soloma Da:ibidi da wadela:i hafoga:i soge Enegedi gadenene esala:ba:ya ema olelei.
 Solo da Isala:ili dadi gagui dunu baligili noga:idafa 3,000 agoane oule asili, soge ea dio amo Sigua Goudi Gele amoga gusudili, Da:ibidi amola e dunu hogolalu.
 E da logoga sibi gagoi gadenene magufu gelaba amoga misini, iga gimusa: asili, amo ganodini golili sa:i. Amo magufu gelaba ganodini, Da:ibidi amola ea dunu da guma:dafa wamoaligi dialu.
@@ -7861,7 +7862,6 @@ Dunu da ea ha lai gagusia, e da amo dunu mae hobeale fane legesa. Be di da hame 
 Wali na fada:ne dawa:. Di da Isala:ili hina bagade hamomu amola hina bagadewane gebewane esalumu.
 Be na dunu da na dio amola na sosogo ilia dio amo gogolesa:besa:le, Hina Gode Ea Dioba:le di da nagaga fi mae fane legema:ne ilegele sia:ma.”
 Da:ibidi da amaiwane ilegele sia:i. Amalalu, Solo da hi diasuga buhagi. Amola Da:ibidi amola ea dunu da ilia wamoaligisua buhagi.
-
 Sa:miuele da bogoi. Amola Isala:ili fi dunu huluane da ema asigiba:le idigimusa: gilisi. Ilia da moi hi lai (La:ima) amogai e uli dogone sali. Amolalu, Da:ibidi da wadela:i hafoga:i soge Ba:ila:ne amoga asi.
 -
 Amogawi, Ga:ilebe fi dunu ea dio amo Na:iba:le da Ma:ione moilaiga esalebe ba:i. E da Gamele moilai gadenene dialebe soge gagui. E da bagade gagui dunu. E da sibi 3,000 agoane amola goudi 1,000 agoane gagui galu. Ea uda da isisima:goi ba:i amola bagade dawa:su ba:i. Be Na:iba:le da uasu amola hedolo mi hanasu dunu agoane ba:i. Na:iba:le da Gamele amoga ea sibi hinabo dadamunanebe ba:i,
@@ -8511,6 +8511,7 @@ Hina bagade da adole ba:i, “Ayeligi A:basalome da hahawane gaga:bela:?” Ahim
 Hina bagade da amane sia:i, “Gagoe aligila masa!” Amola e da amogawi asili, lelu.
 Amalalu, Suda:ne udigili hawa: hamosu dunu da doaga:le, hina bagadema amane sia:i, “Hina noga:idafa! Na da dima sia: ida:iwane adola misi. Wali eso, Hina Gode da dima, dia ha lai lelesu dunu hasalima:ne hamoi dagoi.”
 Hina bagade da amane adole ba:i, “Ayeligi A:basalome da gaga:bala:”? Udigili hawa: hamosu dunu da bu adole i, “Hina! Ema hamoi hou defele, dia ha lai amola dima odoga:su dunu huluane, ilima amane hamoi dagoi ba:mu da defea!”
+Ea mano da bogoi nababeba:le, Da:ibidi da baligiliwane da:i dione, sesei amo da logo holeiga gadodili gala, amoga asili, dinanu. E da ahoa ha:giwane disa amane wele sia:i, “Nagofe! A:basalome! Nagofe! Nagofe! Di mae bogole, na fawane bogomu da defea galu! Nagofe! A:basalome, nagofe!”
 Hina bagade Da:ibidi da A:basalome dawa:beba:le, digini amola fofagini ahoanu. Youa:be da amo hou nabi dagoi.
 Amola Da:ibidi ea dunu da Isala:ili dunu hasaliba:le hahawane galu, be ilia amo fisili bu da:i dioi galu. Bai ilia nabagaloba hina bagade da ea mano dawa:le, digini amola fofagini ahoanu amo nabi.
 Ilia da dadi gagui dunu gegesu amoga hobea:iba:le gogosiasu, amo defele ouiya:le moilaiga buhagili, golili sa:i.
@@ -8554,7 +8555,6 @@ Hina bagade da hano degei. Yuda dunu huluane amola Isala:ili dunu dogoa mogili d
 Amalalu, Isala:ili dunu huluane da hina bagadema asili ema amane sia:i, “Hina noga:idafa! Ninia gawialali amo Yuda fi dunu da abuliba:le di lale, amola di amola dia sosogo amola dia dunu amo Yoda:ne hano degema:ne ouligibala:?”
 Yuda dunu huluane da bu adole i, “Bai hina bagade da ninia fi dunuba:le, ninia agoane hamoi. Be dilia da amoga abuliba:le ougibala:? E da ninia ha:i manu maiba:le, bidi hame i, amola ninima hamedafa i.”
 Isala:ili dunu ilia bu adole i, “E da dilia fi dunu. Be ninia da Da:ibidima gagusu da dilia gagusu nabuane agoane baligisa. Dilia da abuliba:le nini da hamedei dunu dawa:sala:? Ninia da muni hina bagade bu bisili oule misa:ne dawa:i. Amo mae gogolema!” Be Yuda dunu da gasa fili, ilia sia:ga gegei da Isala:ili dunu ilia sia: baligi.
-
 Giliga:le moilai ganodini da wadela:i hamedei dunu ea dio amo Siba esalebe ba:i. E da Bediamini fi dunu, amola ea ada da Bigilai. E da dalabede fulabole, amane wele sia:i, “Da:ibidi fadegama! Ninia ema hame fa:no bobogemu! Isala:ili dunu! Nini diasua afia:la:di!”
 Amaiba:le, Isala:ili dunu da Da:ibidima fa:no bobogelalu fisiagale, Sibama fa:no bobogei. Be Yuda dunu da Da:ibidi fuligala:lalu mae fisili, Da:ibidima fa:no bobogele, Yoda:ne Hano fisili, asili, Yelusaleme moilai bai bagadega doaga:i.
 Da:ibidi da ea hina bagade diasu Yelusaleme ganodini gala amoga doaga:le, e da ea gidisedagi uda nabuane gala amo e da hina bagade diasu ouligima:ne yolesi, amo oule asili, sosodo aligisu dunu ili ouligima:ne ilegei. E da ilia hanai liligi huluane defele momagele ilima i, be e da ili gilisili hame golai. Ilia da amo esoha amogainini ilia bogosu eso huluane didalo agoane gadofele esalu.
@@ -8865,6 +8865,20 @@ Yihosiafa:de (Balua egefe) - Isaga soge
 Simiai (Ila egefe) - Bediamini soge
 Giba (Ulai egefe) - Gilia:de soge (musa: A:moulaide hina bagade Saihone amola Ba:isia:ne hina bagade Ogo da Gilia:de soge ouligisu) Amo dunu fagoyale gala afae afae da Isala:ili sogebi bai huluane ouligisu. Amola ilia da ouligisudafa hina dunu afae eno gala. E da Isala:ili soge huluane ouligi.
 Yuda amola Isala:ili dunu ilia idi da sa:iboso gasei amo hano wayabo bagade bega: gala amo idi defele ba:su. Ilia da ha:i manu amola hano hahawane nanu, hahawane esalu.
+Soloumane ea ouligisu ganodini, eno fi amo da Iufala:idisi Hano bega: asili Filisidini soge amola Idibidi alalo amoga doaga:le, amo fi huluane Soloumane da ouligi. Ilia da ema su ianu, ea esalusu huluane ganodini, ea sia: nabawane hamosu.
+-
+Eso huluane, eso afae afae amoga, Soloumane da ea diasua esalebe dunu ilia moma:ne, hagudu dedei liligi lai :- noga:idafa falaua- 5,000 lida agoane, gala:ine goudai-10,000 lida agoane, bulamagau (amo ilia da diasu ganodini alema:ne ha:i manu iasu)- 10, bulamagau amo da gisi bugi nana alei-20, sibi-100, amola ‘dia’ ohe, ‘gasele’, ‘lobage’ amola ‘gagala’.
+Soloumane da soge huluane amo da Iufala:idisi Hano guma:dini gala amo huluane ouligi. Ea soge da Difisa (hano degesu) amogainini guma:dini asili Ga:isa moilai bai bagadega doaga:i. Hina bagade huluane Iufala:idisi Hano amo guma:dini esalu da eha esalu. E amola ea na:iyado fi da olofole esalu.
+E da esaloba, dunu fi huluane Yuda soge amola Isala:ili soge amo ganodini esalu da gaga:iba:le, hahawane esalu. Sosogo fi higagale da ilila: waini efe amola figi ifa defe gagai.
+Soloumane da ‘sa:liode’ hosi ilia sesei 40,000 agoane galu, amola dadi gagui dunu ilia fila heda:ma:ne hosi 12,000 agoane galu.
+Ea sogebi bai ouligisu dunu fagoyale da higagale ea oubi ilegei amoga hina bagade amoma ha:i manu, e amola dunu huluane ea diasua esala defele moma:ne, ema i.
+Amola sogebi bai ouligisu dunu ilia da higagale, bali gala:ine amola gisi ilima ilegei defele, ‘sa:liode’ hosi amola hiougisu ohe ilia moma:ne iasu.
+Gode da Soloumanema asigi dawa:su bagadedafa amola ea dogo ganodini dawa:su bagade i. Ea asigi dawa:su da defemu hamedei ba:i.
+Soloumane ea asigi dawa:su da bagadedafaba:le, gusudili bagade dawa:su dunu amola Idibidi bagade dawa:su dunu ilia dawa:su baligi dagoi.
+Ea asigi dawa:su da dunu huluanedafa ilia asigi dawa:su amo baligi dagoi. Ea asigi dawa:su da Ida:ne (Eselahaide dunu) amola Ma:ihole egefelali (Hima:ne, Galagole amola Dada:), amo dunu huluane ilia asigi dawa:su baligi dagoi. Dunu huluane e beba:le fifi asi da ea bagade dawa:su hou amo lalaba asi.
+E da malasu sia: 3,000 agoane hahamoi amola gesami 1,000 agoane baligili hahamoi.
+E da ifa amola ifalabo amoma gogosele sia: asi. E da Lebanone dolo ifa amola ‘hisobe’ amo da dobeaba:le heda:i amo ea hou gogosele sisa: asi. E da ohe fi, sio fi, hanome, goma:, sania enoenoi amola menabo fi huluane ilia hou gogosele sisa: asi.
+Osobo bagade hina bagade ilia da ea hina bagade hou nababeba:le, amo sia: naba masa:ne, dunu ema asunasisi.
 Daia moilai bai bagade hina bagade Haila:me da eso huluane Da:ibidi ela dogolegei galusu. E da Soloumane ea eda Da:ibidi bagia hina bagade hou lai amo nababeba:le, e da ema sia: alofele iasu dunu asunasi.
 Soloumane da Haila:mema amane dabe sia:si,
 “Di dawa:, Na ada Da:ibidi da mae fisili, ha lai fi dunu la:ididili, la:ididili ilima gegenanu. Hina Gode da ea ha lai dunu huluanema hasalasimusa: hamoi. Be bagadewane gegeiba:le, e da ea Hina Godema nodone sia:ne gadomusa: Debolo diasu gagumu hamedei ba:i.
@@ -8883,20 +8897,6 @@ Amola Soloumane da 80,000 dunu enowane agolo sogega magufu damusu hawa: hamoma:n
 Amola ilia hawa: hamosu amo ouligima:ne, e da sesesu dunu3,300 agoane asunasi.
 Hina bagade Soloumane da hamoma:ne sia:beba:le, ilia da Debolo bai fa:musa:, igi bagade noga:idafa hahamoi.
 Soloumane amola Haila:me elea hawa: hamosu dunu, amola Giba:le moilai ganodini fi dunu, ilia Debolo diasu gagumusa:, gele amola ifa amola momagele legei.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Isala:ili fi da Idibidi soge yolesili, ode 480 agoane gidigili amola ode biyadu Soloumane ea ouligibi galu, oubi ageyadu (Sife oubi) amoga, Soloumane da Debolo hawa: hamosu mui.
 Debolo ea gelaba ganodini defei sedade da 27 mida, ba:de defei da 9 mida amola gagagula heda:i defei da 13.5 mida.
 Debolo ea golili dasu sesei sedade defei da 4.5 mida amola amo ea ba:de defei da 9 mida.
@@ -9524,6 +9524,7 @@ E bogobeba:le, egefe A:ihasaia, da e bagia Isala:ili hina bagade hamoi.
 Isala:ili hina bagade A:iha:be da ode biyaduyale ouligilalu, Yihosiafa:de (A:isa egefe) da Yuda hina bagade hamoi.
 Yihosiafa:de da lalelegele, ode 35esalu, e da muni Yuda hina bagade hamoi, amola e da ode25agoanega Yelusaleme moilai bai bagadega esalu, Yuda soge fi ouligilalu. Ea:me da Asiuba (Siailihai ea idiwi)
 Ea eda A:isa da ea bisili hamoi defele, e da Hina Gode hahawane ba:ma:ne, moloidafa hou hamoi. Be nodone sia:ne gadosu sogebi ilia da hame wadela:lesi ba:i, amola Yuda dunu ilia da mae fisili, amogawi ohe amola gabusiga: manoma gobele salalusu.
+Ea eda A:isa da ea bisili hamoi defele, e da Hina Gode hahawane ba:ma:ne, moloidafa hou hamoi. Be nodone sia:ne gadosu sogebi ilia da hame wadela:lesi ba:i, amola Yuda dunu ilia da mae fisili, amogawi ohe amola gabusiga: manoma gobele salalusu.
 Yihosiafa:de amola Isala:ili hina bagade ela da bu mae gegene, olofole esalumusa:, ilegele sia:i.
 Yihosiafa:de ea hou eno huluane, ea nimi gesa:i hou amola gegesu amo ea gegei, amo huluane da ‘Yuda hina bagade ilia Hamonanu Meloa’, amo ganodini dedene legei.
 E da hina da:iga bidi lasu dunu amola uda amo da ogogosu ‘gode’ ilia oloda (amo oloda Yihosiafa:de eda A:isa da mae mugululi dialebe ba:i) amoga nodone sia:ne gadosu, amo dunu amola uda e da huluane fadegale, soge enoga sefasi.
@@ -9534,7 +9535,6 @@ Yihosiafa:de da bogole, hina bagade bogoi uli dogosu sogebi Da:ibidi Moilai Bai 
 Yuda hina bagade Yihosiafa:de da ode 17 amoga ouligilalu, A:ihasaia (A:iha:be egefe) da Isala:ili hina bagade hamoi. E da Samelia moilai bai bagadega esala, ode aduna agoane Isala:ili ouligilalu.
 E da ea ada A:iha:be ea wadela:i hou hamosu defele, amola ea:me Yesebele amola Isala:ili hina bagade Yelouboua:me (amo da Isala:ili dunu wadela:le hamoma:ne oule asi) amo ilia hou defele, A:ihasaia da Hina Godema wadela:le hamosu.
 E da Ba:ilema nodone sia:ne gadoi amola Ba:ile ea hawa: hamosu. Ea ada ea bisili hamoi defele, e da Isala:ili Hina Gode ougima:ne wadela:le hamoi. Sia: ama dagoi
-
 Isala:ili hina bagade A:iha:be da bogoi. Amogalu fa:no Moua:be soge fi dunu da Isala:ili fi ilima odoga:i.
 Isala:ili hina bagade A:ihasaia da ea hina bagade diasu Samelia ganodini, amo da:iya gadonini osoba gudu gala:la sa:ili, se bagade nabi. Amaiba:le, e da sia: adola ahoasu dunu amo Filisidini soge ganodini Egelone moilai bai bagade fi ilia ogogosu ‘gode’ Ba:ilesibabe, ema e da uhima:bela:le o hame uhima:bela:le, amo adole ba:ma:ne asunasi.
 Be Hina Gode Ea a:igele dunu da Disiabe balofede dunu Ilaidia, e da amo adola ahoasu dunu ilima amane adole ba:ma:ne sia:i, “Dilia da abuliba:le Egelone fi ilia ‘gode’ Ba:ilesibabe amo ea fada:i sia: naba ahoabela:? Bai Isala:ili soge ganodini Gode hame esala, dilia dawa:sala:?
@@ -9851,6 +9851,7 @@ Gobele salasu dunu Yihoida da amane hamoma:ne sia:beba:le, hina bagade Youa:se a
 Amalalu, dunu huluane da ogogosu ‘gode’ Ba:ile ea debolo diasuga asili, amo mugululi, wadela:lesi. Ilia da oloda amola loboga hamoi ‘gode’ agoaila huluane gugunufinisi. Amola ilia da oloda amo ilia midadi, Ba:ile gobele salasu dunu Ma:da:ne, medole legei dagoi. Yihoida da sosodo aligisu dunu Debolo Diasu ouligima:ne asunasi.
 Amalalu, e amola dadi gagui wa:i ouligisu dunu amola hina bagade da:i sosodo aligisu dunu, ilia da hina bagade amo Debolo diasu fisili, hina bagade diasuga oule asi. Dunu huluane da ili bobogei. Youa:se da Sosodo Aligisu Logo Ga:su amoga hina bagade diasu golili sa:ili, hina bagade fisu amoga fila heda:i.
 Dunu huluane da hahawane bagade ba:i. Moilai fi da ouiya:i dialebe ba:i. Bai A:dalaia da hina bagade diasu ganodini fane legei ba:i.
+Youa:se da lalelegele, ode fesuale esalu, e da muni Yuda hina bagade hamoi.
 Isala:ili hina bagade Yihiu da Isala:ili soge ode fesuale ouligilalu, Youa:se da muni Yuda hina bagade hamoi. E da Yelusaleme moilai bai bagade ganodini esala, ode 40agoanega Yuda fi ouligilalu. Ea ame da Biasiba moilai uda galu, ea dio amo Sibia.
 Youa:se ea esalusu huluane amoga, Hina Gode hahawane ba:ma:ne hou hamonanusu. Bai gobele salasu dunu Yihoida da hou noga:idafa ema olelei.
 Be e da Gode Ea hou hame lalegagui dunu ilia ogogosu ‘gode’ma nodone sia:ne gadosu sogebi, amo hame wadela:lesi, amola amogawi Yuda fi dunu mogili da ohe amola gabusiga: manoma gobele sasalilalu.
@@ -9872,7 +9873,6 @@ Yuda hina bagade Youa:se da iasu liligi huluane amo e bisili hina bagade Yihosia
 Hina bagade Youa:se ea hamoi eno huluane da “Yuda hina bagade Ilia Hamonanu Meloa” amo ganodini dedene legei.
 -
 Hina bagade Youa:se ea eagene ouligisu dunu ilia da e medomusa: wamo sia: hahamoi. Ouligisu dunu aduna, amo Yosaga (Simia:de egefe) amola Yihosaba:de (Siouma egefe) ela da Sila sogega ahoasu logoa, diasu amo da osobo gasa:le lelegela heda:i Yelusaleme gusudili dialu, amo diasua Youa:se fane legei. Ilia da Youa:se amo hina bagade uli dogosu sogebi, Da:ibidi Moilai Bai Bagade ganodini, uli dogone sali. Youa:se egefe A:masaia da e bagia hina bagade hamoi.
-
 Yuda hina bagade Youa:se (A:ihasaia egefe) da Yuda fi ode23 ouligilalu, Yihouaha:se (Yihiu egefe) da Isala:ili fi ilia hina bagade hamoi. E da Samelia moilai bai bagadega esala, ode 17 agoanega Isala:ili fi ouligilalu.
 Yihouaha:se da musa: hina bagade Yelouboua:me defele, Hina Godema wadela:le hamoi, amola Isala:ili fi dunu ilia wadela:le hamoma:ne oule asi. E da ea wadela:i hou hamedafa yolesi.
 Amaiba:le, Hina Gode da Isala:ili fi ilima ougi galu. Hina Gode da logo doasiba:le, Silia hina bagade Ha:sa:iele amola eagofe Beneha:ida:de da eso bagohame Isala:ili fi hasalalusu.
@@ -10456,21 +10456,6 @@ Ma:na:se sosogo fi dogoa mogi dunu da bagohame ba:i. Ilia da Ba:isia:ne, Ba:ile 
 Ma:na:se sosogo fi amoga fada:i dunu da Ifia, Isiai, Ilaiele, A:saliele, Yelemaia, Houdafaia amola Yadiele. Ilia da nimi gesa:i dadi gagui dunu amola mimogo dunu galu. Ilia da Ma:na:se sosogo fi fada:i dunu esalu.
 Be ilia da ilia aowalalia Godema baligi fa:su. Ilia da Ga:ina:ne sogega gusuba:i ahoanoba, Gode da Ga:ina:ne ogogosu ‘gode’ liligi amo gugunufinisi. Be ilia da amo mae dawa:le, bu amo ogogosu ‘gode’ ilima fa:no bobogei.
 Amaiba:le, Isala:ili fi ilia Gode da Asilia soge hina bagade (Digala:de Bilisa) amo e da amo dunuma gegema:ne sesei. E da Liubene fi dunu, Ga:de fi dunu amola Ma:na:se fi dogoa mogi fi dunu huluane mugululi hiouginana asi. E da ili huluane Ha:ila, Ha:ibo, Hala amola Gousa:ne Hano, amo sogega hiougili asi. Ilia da wali amogawi fi diala.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Lifai egefelali da Gesione, Gouha:de amola Milalai.
 Gouha:de egefelali da A:mala:me, Aisiha, Hibalone amola Asaiele.
 A:mala:me manoni da Elane, Mousese amola Milia:me. Elane egefelali da Na:ida:be, Abaihiu, Elia:isa amola Idama.
@@ -10537,6 +10522,21 @@ Ilia da Liubene fi, Ga:de fi amo Siebulane fi amolalima moilai fagoyale gala lal
 Isala:ili dunu da amo moilai huluane amola ilia ohe fofoi fi ha:i nasu soge amo Lifai sosogo fi amolalima i.
 Ilia da musa: dedei moilai huluane, amo Yuda fi, Simiane fi amola Bediamini fi, amolalima lale, Lifai fi amolalima i.
 Ilia da Gouha:de sosogo mogili, moilai amo ilia da Ifala:ime fi amolali lai, amo Gouha:dema i.
+Ilia da Ifala:ime goumi soge moilai bai bagade amo Siegeme (Dabe Fasa:besa:le Gaga:su Moilai bai bagade), Gise, Yogomia:ime, Bede Houlene, A:idalone amola Ga:de Limane, amo moilai bai bagade amola ilia ohe fofoi ha:i nasu soge ilima i.
+<range>
+<range>
+Amola Isala:ili dunu da Ma:na:se dogoa mogi fi ilima A:ne amola Bilia:me moilai bai bagade amola ilia ohe fofoi ilia ha:i nasu soge, amo lale, Gouha:de sosogo fi mogili amolalima i.
+Gesione sosogo fi ilia soge ilegei da; Ma:na:se dogoa mogi fi amoga ilia da Goula:ne (Ba:isia:ne soge moilai amola A:siedalode amo ilia ohe fofoi fi ha:i nasu soge), amo ilegei.
+Isaga fi amoga ilia da Gidese, Dabela:de, La:imode amola A:ineme moilai bai bagade ilia ohe fofoi fi ha:i nasu soge, amo ilegei.
+<range>
+A:sie fi amoga ilia da Ma:isia:le, A:badone, Hiugoge amola Lihoube, amola ilia ohe fofoi fi ha:i nasu soge, amo ilegei.
+<range>
+Na:fadalai fi amoga ilia da Gidese (Ga:lili soge moilai bai bagade), Ha:mone amola Giliada:ime, amola ilia ohe fofoi fi ha:i nasu soge, amo ilegei.
+Milalai sosogo fi (Lifai fi la:di momogili fi dialu dunu) ilia soge ilegei da; Sebiulane fi amoga ilia da Yogonia:me, Gada, Limone amola Daba amola ilia ohe fofoi fi ha:i nasu soge, amo ilegei.
+Liubene fi (ilia da Yodane Hano bega:, Yeligou moilai bai bagadega gusudili esalu) amoga ilia da Bise (hafoga:i sogega dialu), Yasa, Gedimode amola Mefa:ia:de amola ilia ohe fofoi fi ha:i nasu soge, amo ilegei.
+<range>
+Ga:de fi amoga ilia da La:imode (Gilia:de soge ganodini dialu), Ma:ihana:ime, Hesiabone amola Ya:isa amola ilia ohe fofoi fi ha:i nasu soge, amo ilegei.
+<range>
 Isaga egefelali da Doula, Biua, Ya:isiabe amola Similone. Gilisili da biyaduyale galu.
 Doula egefelali da Asai, Lifa:iya, Yiliele, Yama:iai, Yibisame amola Sa:miuele. Ilia huluane da ilia sosogo fima fada:i dunu. Da:ibidi ea ouligisu esoga, Doula egaga fi dadi gagui dunu dedene legei ilia idi da 22,600 agoane ba:i.
 Asai egefe da Isalahaia. Isalahaia egefelali da Maiga:le, Oubadaia, Youele amola Isalahaia. Ili huluane da fada:i dunu esafulu.
@@ -10729,6 +10729,7 @@ Ilima ouligisu dunu da Ahaisa amola Youa:sie (elea eda da Gibia fi dunu Sima:ia)
 <range>
 <range>
 <range>
+<range>
 Da:ibidi ea dadi gagui wa:i da hafoga:i soge gagili sali diasua esaloba, Ga:de fi gegesu noga:le dawa:i dunu da ema madelai. Ilia da medenegini dadawa:su da:igene ga:su amola dadi gagui dunu. Ilia nimi da laione wa:me gesenesu odagi agoai ba:i, amola dia ea fonomei agoai.
 Ilia da mogodigili aliligi dialebe ba:i da Isa, Oubadaia, Ilia:be, Misima:na, Yelemaia, A:da:i, Ilaiele, Youha:inane, Elesa:iba:de, Yelemaia amola Magabanai.
 <range>
@@ -10762,7 +10763,6 @@ Da:ibidi da Hibalone moilaiga esaloba, dadi gagui noga:le gegesu adoba:i dunu ba
 Amo dadi gagui dunu huluane da Da:ibidi amo Isala:ili fi huluane ilia hina bagade hamoma:ne, dafawane dawa:i galu. Ilia da gegemusa: momagele, Hibalone moilaiga misi. Amola Isala:ili dunu eno huluane da asigi dawa:su afadafa hamone, Da:ibidi hina bagade hamoma:ne dawa:i.
 Ilia da Hibalone moilaiga doaga:le, Da:ibidima gilisili eso udiana lolo nabe hamoi. Ilia da ha:i manu amo ilia fi dunu da ilima ima:ne momagei, amo hahawane mai.
 Ilia sedaga esalu fi dunu (gafi amo Isaga, Sebiulane amola Na:fadalai) amola gadenene fi dunu da dougi, ga:mele, miule amola bulamagau bagohame oule misi. Ilia bulamagau ilia baligi da:iya ligisili, ilia falaua, figi fage, hafoga:i waini fage, waini hano amola olife susuligi gaguli misi. Amola ilia da sibi amola bulamagau medole gobele manusa: oule misi. Isala:ili soge huluane ganodini, dunu da hahawane bagadeba:le, agoane hamosu.
-
 Hina bagade Da:ibidi da Isala:ili dadi gagui ouligisu dunu noga:i amo gilisimusa: bu wele sia:i. Ilia da dadi gagui dunu 1,000 agoane gilisi amola dunu 100 agoane gilisi amoga ouligisu dunu ba:i.
 Amalalu, e da Isala:li dunu huluane ilima amane sia:i, “Dilia da defea sia:sea, amola ninia Hina Gode da agoane hanai galea, ninia da dunu huluane amola gobele salasu dunu amola Lifai fi dunu amo guiguda: nini gilisimusa: misa:ne sia:simu.
 Amasea, ninia da Gode Ea Gousa:su Sema Gagili lala masunu. (Solo ea ouligibi esoga ilia da Sema Gagili bu gaguli misunu hame dawa:digi).”
@@ -11214,7 +11214,6 @@ Soloumane da gegemusa:gini, sa:liode 1,400 agoane amola dadi gagui dunu fila hed
 Soloumane ea ouligibi ganodini, silifa da Yelusaleme moilai bai bagade ganodini bagadewane dialebeba:le, udigili gele agoai diafulubi ba:i. Amola dolo ifa da gilisidafaba:le, ‘sigamo’ udigili ifa Yuda agolo sogega lelefulubi ilia idi defele agoai ba:i.
 Hina bagade ea bidi lasu ouligisu dunu da Musa:li amola Silisia soge amoga hosi bidi lale, Isala:ili sogega oule misi.
 Amola ilia da ‘sa:liode’ amo Idibidi sogega bu bidi lama:ne bidi lai. Ilia da Hidaide amola Silia hina bagade ilima hosi amola ‘sa:liode’ bidiga lama:ne ilegei. Bidi lasu defei da ‘sa:liode’ afae silifa fofaga:i 600 agoane amola hosi afae da silifa fofaga:i 150 agoane.
-
 Hina bagade Soloumane da dunu ilia da Hina Godema nodone sia:ne gadoma:ne, Debolo Diasu gagumusa: ilegei. Amola hi amoga esaloma:ne, hi diasu gagumusa: ilegei.
 Soloumane da 80,000 dunu enowane agolo sogega magufu damusu hawa: hamoma:ne asunasi. Amola dunu eno 70,000 agoane ilia da amo magufu damui gisima:ne asunasi. Amola ilia hawa: hamosu amo ouligima:ne, e da sesesu dunu 3,300 agoane asunasi.
 Soloumane da Daia Soge hina bagade Haila:mema amane sia:si, “Di da na ada hina bagade Da:ibidima ea hina bagade diasu gaguma:ne, ema dolo ifa bidi lai. Wali, nama bidi lasu hamoma.
@@ -11232,6 +11231,7 @@ Ea ame da Da:ne fi uda amola ea ada da Daia sogega esalu dunu. E da gouli, silif
 Amaiba:le, widi, bali, waini hano, amola olife susuligi, di ninima imunusa: ilegele sia:i liligi, amo ninima iasima.
 Ninia da Lebanone goumi sogeganini, dolo ifa dia hanai defele abusa:le, hano wayabo bagade amogudu hiougilala dafia:le, simi amunawene, amalu hanoba:le sua:sa sa:ili, hano bega: moilai Yoba amogawi doaga:mu. Amogawi, na dunu ilia da liligi simiga fadegale, dia dunu ilia da amo ifa Yelusalemega gaguli masunu.”
 Hina bagade Soloumane da ea ada Da:ibidi ea musa: hamoi defele, ga fi dunu Isala:ili soge ganodini esalu, amo ilia dio idili dedei. Ilia idi da 153,600 agoane.
+E da amo dunu mogili, hawa: hamosu ilima agoane ilegei:- E da dunu 70,000 agoane da ifa amola eno liligi gaguli masa:ne ilegei. E da dunu 80,000 agoane da agolo sogega, magufu damusu hawa: hamoma:ne ilegei. Amola ilia hawa: hamosu amo noga:le ouligima:ne, e da sesesu dunu 3,300 agoane ilegei.
 Soloumane eda hina bagade Da:ibidi da musa: Yelusalemega, Moulaia Goumi da:iya, Debolo Diasu gaguma:ne sogebi momagei dagoi. Amo sogebi da musa: Yebiusaide dunu Ona:ne ea widi dadabisu sogebi galu. Amogawi hemonega, Hina Gode da Da:ibidima sia: sa:imusa: misi.
 Ode biyaduga Soloumane ea ouligibi galu, oubi ageyadu (Sife oubi) amoga, Soloumane da Debolo hawa: hamosu mui.
 Debolo Diasu ea gelaba ganodini defei sedade da27 mida, amola ba:de defei da 9 mida agoane.
@@ -11478,7 +11478,6 @@ Abaidia da Yelouboua:me ea dadi gagui wa:i se bobogele, Isala:ili moilai bai bag
 Yeleboua:me ea gasa da fisi ba:i. Abaidia da Yuda soge ouligiloba, Yelouboua:me da ea gasa hou bu hame lai. Fa:nowane, Hina Gode da e fane legei dagoi.
 Be Abaidia ea gasa da bu bagade heda:i. E da uda ba:lisi (14) agoane lai amola egefelali idi da 22 agoane amola idiwilali idi da silisi (16) agoane.
 Abaidia ea eno hamonanusu amola ea sia: amo da “Balofede Dunu Idou ea Hamonanu” meloa dedei amo ganodini dedene legei.
-
 Hina bagade Abaidia da bogoloba, ilia da e Da:ibidi ea Moilai bai bagadega hina bagade ilia bogoi salimusa: gele gelabo dogonesi dialu, amoga sanasi. Abaidia da bogoloba, ea mano A:isa da hina bagade hamobeba:le, Yuda dunu ilia ode nabuane agoane hahawane olofoiwane esalu.
 A:isa da Hina Gode, ea Godedafa amo e hahawane ba:ma:ne, hou moloi amola noga:le hamosu.
 A:isa da ga fi dunu ilia gobele salasu fafai amola ogogosu ‘gode’ma sia:ne gadosu sogebi amola ilia sema duni bugi amo huluane mugululi fofasi. Amola ogogole ‘gode’ Asila agoaila loboga hamoi, amo huluane abusa:le sasali.
@@ -11493,6 +11492,7 @@ Hina Bagade A:isa ea Godema amane sia:ne gadoi, “Hina Bagade! Di da gasa hamed
 A:isa ea dadi gagui dunu da Idioubia dadi gagui dunuma doagala:beba:le, Hina Gode da Idioubia dadi gagui hasalasi.
 Idioubia dunu da hobea:iba:le, A:isa ea dadi gagui dunu da ili se bobogele, Gila moilai bai bagadega doaga:i. Amaiba:le, Idioubia dadi gagui dunu bagohame medole legeiba:le, sagisimu hamedei ba:i. Hina Gode amola Ea dadi gagui wa:i da ilia hasali dagoi. Amola dadi gagui dunu da liligi bagohame susugui.
 Amalalu, A:isa ea dadi gagui dunu ilia da moilai amo da Gila gadenene dialu, amo huluane gugunufinisi. Bai dunu huluane da Hina Godeba:le bagadewane beda:i. Ilia da moilai huluane mugululi, liligi bagohame susugui.
+Ilia da ohe oule fi dunu amo huluane doagala:le, amola sibi amola ga:mele bagohame susugulalu, Yelusaleme moilai bai bagadega buhagi.
 Gode Ea A:silibu da A:salaia (Oudede egefe) ema aligila sa:i. Amola e da hina bagade A:isa ba:musa: asi. E da amane wele sia:i. “Hina bagade A:isa! Amola Yuda fi amola Bediamini fi dunu huluane! Na sia: nabima! Dilia da Hina Godema noga:le fa:no bobogesea, E da dilima gamu. Dilia E hogosea, E ba:mu. Be dilia E baligi fa:sea, E da dili fisidigimu.
 <range>
 Eso bagohame, Isala:ili fi da Godedafa hamedene, gobele salasu olelesu dunu hamedene, amola sema hamedenewane esalu.
@@ -12362,12 +12362,6 @@ Sa:idoge (Ime egefe) da eno feadili legei amo hina: diasuga midadi gagoi. Amola 
 Ha:nanaia (Sielemaia egefe) amola Ha:inane (Sa:ila:fe ea mano gafeyale lai) da eno feadili legei. Ilia da musa: eno feadili legei amo gagoi. Misiala:me (Belegaia egefe) da eno feadili legei gagoi. Amo da hina: diasu midadi ba:i.
 Ma:legaia (e da gouli liligi hahamosu dunu) da feadili legei e gagoi. Ea gagoi da asili, diasu afae, amo da Mifiga:de Logo Ga:su sesei da gagoi dobea sisigagala:i gado da:iya gagui amola diasu amo da Debolo hawa: hamosu dunu amola bidi lasu dunu amo ganodini esalebe ba:i, ea gagoi da amoga doaga:i.
 Gouli liligi hahamosu dunu amola bidi lasu dunu da feadili legei gagoi dobea dagomusa:, gagoi dagoi. Ilia gagoi da gagoi sisigagala:i sesei fisili, Sibi Logo Ga:su amoga doaga:i.
-
-
-
-
-
-
 Sa:naba:la:de da ninia Yu dunu da moilai gagosu gagobe amo nababeba:le, e da ninima ougili bagadewane lasogole oufesega:su.
 E da ea dogolegei dunu odagiaba, amola Samelia dadi gagui dunu odagiaba, amane sia:i, “Goe Yu hahaninisi dunu da adi hamosala:? Ilia da moilai bu hahamomusa: dawa:bela:? Ilia Godema gobele salasu hamobeba:le, eso afae amoga hawa: hamosu dagomusa: dawa:bela:? Amola, ilia da isu laluga nei amoga diasu gagusu gele noga:i hamomusa: dawa:bela:?”
 Doubaia amola da Sa:naba:la:de dafulili lelu. E amane sia:i, “Mae dawa:ma! Ilia gagoi noga:i gagomu da hamedei! Fogisi fonobahadi da ilia gagoi amo fuli fasimusa: defele ba:mu,” e oufesega:ne amane sia:i.
@@ -12385,6 +12379,12 @@ Na ba:loba da dunu da bagadewane da:i dioi. Amaiba:le, na da ilia ouligisu dunu 
 Fa:no, ninia ha lai dunu da ninia da ilia doagala:musa: sia: dasu nabi dagoi, amo ilia da nabi. Gode da ilia wadela:i logo ga:i dagoi, amo ilia da dawa:i. Amalalu, ninia huluane da gagoi bu gagomusa:, amoga buhagi.
 Amo esoga amola fa:no, na hawa: hamosu dunu eno dogoa mogili da gegesu liligi gaguli amola da:igene ga:ne, ninia ha lai dunu mabeale sosodo ouligili oulelu, amola eno mogili da gagoi gagomusa: hawa: hamosu. Amola ouligisu dunu da dunu huluane bagadewane fuligala:su.
 Be hawa: hamonanu dunu amola liligi gaguli ahoasu dunu da agoane hamosu. Ilia da lobo la:idi amoga dadi gagui amola lobo eno la:idi amoga hawa: hamosu.
+Amola dunu da gagosu hawa: hamonoba, ilia huluane gegesu gobihei bagade bulua salawane hawa: hamonanu. Amola dunu amo da “biugale” wele sia:su liligi ouligisu da ani dafulili aligi.
+Na da dunu amola ilia ouligisu dunu ilima amane sia:i, “Dilia hawa: hamosu sogebi da bagadedafa amola dilia hisu hisuya hawa: hamonana.
+Dilia ‘biugale’ wele sia:su nabasea, nama gilisila misa. Amola ninia Gode da nini fidili gegemu,” na amane sia:i.
+Amaiba:le, eso huluane hadigibi galu, dunu mogili da hawa: hamonanea, mogili da gegemusa: oulelu. Amalalu, daeya gasili gasumuni aligibiba:le fisi.
+Amo esoga, ouligisu dunu amo da Yelusaleme moilai amo ganodini ouligilaleawane hadigima:ne na da sia:i dagoi. Bai ninia da gilisili esoga hawa: hamomu amola gasia moilai amo sosodo aligimusa: dawa:i.
+Na, na ouligisu dunu, dadi gagui dunu amola hawa: hamosu dunu, ninia golaloba, abula sali mae gisa:le amowane golasu amola ninia dadi amola gegesu liligi loboga gaguiwane golasu.
 Fa:no, eso afaega, dunu amola uda bagohame da ilia Yu na:iyado dunu ilima ougili fofada:su.
 Mogili da amane sia:i, “Ninia da sosogo fi bagade. Amaiba:le, ninima ha:i manu gagoma moma:ne imunu da defea.”
 Eno mogili da amane sia:i, “Ninia da ha:i mae nawene bogosa:besa:le, ninia ifabi, waini sagai amola gagoma bidi lama:ne, amoga ninia eno dunuma muni lai. Be amo muni lai fa:no dabema:ne iasu dabe hame iasea, ilia da ninia ifabi amola waini sagai huluane samogemu.”
@@ -12491,10 +12491,10 @@ Yu eagene ouligisu dunu e da amo dunu ilia da Godema iasu ha:i manu amo hame man
 Musa: mugululi asi dunu da Isala:ili sogega buhagi amo ilia idi huluane da-42,360. Amola amo dunu ilia hawa: hamosu dunu (dunu amola uda) amo ilia idi da- 7,337. Amola dunu amola uda gesami hea:su amo gesami liligi dusu idi da 245. Ohe fi ilia oule asi idi da - Hosi...736 Miule...245 Ga:mele...435 Dougi...6,720
 <range>
 <range>
-<range>
 Mugululi asi dunu buhagi amo da Hina Gode Ea Debolo diasu Yelusaleme moilai amo ganodini amoga doaga:loba, fi ouligisu dunu mogili da Debolo amo ea musa: sogebiga bu gaguma:ne, liligi hahawane dogolegele iasu. Ilia iasu da hagudu dedei:- Eagene ouligisu dunu e da agoane iasu:- Gouli...8 gilougala:me Yaeya...50 Gobele salasu abula- 530 Fi ouligisu dunu da agoane sagosu:- Gouli...168 gilougala:me Silifa...1,250 gilougala:me Dunu amola uda eno da agoane iasu:- Gouli...168 gilougala:me Silifa...140 gilougala:me Gobele salasu abula...67
 <range>
 <range>
+Gobele salasu dunu, Lifai dunu, gesami hea:su dunu, Debolo sosodo aligisu dunu, Debolo hawa: hamosu dunu amola Isala:ili dunu eno huluane da ilia aowalalia moilai Yuda soge amo ganodini fi galu.
 Oubi fesu amoga, Isala:ili dunu huluane da ilia moilai amo ganodini fi dagoi ba:i. Oubi bisili doaga:i eso amoga ilia da Yelusaleme moilai amo ganodini sogebi amo da Hano Logo Ga:su gadenene amoga gilisi. Esela da gobele salasu dunu amola e da Sema (amo Hina Gode da Mousesegili i, amola Mousese da Isala:ili dunu ilima alofele i), amo ea bai bagade dawa:su. Ilia da Esela ema amo Sema buga gaguli misa:ne sia:i.
 Amaiba:le, Esela da dunu ilia gilisi sogebi amoga buga gaguli misi. Gilisi da dunu, uda amola mano (mano da fonobahadi asigilaiba:le, sia: dawa:i, amo fawane da misi).
 Amalalu, sogebi Hano Logo Ga:su gadenene, amo ganodini, e da ilima sema idili iasu. Hahabega idi amo idilaloba daeya doaga:i, amola ilia huluane da ha:giwane nabi.
@@ -12550,6 +12550,7 @@ Ninia aowalali, hina bagade, fi ouligisu dunu amola gobele salasu dunu, amo da D
 Dia da hahawane fidibiba:le, Di da Dia fi dunuma soge bagade noga:idafa ilima i. Amola ilia da amo ganodini hahawane esalu. Amola, hina bagade da ili ouligisu. Be ilia da wadela:i hou fisili, Dima hawa: hamomu, amo hame hamosu.
 Amaiba:le, ninia da wali udigili se dabe hawa: hamosu dunu agoai, soge Di da musa: ninima i, amola amoga ninia ha:i manu faisa, amo soge ganodini esala.
 Ninia da wadela:le hamoiba:le, eno fi hina bagade da nini ouligima:ne, Di da logo doasi. Wali ninia soge ganodini ha:i manu heda:le legeiya, huluane da ilima fawane iaha. Amola amo hina bagade da ilia hanaiga ninima amola ninia ohe ilima hamosa. Ninia da se bagade naba.”
+“Amo hou huluane da doaga:beba:le, ninia, Isala:ili dunu huluane, da amo sia: dedei hahamosa. Ninia ouligisu dunu, Lifai dunu amola gobele salasu dunu, amo da ilia dio dedene, amo sia: gobele salasu legei amoga ilegesa.”
 Amo sia: bisili hahamosu dunu da eagene ouligisu dunu Nihemaia (Ha:galaia egefe). E da ea dio dedene, amalalu Sedegaia ea dio dedene ilegei. Dunu huluane hagudu dedei da amo sia: ilegemusa:, dio dedei, amo:-
 Sila:ia, A:salaia, Yelemaia, Ba:sie, A:malaia, Ma:lagaia, Ha:dase, Siebanaia, Ma:lage, Ha:ilime, Melimode, Oubadaia, Da:niele, Ginidone, Belage, Misiala:me, Abidia, Midiamini, Ma:iasia, Biliga:iai amola Siema:ia.
 <range>
@@ -12589,7 +12590,6 @@ Ninia fi amo ganodini, ninia magobo mano lalelegesea, ninia da amo mano gobele s
 Ninia da falaua amo da bisili gagoma faisa amoga hamoi, amo gobele salasu dunu Debolo diasuga gaguli masunu. Amola iasu eno amo waini, olife susuligi amola ifa fage huluane amaiwane gaguli masunu. Amola Lifai dunu, amo da ninia moilai amo ganodini ‘daide’ (nabuane mogili, afae Godema imunu) laha, ilima ha:i manu da ninia sogega heda:sa, mogili ‘daide’ ilima imunu.
 Lifai fi dunu da ‘daide’ lala ahoasea, Elane egaga fi gobele salasu dunu amola da ilia sigi masunu da defea. Amola ‘daide’ amo Lifai dunu da lasea, ilia da amo ‘daide’ liligi lai mogili amoga ‘daide’ lale, Debolo modale ligisisu diasu ganodini ligisimu.
 Isala:ili dunu huluane amola Lifai dunu, ilia da gagoma, waini, olife susuligi amola amo iasu huluane amo Debolo modale ligisisu diasuga gaguli masunu. Amo modale ligisisu da diasu amo ganodini Debolo hawa: hamosu liligi da ligisi diala amola gobele salasu dunu da Debolo hawa: hamonana, Debolo sosodo aligisu dunu amola Debolo gesami hea:su dunu da amo ganodini esalebe. Ninia da ninia Gode Ea Diasu fidisu hou hame yolesimu.”
-
 Isala:ili ouligisu dunu da Yelusaleme moilai amo ganodini fisu. Isala:ili dunu eno da sosogo fi nabuane amo ganodini, fi afadafa da Yelusaleme ganodini fima:ne ululuasu adoba:su ilegesu hou amoga sosogo fi ilegei. Be eno sosogo fi hame ilegei da eno moilaiga fima:ne ilia sia:i.
 Dunu huluane da nowa dunu eno da Yelusaleme moilai amo ganodini fimusa: sia:i, ilima nodosu.
 Eno moilai amo ganodini, Isala:ili dunu, uda, gobele salasu dunu, Lifai dunu, Debolo hawa: hamosu dunu amola Soloumane ea hawa: hamosu dunu iligaga fi ilia da ilia sogebidafa amo ilia moilaidafa amo ganodini esalebe ba:i. Bisilua agoai dunu da Yelusaleme moilai Yuda soge ganodini esalebe ba:i, amo ilia dio da hagudu dedei,
@@ -13890,14 +13890,6 @@ E da aya: gaga:nomei ifalaboha golasa. Amola heahai sogebi saga: heda:i, amo gan
 Aya: gaga:nomei ifalabo amola dilaguba ifa hano gadenene lelebe, da ema ougigala:sa.
 E da hano yogo amoba:le hame beda:sa. Yodane hano da ea odagia fana masea, e olofolewane lelebe ba:sa.
 Nowa da ea si dofonesili, e gagulaligima:bela:? Nowa da ea migifu saneni gaguma:bela:?
-
-
-
-
-
-
-
-
 Dia da Lifaiada:ne (hanome ohe fi agoai) amo dimani bese amoga gaguma:bela:? O ea gona:su efega lala:gilisima:bela:?
 Dia da efe amo ea migifu amodili sanasima:bela:? O ea magadoa dimani besega badofalesima:bela:?
 E da masusa: dima adole ba:ma:bela:? E da dima olofosu ema ima:ne edegema:bela:?
@@ -13924,6 +13916,14 @@ Ea gadofoa dibi asaboi da hame ba:sa. Ea gadofo da ouli defele, ga:nasidafa.
 Ea dogo da widi goudasu igi agoai, ga:nasidafa. E da beda:su hamedafa dawa:.
 E da wa:legadosea, baligili gasa bagade dunu amolawane da beda:gia:sa. Ilia da bagadewane beda:iba:le, hahanidafa ba:sa.
 E fofa:gimusa:, gegesu gobihei da hamedafa gala. Goge agei, amola dadi da ema se ima:ne hamedafa gala.
+E da ouli, amo gisi defele, gasa hamedei ba:sa. Amola e da balase amo ifa dasai defele ba:sa.
+E da dadi gala:be amoga hobeamusa:; hame dawa:. Dunu da ema gelega gala:be da gisi bioiga gala:be agoane hagisa.
+Ea ba:sea, gegesu gigi da gisi biole hagi agoai ba:sa, amola dunu da ema dadiga gala:sea, e da amoba:le ousa.
+Ea hagomo gagi da laga osoboga hamoi ofodo gagoudane fofonoboi defele ba:sa. Ilia da osobo gidinasu defele, fafu osobo dogonana.
+E da hano wayabo bagade, hano gobei dubu heda:be agoai amola susuligi di bubunuma heda:be agoai, hamosa.
+E da hano wayabo bagade da:iya ahoasea, e da ela:mei logo agoane hamosa. E da hano dubu foloai agoai hamosa.
+Osobo bagadega, e agoai hame ba:sa. E da beda:su hamedafa dawa:.
+E da hidale, eno ohe fi huluane ilima ba:le gudusa. E da sigua ohe fi huluane ilima hina bagade agoai esala.
 Amalalu, Yoube da Hina Godema dabe adole i. Yoube da amane sia:i,
 “Hina Gode! Na dawa:! Di da gasa bagadedafa. Di da liligi huluane Dia hamomusa: dawa:be, amo huluane defele hamosa.
 Di da nama amane adole ba:i, ‘Di da Na bagade dawa:su abuliba:le dafawaneyale hame dawa:bela:? Bai di da hamedafa dawa:su dunu.’ Dafawane! Na da na hame dawa:digi liligi, amola musa: hame ba:su hou amo na da dawa:digimu hamedei, amo udigili sia:su.
@@ -13959,6 +13959,7 @@ Dia da ili ouli fesonoi amoga fane fili fasimu, amola Dia da huluane osoboga hah
 Dilia osobo bagade hina bagade dunu! Na sisasu sia: olelesu noga:le nabima!
 Hina Gode Ema beda:iwane fa:no bobogema.
 Ema beda:ga yaguguiwane muguni bugila sa:ima. Amai hame hamosea, Ea ougi hou da hedolowane heda:mu galebe, amola dilia da hedolowane bogomu. Nowa da Ema gaga:ma:ne ahoasea da Ea hahawane dogolegesu hou ba:mu.
+
 Hina Gode! Nama ha lai dunu da bagohame gala. Dunu bagohamedafa da nama ougiwane ba:sa.
 Ilia na hou adoda amola amane sia:sa, “Amo dunu da Gode Ea fidisu hame ba:mu.”
 Be Di, Hina Gode! Di da mae fisili, na da:igene ga:su defele na gaga:sa. Di da nama hasalasisu hou iaha, amola na dogo denesisa.
@@ -14049,7 +14050,6 @@ Dunu huluane amo da wadela:le hamosa amola Godema higabe dunu huluane da bogosu 
 Wali hame gagui dunu da se nabawane esala. Ilia da banenisi dagoi agoai ba:sa. Be amo hou da eso huluane hame dialumu.
 Hina Gode misa! Osobo bagade dunu da Di higamu da defea hame galebe. Di wadela:i hamosu dunu amo Dima fofada:musa: misa:ne sia:ma. Amasea, ilima fofada:nanu, se iasu ima.
 Hina Gode! Ili beda:ma:ne hamoma. Ilia da osobo bagade dunu fawane amola ilia da bogosu ba:mu. Amo ilia dawa:ma:ne, Di olelema.
-
 Hina Gode! Abuliba:le Di da badilia esalabala? Ninima se nabasu doaga:sea, Di da abuliba:le wamoaligisala:?
 Wadela:i hamosu dunu da gasa fi hou hamosa. Ilia da hame gagui dunu ilima hasalasa. Sani ili gei amoga ilila: sa:ima:ne, Gode Dia fada:nesima. Uasu dunu da Godema gagabusa amola higasa.
 Wadela:i hou hamosu dunu da ea wadela:i hanai hou hahawane ba:sa. Uasu dunu da Godema gagabusa amola higasa.
@@ -14075,6 +14075,7 @@ Be Hina Gode da Ea Hadigi Debolo diasu ganodini esala. Amola Ea fafai fisu da He
 E da noga:i dunu amola wadela:i hamosu dunu defele adoba:sa. Be E da wadela:i hame nabasu dunu amo bagadewane higasa.
 E da wadela:i hamosu dunuma nenowai amola nenanebe salafa sanasisa. E da gia:i bagade fo amoga ilima se iaha.
 Hina Gode Ea hou da moloidafa amola E da noga:i hou hamobe amoma asigisa. Nowa da amo hou hamosea, da Ea esalebe gadenene esalumu.
+
 Hina Gode! Nini fidima! Guiguda: da noga:i dunu hamedafa esala. Amola moloidafa dunu agoai hamedafa ba:sa.
 Dunu enoma enoma ogogosu bagade hamosu. Dunu enoma enoma sefe sia: bagade sia: daha.
 Hina Gode! Amo dunu ilia sefe sia: bagade hedofama. Gasa fi dunu ilia lafi ga:ma.
@@ -14088,8 +14089,7 @@ Hina Gode! Di da habowali na gogolema:bela:? Eso huluanela:? habowali da Dia nam
 Habowali da na se nabasu dialoma:bela:? Habowali da:i dioi hou amo na dogo ganodini gasi amola eso amoga dialoma:bela:? Habowali nama ha lai ilia na baligima:bela:?
 Hina Gode! Di nama ba:ma amola nama adole ima. Na gasa bu nima ima amola namone mae bogoma:maga.
 Na ha lai dunu da na hasali, amo mae sia:ma:ma. Ilia na dafai amo hahawane mae ba:ma:ma.
-Dia asigidafa hou da nama gasa iaha. Di da na gaga:muba:le, na da hahawane ba:mu.
-Hina Gode! Dia da nama hahawane hou hamobeba:le, na da Dima nodone gesami hea:mu.
+<range>
 Gagaoui dunu da ilisu amane sia:sa, “Gode da hamedafa esala.” Ilia huluane da wadela:i hou hamoi dagoi. Dunu afae hou moloidafa hamosa, amo da hame ba:su.
 Hina Gode da Ea Hebene esalebe amoga osobo bagade dunu ba:lala. Amola E da bagade dawa:su dunu amola Ema nodosu dunu habowali lale hogosa.
 Be hame ba:sa. Ilia huluane giadofai dagoi. Ilia da huluane defele wadela:idafa. Dafawane! Dunu afae da hou moloi hamedafa hamosa.
@@ -14128,6 +14128,7 @@ Ilia da soge laione wa:me agoai, na desega aligili medole manusa: amola dodosa:n
 Hina Gode misa! Na ha lai ilima gegene sefasima. Amola, ilima hasalasima. Dia gobihei bagade amoga gegebeba:le, na gaga:ma.
 Wadela:i hamosu dunu da osobo bagadega esalea, ilia da ilia hanai liligi huluane gagusa. Ilia da nama ha laiba:le, Di na gaga:ma. Dia da se iasu bagade ilima ima:ne, gagadole ilegei dagoi. Amo se iasu da ilima ianu, ili baligili amola ilia mano amola ilia mano ilia mano amo defele ilima se iasu ima:ne ba:mu da defea.
 Be na da wadela:le hame hamoiba:le, na da Di ba:mu. Amola, na da nedigisia, Di guga esalebeba:le, na da hahawane bagade ba:mu.
+
 Hina Gode! Na da Dima bagadewane asigisa. Di da na gaga:sudafa.
 Hina Gode da na gaga:sudafa. E da na gasa bagade gagoi gala. E da na gaga:sa amola na da E guga esalea, enoga wadela:mu da hamedei. E da gaga:su liligi agoaiga na gaga:sa.
 Na da Hina Godema wele sia:sea, E da na ha lai ilima na gaga:sa. Hina Godema nodoma!
@@ -14249,7 +14250,6 @@ Hina Gode da Hina Bagadedafa! E da fifi asi gala huluane ouligisa.
 Gasa fi dunu huluane da Ema begudumu. Osobo bagade dunu huluanedafa da Ema begudumu.
 Hobea fifi mabe dunu, ilia da Ema hawa: hamomu. Dunu oda da hobea fifi mabe dunu ilima, Hina Gode Ea sia: olelemu.
 Ilia da dunu wali hame lalelegei, ilima amane olelemu, “Hina Gode da Ea fi dunu amo gaga:i dagoi.”
-
 Hina Gode da na sibi ouligisu dunu. Na da hahanidafa hame esalumu.
 E da na gisi nasegagi amo da:iya helefimusa:, oule ahoa.
 E da nama gasa gaheabolo iaha. E da nama ilegele sia:i defele, esalusu logo moloidafa amoga na oule ahoa.
@@ -14334,6 +14334,7 @@ Ea sia:beba:le, hafoga:i soge da igugusa. E da Ga:idesie hafoga:i soge igugulisi
 Hina Gode Ea sia: da ‘ouge’ ifa igugusa amola ea lubi da gahea dudugini dadafulala. Amogalu dunu huluane Ea Debolo diasu ganodini, “Hina Gode da Hadigidafa!” amane wele sia:sa.
 Hina Gode da hano lugudu osodogoi amoga ouligisa. E da eso huluane mae fisili, Hina Bagade agoane ouligilalumu.
 Hina Gode da Ea fi dunuma gasa iaha. Amola E da ilima hahawane dogolegele olofosu hou iaha.
+
 Hina Gode! Na da Dima nodosa! Bai Dia da na gaga:i dagoiba:le. Amola Di da nama ha lai dunu ilia nama hidale habosesesu logo hedofai dagoi.
 Na Hina Gode! Na da Dia fidima:ne Dima dini i. Amola Di da na uhinisi dagoi.
 Di da na bogosa:besa:le gaga:i dagoi. Na da bogosu hagudu amoga ahoanu galu, be Di da na bu esaloma:ne hamoi.
@@ -14371,7 +14372,6 @@ Hina Godema hahawane nodoma! Nama ha lai ilia da na doagala:le, eale sisiga:le d
 Na da beda:i galu amola na da Ea yolesibala:le dawa:i galu. Be na da Ea fidima:ne dini iabeba:le, E da na dibi nabi.
 Hina Godema mae fisili dafawaneyale dawa:su dunu huluane, dilia! Hina Godema asigima! Hi da dili gaga:sa! Be E da gasa fi dunu ilima se bidi iaha. Bai ilia da amo se iasu lamu da defea.
 Dilia! Hina Gode da hobea misunu liligi huluane ouligisa. Amo dafawaneyale dawa:su dunu, dilia! Gasa fili, gesa:idafa ba:ma.
-
 Nowa dunu ilima Hina Gode da ea wadela:i hou gogolema:ne olofoi dagoi, ilia da hahawane gala.
 Nowa dunu da ogogosu hame dawa: amola wadela:i hou hame hamobeba:le, Hina Gode da ema diwane hame udidisa, amo dunu da hahawane gala.
 Na da na wadela:i hou hame sisane fofada:i ganiaba, amogalu na da eso huluane dini ianu, na da:i da gasa hame ba:i.
@@ -14405,6 +14405,7 @@ Ili da mae bogoma:ne, E da ili gaga:sa. Amola ha:i esoga, ili esaloma:ne fidisa.
 Hina Gode da ninima hobea misunu hou amo noga:le ouligimu, ninia dafawaneyale dawa:sa. E da ninia gaga:su dunu amola ninia fidisu dunu.
 Ninia da Ea houba:le hahawane gala. Ninia da Ea Hadigi Dio dafawaneyale dawa:sa.
 Hina Gode! Dia mae fisili asigidafa hou da ninima dialoma:ma! Bai ninia da Diba:le, dafawane hamoma:beyale dawa:beba:le, Dima fa:no bobogesa.
+
 Na da eso huluane Hina Godema nodone sia:mu. Na da Ema nodone sia:su hamedafa yolesimu.
 Na da Ea hamobeba:le, Ema nodone sia:mu. Dunu huluane amo da enoga banenesi, amo da na nodosu nabimu amola hahawane ba:mu da defea.
 Hina Gode Ea bagadedafa hou amo ninia gilisili sisia:i lala:di! amola ninia huluane gilisili Ea Dio amoma nodone sia:na:di.
@@ -14427,7 +14428,6 @@ Moloidafa dunu da bidi hamosu bagohame ba:sa. Be Hina Gode da ili amo huluane bu
 Hina Gode da agoaiwane dunu dafawanedafa gaga:sa. Amola ea gasa afae hamedafa fi ba:sa.
 Wadela:le hamosu dunu ilia da wadela:i hou amoga medole legei dagoi ba:mu. Nowa da moloidafa hou higasea, e da se bidi lamu.
 Hina Gode da Ea fi dunu gaga:mu. Amola nowa dunu da Ea gaga:ma:ne Ema ahoasea, e da gaga:i dagoi ba:mu.
-
 Hina Gode! Nama higale ba:su dunu amo Di higale ba:ma! amola nama gegesu dunu ilima, Dia gegema!
 Dia ga:su amola da:igene ga:su, amo lale, na gaga:ma:ne misa.
 Nama se bobogebe dunu amo nama mae hasalasima:ne, Dia goge agei amola Dia goahei amo gaguia gadoma. Di da nama Di da na gaga:mu, amane sia:ma!
@@ -14456,6 +14456,7 @@ Ilia da ilima agoane sia:sa:besa:le, amo, “Ninia da amo dunu sefasi dagoi. Nin
 Nama ha lai amola hidale habosesele sia:su dunu da hasali dagoi amola ededenagia:i dagoi ba:mu da defea. Dunu amo da ilia hou da na hou baligisa sia:sa, ilia da baligili gogosiasu ba:mu da defea.
 Nowa da na fofada:na asi giadofai hame ba:i amo hamobe ba:mu hanai galea, ilia da hahawaneba:le wele sia:mu amola eno enoia amane sia:mu, “Hina Gode da bagadedafa! E da Ea hawa: hamosu dunu ea didili hamobeba:le nodosa!”
 Amasea, na da Dia moloidafa hou amo sisia:i lamu. Na da hahabe asili daeya amoga Dima gebewane nodonanumu.
+
 Wadela:i hou da wadela:i hamosu dunu ea dogo ganodini osodogone sia: daha. E da Godema higale amola Ema hame nodosa.
 E da Gode da ea wadela:i hou hame ba:sayale amola amoga se dabe hame ima:bela:le dawa:lala. Bai hi da hidale hina:musu baligili gadodafa dafawaneyale dawa:lala.
 Ea sia: da wadela:idafa amola ogogosu amoga nabai gala. E da noga:le dawa:su hou amola noga:idafa hou, amo fisi dagoi.
@@ -14468,7 +14469,6 @@ Di da esalusu huluane ea baidafa gala. Amola Di da Hadigidafa. Amaiba:le, ninia 
 Dia mae fisili, dunu ilia da Dima dawa:i dialebe amola moloidafa hou hamonanebe, ilima asigima!
 Gasa fi dunu ilia da nama mae doagala:ma:ma! amola wadela:i hamosu dunu na hobeale masa:ne, mae sefasima:ma!
 Wadela:i hamosu dunu ilia dafai hou ba:ma! Amogai ilia da diala, amola wa:legadomu gogolesa.
-
 Wadela:i hamosu dunu ilia hou hamobeba:le, mae da:i dioma! Giadofale hamobe dunu da liligi bagade lasea, mae mudale ba:ma!
 Ilia da gisi amo da hedolo bioi gia:su defele, hedolowane alalolesimu. Ilia da bugi amo bioi gia:su defele, hedolo bogomu.
 Dilia! Hina Gode Ea hou dafawaneyale dawa:le, moloidafa hou hamoma! Soge amoga fifilale, gaga:iwane esaloma!
@@ -14509,6 +14509,7 @@ Dilia! Dunu noga:i amo noga:le hogole ba:ma! Ea moloidafa hou noga:le hogoma! Ol
 Be wadela:i hamosu dunu ilia da wadela:lesidafa ba:mu. Amola iligaga fi da halesali dagoi ba:mu.
 Hina Gode da moloidafa dunu ili gaga:sa. Bidi hamosu eso da ilima doaga:sea, E da ili gaga:sa.
 E da ili fidisa amola gaga:sa. Wadela:i hamosu dunu da ili wadela:lesisa:besa:le, E da ili gaga:sa. Bai ilia da ilila: gaga:ma:ne, Ema ahoa.
+
 Hina Gode! Dia ougiba:le, nama se bidi mae ima!
 Di da na Dia dadi amoga fa:ginisi, amola na fane sanasi.
 Dia da nama ougiba:le, na se baligili nabala. Na wadela:i hou hamobeba:le, na da:i huluane da olo bagade madelasa.
@@ -14589,12 +14590,12 @@ Hina Gode da Ea mae fisili asigidafa hou amo esoga olelemu da defea. Amasea na d
 Na da na gaga:su Gode, Ema sia:sa, “Dia da abuliba:le na gogoleila:? Nama ha lai gasa fi dunu da nama gebewane se iaha. Na da abuliba:le eso huluane se nabala:?
 Ilia da nama gebewane odagia gadele sia:beba:le, na da gala:la sa:i dagoi ba:sa. Ilia da gebewane nama amane adole ba:lala, “Dia Gode da habila:?”
 Na da abuliba:le baligili da:i diobela:? Na da abuliba:le dogo se nabawane esalabela:? Na Godema dafawane hamoma:beyale dawa:mu. Na da bu enowane Ema nodone sia:mu. Bai E da na Gaga:sudafa amola na Godedafa.
-
 Gode! Na da moloidafa dunu, amo Di sia:ma! Ogogole amola wadela:i hamosu dunu da nama diwaneya udidisa. Be Dia na gaga:ma.
 Di da na gaga:su! Be Dia da abuliba:le na yolesila:? Na da abuliba:le nama ha lai dunu ilia nimi bagade wadela:i hamobeba:le se nabawane esaloma:bela:?
 Dia dafawanedafa hou amola hadigi hou amoga Dia na oule ahoanoma:ne iasima! Dia na Dia sema agolo Saione amola Dia Debolo Diasu (amo ganodini Di da esala), amoga na bu oule misa!
 Amasea, Gode, na da Dia oloda amoga masunu. Bai Di fawane da na hahawane hou, amo ea bai gala. Gode, na Gode! Na da na sani baidama dumu amola Dima nodone gesami hea:mu.
 Na da abuliba:le baligili da:i diobela:? Na da abuliba:le dogo se nabawane esalala:? Na da Godema dafawane hamoma:beyale dawa:mu. Na da bu enowane Ema nodone sia:mu. Bai E da na Gaga:sudafa amola na Godedafa.
+
 Gode! Di da hemonega, ninia aowalali ilia esalebe eso amoga gasa bagade hou hamoi dagoi. Ninia amo hou ninina: ge amoga nabi dagoi. Amola amo ninia aowalali ilia da ninima alofele olelei.
 Di Disu da Dia hou hame dawa: dunu, amo Ga:ina:ne sogega gadili sefasili, amola Dia fi dunu ilia soge ganodini ha:ini fima:ne hamoi. Di da fifi asi gala eno ilima se bidi i. Be Dia fidafa dunu amo hahawane bagade gaguiwane esaloma:ne hamoi. Amo sia: ninia da nabi dagoi.
 Dia fi dunu ilia gegesu gobihei amoga amola ilila: gasaga hame hasali. Be ilia da Dia gasaga hasali. Di da ilima esalu amola ilima asigisa, amo Di da ilima olelei. Amola ilia amo dawa:beba:le, hasali dagoi.
@@ -14697,7 +14698,6 @@ Bai e da bogosea, e da ea gagui liligi amo hi hame gaguli masunu. Ea gagui lilig
 Dunu amolawane da hi esalusu amoga hahawane galea, amola e da bagade gaguiba:le, eno dunu da emanodosa, be e da ea aowalali ilia bogoi ilima gilisimu. Bogosu ganodini, gasi da eso huluane dialalalumu.
 <range>
 Dunu ea bagade dawa:su amola ea bagade gagui da ea bogosu hame gaga:mu. E da ohe bogobe agoanewane bogomu.
-
 Hina Gode Bagadedafa da sia:sa. E da osobo bagade fifi asi gala huluanedafa, gusudili asili guma:dini, ilima wele sia:sa.
 Saione Moilai Bai Bagade da isisima:goi ida:iwanedafa. Amoganini, Gode Ea hadigi da diga:sa.
 Ninia Gode da manebe. Be E da ouiya:lewane hame maha. Gegemoi lalu da E bisili ahoa. Amola mulu bagade da E sisiga:le disisa.
@@ -14721,6 +14721,8 @@ Dilia da diolalalidafa ilima diwaneya udidima:ne momagele esala. Amola ilia giad
 Amo hou huluane, dilia da hamoi dagoi. Be Na da dilima hame sia:i. Amaiba:le, dilia da Na hou da dilia hou defele dawa:i. Be wali Na da dilima gagabole sia:sa. Dilia wadela:le hamoi, amo Na da dili noga:le dawa:ma:ne, dilima olelesa.
 Dilia Nama hame dawa:digisu dunu! Na sia: nabima! Dilia da Na sia: hame nabasea, Na da dili wadela:lesimu. Amola dilia da gaga:su dunu hame ba:mu.
 Nama gobele salasu houdafa da Nama nodone sia:ne gadosu hou, amo fawane. Amola nowa da Na sia: nabawane hamosea, Na da amo dunu dafawane gaga:mu.”
+
+
 Gode! Nama asigima! Bai Di da mae fisili asigidafa hou amola gogolema:ne olofosu hou dawa:. Amaiba:le, na wadela:i hou huluane doga:le fasima.
 Na da bu foloai ba:ma:ne, na wadela:i ledo hou amo dodofele fasima.
 Na da ni giadofale hamosu amo ea bai amo ni ba:le, dawa:digisa. Na da eso huluane wadela:i hou na hamoi, amo dawa:digisa.
@@ -14752,13 +14754,13 @@ Moloidafa dunu da amo hou ba:beba:le, beda:mu. Amasea, ilia da dima oufesega:ne,
 Be na da olife ifa Gode Ea diasu ganodini heda:lebe, agoane ba:sa. Na da Ea maedafa fisili asigidafa hou amo dafawaneyale dawa:lala.
 Gode! Na da eso huluane Dia nama hamobe amoba:le Dima nodone sia:nana. Amola Dia fi dunu ilia si da:iya, Dia noga:idafa hou amo olelelalumu.
 
-
 Gagaoui dunu da ilisu amane sia:sa, “Gode da hamedafa esala.” Ilia huluane da wadela:i hou hamoi dagoi. Dunu afae hou moloidafa hamosu, amo da hame ba:su.
 Hina Gode da Ea Hebene esalebe amoga osobo bagade dunu ba:lala. E da bagade dawa:su dunu Ema nodosu hamosu dunu hogosa.
 Be hame ba:sa. Ilia huluane giadofai dagoi. Ilia da huluane defele wadela:idafa. Dafawane! Dunu afae da hou moloi hamedafa hamosa.
 Hina Gode da amane adole ba:sa, “Ilia da hame dawa:bela:? Amo wadela:i hamosu dunu huluane da hame dawa:su dunula:? Ilia da hawa: hamosu hame hamosa. Be Na fi dunu ilima wamolasu fawane hamosa. Amola, ilia da Nama hame sia:ne gadosa.”
 Be amomane ilia da baligili beda:i bagade ba:mu. Bai Gode da Ea fima ha lai dunu ilia gasa amo afagogolesimu. Hina Gode da wadela:i dunu higale, ili huluane fisiagai dagoi. Amaiba:le, Isala:ili fi da ili dafawane hasalasimu.
 Na sia:ne gadosu da agoane. Hina Gode da Saione Goumi amoga Isala:ili fi ilima hasalasu hou imunu da defea. Amasea, Hina Gode da Isala:ili fi dunu ilima gagui hou bagade bu iasea, ilia da hahawane bagade ba:mu.
+
 
 Gode! Dia gasa bagade hou amoga na gaga:ma! Dia gasa bagade hou amoga na udigili halegale laloma:ma!
 Gode! Na sia:ne gadobe nabima! Na sia:be nabima!
@@ -14767,7 +14769,6 @@ Be Gode da na Fidisu esala! Hina Gode da na Gaga:sudafa!
 Gode da ilila: wadela:i hou amogawane nama ha lai dunu ilima se dabe imunu da defea. E da ili wadela:lesimu. Bai E da Ea fi dunu fisimu hame dawa:.
 Hina Gode! Na da Dima nodonewane gobele salasu hamomu. Na da Dima nodone sia:mu. Bai Di da noga:idafa.
 Di da nama bidi hamosu amo huluane gaga:i. Amola na da nama ha lai dunu huluane hasali dagoi ba:i.
-
 
 Gode! Na sia:ne gadobe nabima! Na Dima edegebe amo mae yolesima!
 Na sia: nabima amola na sia:be goea bu dabe adole ima. Na da gufia:ne hamoiba:le, gasa hame gala.
@@ -14849,6 +14850,7 @@ Ilia da wa:me ha:i manu hogola labe amola ha:i manu hame galea gaga:nosa labe, a
 Be na da Dia gasa dawa:beba:le, gesami hea:mu. Hahabe huluanedafa, na da Dia mae fisili asigidafa hou amoma nodoma:ne, gesami ha:gidafa hea:mu. Di da na bidi hamosu ba:i eso amoga, na wamoaligisu sogebi dialebe ba:i.
 Na Gaga:sudafa! Na da Dima nodomu! Na wamoaligisu sogebi da Gode! Amola Gode da nama hahawane dogolegesu gala.
 
+
 Gode! Di da nini higale, nini hasali. Di da ninima ougi galu. Be wali ninima bu beba:ma!
 Di da soge fogoma:ne hamoi amola Di da soge damuni, a:lesi. Soge da agele sa:imu gadeneiba:le, ea fa:ginisi amo uhinisima.
 Dia hamobeba:le, Dia fi da se bagade naba. Ninia da adini ba:i dunu defele, amane gigiawasa ahoa.
@@ -14861,7 +14863,6 @@ Gode! Nowa da na oule, gasa bagade gagili sali moilai fi amoga heda:ma:bela:? No
 Di da dafawane nini higale fisiagabela:? Di da ninia dadi gagui dunu ilima gilisili mogodigili gadili masa:bela:?
 Ninima ha lai dunu da nini hasalasa:besa:le, Dia nini fidima. Bai osobo bagade dunu ilia fidisu da hamedeidafa gala.
 Gode da ninimagasea, ninia da ili hasalasimu. E da ninima ha lai dunu ili hasalimu.
-
 
 Gode! Na Dima diniyabe amo nabima! Amola na Dima sia:ne gadobe nabima!
 Na da heawi amola fofagiba:le, na fifi lasu badiliadafa amogainini Dima wele sia:sa! Di da na wamoaligisu sogebi amoga oule masa.
@@ -14921,7 +14922,6 @@ Di da agoane hamosa. Di da gibu bagadedafa amo osobo gidinaiga soga:sisa. Amola 
 Dia hou noga:idafa da gamisu bagadedafa ninima iaha. Di da habi ahoasea, amogai da ha:i manu osea:idafa ba:mu.
 Ohe fofole nasu soge huluane da ohe wa:i amoga nabai gala. Agolo la:idi soge amoga hahawane hou da nabai.
 Ohe fofole nasu soge da sibi amoga dedeboi dagoi. Fago da widi sagaiga nabai. Liligi huluanedafa da hahawaneba:le, ha:gi wele sia:sa amola gesami hea:lala.
-
 Dunu huluane! Godema hahawane nodone wele sia:ma!
 Ea Hadigi Dio amoma gesami hea:ma! Amola hadigiwane Ema nodone sia:ma!
 Godema amane sia:ma, “Dia hamobe liligi da noga:idafa gala. Dia da bagadedafaba:le, Dima ha lai dunu da beda:ga, Dia midadi begudusa.
@@ -14942,6 +14942,7 @@ Na da Ema na fidima:ne dini i. Na da gesami hea:su Ema nodone sia:i.
 Na da na wadela:i hou banenesisa ganiaba, Hina Gode da na sia:ne gadobe hame naba:loba.
 Be Gode da dafawane na sia:ne gadobe nabi.
 Na da Godema nodosa. Bai E da na sia:ne gadosu hame higa:i. Amola E da nama mae fisili Ea asigidafa hou hame gagulaligi.
+
 Gode! Ninima olofosu hou amola hahawane iasu hou ima. Ninima asigili ba:ma!
 Amasea, osobo bagade fifi asi gala huluane da Dia hanai amo dawa:mu. Amola ilia huluane da Dia gaga:su hou dawa:mu.
 Gode! Osobo bagade fifi asi gala dunu huluanedafa, ilia da Dima nodone sia:mu da defea.
@@ -15028,7 +15029,6 @@ Amo dunu na fane legemusa: manebe da hasalasili amola ededenanesima:ma! Amola du
 Dunu amo da nama lasogole oufesega:sa, amo hasalima! Amasea, ilia da bagade beda:mu.
 Dunu huluane da Dima masea, ilia da nodone hahawane ba:mu da defea. Dunu huluane amo da Dia gaga:su lai dagoiba:le, Dima nodosa, ilia da eso huluane, “Gode da baligili bagadedafa,” sia:mu da defea.
 Na da gasa hamedeidafa! Gode! Nama hedolo misa! Hina Gode! Di da na gaga:su gala! Nama hedolo fidila misa!
-
 Hina Gode! Na da Dia gaga:ma:ne Dima misi. Nama enoga maedafa hasalasima:ma!
 Bai Di da moloidafaba:le, na fidili gaga:ma. Na sia: nabawane, na gaga:ma!
 Dia na ougihalisima! Na gaga:musa:, na gagili salima! Di da na gagili salasu amola gaga:sudafa gala.
@@ -15124,6 +15124,7 @@ Dia ninima sema gousa:su hamoi amo bu dawa:loma! Ninia soge amo ganodini, gasi d
 Dia banenesi fi dunu mae gogosiama:ma! Amola hame gagui hahani dunu Dima nodone sia:ma:ma!
 Gode! Di wa:legadoma! Dia hou heda:ma:ne gaga:ma! Gode Ea hou hame dawa: dunu ilia hahabe asili daeya huluane Diba:le oufesega:sa, amo dawa:ma.
 Dima ha lai dunu ilia da Dima ougiba:le, mae fisili halalalebe, amo mae gogolema!
+
 Gode! Ninia da Dima nodone sia:sa! Ninia da Dima nodone sia:sa! Ninia da Di gasa bagade hou amo sisia:i laha. Dia noga:idafa hamoi liligi amo sisia:i laha.
 Gode da amane sia:sa, “Na da fofada:su eso amo ilegei dagoi. Amola Na da moloidafawane fofada:mu.
 Osobo bagade hisu da igugumu, amola esalebe liligi huluane da fofogomu. Be na da osobo bagade ea bai amo mae muguluma:ne ga:nasilisimu.
@@ -15168,7 +15169,6 @@ Mu mobi da gibu hano sogadigi. Gugelebe da mu amoga gobagala:su. Ha:ha:na da la:
 Gugelebe da gobagala:su. Ha:ha:na digagala:su da osobo bagade hadigilisisu. Osobo bagade da fofogoi dagoi.
 Di da hano gafului amodili ahoasu. Di da hano wayabo bagade lugudu amo degesu. Be Dia emo osa:ibu da hamedafa ba:su.
 Mousese amola Elane ela da Dia fi ouligisu. Be Di fawane, sibi ouligisu dunu agoane, ili oule asi.
-
 Na fi dunu! Nabima! Sia: na olelebe amo noga:le nabalu, noga:le nabima!
 Na da bagade dawa:su malasu sia: amo da musa: muguniai dialu, amo dilima olelemu.
 Amo liligi ninia nabi amola dawa:digi, amola liligi amo da ninia aowalalia ninima adole i, amo dilima olelemu.
@@ -15254,6 +15254,7 @@ Abuliba:le fifi asi gala da ninima agoane adole ba:ma:bela:? “Dilia Gode da ha
 Se iasu diasu sali dunu ilia gayasu amo nabima! Ilia da se imunusa: fofada:i dagoi. Be Dia gasa bagade hou amoga ilia se iasu diasu logo doasima.
 Hina Gode! Fifi asi gala eno da Dima bagadewane gadele sia:su. Di ilima fesuale agoane se dabe ima.
 Amasea, Dia fi dunu, (ninia da dia sibi wa:i fi) da Dima mae yolele fa:no misunu eso huluane amoga nodonanumu.
+
 Isala:ili fi Sibi Ouligisudafa! Ninia sia:be nabima! Di da Dia Hadigidafa Fisu da:iya ougia hamoi esafulubi liligi amo dabua gadodafa fisa.
 Ifala:ime fi, Bediamini fi, Ma:na:se fi amola nini huluane ba:ma:ne, Dia gasa bagade hou ninima olelema. Nini gaga:la misa.
 Gode! Nini Dima sinidigili misa:ne oule misa! Dia asigili olofosu hou ninima olema. Amasea, nini da gaga:i dagoi ba:mu.
@@ -15290,7 +15291,6 @@ Abuli hamone Na fi dunu ilia da Na sia: nabima:bela:, abuli hamone ilia da Na si
 Ilia da agoai hamomu ganiaba, Na da hedolowane ilima ha lai dunu ili hasalasila:loba, amola ilima ha lai dunu huluane ilima gasa fili hasalasila:loba.
 Nama higale ba:su dunu ilia da beda:iba:le, na midadi dialuma fili begudumu. Ilima se bidi iasu da maedafa yolele, gebewane dialumu.
 Be amomane Na da dilima widi ha:i manu ianumu amola na da dili sadima:ne soge agime hano moma:ne imunu.”
-
 Gode da hawa: hamosu amo ganodini Ea ouligili hawa: hamomusa: dawa:sa, amola ‘gode’ dadalei amo ganodini Ea ilegei sia: amane sia:sa,
 “Dilia ogogole fofada:su hou yolesima, amola wadela:i hamosu dunuma afaididisu hou yolesima.
 Hame gagui dunu amola guluba: mano ilia dafawanedafa lamusa: dawa:i lama:ne fidima amola fidisu hamedei dunu amola hahani dunu huluane defele, dilia fidima.
@@ -15299,6 +15299,7 @@ Wadela:i hou hamosu dunu amo da ilia gasaga hanani amola hame gagui dunu amo ban
 Na da sia:sa, ‘Dilia da ‘gode’ esala! Dilia huluane da Baligili Gadodafa Gode amo Ea manolali.
 Be dilia da osobo bagade dunu defele bogogia:mu. Dilia da hina bagade ea mano bogobe amo defele bogomu.”
 Gode! Di misa! Amalu osobo bagade huluane Dia ouligima! Bai fifi asi gala huluane da Dia: fawane.
+
 Gode, Di ouiya:le mae dialoma! Di hamedigili mae dialoma! Mae ouiya:ma!
 Ba:ma, Dima ha lai dunu da dodona:gi bagade, amola Dima higa:i dunu da Dima odoga:sa.
 Ilia da Dia dunu fi ilima hamomusa: sia: wamo ilegesa! Ilia da Dia gaga:i dunu fi amo wadela:lesimusa: wamo sia: ilegesa.
@@ -15344,7 +15345,6 @@ Asigi hou amola didili hamosu hou da ela disimu! Moloidafa hou amola olofosu hou
 Dunu ilia madelagisu hou da osoboga gudunini gado heda:mu, amola Gode Ea moloidafa hou amo da fedege agoane Hebenega gadonini gudu ba:legudumu.
 Hina Gode da nini bu noga:le hahamonesimu amola ninia soge da ha:i manu noga:le heda:mu.
 Moloidafa hou da Hina Gode Ea midadi bisili, E misa:ne logo fofodola masunu.
-
 Hina Gode! Na sia:be nabima! Amola nama dabe sia:ne ima! Bai na da gogobihei amola da:i gogaiya:i gala.
 Na bogosa:besa:le, Dia na gaga:ma! Bai na da Dima madelagi dagoi! Amaiba:le na gaga:ma! Na da Dia hawa: hamosu dunu amola na da Dima dafawaneyale dawa:sa.
 Di da na Gode! Amaiba:le nama asigi hou hamoma. Na da eso huluane Dima sia:ne gadolala.
@@ -15369,6 +15369,7 @@ Gode Ea Moilai Bai Bagade fi! Noga:idafa liligi E da dilima sia:be amo nabima.
 Saione Goumi ea hou olelema:ne, ilia da amane sia:mu, ‘Fifi asi gala da amogai dialumu da defea. Amola Hina Bagadedafa da Saione amoga gasa imunu.’
 Hina Gode da fifi asi gala huluane dedesa sa:ili, ili huluane Yelusaleme fidafa hamoi dagoi dedene legemu.
 Ilia da gosa:le iaha amola amane gesami hea:sa, “Saione amo ganodini da hahawane dogolegesu hou huluane ea bai diala.”
+
 Hina Gode na Gaga:sudafa! Na da eso huluane Dima wele sia:nana, amola gasia na da Dia midadi Dima maha.
 Na Dima sia:ne gadobe amo nabima! Na da Dia fidima:ne digini wele sia:be amo nabima!
 Bidi hamosu bagohame da nama misiba:le, na da bogomu gadenei.
@@ -15440,7 +15441,6 @@ Hina Gode, ninia da Dia musa: asigi hou amo dawa:digisu da habila:? Dia Da:ibidi
 Mae gogolema, na, Dia hawa: hamosu dunu! Ilia da nama gadele sisa:nosa. Ilia da nama gagabusu aligima:ne sia: daha.
 Hina Gode, Dima ha lai ili da Dia ilegele lai Hina Bagade Ema gadele sisa:nosa! Ilia da E habodili ahoanebe ba:sea, Eba:le gadele sisa:nosa.
 Hina Godema eso huluane nodone sia:noma! Ama! Ama!
-
 Hina Gode, Di da eso huluane ninia esalebe galu.
 Musa:dafa Di da agolo soge amola osobo bagade amo hame hahamoiawane, Di da mae dagole fifi ahoanusu Gode esalu amola Di da ninia Gode esalumu.
 Di da nini musa: esalua amogai buhagima:ne sia:sa. Di da nini afadenene bu gulu hamosa.
@@ -15474,6 +15474,7 @@ Di da laione wa:me gasa bagade amola sania amo gasonasea bogosu liligi galebe, a
 Gode da amane sia:sa, “Na da dunu Nama hanabe amo fawane gaga:mu, amola Na da ilia Hina Gode, amane dawa:digibi amo fawane Na da gaga:mu.
 Ilia da Nama wele sia:sea, Na da ilima dabe adole imunu. Se nabasu da ilima doaga:sea, Na da ili amola gilisili esalumu. Na da ili gaga:mu amola ilima nodone sia:mu.
 Na da ilima fifi ahoanusu sedadedafa bidi imunu. Na da ili gaga:mu”
+
 Hina Gode Baligili Gadodafa, Dima nodone sia:mu amola Dima nodone gesami hea:mu da defeadafa.
 Dia mae fisili asigidafa amo eso huluane hahabe sia:nanumu da defea, amola Dia didili hamosu hou amo gasia huluane sia:nanumu da defea.
 Sani baidama amola baidamadafa, amoga dusa, Dima nodonanumu da defea.
@@ -15489,7 +15490,6 @@ Molole hamosu dunu ilia da gumudi dulu waha faselale salabe agoai ba:mu. Ilia da
 Ilia da ninia Hina Gode Ea Debolo diasu ganodini bugi ifaga osomo falegabe agoai, amo da yalo idalo hamone, gebewane lubi dialuli fage legelalebe, gasa bagade ifa agoai ba:mu.
 <range>
 Amoga ninia ba:sea da Hina Gode da moloidafa olelesa. E da na Gaga:su gala. Amola Ea hou amo ganodini, giadofale hamobe hamedafa ba:sa.
-
 Gode da Hina Bagadedafa. E da Hinadafa hou amola gasa bagade hou amoga ga:i gala. Osobo bagade da fogomu gogolele noga:le bugisiba:le fogomu gogolei.
 Hina Gode, Dia hadigi fisu da musa:dafa osobo bagade hame hahamoi eso amoganini mae fogole amaiwane dialu.
 Hina Gode! Hano wayabo bagade da ha:giwane gosa.
@@ -15585,6 +15585,7 @@ Na da dunu amo da eno dunu ea hou wadela:ma:ne sadoga sia:dasea, amo fadegale fa
 Nowa da Godema mae fisili fa:no bobogesea, na da ilima hahawane ba:mu, amola ili na hina bagade diasua esaloma:ne sia:mu. Nowa da dafawanedafa moloidafa galea, ilia fawane da na hawa: hamoma:mu.
 Ogogosu dunu da na hina bagade diasu ganodini hame esalumu. Dabua fawane moloi dunu ilia da na midadi hame esalumu.
 Eso huluane na da wadela:i hou hamosu dunu ninia soge ganodini esafulubi ilima gugunufinisisu hou ianumu. Na da wadela:i hou hamosu dunu amo da Hina Gode Ea Moilai Bai Bagade ganodini esafulubi, amo huluane fadegale fasimu.
+
 Hina Gode! Na sia:ne gadobe nabima, amola na fidima:ne disa sia:ne gadobe nabima.
 Na da se nabasu ganodini esalea, Dia na mae yolesima. Na sia: nabawane, na wele sia:be hedolowane alofema.
 Na esalusu da lalu mobi defele hedolo alalolesisa. Na da:i da lalu dogolo agoai diala.
@@ -15613,7 +15614,6 @@ Musa: hemonega, Di da osobo bagade hahamoi. Amola Dia loboga, mu hahamoi.
 Ilia da alalolesili, hame ba:mu. Be Di da amanewane fifi ahoanumu. Ilia da abula agoane, nuini abubula masunu. Di da dunu amo da abula gisa:le ha:digisu defele, mu amola osobo bagade ha:digimu amola ili da alalolesi dagoi ba:mu.
 Be Di da afadenesu hou hame dawa:. Dia esalusu da hamedafa dagomu.
 Dia da ili gaga:beba:le, ninia mano amola iligaga fi da eso huluane gaga:iwane esalumu.
-
 Hina Godema nodoma! Na asigi dawa:su amola na esalusu huluane amoga Hina Gode Ea Hadigi Dio amoma nodomu da defea.
 Na asigi dawa:suga na da Hina Gode Ea Dio nodone gaguia gadosa. Na da Ea asaboi asigi hou, amo hame gogolemu.
 E da na wadela:i hou huluane gogolema:ne olofosa. Amola na olo huluane uhinisisa.
@@ -15807,6 +15807,7 @@ Hina Gode da ilima ha lai dunuma higale ba:i. E da ili sefasili, hafoga:i soge a
 Be E da hahani dunu amo bu se mae nabima:ne, gaga:i dagoi. E da ilia sosogo fi, ohe wa:i defele, bu bagade hamoi.
 Moloidafa dunu da amo hou ba:beba:le, nodosa. Be wadela:i hamosu dunu da amo hou ba:beba:le, ouiya:lesisa.
 Bagade dawa:su dunu ilia amo hou dawa:digimu da defea. Ilia da Hina Gode Ea mae fisili asigidafa hou dawa:ma:ma.
+
 Gode! Na da Dima dafawaneyale dawa:i dagoi. Na da Dima nodosa gesami hea:mu amola Dima nodomu.
 Na a:silibu! Nedigima! Na sani baidama amola na ‘laia’ dusu liligi! Nedigima! Na da amoga eso didilisimu!
 Hina Gode! Na da fifi asi gala amo ganodini Dima nodomu! Na da dunu fifi asi gala huluane amo ganodini Dima nodone sia:mu.
@@ -15820,7 +15821,6 @@ Gode! Nowa da na oule, gasa bagade gagili sali moilai bai bagade Amoga heda:ma:b
 Di da dafawane nini higale fisiagabela:? Di da ninia dadi gagui dunu ilima gilisili mogodigili ga hame masa:bela:?
 Ninima ha lai dunu da nini hasalasa:besa:le, Dia nini fidima. Bai osobo bagade dunu ilia fidisu da hamedeidafa gala.
 Gode da ninimagasea, ninia da ilima hasalasimu. E da ninima ha lai dunu ili hasalasimu.
-
 Gode! Na Dima nodosa! Amaiba:le, mae ouiya:le fima!
 Wadela:i hamosu dunu amola ogogosu dunu da nama doagala:i. Ilia da na hou ogogolewane olelesa. Ilia da bai hame amomane nama udigili doagala:sa.
 <range>
@@ -16329,6 +16329,7 @@ Hina Gode! Na da Dima higabe dunu ilima bagade higasa. Na da Dima ododoga:be dun
 Na da ili dafawanedafa higasa. Ilia da nama ha lai dunu agoai ba:sa.
 Gode! Na asigi dawa:su, Dia abodema! Nama adoba:le, na asigi dawa:su hogole ba:ma.
 Na wadela:iyale, Dia hogole ba:ma! Amola Dia fifi ahoanusu logoga masa:ne, nama logo olema.
+
 Hina Gode! Wadela:i hamosu dunu amola nimi bagade gegesu dunu da nama hasalasisa:besa:le, Dia na gaga:ma.
 Ilia da eso huluane wadela:le hamomusa: ilegelala. Ilia da eso huluane sia:ga gegesa amola sia:waisa.
 Ilia gona:su da medosu sania defele gala. Ilia sia: da saya:be ea medosu defo hano defele gala.
@@ -16342,7 +16343,6 @@ Gia:i bagade lalu oso da ili da:iya sa:imu da defea. Ilia da uli dogoi ganodini 
 Dunu amo da eno dunuma ogogole diwaneya udidisia, ilia hamobe da didili hame hamomu da defea. Dodona:gi gegesu dunu da wadela:su liligi amoga gugunufinisi dagoi ba:mu da defea.
 Hina Gode! Na dawa:, Di da hame gagui dunu amola hahanibi dunu ilia hou gaga:sa.
 Moloidafa dunu ilia da Dima nodone sia:ne, Dia midadi esalumu.
-
 Hina Gode! Na Dima wele sia:sa! Wahadafa, na fidima! Na Dima wele sia:sea, Dia nabima!
 Na sia:ne gadosu amo gabusiga: gobele salasu defele, Dia lama. Na lobo gaguia gadobeba:le, Dia amo hou daeya gobele salasu defele ba:ma.
 Hina Gode! Na lafi noga:le sosodo aligima! Na lafi logoga, sosodo aligisu dunu asunasima!
@@ -16353,6 +16353,7 @@ Lalu ifa da gaga:ne habele dudunumiai ba:mu. Amo defele, amo dunu ilia gasa da b
 Be Ouligisudafa Hina Gode! Na Dima dafawaneyale dawa:lala. Na da Dia gaga:su hou hogosa. Amola na mae bogoma:ne, Di gaga:ma.
 Wadela:i hamosu dunu, ilia da na sa:ima:ne sani dilisisa. Dia na gaga:ma!
 Wadela:i hamosu dunu ilila: sani amoga ilila: sa:imu da defea. Amola na da hahawane masa:ne, Di fidima!
+
 Na da Hina Godema fidima:ne wele sia:sa. Na Ema edegesa.
 Na da:i dione Ema egane iaha. Na se nabasu huluane Ema olelesa.
 Na da hamomu hamedei galea, yolesimusa: dawa:sea, E da na hamoma:ne dawa: olelesa. Logo na ahoabega, amogai wadela:i hamosu dunu ilia da na sa:ima:ne, wamo sanisisa.
@@ -16360,7 +16361,6 @@ Na ba:le gasea, na fidisu amola gaga:su eno hame ba:sa. Dunu eno da na hame gaga
 Hina Gode! Na da Dia fidima:ne digini wele sia:sa. Hina Gode, Di da na Gaga:su Gode. Na fifi ahoanebe amo ganodini, na da Di fawane hanai gala.
 Na digini wele sia:be nabima! Bai na da baligili da:i dione heawini gala. Na ha lai dunu da na hasalasa:besa:le, Dia na gaga:ma. Ilia gasa da na gasa baligi dagoi.
 Na se nababeba:le, Dia na hohogilisima! Amasea, na da dunu ilia gilisisu ganodini, Dima nodomu. Bai Di da nama noga:idafa hou hamonana.
-
 Hina Gode! Na sia:ne gadobe nabima! Di da mae fisili, moloidafa hou hamonanebeba:le, na adole ba:be nabima!
 Na da Dia hawa: hamosu dunu! Nama mae fofada:ma! Bai dunu afae da Dia siga ba:sea, moloidafa da hame gala.
 Nama ha lai dunu da na desega misini, na hasalasi dagoi. Ea da na gasidafa se iasu diasu ganodini sali. Wali na da dunu da hemonega bogoi agoane ba:sa.
@@ -17465,7 +17465,6 @@ Dunu afaedafa ea hisu ha lai dunuma gegesea e da hame hasanasimu. Be ha lai dunu
 Hame gagui dunu da heda:le, bu hi fifi asi gala ganodini hina bagade hou lamusa: dawa:. Amola se dabe iasu diasu hamoi dunu da se dabe iasu diasu fisili, hina bagade hou lamusa: dawa:. Be e da da:i hamosea, fada:i sia:ne iasu higasea, e da gagaoui agoai. Ayeligi dunu amo da hame gaguiwane be noga:i dawa:lai, e da amo dunu ea hou baligisa.
 Na dawa:i dagoi, dunu huluane nowa osobo bagade goe ganodini esalebe, amo fi ganodini da goi ayeligi afae, e da fa:no hina bagade ea sogebi lamu.
 Hina bagade da dunu idimu hamedei amo ouligimusa: dawa:. Be e da bogosea, dunu da ea hamobeba:le hame nodomu. Amo hou da bai hamedei. Hamedeiba:le, amo hou da gagaoui dunu fo mabe se bobogebe agoai ba:sa.
-
 Dawa:ma:i! Dia hou hidadea dadawa:lalu, fa:no Gode Ea Debolo diasu amoga golila heda:ma. Dilia udigili mae masa, be dawa: lamusa:ne masa. Be gagaoui dunu ilia da udigili gobele salasu hou hamosa. Ilia da noga:le hame dawa:lai, habo da moloi amola habo da wadela:i.
 Bisili dia asigi dawa:suga noga:le dadawa:lalu, fa:no di sia:ma. Amola Godema hawa: hamosu hamomusa:gini sia: afae udigiliwane maedafa ilegele sia:ma. Bai Gode da Hebene gado esala amola di da osoboga esala. Amaiba:le, Ema sia: udigiliwane mae sia:ma.
 Dia hou manebe amoma bagadewane da:i dione dadawa:sea, dia da simasia wadela:i ba:mu. Amola sia: sedade bagade ado dasea, dia da hedolowane gagaoui agoane sia:mu.
@@ -17485,6 +17484,7 @@ Amo da moloi hame! Ninia misi defele ninia da masunu. Ninia da hawa: hamosa, nin
 Ninia da gasi ganodini da:i dioiwane esala. Ninia da ougiwane amola se nabawane amola oloiwane esala.
 Na da amo hou ba:i dagoi. Mae dawa:le, ha:i manu amola waini manu amola dia gagui liligi amoga hahawane esalumu da defea. Bai Gode da dunumuni esalusu fawane ninima ia dagoi. Ninia osobo bagade dunu esalusu hou da amo fawane.
 Gode da dunu afae ema muni bagade amola soge amola diasu iasea, defea, e da nodone ea hamoi ea bidi amo hahawane lale hamomu da defea. Bai amo da Gode ea iasu.
+Gode da ema hahawane logo olelebeba:le, e da ea esalusu da dunumuni fawaneba:le, bagade hame da:i diomu.
 Na da amo hou ba:i dagoi. Osobo bagade ganodini, defele hame hou da diala.
 Gode da dunu afaega muni bagade, soge bagade, nodosu hou amola ea hanai defele ema iaha. Be e da hedolo bogomuba:le, e da amo liligi hahawane gagumu hamedei ba:sa. Dunu eno da amo liligi hahawane lamu. Amo hou da hamedei, moloi hame gala.
 Dunu da eso bagohame esalea amola mano100 agoane lalelegesea, be e da hahawane hame ba:sea amola ea da:i hodo ilia noga:le hame ulidogosea amo da hamedei liligi. Dudubu da bogoiwane lalelegesea da amo dunu ea hou baligisa.
@@ -17694,6 +17694,7 @@ Be na da afae fawane ni dogolegesa. Amola amo da ‘dafe’ sio defele, isisima:
 Amo da nowala:? Ea ba:la ahoabe da eso mabe agoai ba:sa. E da isisima:goi amola hadigi. E da eso amola oubi agoai, si nenemegini, ba:mu gogolei.
 Na da ‘amode’ ifa bugi bobodole ganodini amo nono heda:i amola lubi gaheabolo efega lai amola ‘bomigala:nidi’ ifa amo ea mosoi ba:la misi dagoi.
 Na da yagugubi. Sa:liode genonesisu dunu da gegemusa: hanai gala, amo defele na da dima sasagesu hou hamomu hanai.” Yelusaleme uda ilia da amane sia:i,
+“Siogoma! Siulame uda a:fini! Di siogoma! Ninia ba:musa:, dia siogoma!” Uda da amane sia:i, “Na da la:idi amola la:idi dadalele lefulubi dunu dogoa siogosea, dilia abuliba:le na ba:musa: hanabela:?”
 “Di da a:fini ida:iwanedafa. Dia emo, dia emo salasu ganodini da isisima:goi ba:sa. Dia masele dalegala:i da fedege liligi hahamosu dawa:dui dunu ea hamosu defele gala.
 Dia semogofo da ononoi faigelei waini hanoga nabane, ebelemu da hamedei agoane ba:sa. Dia bulu ga:su da widi dabosu amo ‘lili’ mosoi amoga bului agoai ba:sa.
 Dia dodo da ‘dia’ ohe aduna lalelegei amola ‘gasele dia’ aduna agoane ba:sa.
@@ -17707,7 +17708,6 @@ Na da na sasagesu dunu ea:. Amola e da na hanasa.
 Na dogolegei! Misa! Ani da hamega gadili amoga asili, diasu gilisisu fonobahadi amo ganodini gasi afae golamu.
 Ani da hahabedafa wa:legadole, waini efe sagai muni, heda:bayale amola sogea da falegabeyale, amola ‘bomegala:nidi’ ifa sogea heda:bayale abodemu. Amogawi na da dima sasagesu imunu.
 Di da ‘ma:nadala:ige’ ea gabusiga: noga:idafa nabimu. Amola fage noga:idafa ania logo ga:su gadenene ligi dialebe ba:mu. Na dogolegei! Na gaheabolo amola hea hahawane hamosu amo dima imunusa: modai diala.
-
 Di da loladafa ani dodo afae gilisili mai ganiya:be. Amasea, na da di logoa gousa:sea, na da di nonogosea, enoga da anima bagade hame dawa:la:loba.
 Na da di na:me ea diasuga oule ahoa:noba. Amogawi di da nama sasagesu hou olelema:la:loba. Na da digili ‘bomegala:nidi’ waini hano hedama:ne legele nasu, amoga legei moma:la:loba.
 Dia fofadi lobo da na dialuma hagudu diala, amola dia lobodafa da na sogoba:le guda:sa.
@@ -17897,7 +17897,6 @@ Be eno dunu da dilia udigili ba:la:lusu dunu amola gesami dasu (amo da gesami he
 Be dilia bu adole ima, “Gode Ea sema amola Ea dedei huluane amo fawane dawa:ma. Gesami dasu dunu ilia sia: maedafa nabima! Eno dunu da Gode Ea sia: defele hame sia:sea, amo dunu da hadigi hame, ogogosu fawane dawa:ma.”
 Isala:ili dunu da ha:i nabawane amola da:i dione, udigili soge ganodini lalumu. Ilia da ha:iba:le amola ougiba:le, ba:le gadole ilia Hina bagade amola Godema gagabusu aligima:ne sia:mu.
 Amasea, ilia da osoboga ba:le guduli, be bidi hamoi amola gasi amola beda:ma:ne gasi amoga Gode da ili sefasilala, amo fawane ba:mu.
-
 Ilia da amo bidi hamoi amoga hobeale masunu da hamedei ba:mu. Sebiula:ne fi dunu amola Na:badalai fi dunu da musa: gogosiasu fawane ba:i. Be fa:no eno dunu da amo soge fi dunu ilima nodone dawa:mu. Amo soge da Medidela:inia Wayabo Bagade amoga eso mabe la:ididili asili, soge amo Yodane eso mabe la:ididi diala doaga:sa. Amola amo soge ganodini da Ga:lili Hano wayabo soge (amo ganodini ga fi dunu esala)
 Dunu ilia da gasi ganodini ahoasu da hadigi bagade ba:i dagoi. Ilia da soge amo ganodini baba fawane galu. Be wali hadigi bagade da ilima diga:i dagoi.
 Hina Gode! Di da ilia fi bu bagade hamoi. Di da ilima hahawane bagade i. Dunu da gagoma faisia, o dunu enoma hasanasiba:le, ilia liligi laha, ilia da hahawane ba:sa, amo defele, Dia hamobeba:le, ilia da hahawane bagade gala.
@@ -17918,6 +17917,7 @@ Amaiba:le, Hina Gode da ayeligi dunu ilima hobeale logo hame olelemu. E da didal
 Dunu huluane ilia wadela:i hou da lalu amo da aya: gaga:nomei amola gagalobo ulagilala defele gia:i bagade ba:sa. Ilia wadela:i hou da lalu amo da iwila ulagisia, mobi mogomogoi heda:sa, amo defele gia:i bagade ba:sa.
 Amola Hina Gode Bagadedafa da ougi bagadeba:le, Ea ougi da Isala:ili soge ganodini lalu agoane, dunu wadela:ma:ne nenana. Amola dunu da ea sama fane legesa.
 Isala:ili soge ganodini, dunu huluane da ha:i bagadeba:le, ha:i manu lama:ne logo hogosa, be ilia da hamedafa sadisa. Ilia da ilia manodafa amo gobele naha.
+Mana:se fi dunu da Ifala:ime fi dunu ilima doagala:sa amola Ifala:ime dunu da ilima bu doagala:sa. Amola ela gilisili Yuda dunuma doagala:sa. Be Hina Gode Ea ougi da hame gumi ba:sa. E da ilima se ima:ne, Ea lobo ililua:le lela.
 Dilia da se iasu bagade ba:mu! Dilia da Na fi dunu se nabima:ne, sema moloihame hamonana.
 Amoga, hame gagui dunu ilia hou moloidafa hame ba:sa. Amo sema moloihame hamobeba:le, dilia da didalo amola guluba: mano ilia soge amola liligi wamolaha.
 Gode da dilima se iasea, dilia da adi hamoma:bela:? Gode da dili wadela:musa:, sedaga esala ga fi oule masea, dilia da adi hamoma:bela:? Dilia da eno dunu dili fidima:ne, habidili hobeama:bela:? Dilia muni amola noga:i liligi, habodili wamolegema:bela:?
@@ -18953,8 +18953,7 @@ Di da ninia ada! Ninia aowalali amo A:ibalaha:me amola Ya:igobe amola da nini ha
 Ninia da eso huluane Dia logo fisimusa: dawa:lala. Be Di da abuliba:le ninia logo hame ga:sisala:? Ninia da sia: mae nabawane, Di higasa amo ninia hamoma:ne, Di abuliba:le ninia hou agoane hamosala:? Hina Gode! Di bu misa! Bai mogili ninia da Dia hawa: hamosa. Ninia mogili da eso huluane Dia fi esalu. Di ninima bu misa!
 Ninia ha lai dunu ilia da nini, Dia hadigi fi dunu, gadili sefasi dagoi. Ilia da Dia Debolo amoga ososa:gi dagoi.
 Be Di da ninima hamedafa ouligi, amo defele Di hamosa. Amola ninia da Dia fi dunu hame esalu, amo defele Dia da nini ba:sa.
-Di da mu gadelale, afafane, osobo bagadega sa:imu da defea. Agoane hamosea, goumi da Di ba:sa ganiaba, beda:iba:le ilia da ugugula:loba.
-Hano da gia:i laluga bubunuma heda:sa, amo defele ilia da ugugula:loba. Misa! Dia ha lai dunu ilima Dia gasa bagade hou olelema. Fifi asi gala da Dia manebe ba:sea uguguma:ne, misa.
+Di da mu gadelale, afafane, osobo bagadega sa:imu da defea. Agoane hamosea, goumi da Di ba:sa ganiaba, beda:iba:le ilia da ugugula:loba. Hano da gia:i laluga bubunuma heda:sa, amo defele ilia da ugugula:loba. Misa! Dia ha lai dunu ilima Dia gasa bagade hou olelema. Fifi asi gala da Dia manebe ba:sea uguguma:ne, misa.
 Musa: Di da dunu beda:ma:ne, gasa bagade musa: hame dawa:i hou hamosu. Goumi da Di ba:beba:le, bagadewane beda:iba:le, ugugui.
 Gode! Di da gasa bagade amola nowa dunu da Dima fa:no bobogesea, Di da e fidima:ne gasa bagade hou hamosa. Dunu huluane da Gode Diwane hamedafa ba:i amola Dia hou defele hamedafa nabi.
 Nowa dunu da moloi hou hamosa amola Dia hanai hamosa, amo Di da hahawane ba:sa. Di da ninima ougi galu be amo mae dawa:le, ninia da wadela:i hou hamonanu. Ninia da Dia ougi mae dawa:le, musa: amola fa:no wadela:i hou hamonanu.
@@ -18964,6 +18963,7 @@ Be Hina Gode! Di da ninia Ada. Ninia da osobo fawane, be Di da osoboga hamoi ofo
 Amaiba:le, ninima mae baligiliwane ougima. Eso huluane ninia wadela:i hou mae dawa:ma. Ninia da Dia dunu fi. Ninima asigili, gogolema:ne olofoma.
 Dia sema moilai bai bagade, ilia da hafoga:i wadela:i soge agoai ba:sa. Yelusaleme da dunu hame esalebe wadela:lesi dagoi ba:sa.
 Amola ninia Debolo (amo da sema amola noga:idafa sogebi amo ganodini ninia aowalali da Dima nodosu) amo da laluga nene, wadela:lesi dagoi. Sogebi huluane amoma ninia da asigi galu, amo da mugululi, wadela:lesi dagoi.
+Hina Gode! Di da amo hou huluane amoma hame asigibela:? Di da ouiya:le esaloma:bela:? Di da ninima se iasu baligiliwane ima:bela:?
 Hina Gode da amane sia:i, “Na da Na fi dunu ilia sia:ne gadosu amoma adole imunusa: momagele esalu, be ilia da Nama hame sia:ne gadoi. Ilia da Na hogoi helele, ba:mu, Na da dawa:i galu. Be ilia da hame hogoi helei. Na da eso huluane Isala:ili fi fidimusa: ouesalu, be ilia da Nama hame sia:ne gadoi. Be Na da ilima adole imunusa:, “Na da wea! Na da dili fidimu!” amo sia:ma:ne momagele esalu.
 Na fi dunu da higale, wadela:i hou hamosa, amola ilia hanaiga fawane ahoa. Be Na da eso huluane ili hahawane aowamusa: ouesalu.
 Ilia da mae gogosiane, Na ougima:ne hamonana. Ilia da sema ifabi ganodini, ogogosu ‘gode’ liligi ilima gobele salasu hou hamosa. Amola ogogosu ‘gode’ ilia oloda da:iya, gabusiga: manoma gobesisa.
@@ -19242,7 +19242,6 @@ Nabima! Soge huluane amo ganodini, na da na fi dunu dinanebe naba. Ilia da amane
 Na fi dunu da amane disa, “Gia:i eso da asi dagoi, amola faisu eso da dagoi. Be ninia da hame gaga:i agoane ba:sa.”
 Na dogo da goudai dagoi. Bai na fi dunu da goudai dagoi. Na da dinana. Na da baligili da:i dioidafa.
 Gilia:de soge ganodini da manoma hame ganabela:? Gala! Manoma ouligisu dunu da hame esalabala? Esala! Amaiba:le, na fi dunu da abuliba:le uhinisisu hou hame ba:bela:?
-
 Na dialuma da si hano amoga nabai ganumu da defea. Amola na si da si hano amoga nabale bubuga:mu da defea. Amai galea, na da eso amola gasia mae fisili, na fi dunu medole legei amo dawa:ma:ne dinanumu defele ba:mu.
 Na da hafoga:i sogega wamoaligisu sogebi lamu hanai gala. Amoga, na da na fi dunu yolesili masunu da defea. Bai na fi dunu huluane da molole fa:no bobogesu hou hame dawa:. Ilia huluane da hohonosu dunu.
 Ilia da eso huluane ogogomusa: ouesala. Moloidafa hou hame be ogogosu hou fawane da amo soge ouligisa. Hina Gode da amane sia:sa, “Na fi dunu da wadela:i hou afae hamone, bu wadela:i hou eno hamonana. Ilia da Na da ilia Gode hame ilegesa.”
@@ -19268,6 +19267,7 @@ Bogoi da:i hodo da iga ligisisu defele soge huluane amoga afagogole dialebe. Bog
 Hina Gode da amane sia:sa, “Bagade dawa:su dunu da ilia asigi dawa:su dawa:beba:le, hidale sia:mu da defea hame. Amola gasa bagade dunu ilia gasa dawa:beba:le, hidale sia:mu da defea hame. Amola bagade gagui dunu ilia muni amola liligi dawa:beba:le, hidale sia:mu da defea hame.
 Nowa da hidale sia:musa: dawa:sea, e da Na dawa: amola Na hou dawa: amo fawane hidale sia:mu da defea. Bai Na asigi hou da eso huluane diala. Amola Na da hou moloidafa fawane hamosa. Agoaiwane hou fawane, Na da hahawane ba:sa. Na, Hina Gode, da sia:i dagoi.”
 -
+Hina Gode da amane sia:sa, “Eso da doaga:mu, amoga Na da dunu fi huluane Idibidi, Yuda, Idome, A:mone, Moua:be amola hafoga:i soge esalebe dunu (amo da ilia ogogosu ‘gode’ ilima nodone dawa:ma:ne ilia dialuma hinabo dadamusa) amo dunu huluane ilima se imunu. Amo dunu huluane da ilia gadofo damui dagoi ba:sa. Gadofo damusu da Na Gousa:su amo ea dawa:digima:ne olelesu. Be ilia da Na Gousa:su hamedafa dawa:digisa. Amo dunu huluane amola Isala:ili dunu da Na Gousa:su hamedafa dawa:digisa.”
 Isala:ili fi dunu! Hina Gode Ea sia: dilima sia:i amo nabima!
 E da amane sia:sa, “Eno ga fi dunu ilia hou amoma mae fa:no bobogema! Dilia da mu amo ganodini fofogadigisu dawa:ma:ne hahamosu ba:sea, mae beda:ma! Eno fifi asi gala da beda:mu be dilia mae beda:ma!
 Amo dunu ilia sia:ne gadosu hou da hamedei. Ilia da iwilaga ifa damuni fasili, ifa hahamosu dunu da amo osole dedesa.
@@ -21006,6 +21006,11 @@ Na da dili fifi asi gala enoenoi amo ganodini esaloma:ne, amoga afagogoi dagoi. 
 Na da Isala:ili soge amo dilia aowalalima imunusa: ilegele sia:i. Na da dili amogawi bu oule masea, dilia da Na da Hina Gode dawa:mu.
 Amasea, dilia da wadela:i hou hamoi amola dilia hou ledo hamoi, amo dilia da bu gogosiane dawa:mu. Dilia da dilia musa: wadela:i hou dawa:beba:le, dilila: hou higamu.
 Amola Na da Na hadigi hou gaga:musa: hamosea, dilia Isala:ili dunu da Na da Hina Gode dawa:mu. Bai Na da dilia wadela:idafa hou hamoi defele, dilima se hame iaha.” Ouligisudafa Hina Gode da sia:i dagoi.
+Hina Gode da nama amane sia:i, “Dunu egefe!
+Ga (south) ba:le gale, amo soge amola iwila amoma fofada:ma.
+Ga (south) iwila amoma e da Ouligisudafa Hina Gode Ea sia: nabima:ne amane sia:ma, ‘Ba:ma! Na da lalu didisa. Amo lalu da dia ifa huluane, gahe amola bioi, huluane nemu. Ha:ba:domu da hamedei ba:mu. E da gadili nene ahoasea, dunu huluane da lalu sawa:ga fane dogolomu.
+Ilia huluane da Na, Hina Gode, Ni fawane da lalu ulagisiba:le, enoga ha:ba:domu hamedei ba:mu.’”
+Be na da Godema gagabole sia:i, “Ouligisudafa Hina Gode! Nama agoane hamoma:ne, mae sia:ma! Dunu huluane da na da fedege idinamasu sia: fawane sia:sa, amo ilia hihini sia: daha.”
 Hina Gode da nama amane sia:i,
 “Dunu egefe! Di Yelusaleme fi ilima mimogoa fofada:ma! Sogebi amoga dunu ilia ogogosu ‘gode’ ilima nodone sia:ne gadosa, amoma mimogoa fofada:ma. Isala:ili sogega sisane amane sia:ma,
 ‘Na, Hina Gode, da dilima amane sia:sa, Na da dilima ha lai dunu esala. Na da Na gegesu gobihei duga:le gadole, dili huluane, noga:i amola wadela:i defele medole legemu.
@@ -21038,11 +21043,6 @@ Esala ba:su dilia ba:lala, amo da ogogosa. Amola dia ba:la:lusu da ogogosa. Dili
 Bu mae gegema:ne, dilia gegesu gobihei hina: salasuga sanasima. Na da dilia hahamoi soge amola dilia lalelegei soge amoga dilima fofada:mu.
 Na da lalu agoane, Na ougi se bidi imunu, amola dilia da amo se nabimu. Amola Na da dili sa:digini fasu dawa: dunu, amo dili wadela:lesima:ne iagamu.
 Dilia da laluga gugunufinisi dagoi ba:mu. Dilia sogedafa amo ganodini, eno dunu da dili medole legemu. Amola, dunu enoga dili bu hame dawa:lumu. Bai Na, Hina Gode da sia:i dagoi.’”
-
-
-
-
-
 Hina Gode da nama amane sia:i,
 “Dunu egefe! Yelusaleme da fane legesu dunu amoga nabaiba:le, di da ema fofada:musa: momagebela:? E da noga:le dawa:ma:ne, ea wadela:i hou amo ema bu olelema.
 Yelusaleme fi ilima, Na, Ouligisudafa Hina Gode, Na sia: ilima olelema, amane, ‘Dilia da dilila: fi dunu bagohame medole lelegei dagoiba:le, amola ogogosu ‘gode’ ilima dilia hou ledo hamoma:ne, nodone sia:ne gadoiba:le, dilia wadela:mu eso da mana.
@@ -21904,9 +21904,6 @@ Amola hina bagade ea eagene ouligisu dunu mimogo amo ili gadenene misini, Yuda d
 Amola hina bagade da amane sia:i, “Sia:dela:ge, Misia:ge amola Abedenigou ilia Gode Ea Dio nodone gaguia gadoma! E da a:igele dunu asunasili, dunu udiana ili gaga:i dagoi. Bai ilia da Ema dafawaneyale dawa:be amola Ema hawa: hamonana. Amola ilia da eno ‘gode’ liligi amoma beguduli sia:ne gadomu higa:iba:le, ilia da na sia: hame nabi, amola ilia da bogomuba:le hame beda:su.
 Wali na da sema eno ilegesa. Nowa dunu fifi asi gala sia: hisu dunu huludafa amo afae da Sia:dela:ge, Misia:ge amola Abedenigou ilia Gode Ea hou lasogole sia:sea, na dadi gagui dunu da amo dunu ea emo amola lobo huluane hiougili dagagala:ma:mu. Amola ea diasu mugululi, isu salasu agoane hamomu. Gode Bagadedafa da Gaga:su dunudafa. Eno ‘gode’ agoaiwane da hamedafa gala.”
 Hina bagade da adoi dagoi. Amola e da Sia:dela:ge, Misia:ge amola Abedenigou ilima hawa: hamosu amo da ilia musa: hawa: hamosu baligi, Ba:bilone soge ganodini ilima i.
-
-
-
 Hina bagade Nebiuga:denese da dunu fifi asi gala amola sia: hisu hisu amola dunu huluane osobo bagadega esalu ilima sia: sia:negai agoane, “Na da dilima asigi sia: sia:sa!
 Nabima! Gode Gadodafa da nama musa: hame ba:su amola dawa:digima:ne olelesu gasa bagade hou amo nama olelei dagoi. Amo hou na da dilima olelemu.
 Gode Gadodafa Ea hou da noga:idafa. E da musa: hame ba:su amola dawa:digima:ne olelesu gasa bagade hou hamonana. E da Hina Bagade. Ea Hinadafa Hou da eso huluane mae fisili dialalalumu.
@@ -21941,6 +21938,9 @@ Ea sia:ne gabe galu, Hebene amoga sia: afae misini amane nabi, “Hina bagade, N
 Di da dunu amola uda ilia gilisisu amoga sefasi dagoi ba:mu. Amola di da asili ohe sogega di amola ohe fi da gilisili esalumu. Amola di da bulamagau agoane gisi nanumu. Amola di da hamega gadili golamu amola oubi baea da di da:iya sa:imu. Di da amanewane ode fesuale esalumu. Amalalu di da Gode Gadodafa amo da fifi asi gala ilima Hinadafa esalebe, amo di da dafawaneyale dawa:mu. Amola E da Hina: hou Hi hanaiga hamosa amola E da fi ouligisu hou eso enoga dunu afae amoga fadegalalu, Ea hanaiga eno dunu ilima (dunu bagade o fonobahadi Hi fawane dawa:) ilima iaha, amo di da dawa:mu!”
 Hedolodafa, a:igele ea sia:i defele, amo hou da doaga:i dagoi. Nebiuga:denese da dunu amola uda amo ilia gilisisu amoga sefasi dagoi ba:i. E da bulamagau agoane, gisi nanu. Oubi baea da ea da:i da:iya sa:i amola ea hinabo da sedagili buhiba ea hinabo defele ba:i amola ea ifi sewe go da ma:ni amo ea ifi agoai ba:i.
 Nebiuga:denese da amane sia:i, “Amalalu, ode fesuale amo gidigili, na da mu amoga ba:le gadole, na asigi dawa:su da bu noga:i misi. Amanoba, na da Gode Gadodafa Ema nodoi. Na hahawane bagadeba:le, Ea hadigi Dio amo nodone gagui gadoi, amane, ‘Hina Gode Bagadedafa da eso huluane Hinawane ouligilalumu.
+E da osobo bagade dunu huluane ouligisa. Amola E da Ea ouligibi amo da liligi fonobahadi agoane ba:sa. Amola E da a:igele fi dunu amola osobo bagade fi dunu huluane ouligisa. E da liligi afae hamomusa: sia:nanu dunu enoga Ea logo hame ga:mu. Amola ea sia:i amo da enoga hame gua:ne fasimu.’
+Na doulasi fisi dagoi ba:loba, Gode da na musa: ouligisu hou amola na hadigi amola na gasa nama bu i. Na fidisu dunu amola na eagene dunu da na hahawane bu yosia:i. Amola na hadigi gasa bu lai da na musa: hadigi amo baligili ba:i.
+Amaiba:le, wali, na Nebiuga:denese, na da hahawane bagade Gode Hebene amo ganodini esalebe amoma, na da Ea Dio gaguia gadosa. E da eso huluane moloidafa fawane hamosa. Amola E da nowa dunu hina: dio gaguia gadosa amola gasa fi hamosa, E da amo dunu bu fonobomusa: dawa:!”
 Belesia:sa e da Ba:bilone amo ganodini hina bagade dunu esalu. E da lolo nasu bagade hamoi. E da ea lolo nasu amo ganodini ea ouligisu boboga amo 1000 agoane misa:ne wei. Amo gilisisu amo ganodini, ilia da waini hano manu.
 Ilia da waini nananoba, Belesia:sa da ea hawa: hamosu dunuma ilia da hano dili nasu faigelei gouli amola silifa amoga hamoi, amo liligi ea eda Nebiuga:denese ea da musa: Gode Ea diasu Yelusalemega lai, amo gaguli misa:ne sia:i. Belesia:sa ea hanai da e amola ea dunu boboga, ea udadafa ilia amola ea gidisedagi uda ili hulu gilisili manusa: dawa:i.
 Hawa: hamosu dunu da faigelei amola ofodo gouliga hamoi amo huluane gaguli misini, ilia huluane da amo faigelei amoga waini mai.
@@ -21971,6 +21971,7 @@ Amola goe sia: bai da agoane. ‘Idi’ amo ea bai da Gode da dia ouligisu eso i
 ‘Afafasu’ amoea bai da Gode da dia ouligisu fi amola soge amo afafae dagoi. La:idi E da Midia fi ilima i dagoi. La:idi eno E da Besia fi ilima i dagoi.”
 Belesia:sa da amo sia:, nababeba:le, e da ea hawa: hamosu dunuma ilia da abula sesedado ouligisu dunu ilia salasu defele yoiyai Da:niele ema imunu sia:i. Amola sia:ine gouliga hahamoi ea asogoaga ga:sima:ne sia:i. Amola e da Ba:bilone soge amo ganodini Da:niele eagene hina bagade e bagia osoda agoane hamoi.
 Amo gasi amoga, Midia fi dunu da misini, Belesia:sa (Ba:bilone hina bagade galu) amo medole legei dagoi.
+Amola Midia hina bagade dunu amo Da:liase, e Ba:bilone soge huluane lai dagoi. Amo esoga, Da:liase ea esalebe ode gidigi da62 galu.
 Hina bagade Da:liase da ouligisu dunu 120 amo ea ouligisu fi amo ganodini fi dialu ouligimusa: ilegei.
 Amola e da amo ouligisu dunu boboga amo ilia hawa: hamosu amo ouligima:ne, e da Da:niele amola dunu aduna eno ilegei dagoi.
 Amola hina bagade, ea sodoloba, Da:niele ea hawa: hamosu da eno ouligisu ilia hawa: hamosu baligi dagoi. Amaiba:le, Da:liase da Da:niele ema Besia sogega ouligisu bisilua ilegemusa: dawa:i galu.
@@ -21999,7 +22000,6 @@ Amalalu, hina bagade Da:liase da dunu amola uda fifi asi gala amola sia: hisu hi
 Na ouligibiga esalebe fi dunu amola uda! Dilia na sia: goe noga:le nabima. Dilia da Da:niele ea Gode amo Ea Dio bagade nodone gaguia gadoma. Amo Gode da eso huluane esalalalumu. E da Hina Bagade eso huluane fifi ahoanumu. Amola Ea gasa da hamedafa fisili, eso huluane amanewane dialumu.
 E da dunu amola uda mae se lama:ne gaga:musa: dawa:. E da Hebene amola osobo bagade amo ganodini musa: hame ba:su amola dawa:digima:ne olelesu gasa bagade hou hamonana. E da Da:niele amo laione wa:me amoga mae gasomoma:ne gaga:i dagoi.
 Amola Da:liase e hina bagade esalebe eso amogalu da Sailase (Besia dunu) da ea sogebi lai dagoi. Amo eso huluane ganodini Da:niele da hahawane ouligisu mimogo dunu bagadedafa esalu.
-
 Ode age amoga Belesia:sa da Ba:bilone amoga hina bagade esalu, na, Da:niele, na da gasia simasi amo ganodini ba:i. Na da amo simasi ea hou dedei dagoi. Amo simasi na da agoane ba:i.
 Fo bagade da gusudili, guma:dini, gadili amola ganodini amoga manebe ba:i. Foga fabeba:le, hano wayabo bagade da hano gafului bagade ba:i.
 Amalalu, ohe fi hisu biyaduyale gala bagadedafa da hano bagade amo ganodini gado agoane manebe ba:i.
@@ -22170,6 +22170,8 @@ Gouma da mano eno lalelegei. Waha lalelegei amo da uda mano. Hina Gode da Hosiam
 Be Na da Yuda dunuma asigimu. Na, ilia Hina Gode, da ili gaga:mu. Be amo gaga:su hou Na da gegesu amoga amola gegesu dadi amola gegesu gobihei sedade amola hosiga fila heda:le gegesu dunu, amoga hame hamomu.
 Gouma da ea uda mano dodo fisilalu, abula eno agui ba:i. Amalu dunu mano eno lalelegei.
 Hina Gode da Hosiama amane sia:i, “Mano ea dio ‘Na fi dunu hame’ amo asulima. Bai wali Isala:ili dunu da Na fi dunu hame. Amola Na da ilia Gode hame.”
+Isala:ili dunu fi da afadenene hano bega: bosoda:i dialebe agoai ba:mu. Bagadeba:le, idimu da hamedei ba:mu. Wali, Gode da ilima amane sia:sa, “Dili da Na dunu hame,” be eso da misunu amoga E da ilima amane sia:mu, “Dilia da Esalalalusu Gode Ea mano esala.”
+Yuda fi dunu amola Isala:ili fi dunu ilia da bu gilisili fi afae hamoi ba:mu. Amola ilia da dunu afae amo ili ouligima:ne ilegemu. Amola ilia fi da bu heda:mu amola ilia soge ganodini hahawane esalumu. Dafawane! Yeseliele ea eso misunu hou da hou bagadedafa ba:mu.”
 “Amaiba:le, dia na:iyado Isala:ili dunu ilima amo dio asulima, “Gode Ea fi dunu” amola “Hina Gode da ilima asigisa.”
 “Na mano dilia! Dilia ha:giwane dilia amema edegema. E da wali na uda hame. Amola na da wali ea dunu hame. Amola inia: dunu adole lasu hou amola hina da:iga bidi lasu hou yolema:ne ha:giwane sia:ma.
 Be e da dilia sia:i defele hame hamosea, Na da ea abula gagadelale fasili, bu da:i nabado hi musa: emea lalelegei amo defele ba:ma:mu. Amola Na da e soge hano hamedei amola ifa hame heda:i, amo defele hamomu. Amola e da hano hanaga bogomu.
@@ -22193,8 +22195,6 @@ Na da Na dafawane ilegei sia:i noga:le ouligili, di Na udadafa hamomu. Amola di 
 -
 Amo esoga Na da Na fi Isala:ili dunu ilia sia:ne gadosa adole ba:i liligi ilima imunu. Na da gibu defele imunu. Amasea, osoboga gagoma amola waini fage amola olife fage bagade heda:lebe ba:mu.
 Na da hamobeba:le, Na fi dunu da ilia sogega hahawane amola bagade gaguiwane esalebe ba:mu. Na da musa: Na fi dunuma, ‘Ilima hame Asigisa’ dio asuli. Be Na da ilima asigidafa hou bu olelemu. Amola Na musa: Na fi dunuma ‘Na fi dunu hame’ dio asuli. Be Na da fa:no ‘Dilia da Na fidafa dunu’ ilima sia:mu. Amola ilia da Nama amane sia:mu, ‘Di da ninia Gode.’”
-
-
 Hina Gode da nama amane sia:i, “Dia uda da di baligi fa:le, asili, eno sasagesu dunuma gilisili golasa. Be amo mae dawa:le, di ema asili, bu asigidafa hou olelema. Na fi dunu da sinidigili, ogogosu ‘gode’ ilima fa:no bobogele, ilima hafoga:i waini fage gobele salimusa: gaguli ahoa. Be Na da ilima asigisa. Amo defele, dia baligi fa:su udama asigima.”
 Amaiba:le, na da na uda bu bidiga lamusa:, silifa fage15 amola bali150 gilogala:me amo i.
 Na da ema amane sia:i, “Di da eso bagohame ouesaloma! Amo esoga, di da dina: da:i bidi hame lamu amola eno dunuma gilisili hame golama:mu. Amola amo esoga, na di bu lamusa:ne ouesalumu.”
@@ -22318,6 +22318,7 @@ Isala:ili! Na da habodane di yolesima:bela:? Na da habodane di fisima:bela:? Na 
 Na da dima ougili se bidi hame imunu. Na da Isala:ili bu hame wadela:lesimu. Bai Na da mafua dunu hame, Na da Gode. Na, Hadigi Gode, Na da ani esala. Na ougiliwane dima hame misunu.
 Na da Na fi ilia ha lai dunu ilima laione wa:me agoane gogonomomu. Amasea, Na fi da Nama fa:no bobogemu. Ilia da guma:dini esalu, hedolo Nama misunu.
 Ilia da Idibidi ganini, sio agoane hedolo hagili misunu, amola Asilia ganini, ‘dafe’ sio defele hedolo hagili misunu. Na da ilia ilila: diasudafa amoga bu oule misunu. Na, Hina Gode, da sia:i dagoi.”
+Hina Gode da amane sia:sa, “Isala:ili dunu ilia ogogosu hou da Na sisiga:sa. Na da Dafawanedafa amola Hadigi Gode. Be Yuda fi dunu da Nama lelesu hou gebewane hamonana.”
 Hawa: hamosu huluane Isala:ili dunu da hahabe ganini asili gasia hamobe, da hamedei amola wadela:idafa ba:sa. Lelesu hou amola gugunufinisisu hou da bagade heda:sa. Ilia da Asilia fi ilima gousa:su hamosa, amola Idibidi fi ilima bidi lasu hou hamosa.”
 Hina Gode da Yuda fi ilima diwaneya udidimu gala. Amola Isala:ili fi ilia hamobeba:le, E da ilima se dabe imunu. Ilia hamobeba:le, E da ilima dabemu.
 Ilia aowalalia eda Ya:igobe amola Iso ela da gilisili ela ame ea hagomo ganodini esala, ela da ludui. Ya:igobe da asigilaloba, e da Godema ludui.
@@ -22332,7 +22333,6 @@ Be dilia da Gilia:de sogega, loboga hamoi ogogole ‘gode’ ilima nodone sia:ne
 Ninia aowalali eda, Ya:igobe, da hemonega Mesoubouda:imia sogega hobea:i. Amogawi, e da uda lamusa:, dunu eno ea sibi ouligisu hawa: hamosu.
 Hina Gode da Isala:ili dunu Idibidi soge ganodini udigili hawa: hamonana esalu, amo gaga:ma:ne amola ouligima:ne, balofede dunu asunasi.
 Isala:ili dunu ilia hamobeba:le, Hina Gode da ougi bagade gala. Ilia da wadela:le hamoiba:le, bogosu dabe lamu da defea. Ilia da Ema gogosiasu iabeba:le, Hina Gode da ilima se dabe imunu.
-
 Musa:, Ifala:ime fi da sia:beba:le, Isala:ili fi eno da beda:i galu. Ilia da Ifala:ime fi ilima nodone ba:i. Be ilia da Ba:ilema nodone sia:ne gadobeba:le, wadela:le hamoi. Amo hamobeba:le, ilia da bogosu dabe lamu.
 Ilia da wadela:i hou hamonana. Ilia da loboga ogogole ouli ‘gode’ hamone, ilima nodone sia:ne gadomusa:, hamosa. Ilia silifaga ogogole ‘gode’ hamosa. Amo ilia da asigi dawa:su ganodini dawa:le, loboga hamosa. Amasea, ilia da amane sia:sa, “Amoga gobele salasu hou hamoma!” Mafua dunu da habodane udigili loboga hamoi bulamagau gawali amo nonogoma:bela:?
 Amaiba:le, amo dunu da hahabe mobi defele hedolowane geamu. Ilia da hahabe oubi baea geabe defele, hedolo alalolesi dagoi ba:mu. Ilia da hafoga:i gisi amo dadabisu sogebiga foga mini ahoa amola mobi amo da mobi heda:suga ahoabe, agoane ba:mu.
@@ -22348,6 +22348,7 @@ Isala:ili ea wadela:i hou da dedena sa:i dagoi, amola amo dedena sa:i da noga:le
 Isala:ili da fifi masunu gala. Be e da gagaouiba:le, fifi masunu da hamedei ba:mu. E da mano dudubu lalelegemu gadenei gala, amo da ea ame ea hagomo yolesimu hihini dialebe, amo agoaiwane gala.
 Na da amo fi dunu da bogoi soge amoga mae sa:ima:ne amola bogosu ea gasaga mae fama:ne, hamedafa gaga:mu. Bogosu! Dia olo gia:su amo oule misa! Bogoi soge! Dia wadela:su oule misa! Na da amo dunu fi ilima bu hame asigimu.
 Be Isala:ili da wadela:i gagalobo defele, hahawane heda:i dagoi ba:sa ganiaba, Na da gia:i bagade gusudili mabe fo hafoga:i sogega misi amo iasili, amo da ilia gu hano bubuga:su amola hano uli dogoi hafoga:mu. Amo fo da ilia noga:i liligi huluanedafa mini fasimu.
+Samelia fi da Nama lelei dagoiba:le, ilia da se dabe iasu ba:ma:mu. Samelia fi dunu da gegesu ganodini bogomu. Mano dudubu da osoba gisalugala:i dagoi ba:mu. Amola abula agui uda ilia da:i da dudugai dagoi ba:mu.”
 Isala:ili dunu! Dilia Hina Godema bu sinidigima! Dilia da wadela:le hamoiba:le, didigabone dafai dagoi.
 Hina Godema sinidigima! Amola amo sia:ne gadosa gobele iasu defele Ema ima, amane, “Ninia wadela:i hou huluane gogolema:ne olofoma amola ninia sia:ne gadosu nabima! Amalu ninia ilegele sia:i defele, ninia da Dima nodomu.
 Asilia da nini gaga:mu hame dawa:, amola gegesu hosi da nini gaga:mu gogolesa. Ninia bu ninia loboga hamoi ogogosu ‘gode’ ilima ‘Godedafa’ dio hame asulimu. Hina Gode! Di da dunu amo da fidisu dunu eno hame gala, ilima gogolema:ne olofosu imunusa: dawa:.”
@@ -22357,7 +22358,6 @@ Ilia da gaheabolo lula heda:su defele, gaheabolo esalusu ba:mu. Amola ilia da ol
 Ilia da bu Na Gaga:su hou amoha esalumu. Ilia da ifabi noga:idafa defele, noga:le heda:mu. Ilia da waini sagai defele, fage bagohame legemu. Dunu da Lebanone waini hano amoma nodosa, amo defele fifi asi gala da Na fi dunuma nodomu.
 Isala:ili dunu da bu loboga hamoi ogogosu ‘gode’ ilima hame dawa:mu. Na da dialui ifa defele, ili ougigala:mu. Na da ilia hahawane dogolegele hou huluane ea bai gala.”
 Bagade dawa:su dunu da amo dedena sa:i sia: noga:le dawa:mu da defea. Amola ilia da amo sia: ilia dogo ganodini ligisimu da defea. Hina Gode Ea hou huluane da moloidafa. Amola moloi dunu da amoga fa:no bobogebeba:le, esalusu ba:lala. Be wadela:i hamosu dunu da Gode Ea hou higabeba:le, didigabone dafasa. Sia: ama dagoi
-
 Goe sia: dedei amo da Hina Gode Ea Youelema olelei amo dedei. Youele da Bidiuele ea mano.
 Dilia noga:le dawa:ma! Fada:i dunu dilia dunu huluane Yuda soge ganodini esalebe dilia nabima. Dilia da goe hou doaga:be da ba:ila:? Dili goi hadi agoai esaloba amola dilia ada ilia da goe hou hamobe ba:bela:?
 Dilia manoma amo sia: olelema. Amola ilia da ilia manoma olelemu, amalu ilia da ilia mano fisa mabe ilima olelemu.
@@ -22405,32 +22405,32 @@ Gala:ine dabimusa: diasu da gagoma amola eno gala:ine amoga nabai ba:mu. Amola u
 Liligi dia adi fisi amo Na bu imunu amola danuba: ilia ode musa:ga na ebelei, amo gegesu wa:i amo da Na dilima gegema:ne asunasi.
 Waha dilia da ha:i manu bagade ba:mu amola sadimu. amola dilia da dilia Hina Godema bagade nodomu. Bai E da dili fidima:ne hou noga:idafa hahamoi. amola eno dunu fi ilia da Na dunu fi bu hamedafa higale ba:mu.
 Amaiba:le, Isala:ili fi dilia da dawa:mu amo Na da dili amo gilisili esala, amola Na da Hina Gode. Na da dilia Hina Gode amola goe da Hina Gode eno hame. Dunu fi oda da Na dunu fi bu eno hame higale ba:mu.
+Hobea, Na da Na A:silibu Hadigidafa Gala dunu huluanema soga:digimu. Dilia dunu mano amola didiwi ilia da Na sia: olelemu amola dilia da:i hamoi dunu ilia da simasia ba:mu amola goi ayeligi amola uda a:fini ilia da esalawane siga ba:su sodomu.
+Amo esoga Na da Na A:silibu Hadigidafa Gala, amo hawa: hamosu dunu (dunu amola uda defele) ilima amolawane sogadigimu.
+Na da dawa:ma:ne sisasu hou amo esoga hahamomu. Muagado amola osobo bagadega, musa: hame ba:su dawa:digima:ne olelesu hou, amo maga:me, laluga nebe amola mobi heda:be ba:mu.
+Eso digagala:i da gasi agoane ba:mu amola oubi da afadenene maga:me agoane ba:mu. Hina Gode da misunu gala be hidadea amo sisasu da ba:mu.
+Be nowa dunu da Hina Godema, E fidima:ne wele sia:sea e da Hina Gode Ea gaga:su ba:mu. Hina Gode Ea sia:i defele, Saione Goumi amola Yelusaleme moilai bai bagadega amola da Gode Ea gaga:su ba:mu. Mogili da gugunufinisisu hame ba:mu. Amola nowa dunu Hina Gode da ilegei, amo da gaga:su ba:mu.”
 Hina Gode da amane sia:sa, “Amo esoga, Na da Yuda fi amola Yelusaleme fi ilia hou bu hahamobeba:le, ilia da bu bagade gaguiwane ba:mu.
 Amasea, Na da dunu fifilai huluane fofada:musa:, Yihosiafa:de Fago soge amoga gilisimu. amogai Na dunu fi huluane ilia hou Na fi Isala:ili ilima hamoi Na da fofada:mu. Ilia da Isala:ili dunu fi da mogi amola ga fi amo ganodini esaloma:ne afagogolesi. amola ilia da Na soge fifili momogi.
 Ilia da gegesu ganodini dunu gagulaligi amo lama:ne, ululuale hedei. Ilia goi amola a:fini amo ilia udigili bidi mae lale hawa: hamoma:ne, bidi lai. Amo bidi amoga ilia waini hano amola aheda:i uda bidi lai.
 Daia, Saidone amola Filisidia! Dilia da Nama adi hou hamomusa: amasala:? Ma dilia da Nama dabemusa: amasala:? Defea, dilia amasa galea, Na hedolodafa dabemu.
 Dilia da Na silifa amola gouli amola Na liligi ida:iwane galaamo dilia debolo diasu ganodini wamolegela asi.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Dilia da Yuda amola Yelusaleme fi dunu amo ilia sogega fadegale, hiouginana asili, Galigi fi ilima bidi lai dagoi.
+Waha da Na ili bu oule misunu, amo dunu dilia bidi lai amo. Amola amo defele, dilia da ilima hamoi, amo Na dabemu.
+Na da dilia didiwi amola egefe huluane Yuda fi dunuma bidi lalesimu. Na da ili da soge badiliadafa, Sabiane dunu fi soge amoga asunasimu. Na da Hina Gode amola Na da sia:i dagoi.
+Goe sia: dunu fifi asi gala huluanema sisia: lama. Gegemusa: amola dilia dunu ha lai wa:ma amola gegesu dunu ilia mogodigili bulubulusa masa.
+Dilia osobo dogosu afadenene bu gobihei agoai hamoma amola ifa dadamusu gobihei amo afadenene dadi agesoi agoai hamoma. Da:i dia:i dunu amolawane ilia da gegema:mu.
+Fifi asi gala huluane amo da Isala:ili sisiga:sa! Hedolowane misini, fago umi soge ganodini gagadoma! Ma! Hina Gode! Dia gegesu dunu ilima gegema:ne gududili asunasima.
+Dunu fifilai ilia da momagele ouesaloma amola Fofada:su Umi Soge amoga misa:ma. amogai, Na, Hina Gode da Fofada:su Fisu da:iya fila heda:le amola dunu fi la:idi huluane esalebe, ilima fofada:mu.
+Ilia da wadela:i bagade hamosu dunu. Widi faimusa: damubi amo defele, amo dunu hedofama. Waini hano hamoma:ne waini fage labugili, waini ofodo da nabaiba:le aduga:le dabe amo defele amo dunu labugima.”
+Dunu osea:idafa da Fofada:su Fago amo ganodini gagadoi dagoi ba:sa. amogai Hina Gode Ea Fofada:su Eso da hedolowane doaga:mu.
+Eso amola mu amola da gasi agoane ba:mu amola gasumuni da bu hame nemu.
+Hina Gode Ea sia gobagala:i amo Saione Goumi da:iya gadodafa amoga naba. amola Ea sia: amo gugelebe gobagala:i agoane Yelusaleme moilai bai bagadega naba. Mu amola osobo bagade da ugugusa. Be E da Ea Fi amo se mae nabima:ne gaga:mu.
+“Amasea, Isala:ili fi! Na da dilia Hina Gode Saione sema goumia gado esala, amo dilia da dawa:mu. Yelusaleme da hadigi sema moilai bai bagade ba:mu amola dunu enodini misi ilia da mugululi osa:le heda:le bu hamedafa ba:mu.
+Amo esohaga da goumi ea waini ha:i manu sagai da dedeboi dagoi ba:mu. amola bulamagau da agoloa huluane lafiadalebe ba:mu. Yuda ea hano da gilisi dalebe defele ba:mu. Hano da Hina Gode Ea Debolo diasu amodili dalebe ba:mu amola Aga:isia Fago da amo hanoga nasegagi dagoi ba:mu.
+Idibidi soge da hafoga:i dagoi ba:mu amola Idome da wadela:lesi dagoi ba:mu. Bai ilia da Yuda fi ilima gegeiba:le amola asaboi dunu amo medole legeiba:le.
+-
+Na da dunu fane legesu amo dabema:ne fane legemu amola Na da bidi hamosu dunu amo hame yolesimu. Be Yuda amola Yelusaleme amo ganodini, dunu da eso huluane mae fisili esalebe ba:mu. amola Na, Hina Gode, Na Saione goumi dabua gado esalumu.” Sia: ama dagoi
 A:imose da sibi ouligisu dunu galu. Ea moilai dio da Degoua. Gode da ema amo fa:no misunu hou da Isala:ili dunuma doaga:mu, amo olelei. Amo eso galu Asaia da Yuda fi ilima hina bagade esalu amola Yelouboua:me (Yihoua:se egefe) ea da Isala:ili fi amo ea hina bagade hamone ouligibi. Gode da amo sia: ema olelelalu, ode aduna ha:digili, bebeda:nima bagade misi.
 A:imose da amane sia:i, “Hina Gode da Saione goumi amogai esala. Ea sia: da laione wa:me ea sia: defele naba amola gugelebe agoai amo E Yelusaleme moilai bai bagade ganodini husa esalebe. Ohe fofole nasu soge da biosa amola gisi Gamele goumi ganodini heda:lu amo osobo soa:golome agoane afadenene biosa.”
 Hina Gode da amane sia:sa, “Dama:sagase fi dunu ilia da wadela:i hou amo bu hamone, bu hamone agoane hamobeba:le, Na da dafawane ilima se dabe imunu. Ilia da Gilia:de dunu ilima dodona:giwane se bagade iasu.
@@ -22614,6 +22614,7 @@ Be amomane dusagaiga hawa: hamosu dunu ilia da gasa fili, hano bega: ganodini do
 Amabeba:le, ili da Godema gasa gala bagadewane sia:ne gadoi, ili fidima:ne, amola ilia amane sia:i, “Hina Gode! Nini bagade beda:i galebe. Be ninia goe dunu ha:digisia, Dia nini mae se nabasima amola mae medole legema. Hina Gode! Di fawane da Dia hanaiga hamoi.
 Amanoba, ilia Youna ouga:ne hanoa galagai, be amane hamobeba:le, fo amola isu amola hano gafului huluane fisi dagoi.
 Amo hou ba:beba:le, ilia amola da Hina Godema beda:ne amola nodone gobele salasu hou amola, Ema dafawane fa:no bobogemu sia:i.
+Be Hina Gode da hamoma:ne sia:beba:le, menabo bagade afae amo da Youna e da:gi, amola Youna da menabo ea hagomo ganodini esaloba, eso udiana amola gasi udiana amola ha:digi.
 Youna e menabo hagomo ganodini esala. E da ea Hina Godema sia:ne gadoi.
 E amane sia:i, “Hina Gode! Na da se bagadedafa nababeba:le, Dima wele sia:ne gadoi. Amola Dia na sia:ne gadobe amo nabalu, dabe i. Na da soge wadela:i ganodini esalu, amo da dunu bogogia:su soge diala, amola na Dia fidima:ne di. Amola na dibi amo di nabi dagoi.
 Dia na hano lugududafaga ha:digi amola da hano gafului amoea na huluane dedebosa.
@@ -22624,7 +22625,6 @@ Hina Gode! Na dawa:loba, na da bogomu gadenei agoai ba:i. Be amomane, na Dima da
 Dunu fifi asi gala amo da loboga hahamoi ogogosu ‘gode’ma sia:ne gadosa, amo ilia da Dima fa:no bobogesu hou yolesi dagoi.
 Be na da Dima hahawane gesami hea:su hamomu. Na Dima gobele salasu hou hamomu, amola ni ilegele sia:i defele hamomu. Be gaga:su houdafa da Dima fawane maha, na Hina Gode!”
 Amanoba Hina Gode da menaboma isoma:ne sia:beba:le, menabo da Youna e boso da:iya, isole ligisi.
-
 Be Hina Gode da bu Younama sia:i.
 “Di Ninefe moilai bai bagade fi, ilima asili, sia: na dima sia:ne i amo, dia ilima olelema.”
 Amabeba:le Youna da Hina Gode ea sia: nabawane, Ninefe moilai bai bagade amoga Ea sia: olelemusa: asi. Ninefe da moilai bai bagade galu. Amodili ahoanoba, eso osodayale galagai.
@@ -22700,7 +22700,6 @@ Yelusaleme fi dunu, dili da uda ilia mano lasea sega soiyalabe amo defele soiyal
 Fifi asi gala bagohame da dima doagala:musa: gilisi dagoi. Ilia da amane sia:sa, “Yelusaleme da gugunufinisi dagoi ba:ma:ma! Ninia da amo Yelusaleme fi bagade amo wadela:le gugunufinisi ba:ma:ma!”
 Be amo fifi asi gala ilia Hina Gode Ea asigi dawa:su amo ganodini dialebe, amo hamedafa dawa:sa. Gode da ili gilisilisilalu, se iasu amo da widi dadabisu defele ilima se imunu, amo ilia hame dawa:digisa.
 Hina Gode da amane sia:sa, “Yelusaleme fi dunu! Dilia da asili, dilima ha lai dunu ilima se ima. Na da dilima gasa bagade bulamagau amo da gula ‘hono’ agoai amola balasega hamoi emosasafo adobo amo ea gasa agoane hamomu. Dilia da fifi asi gala bagohame banenesimu. Ilia da gegenana lai liligi amo huluane Nama udigili imunu. Bai Na osobo bagade fifi asi gala huluanedafa amo ilia Hina Gode esala.
-
 Yelusaleme fi dunu dilia! Dadi gagui dunu gagadoma! Ninima ha lai dunu da nini sisiga:le doagala:musa: eale disi! Ilia da Isala:ili bisilua dunu ema doagala:sa.
 Hina Gode da amane sia:sa, “Bedeleheme Efala:da moilai! Di da Yuda soge ganodini moilai fonobahadidafa gala. Be dilia fi amo ganodini, Na da Isala:ili fi ouligima:ne Hina Bagade dunu oule misunu. Egaga fifi misi da hemonegadafa mui.”
 Amaiba:le, Hina Gode da Ea fi dunu amo ilia ha lai dunu ilima osa:le heda:ma:ne yolesi dialeawane, uda da ea Dunu Mano lalelegemu. Amasea, Isala:ili dunu mugululi asi da ilia fidafa amoga bu gilisi dagoi ba:mu.
@@ -22715,6 +22714,7 @@ Na dilia soge ganodini moilai bai bagade huluane mugululi fasimu. Amola, gaga:le
 Na da dilia gabi amoga dilia wadela:le hamonanebe, amo wadela:lesili, dilima fa:no misunu hou adolalusu dunu da bu hame ba:mu.
 Na da dilia loboga hamoi ogogosu ‘gode’ amola sema gele mogomogoi amo wadela:lesimu. Dilia da bu dilia loboga hamoi liligi amoma hame nodone sia:ne gadomu.
 Na ogogosu uda ‘gode’ Asila e agoaila dilia soge ganodini dialebe, amola dilia moilai bai bagade huluane amo mugululi sasalimu.
+Na da ougi bagadeba:le, Na da fifi asi gala huluane amo da Na sia: hame nabi, ilima dabe imunu galebe.”
 Hina Gode da Isala:ili fi ilima diliwaneya udidisu nabima! Hina Gode! Wa:legadoma! Goumi amola agolo huluane nabima:ne, Dia Isala:ili fi ilima diliwaneya udidili sia:be amo nabima:ma!
 Dilia goumi bagade! Dilia da mae mugululi dialebe osobo bagade ea bai fa:i! Hina Gode Ea diliwaneya udidisu nabima! Hina Gode da Ea fidafa dunuma fofada:mu gala. E da Isala:ili fi dunuma diliwaneya udidisu imunu.
 Hina Gode da amane sia:sa, “Na fi dunu! Na da dilima adi hamobela:? Na da dilima habodane da:i diosu ibala:? Nama dabe adole ima!
@@ -22765,6 +22765,7 @@ Dunu afae da Ninefe moilai bai bagadega misini, Hina Godema wadela:le hamomusa: 
 Be Hina Gode da Ea dunu Isala:ili fi ilima agoane sia:sa, “Defea! Asilia ili da nimi bagade fi dunu, be amomane, ili da wadela:lesimu amola hamedafa ba:mu. Na dunu! Na da dili se nabalesi be Na agoane da bu hamedafa hamomu.
 Asilia ilia dili gasa bagade ouligi galu, be waha ilia gasa da Na osa:le heda:mu amola ilia da dilima bu hame se imunu.
 Hina Gode Ea Asilia fi ilima gasa bagade hou hamomusa: ilegei dagoi. E da agoane sia:sa, “Ilia egaga fi dunu da hame fifi ahoanumu. Na da loboga hahamoi ‘gode’ nodone sia:ne gadosu diasua dialebe, amo mugulumu. Na da Asilia dunu ili dogone salimu uli momagelala. Ilia da wadela:i hou bagadedafa hamobeba:le, bu esalumu da noga:i hame.”
+Ba:ma! Dunu afae da goumi dabua gadodili aligila heda:le Gode Ea Sia: Ida:iwane gala olelesa manebe! E da misini, hasalasu hou da doaga:i dagoi sisia:mu. Amaiba:le Yuda dunu fi huluane! Lolo manusa: gilisima! Godema sia:ne gadolaloma, amola liligi dilia Ema imunusa: sia:i amo Ema ima. Amola wadela:i hou hamosu dunu da dilia soge ganodini bu hame golili sa:imu. Bai Gode da amo huluane dafawane gugunufinisi dagoi.
 Ninefe fi! Dawa:ma! Doagala:su da doaga:i dagoi! Dilima wadela:mu gasa bagade da doaga:i dagoi! Moilai bai bagadega gaga:musa:, gegesu liligi noga:le gaguma! Logo amo noga:le sosodo ouligima! Gegemusa:gini momagema!
 (Musa: Isala:ili fi ilima ha lai da ilia liligi noga:i amo huluane gaguli asi. Be amomane waha Hina Gode da bu Isala:ili fi gado gaguia gadomu, musa: hamoi amo defele.)
 Ha lai dadi gagui dunu ilia yoi da:igene ga:su gaguli maha. Ilia afaedidi abula amola da yoi gala. Ilia da doagala:musa: momagelala. Ilia sa:liode da hanu nei agoai amola ha:ha:na gala:i agoai hamoi. Amola hosi ilia hehenaia manebe.
@@ -22778,7 +22779,6 @@ Ninefe fi da wadela:lesi dagoi, soge hafoga:i agoai, dunu da huluane hobea:i dag
 -
 Musa: da goe osobo dogone fi bagade amo ea nimi da laione wa:me ea gasa agoai galu, be amomane waha da hame. Musa: Ninefe moilai bai bagade amo da laione wa:me mano ilia wamoaligisu amoga ilia da ohe hu nasu, agoai galu. Amola laione wa:me fi gawali amola aseme gilisili, ilia wamoaligisuga asili, amoga elea mano gaga:iwane esalebe ba:i. Laione wa:me ea da ohe bagade ga:ne nasu dawa: amo isole ea gawali amola mano iligili iasu, amola ea wamoaligisu da ohe hu amoga nabai ba:i. Be amomane moilai bai bagade da habi dianabela:? Amo da wadela:lesi dagoi.
 Hina Gode Bagadedafa E da Ninefe fi ilima amane sia:sa, “Nifawane Ni dilima ha lai. Amola Nifawane da dilia sa:liode huluane gobele salimu. Amo dadi gagui huluane da gegenana fane legei ba:mu. Nifawane da liligi dunu ilia ladi amo bu Ni huluane ladimu. Dilia eagene sia: adole iasu dunu amo ilia sia:, dunu eno da hame nabimu.”
-
 Ninefe fi dunu ilia da ogogosu amola dunu fane legesu dawa:. Amola ilia moilai bai bagade ganodini da muni amola liligi bagadewane diala. Be Ninefe da wadela:lesi dagoi ba:mu, amola ilima doagala:su dunu da ilia liligi huluane lidili dagomu.
 Nabima! Defasu da hosi baligia fegasa manebe ba:mu, amola hosi ilia emo da gibogibosa ahoa amola sa:liode ea emo da genenagenenasa ahoa. Sa:liode amola da hehenane dagini heheda:fuli ahoa.
 Gegesu dunu huluane ilia da hosi baligia gado fila heda:le gegesa manebe, amola ilia dadi amo daiya ba:su ganodini, baba gala:i hamobe agoane ba:sa. Amola ilia dunu bagohamewane medole legei amola ilia idimu hame gala, lelegela heda:i agoane ba:sa. Amola bogogia:i amo da:iya osa:gili afia:lebe ba:sa.
@@ -22962,6 +22962,10 @@ Amola a:igele da nama Hina Gode Bagadedafa Ea sia:i amo sisia:i lama:ne amane si
 Amola, Na da ilima ha lai fifi asi gala amo da hahawane amola olofole esala, ilima bagadewane ougi. Na da Na fi dunuma fonobahadi ougiba:le, ilima se dabe i. Na da eno fifi asi gala dunuma amo hamoma:ne sia:beba:le, ilia da Na fi dunuma gegebeba:le, ilima se bagade i. Be ilia da Na hamoma:ne sia:i baligili, Na fi dunuma se baligili i.
 Amaiba:le, Na da Yelusaleme fi ilima asigi hou olelema:ne, Yelusalemega buhagi. Na Debolo da bu hahamoi amola Yelusaleme moilai bai bagade da bu buga:le gagui dagoi ba:mu.”
 Amola a:igele da nama na da eno sisia:i lama:ne amane sia:i, “Hina Gode Bagadedafa da amane sia:sa, ‘Na moilai bai bagade ilia da bu bagade gagui ba:mu. Amola Na da Yelusaleme fi bu fidimu amola Yelusaleme da Na moilai bai bagadedafa Na da bu sia:mu.’”
+Esala ba:su eno ganodini, na da bulamagau hono biyaduyale ba:i.
+Na da a:igele dunu (amo da nama sia: dasu) ema amane adole ba:i, “Amo hono ilia bai da adila:?” E da nama bu adole i, “Ilia bai da gasa bagade fifi asi gala amo da Yuda, Isala:ili amola Yelusaleme amo fi dunu afagogolesi dagoi.”
+Amalalu, Hina Gode da ha:ma gagui hawa: hamosu dunu biyaduyale nama olei.
+Na da amane adole ba:i, “Amo dunu ilia adi hamomusa: misibala:? E da dabe adole i,” Fifi asi gala ha lai dunu ilia da Yuda fi dunu hasalasili, afagogolesi. Ha:ma gagui dunu da amo ha lai fifi asi gala amo beda:ma:ne hamone, hasalasimusa: misi dagoi.”
 Na da esala ba:su eno amo ganodini, dunu amo ea loboga sedade defesu efe gagui dialebe ba:i.
 Na da ema adole ba:i, “Di da habi ahoa!” E da bu adole i, “Na da Yelusaleme defemusa: ahoa. Na da ea sedade amola ba:de amo defemusa: ahoa!”
 Amalalu, na da ba:loba, a:igele dunu nama adolalu amo alia guda:lebe ba:i. Amola a:igele eno e gousa:musa: misi.
@@ -22975,10 +22979,6 @@ Hina Gode da amane sia:i, “Yelusaleme dunu! Nodone gesami hea:ma! Na da dili b
 Amo esoga, fifi asi gala bagohame da Hina Godema misini, Ea fidafa hamomu. E da dili bisili fifi lamu. Amasea, E da na dilima asunasi, amo dilia da dawa:digimu.
 Bu enowane, Yuda da Hina Gode Ea dogolegei fi Ea sema soge amo ganodini ba:mu. Amola Yelusaleme da Ea baligili dogolegei moilai bai bagade ba:mu.
 Hina Gode Ea midadi, dunu huluane ouiya:ma! Bai E da Ea Hadigi fifi esalebe sogebi amoganini manebe!
-
-
-
-
 Na da esala ba:su eno ba:i. Amoga ba:loba, Hina Gode da nama gobele salasu Ouligisu dunu Yosiua, amo Hina Gode Ea a:igele ea midadi lelebe, amo nama olei. Amola Yosiua la:idi bega: dafulili Sa:ida:ne lelebe ba:i. Sa:ida:ne da Yosiuama diwaneya udidili sia:musa: momagele lelebe ba:i.
 Hina Gode Ea a:igele dunu da Sa:ida:nema agoane sia:i, “Sa:ida:ne! Hina Gode da dima diwaneya udidimu da defea. Hina Gode da Yelusalemema asigisa, amola E da dima diwaneya udidimu da defea. Goe dunu da ifa daba: laluga nemu gadenei, amoganini dale fasibi agoai ba:sa.”
 Yosiua da amogai ledo bagade abula amo ga:ne lelebe ba:i.
@@ -23205,12 +23205,12 @@ Ninia ba:loba, gasa fi dunu ilia fawane da hahawane esala. Wadela:i dunu da haha
 Amasea, Hina Godema beda:iwane dawa:su dunu da gilisili sia: dasu. Amola Hina Gode da ilia sia: dasu nabi dagoi. Amola E ba:ma:ne, a:igele dunu da buga ganodini, dunu amola uda huluane da Hina Godema beda:iwane dawa:su amola Ema nodosu, ilia dio huluane dedei dagoi.
 Amola Hina Gode Bagadedafa da amane sia:i, “Amo dunu amola uda da Na fidafa esalumu. Na eso Bagadedafa da doaga:sea, ilia da Na dunudafa esalebe ba:mu. Osobo bagade ada da ea mano amo da ea hawa: hamosa, ilima asigiba:le gogolema:ne olofosa, amo defele Na da amo dunu ilima asigimu amola gogolema:ne olofomu.
 Amola Na fi dunu da Na houdafa bu ba:mu. Amola hou da fa:no moloidafa dunu amoga doaga:mu da hou hisu amola hou da wadela:i hamosu dunu amoma doaga:mu da hou hisu, amo ilia da ba:mu. Amola Nama hawa: hamosu dunu ilia da hou hisu ba:mu, amola Nama fa:no bobogemu higa:i dunu ilia da hou hisu ba:mu, amo ilia da dawa:mu.
-
-
-
-
-
-
+Hina Gode Bagadedafa da amane sia:sa, “Eso da mana, amoga wadela:i hamosu dunu amola hidale gasa fi dunu huluane da gilisili gisi agoane laluga nenanebe ba:mu. Amo esoga ili da laluga nene dagole, susei hamedafa ba:mu.
+Be dilia, Nama nabasu dunu, dilia da Na gaga:su gasa bagade hou dili gaga:ma:ne, eso ea heda:su hou defele dilima heda:lebe ba:mu. Amola eso ea digagala:su defele, dilia uhinisisu houdafa ba:mu. Bulamagau mano da ea gagoi logo doasi dagoi ba:sea, hahawane gadili lala, amo defele dilia da hahawane halegale lalumu.
+Amo eso bagadega Na da gasa bagade hamosea, dilia da wadela:i hamosu dunu ilima osa:le heda:le, ilia da dilia emo hagudu osobo gulu agoane ba:mu.
+Dilia da olelesu, amo Na da Na hawa: hamosu dunu Mousesema olelei, amo bu dawa:ma. Amo sema amola hamoma:ne sia:i Na da Sainai Goumia, Isala:ili dunu huluane ilima nabawane fa:no bobogema:ne, Mousesema i.
+Amo eso bagadedafa Na da hamosea, osobo bagade fifi asi gala dunu huluane da bagadewane beda:mu. Be hidadea, Na da balofede dunu Ilaidia amo dilima asunasimu.
+E da eda amola mano huluane gilisilisimu. Be agoane hame ilegei ganiaba, Na da dilia soge wadela:lesila:loba.” Sia: ama dagoi
 Yesu Gelesu Ea osobo bagade aowalalia fi da hagudu dedei diala. E da Da:ibidi egaga fi dunu amola Da:ibidi da A:ibalaha:me egaga fi dunu.
 A:ibalaha:me ea fi hamoi ilia dio hagudu dedei diala. A:ibalaha:me, Aisage, Ya:igobe, Yuda amola ea eya huluane. Amalalu, Bilese, Sela (elea eme da Da:ima), Heselone, La:me, Aminida:be, Nasione, Sa:lamone, Boua:se (ea eme da La:iha:be), Oubede (ea:me da Ludi), Yesi, Da:ibidi (Isala:ili hina bagade dunu).
 <range>
@@ -27691,7 +27691,7 @@ Amo sia: da moloidafa. Dunu da ‘Amo sia: da ogogosa’ amo sia:mu da hamedei. 
 Amo dunu dilia waha hiouginana misi da debolo diasu liligi hame wamolasu. Ilia Adema:sema hame lasogole sia:su. Be dilia amo udigili gagulaligili hiouginana misi.
 Demidaliase amola ea hawa: hamosu dunu, da nowa dunuma fofada:musa: dawa:sea, defea, ninia da fofada:su dunu gala amola fofada:su eso ilegei dagoi. Ilia da fofada:su diasuga ilima fofada:mu da defea galu.
 Be dilia eno liligi fofada:musa: dawa:sea, dilia gamane ea sema defele, moilai fofada:su dunu gilisili hahamoma.
-Be wali udigili wili gala:beba:le, gamane da ninima sia:sa:besa:le, yolema! Amo gegesu da bai hamedafa gala. Gamane da ninima adole ba:sea, ninia da bai olelemusa: logo hogoi helele, hame ba:mu.”
+Be wali udigili wili gala:beba:le, gamane da ninima sia:sa:besa:le, yolema! Amo gegesu da bai hamedafa gala. Gamane da ninima adole ba:sea, ninia da bai olelemusa: logo hogoi helele, hame ba:mu.” Amo sia:nanu, e da dunu gilisi huluane amo muguluma:ne sia:i.
 Amo wili gala:su da bu gumilalu, Bolo da sia:beba:le, Yesu Ea fa:no bobogesu fi dunu da gilisi. E da ilima dogo denesisu sia: sia:nanu, ilima asigibio sia:i. Amalalu, yolesili, asili, Ma:sidounia sogega doaga:i.
 Amo soge ganodini lalu, e da dunu amo soge ganodini esalu ilima sia: bagohame olelei. Amalalu, e da Aga:ia sogega doaga:i.
 E da Aga:ia soge ganodini oubi udiana esalu. E da Silia sogega masa:ne momagelaloba, e da Yu dunu ilia e medomusa: dawa:lalu amo sia: nabi. Amaiba:le, e da bu Ma:sidounia sogega masusa: dawa:i.

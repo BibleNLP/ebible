@@ -926,6 +926,7 @@ Labani khumuuza Yaakhumpa yoori: “Woone mawe apa ariiye apha na nripu ntthi ke
 Kulu eti ya mawe na nripu, oshaahiti yoori akinteela wiirukhela kaapu yawo oteela wuuharipwela, wala weeyo ohiirukhe otaaka kaapu yaka oteela okiharipwela.
 Nluku wa Eburahiima, Nluku wa Nahoori, Nluku wa papaawo ti aniphuke miiyo na-weyo.” Yaakhumpa khulapha khwa nzina la Nluku wa Esiyaakha otule aari omoovaaye.
 Yaakhumpa khuretta twaha vamwaako khuwaakhuwela ajamaaze ooshi aariinaaye yoori aje vamote, n'ooja nawiisha khulala vamwaako attaapho.
+Mmeesho mwaya lifwajiri Labani khulankha khuwaapejari aanaawe na atuuluwe, khuwaaparikhiya, nawiisha khusala arutela owawe.
 Yaakhumpa khulankha khusala alawa safwari yawe khukutthanana malayikha a Nnyizinku.
 Ye nawoona khuri: “Eti puuro ya anajanka a Nluku.” Aphale vaya khutthajavo nzina la Manayimu.
 Yaakhumpa khuwaaruma akarumeyaawe yoori alokoze wa ttwiiye Ezawu nti wa Seyiiri tuniya ya Edomu.
@@ -958,7 +959,6 @@ Yaakhumpa khumuuza yoori: “Kakhola moolu kuuzeni nzina lenu.” Ye khujipu ara
 Yaakhumpa khulupa yoori: “Miiyo kamoona Nnyizinku wuuso khwa wuuso ila nalelo kiri haayi.” Ti eto khutthaja nzina puuro etile la Peniyeele.
 Yaakhumpa lantthamuweliye njuwa alankhaka Peniyeele eettaka okokoja muulu mmote.
 Ti eto mpakha leelo atthu a Ezirayeele khanja ntika wa nyama opu onluttaaye liphaja, mwaasa yaari phantte ya mwiili wa Yaakhumpa waapiiweeyo khukurukunyuwa.
-
 Yaakhumpa khweekesa okhule aari weettaawo khumoona Ezawu eettaka ota na atthu awe miiya nne. Khuwaawanya aanaawe khumwinkha Liiya, Rakeele na akarumeyaawe apale awiri aakha.
 Khuwaalokozisa akarumeyaawe apale na aanaaya, khusala alottiwa ti Liiya na aanaawe, khwiishela Rakeele na Yuusufu.
 Yaakhumpa khuwaalokozela, khukokhora khwiinama swaafu sapa mpakha nttunkhulu awe ofiya aphale aariivo.
@@ -1709,10 +1709,6 @@ Nayo anamajintta a Misuri khuretta etthiipo na ojuwa waya woojivitha, ila rooho 
 Firawuuna khuzukuluwa khusala alawa owawe khuhijali epile zaya.
 Amisuri ooshi khulawa khuthipa nshini wa muuttho yoori apatthe maati oonywa, maana maati apale a mmuttho khaari onyweya.
 Zaaviriye siikhu sapa paata ya Nnyizinku othatusha maati apale a mmuttho.
-
-
-
-
 Nawiisha Nnyizinku khumuuza Munsa yoori: “Olawe wa Firawuuna wamuuze yoori Nnyizinku alupa toono: Owaalikhe atthu aka alawe akaaputu.
 Amana weeyo ohitakhi owaalikha olawa, kintta operekha pala ya anaphulu nti awo wooshi.
 Mmuttho Niilu wooshimo anttela ottheerelanamo anaphulu awaatta, awelele afiye owawo okatthi wawo mpakha voolili vawo na mmanyupa wa mashawuriiya awo mpakha wa atthu awo ooshi na mphule enkhattiwaamo na enoochiwaamu phaawu.
@@ -1741,6 +1737,10 @@ Aphano Firawuuna khuruma okhuweliwa Munsa na Arawu khuwooza yoori: “Mwilawe mw
 Ila Munsa khujipu araka: “Khahi yoolikana fweeyo oretta toowo, maana twaha ninttelaaye omwinkha Nnyizinku Nluku eetthu, ti yoohifwayi khwa amisuri, amana niretta twaha nkhama eto anoonaaye ohifwayi, amisuri antta onuula na mawe.
 Nina yooretta safwari ya siikhu ttatthu niri ntarikhi neettaka n'yaara olawa omwinkha twaha Nnyizinku, Nluku etthu, nkhama etthiipo anuuziyeezo.”
 Aphano Firawuuna khulupa yoori: “Kintta wuulikhani mwilawe, mwamwaaputu Nnyizinku, Nluku enu n'yaara, ila mwiheette peetiwene, noofiya mwikilompele namiyo.”
+Munsa khujipu yoori: “Nasaapi eti amana kilaavo vakatthi vawo kinttela onvekela Nnyizinku; meesho mempe epo entta owaattuwa weeyo na mashawuriiya awo na atthu awo, ila safwatali ohikittettekhe theenya ohiwaalikhi atthu apa olawa omwinkha twaha Nnyizinku.”
+Aphano Munsa khulaavo vakatthi wa Firawuuna khunvekela Nnyizinku.
+Nnyizinku khujipu lompa ya Munsa, mempe epile khumwaattuwa Firawuuna na mashawuriiya awe mpakha atthu awe, khuhisali hatha mempe moote.
+Ila nalelo khusala ari wa wuumisa rooho, khuhitakhi owaalikha atthu apale olawa.
 Nawiisha Nnyizinku khumuuza Munsa araka: “Olawe wa Firawuuna wamuuze yoori: Nnyizinku, Nluku wa meepereewu, alupa toono: Owaalikhe atthu aka alawe akaaputu.
 Amana weeyo nalelo ohitakhi owaalikha olawa na khukhanyarela owaakhattaza,
 ojuwe yoori nkhono wa Nnyizinku ontta otiisa pala yawoopisa khwa nyama zawo ziriiye omashapa, khwa khavalo zawo, khwa apuuru awo, khwa nkamiiya zawo, khwa mompe zawo mpakha pwittipwitthi zawo.
@@ -22614,6 +22614,7 @@ Ila mamalinyero apale khuhintupweezazi, khwaaza ofuttha reemu na kuvu zaya zoosh
 Yo khukhuwa ankhuwelaka Nnyizinku araka: “Oo, Nnyizinku, ohinilikhelele nifwaka mwaasa wa pinaatamu otu, na ohinikwisele paathuli ofwa wa mwinyi otu. Zooshi zarettikhana khwa nanna olakeliyeezo.”
 Nawiisha khuntthempaza Yuunusa khumweeselela mpahari. Aphano pahari na pheevo, zooshi khunyamala.
 Ooniyeevo toole, mamalinyero ooshi khwiiya awoova channu na khumwaaputu Nnyizinku. Khunrettelaza twaha na theenya ahiti.
+Amweeselelaziyeevo mpahari, Nnyizinku khuperekha swi khuluyeene yoori emmize Yuunusa, ye khwiiya mmatthupo wa swi siikhu ttatthu nthana na osikhu.
 Ari mmatthupo wa swi, ye khwaaza olompa anshukhurwelaka Nnyizinku awe:
 “Nhuzuni mwaka kankhuweliye Nnyizinku, na aakijipwiye. Mithili za ahera kaakhuwiye na waasiiliye huula yaka.
 Waakitupweeziye mpahari wa wiichamo, nkatthi wa khilintti, nziko wa maati khukizukulela, na mawipi awo khukikhutela.
@@ -22624,7 +22625,6 @@ Wakathi kaari osaleelaavo ofwa, koofikhiriye weeyo Nnyizinku, khuuperekheza lomp
 Apale anaputwaaye sanamu zoohiina fwayita, antarawu tthakaraka ya Nnyizinku.
 Ila miiyo kinteela wuushukhurwela Nnyizinku na maliipo a siifwa na owinkha twaha, na kinteela oretta eti kaahitiyeeyo, maana nusura ti yaawo weeyo Nnyizinku.”
 Aphano, Nnyizinku khuruma swi etile, yoori yanchuwe Yuunusa nshini wa nttima.
-
 Aphano Nnyizinku khunruma Yuunusa swaafu ya phiiri yoori:
 “Olankhe olawe sitati khuulu ya Neniive, walaleye ottuukhu mattakhuzi apa kinuurumaaye.”
 Ye khulankha khulawa Neniive, nkhama etthiipo Nnyizinku anrumiyeezo. Neniive yaari sitati khuluyeene ntthu aari wiishishaaye siikhu ttatthu eettaka weettetta mwentto.

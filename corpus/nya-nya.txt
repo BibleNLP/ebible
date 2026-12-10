@@ -926,6 +926,7 @@ Labani anatinso kwa Yakobo, “Taona pano pali miyala ndi chipilala chimene nday
 Mulu wa miyala uwu ndi chipilalachi ndi mboni. Ine sindidzadutsa mulu wa miyalawu kudzalimbana ndi iwe. Iwenso usadzadutse mulu wa miyalawu kudzalimbana nane.
 Mulungu wa Abrahamu ndi Mulungu wa Nahori ndiye adzatiweruze.” Choncho Yakobo analumbira mʼdzina la Mulungu amene Isake, abambo ake ankamuopa.
 Yakobo anapereka nsembe pa phiri paja, ndipo anayitana abale ake kuti adzadye chakudya. Atadya chakudya anagona pa phiri pomwepo.
+Mmamawa wake, Labani anapsompsona zidzukulu zake ndi ana ake nawadalitsa. Kenaka ananyamuka kubwerera ku mudzi.
 Nayenso Yakobo analowera njira yake, ndipo angelo a Mulungu anakumana naye.
 Pamene Yakobo anawaona anati, “Ili ndi gulu la Mulungu.” Choncho anawatcha malowo Mahanaimu.
 Yakobo anatumiza amithenga ake kwa mʼbale wake Esau ku dera la Seiri, dziko la Edomu.
@@ -958,7 +959,6 @@ Yakobo anati, “Chonde, uzeni dzina lanu.” Koma munthuyo anati, “Chifukwa c
 Choncho Yakobo anawatcha malowo Penueli, popeza anati, “Ndinaonana ndi Mulungu maso ndi maso koma sindinafe.”
 Dzuwa linamutulukira Yakobo pamene amachoka pa Penueli. Tsono ankayenda chotsimphina chifukwa cha nyungʼunyu yake ija.
 Nʼchifukwa chake mpaka lero Aisraeli sadya nyama ya pa nyungʼunyu chifukwa Yakobo anakhudzidwa pa nyungʼunyu.
-
 Yakobo atakweza maso ake anaona Esau akubwera ndi anthu ake 400. Choncho ana ake anawagawira Leya, Rakele ndi antchito awiri aja.
 Anayika antchito ndi ana awo patsogolo, kenaka nʼkubwera Leya ndi ana ake, ndipo pambuyo pawo Rakele ndi Yosefe.
 Iye mwini anakhala patsogolo nawerama mpaka kukhudza pansi kasanu ndi kawiri pamene amayandikira mʼbale wake.
@@ -1709,10 +1709,6 @@ Koma amatsenga a Chiigupto anachita zinthu zomwezo mwa matsenga awo. Choncho Far
 Mʼmalo mwake iye anatembenuka ndi kupita ku nyumba yake yaufumu ndipo zimenezi sanazilabadire.
 Anthu onse a ku Igupto anayamba kukumba mʼmbali mwa mtsinje wa Nailo kuti apeze madzi akumwa, chifukwa sanathe kumwa madzi a mu mtsinjemo.
 Panapita masiku asanu ndi awiri Yehova atamenya madzi a mu mtsinje wa Nailo.
-
-
-
-
 Kenaka Yehova anati kwa Mose, “Ukamuwuze Farao kuti, Lolani anthu anga kuti apite, akandipembedze.
 Ndipo ngati simulola kuti apite Ine ndidzalanga dziko lonse la Igupto polidzaza ndi achule.
 Mtsinje wa Nailo udzadzaza ndi achule. Achulewo adzatuluka ndi kukalowa mʼnyumba yaufumu, ku chipinda chogona ndi pa bedi lako, mʼnyumba za nduna zako ndi pa anthu ako ndi mophikira buledi ndiponso mopangira bulediyo.
@@ -1741,6 +1737,10 @@ Kenaka Farao anayitanitsa Mose ndi Aaroni nati, “Pitani kaperekeni nsembe kwa 
 Koma Mose anati, “Sitingathe kutero pakuti nsembe zathu kwa Yehova Mulungu ndi zowayipira Aigupto. Ngati tipereke nsembe zowayipira Aigupto mʼmaso mwawo, adzatiponya miyala kuti tife.
 Ife tiyenera kuyenda ulendo wa masiku atatu kupita ku chipululu kukapereka nsembe kwa Yehova Mulungu wathu monga anatilamulira.”
 Farao anati, “Ine ndikulolani kuti mupite ku chipululu kukapereka nsembe kwa Yehova Mulungu wanu, koma musapite kutali kwambiri. Tsopano ndipempherereni.”
+Mose anayankha kuti, “Ine ndikangochoka pano, ndikapemphera kwa Yehova ndipo mawa lomweli ntchentche zoluma zidzachoka kwa Farao, nduna zake pamodzi ndi anthu ake. Koma Farao, onetsetsani kuti musachitenso zachinyengo ndi kuwakaniza anthu kuti asakapereke nsembe kwa Yehova.”
+Choncho Mose anasiyana ndi Farao nakapemphera kwa Yehova.
+Ndipo Yehova anachita zomwe Mose anapempha: Ntchentche zoluma zinachoka kwa Farao ndi nduna zake ndiponso kwa anthu ake. Palibe ngakhale imodzi yomwe inatsala.
+Koma nthawi imeneyinso Farao anawumitsa mtima wake ndipo sanalole kuti anthu atuluke.
 Kenaka Yehova anati kwa Mose, “Pita kwa Farao ndipo ukamuwuze kuti Yehova, Mulungu wa Ahebri akuti alole anthu anga apite kuti akandipembedze.
 Koma ngati ukana kuti apite ndi kupitiriza kuwaletsa,
 dzanja la Yehova lidzakantha ziweto zako zimene zili ku munda, pamodzi ndi akavalo, abulu, ngamira, ngʼombe, nkhosa ndi mbuzi ndi mliri woopsa kwambiri.
@@ -2112,7 +2112,6 @@ Ngati ngʼombeyo yagunda kapolo wamwamuna kapena mdzakazi, mwini ngʼombeyo aper
 mwini dzenjelo amulipire mwini chiweto chakufacho koma iye atenge chiwetocho.
 “Ngati ngʼombe ya munthu wina ipha ngʼombe ya mnzake, ngʼombe yamoyo ija igulitsidwe ndipo anthu awiriwo agawane pakati ndalama yake. Achite chimodzimodzi ndi ngʼombe yakufa ija.
 Koma zikadziwika kuti ngʼombeyo inali ndi khalidwe logunda, ndipo mwini wake samayitsekera mʼkhola, mwini ngʼombeyo alipire ngʼombe ina yamoyo koma atenge yakufayo.”
-
 “Ngati munthu aba ngʼombe kapena nkhosa ndi kuyipha kapena kuyigulitsa, iye abweze ngʼombe zisanu pa ngʼombe imodzi ndi nkhosa zinayi pa nkhosa imodzi.
 “Ngati mbala ipezeka ikuthyola nyumba ndipo imenyedwa nʼkufa, amene wapha mbalayo sanalakwe.
 Koma akayipha dzuwa litatuluka, woyiphayo ali ndi mlandu wakupha. “Mbala iyenera kubweza ndithu koma ngati ilibe kalikonse igulitsidwe, kulipira zomwe yabazo.
@@ -2143,6 +2142,7 @@ chifukwa chovala chimene amadzifundira nacho nʼchomwecho. Nanga usiku adzafunda
 “Musachite chipongwe Mulungu wanu kapena kutemberera mtsogoleri wa anthu anu.
 “Musachedwe kupereka kwa Ine zokolola zanu zochuluka ndi vinyo wanu wochuluka. “Mundipatse ana anu achisamba aamuna.
 Muchite chimodzimodzi ndi ngʼombe zanu ndi nkhosa zanu. Mwana woyamba kubadwa azikhala ndi amayi ake masiku asanu ndi awiri. Koma pa tsiku lachisanu ndi chitatu mwanayo muzimupereka kwa Ine.
+“Inu mukhale anthu anga opatulika. Choncho musadye nyama ya chiweto chimene chaphedwa ndi zirombo. Nyamayo muwaponyere agalu.”
 “Usafalitse mbiri yabodza. Usathandize munthu wolakwa pomuchitira umboni wonama.
 “Usatsate gulu la anthu ndi kuchita choyipa. Pamene ukupereka umboni mʼbwalo lamilandu, usakhotetse mlandu chifukwa chofuna kukondweretsa anthu ambiri.
 Ndipo poweruza mlandu wa munthu wosauka usamukondere.
@@ -2848,13 +2848,6 @@ Munthuyo ayenera kubweza zinthu zopatulika zimene sanaperekezo. Awonjezepo chimo
 “Ngati munthu wachimwa mosadziwa pochita chilichonse chimene Yehova salola, munthuyo ndi wopalamula ndithu, ndipo ayenera kulangidwa.
 Abwere kwa wansembe ndi chopereka chopepesera kupalamula kwake. Chopereka chikhale nkhosa yayimuna yopanda chilema ndipo mtengo wake ukhale woyenera nsembe yopepesera kupalamula kumene anachimwa mosadziwako, ndipo munthuyo adzakhululukidwa.
 Imeneyi ndi nsembe yopepesera kupalamula popeza munthuyo wapezeka wolakwa pamaso pa Yehova.”
-
-
-
-
-
-
-
 Yehova anawuza Mose kuti,
 “Ngati munthu wina aliyense achimwa, nachita zinthu mosakhulupirika kwa Yehova chifukwa cha kunyenga mnzake pokana kumubwezera zimene anamusungitsa, kapena kumubera kapenanso kumulanda,
 kapena ndi kunama kuti sanatole chinthu chimene chinatayika, kapena kulumbira mwachinyengo pa chinthu chilichonse chimene munthu akachita amachimwa nacho,
@@ -2878,6 +2871,13 @@ Yehova anawuzanso Mose kuti,
 Ipangidwe ndi mafuta pa chiwaya ndipo ubwere nayo ili yosakaniza bwino, yophikidwa mitandamitanda monga amachitira ndi nsembe yachakudya. Iphikidwe moti itulutse fungo lokomera Yehova.
 Mwana wa fuko la Aaroni amene adzadzozedwe kukhala wansembe kulowa mʼmalo mwa Aaroni ndiye amene azidzakonza ndi kupereka nsembeyi kwa Yehova nthawi zonse monga kunalembedwera.
 Nsembe iliyonse yachakudya ya wansembe izitenthedwa kwathunthu, isamadyedwe.”
+Yehova anawuza Mose kuti
+“Uza Aaroni ndi ana ake kuti, ‘Malamulo a nsembe ya tchimo ndi awa: Nsembeyi iziphedwa pamaso pa Yehova pa malo pamene mumaphera nsembe yopsereza popeza ndi nsembe yopatulika.
+Wansembe amene apereke nsembeyi adyere ku malo wopatulika ndiye kuti mʼbwalo la tenti ya msonkhano.
+Chilichonse chimene chidzakhudza nsembeyo chidzakhala chopatulika, ndipo ngati magazi ake agwera pa chovala, muchape chovalacho pa malo opatulika.
+Mʼphika wadothi umene aphikira nyamayo auphwanye. Koma ngati yaphikidwa mu mʼphika wa mkuwa, awukweche ndi kuwutsukuluza ndi madzi.
+Munthu wamwamuna aliyense wa mʼbanja la wansembe angathe kuyidya popeza nsembeyi ndi yopatulika kwambiri.
+Koma nsembe yopepesera tchimo imene magazi ake amabwera nawo mu tenti ya msonkhano kudzachita mwambo wopepesera tchimo ku malo opatulika isadyedwe, mʼmalo mwake itenthedwe.’ ”
 “ ‘Malamulo a nsembe yopepesera kupalamula imene ndi nsembe yopatulika kwambiri ndi awa:
 Nsembe yopepesera machimo iziphedwa pamalo pomwe amaphera nsembe yopsereza ndipo awaze magazi ake mbali zonse za guwa.
 Tsono apereke mafuta ake onse: mchira wamafuta ndi mafuta amene amakuta matumbo.
@@ -4229,6 +4229,21 @@ Analowa mʼmanda amoyo pamodzi ndi zonse zimene anali nazo. Nthaka inawatsekera 
 Atamva kulira kwawo, Aisraeli onse amene anali pafupi ndi anthuwo anathawa akufuwula kuti, “Nthaka imezanso ife!”
 Ndipo moto wochokera kwa Yehova unabwera nʼkunyeketsa anthu 250 amene ankapereka nsembe yofukiza aja.
 Yehova anawuza Mose kuti,
+“Uza Eliezara mwana wa Aaroni, wansembe kuti atenge zofukizirazo pakati pa mitembo yopsererayo ndipo amwazire makalawo kutali chifukwa zofukizirazo nʼzopatulika.
+Izi ndi zofukizira za anthu omwe anafa chifukwa cha uchimo wawo. Musule zofukizirazo kuti zikhale zophimbira pa guwa lansembe, chifukwa zinaperekedwa kwa Yehova ndipo ndi zopatulika. Zimenezi zikhale chizindikiro kwa Aisraeli.”
+Choncho Eliezara, wansembe, anasonkhanitsa zofukizira zamkuwa zija zomwe anthu opsererawo anabwera nazo ndipo anazisula kuti zikhale zophimbira pa guwa lansembe,
+monga momwe Yehova anamulangizira kudzera mwa Mose. Chimenechi chinali chikumbutso kwa Aisraeli kuti munthu wina aliyense, kupatula zidzukulu za Aaroni, sayenera kupsereza lubani pamaso pa Yehova, kuopa kuti munthu woteroyo angakhale ngati Kora ndi omutsatira ake.
+Tsiku lotsatira, gulu lonse la Aisraeli linatsutsana ndi Mose ndi Aaroni. Iwo anati, “Inu mwapha anthu a Yehova.”
+Koma pamene anthuwo anasonkhana kuti atsutsane ndi Mose ndi Aaroni, atatembenuka kuyangʼana ku tenti ya msonkhano, mwadzidzidzi mtambo unaphimba tentiyo ndipo ulemerero wa Yehova unaonekera.
+Pamenepo Mose ndi Aaroni anapita patsogolo pa tenti ya msonkhano ija
+ndipo Yehova anawuza Mose kuti,
+“Chokani pakati pa gulu la anthuwa kuti ndiwawononge kamodzinʼkamodzi.” Ndipo iwo anagwa pansi chafufumimba.
+Kenaka Mose anawuza Aaroni kuti, “Tenga chofukizira chako ndipo ikamo lubani pamodzi ndi moto wochokera pa guwa lansembe, fulumira, pita pa gulu la anthuwo ndipo ukachite nsembe yopepesera machimo awo popeza mkwiyo wa Yehova wafika, mliri wayamba.”
+Ndipo Aaroni anachita monga ananenera Mose, nathamangira mʼkatikati mwa gulu la anthuwo. Pamenepo nʼkuti mliri utayamba kale pakati pa anthu aja ndipo Aaroni anafukiza lubani ndi kupereka nsembe yopepesera machimo awo.
+Iye anayimirira pakati pa anthu amoyo ndi akufa ndipo mliri unaleka.
+Komabe anthu 14, 700 anafa ndi mliriwo, kuwonjezera pa aja amene anafa chifukwa cha Kora.
+Ndipo Aaroni anabwerera kwa Mose ku khomo la tenti ya msonkhano, chifukwa mliriwo unali utatha.
+Yehova anawuza Mose kuti,
 “Yankhula ndi Aisraeli ndipo akupatse ndodo khumi ndi ziwiri, imodzi kuchokera kwa mtsogoleri wa fuko lililonse. Ulembe dzina la munthu aliyense pa ndodo yake.
 Pa ndodo ya Levi ulembepo dzina la Aaroni, chifukwa pafunika ndodo imodzi ya mtsogoleri pa fuko lililonse.
 Uyike ndodozo mu tenti ya msonkhano, kutsogolo kwa Bokosi la Umboni, kumene ndimakumana nawe.
@@ -4241,21 +4256,6 @@ Yehova anawuza Mose kuti, “Bwezera ndodo ya Aaroni patsogolo pa Bokosi la Umbo
 Mose anachita monga Yehova anamulamulira.
 Aisraeli anati kwa Mose, “Tikufa! Tatayika, tonse tatayika!
 Aliyense woyandikira chihema adzafa. Kodi ndiye kuti tonse tikufa?”
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Yehova anawuza Aaroni kuti, “Iwe, ana ako aamuna ndi banja la abambo ako mudzasenza tchimo la malo wopatulika, koma iwe ndi ana ako aamuna okha mudzasenza tchimo lokhudza unsembe wanu.
 Ubweretse Alevi, abale ako, kuchokera ku fuko la abambo ako kuti azikhala ndi iwe ndi kumakuthandiza pamodzi ndi ana ako amuna pamene mukutumikira mu tenti ya umboni.
 Iwowo azikutumikirani ndipo azichita ntchito zonse za ku tenti, koma asamafike pafupi ndi zipangizo za ku malo opatulika kapena guwa lansembe, kuopa kuti iwo ndi inu mungafe.
@@ -4647,6 +4647,7 @@ Muzipereka chopereka chotentha pa moto monga fungo lokoma kwa Yehova, nsembe yop
 Pamodzi ndi ngʼombe yayimunayo, nkhosa yayimunayo ndi ana ankhosawo, muzipereka chopereka cha chakudya ndi chakumwa molingana ndi chiwerengero cha nyamazo.
 Muziperekanso mbuzi imodzi yayimuna ya nsembe yopepesera machimo, powonjezera pa nsembe yopsereza ya tsiku ndi tsiku pamodzi ndi chopereka chake cha chakudya ndi chakumwa.
 “ ‘Kuwonjezera pa zopereka zimene munalumbirira ndi pa zopereka zanu zaufulu, muzipereka zimenezi kwa Yehova pa masiku osankhika a chikondwerero chanu. Nsembe zanu zachakumwa ndi nsembe zanu zachiyanjano.’ ”
+Mose anawuza Aisraeli zonse zimene Yehova anamulamulira.
 Mose anawuza Aisraeli onse zonse zimene Yehova anamulamula. Iye anati, “Zimene Yehova walamula ndi izi:
 Munthu wamwamuna ngati walonjeza kwa Yehova kapena kulumbira kuti adzachita zimene walumbirazo, asaphwanye mawuwo koma ayenera kuchita chilichonse chimene wanena.
 “Pamene munthu wamkazi amene akukhalabe mʼnyumba ya abambo ake alumbira kwa Yehova kuti adzachita zimene walonjeza pa ubwana wake,
@@ -4663,7 +4664,6 @@ Mwamuna wake ali ndi mphamvu zovomereza kapena kukana zimene mayiyo walumbira ka
 Ndipo ngati mmawa mwake ndi masiku otsatira mwamuna wake sanenapo kanthu atamva zimenezi, mayiyo achitedi zimene walumbira kapena zimene walonjeza. Mwamunayo wavomereza zimenezo, chifukwa sanamuwuze kanthu mayiyo pa tsiku limene anamva akulonjeza kapena kulumbira.
 Koma ngati mwamunayo amukaniza patapita kanthawi atazimva kale, iyeyo ndiye wochimwa mʼmalo mwa mayiyo.”
 Awa ndiwo malamulo amene Yehova analamula Mose za mwamuna ndi mkazi wake, ndiponso abambo ndi mwana wawo wamkazi amene akanali mtsikana wokhalabe mʼnyumba ya abambo akewo.
-
 Yehova anawuza Mose kuti,
 “Uwabwezere zoyipa Amidiyani chifukwa cha zimene anachitira Aisraeli. Ukatha kuchita zimenezi, iwe udzamwalira.”
 Ndipo Mose anati kwa Aisraeli, “Perekani zida kwa ena mwa anthu anu kuti akamenyane ndi Amidiyani ndi kuwabwezera choyipa mʼmalo mwa Yehova.
@@ -5271,6 +5271,7 @@ Onetsetsani kuti muzimvera mawu onsewa amene ndikukupatsani kuti zinthu zizikuye
 Yehova Mulungu wanu adzachotsa pamaso panu mitundu ya anthu amene mukufuna kuwathira nkhondo ndi kuwalanda dzikolo. Koma mukawapirikitsa ndi kukhazikika mʼdziko lawo,
 ndipo pamene iwo awonongeka pamaso panu, samalirani kuti musakodwe mu msampha pa kufufuza za milungu yawo, nʼkumati, “Kodi anthu a mitunduwa amatumikira bwanji milungu yawo? Ifenso tichita momwemo.”
 Musapembedze Yehova Mulungu wanu momwe amachitira iwowo, chifukwa popembedza milungu yawoyo amachita zonyansa zamitundumitundu zimene Yehova amadana nazo. Amatentha ngakhale ana awo aamuna ndi aakazi pa moto ngati nsembe za kwa milungu yawo.
+Onetsetsani kuti mukuchita zimene ndikukulamulirani. Musawonjezerepo kapena kuchotserapo.
 Ngati mneneri kapena wina aliyense amene amanena zamʼtsogolo mwa maloto atuluka pakati panu, nalengeza za chizindikiro chozizwitsa kapena chodabwitsa,
 chinthu nʼkuchitikadi, tsono iyeyo nʼkunena kuti, “Tiyeni titsatire milungu ina, tiyeni tiyipembedze,” (kunena milungu imene simunayidziwe),
 musamumvere mneneriyo kapena wolotayo. Yehova Mulungu wanu afuna akuyeseni kuti aone ngati mumamukonda ndi mtima wanu wonse ndi moyo wanu wonse.
@@ -5289,7 +5290,6 @@ muyenera kuwapha onse okhala mu mzinda umenewo. Muwonongeretu kwathunthu mzindaw
 Katundu yense wa anthu mu mzindawo mumuwunjike pamodzi pakatikati pa bwalo losonkhanako ndipo mutenthe mzindawo pamodzi ndi katundu wake yense monga nsembe yathunthu yopsereza ya kwa Yehova Mulungu wanu. Mzinda umenewo ukhale bwinja mpaka muyaya, usadzamangidwenso.
 Musapezeke ndi kanthu kalikonse koyenera kuwonongedwa kuti Yehova abweze mkwiyo wake wochititsa manthawu. Adzakuchitirani chifundo ndi kukumverani chisoni, ndipo adzakuchulukitsani monga analonjeza mwa lumbiro kwa makolo anu,
 chifukwa mumamvera Yehova Mulungu wanu, kusunga malamulo ake onse amene ndikukupatsani lero lino ndi kuchita zoyenera pamaso pake.
-
 Inu ndinu ana a Yehova Mulungu wanu. Osamadzichekacheka kapena kudzimeta pamphumi chifukwa cha abale anu amene amwalira,
 pakuti ndinu anthu opatulika a Yehova Mulungu wanu. Pakati pa anthu onse pa dziko lonse lapansi, Yehova wasankha inu kuti chikhale chuma chake chamtengo wapatali.
 Musamadye chinthu chilichonse chonyansa.
@@ -5499,6 +5499,7 @@ Mtsikanayo musamuchite chilichonse, palibe tchimo limene wachita loti ayenera ku
 pakuti mwamunayo anamupeza mtsikanayo kutchire, ndipo ngakhale mtsikana wachinkhosweyo anakuwa, panalibe anamulanditsa.
 Ngati munthu apezana ndi namwali woti sanachite chinkhoswe, namugwiririra, munthuyo nʼkupezeka,
 ayenera kuwalipira abambo ake a namwaliyo ndalama za siliva makumi asanu. Iye ayenera kumukwatira mkaziyo chifukwa wamuyipitsa, ndipo sadzamulekanso moyo wake wonse.
+Munthu asakwatire mkazi wa abambo ake pakuti ayenera kuchitira ulemu pogona pa abambo ake.
 Mwamuna aliyense wofulidwa kapena woduka chiwalo chachimuna asalowe nawo mu msonkhano wa Yehova.
 Aliyense wobadwa mʼbanja losavomerezeka, kapena mdzukulu wake wina aliyense, ngakhale mibado khumi pambuyo pake, asalowe mu msonkhano wa Yehova.
 Mwamoni kapena Mmowabu asalowe mu msonkhano wa anthu a Yehova ngakhale mibado khumi yobwera pambuyo pake.
@@ -5524,7 +5525,6 @@ Koma ngati mupewa kupanga mapangano simudzapezeka ochimwa.
 Zilizonse zimene mulumbira ndi pakamwa panu muzitsimikiza kuzichita, chifukwa mwalumbira mwaufulu pamaso pa Yehova Mulungu wanu ndi pakamwa panu.
 Mukalowa mʼmunda wamphesa wa mnzanu mukhoza kudya mphesa mmene mungafunire koma musayike zina mʼdengu mwanu.
 Mukalowa mʼmunda wa tirigu wa mʼbale wanu, mukhoza kutengako ngala mʼmanja mwanu, koma osasenga tirigu ndi chikwakwa.
-
 Ngati mwamuna wakwatira mkazi amene sakukondwera naye chifukwa wapeza vuto pa mkaziyo, namulembera mkaziyo kalata ya chisudzulo, namupatsa ndi kumutulutsa mʼnyumba mwake,
 mkaziyo ndi kukakwatiwa ndi mwamuna wina,
 ndipo mwamuna wachiwiriyo nʼkuyipidwa nayenso ndi kumulemberanso kalata ya chisudzulo nʼkumutulutsa mʼnyumba mwake, kapena ngati mwamunayo amwalira,
@@ -5679,7 +5679,6 @@ Pakati pa mitundu ya anthu imeneyi simudzapeza mpata, popanda malo woti nʼkuyik
 Inu mudzakhala osakhazikika mopitirira, odzazidwa ndi mantha usiku ndi usana womwe, osowa chitsimikizo cha pa moyo wanu.
 Mmawa muzidzati, “Chikhala anali madzulo!” ndipo madzulo mudzati, “Chikhala unali mmawa!” Mudzanena zimenezi chifukwa cha mantha amene adzakhale mu mtima mwanu ndi chifukwa cha zomwe muzidzaziona.
 Yehova adzakubwezani ku Igupto pa sitima zapamadzi paulendo umene Ine ndinati musawuyendenso. Kumeneko mudzadzitsatsa nokha kwa adani anu monga akapolo aamuna ndi aakazi, koma palibe amene adzakuguleni.
-
 Awa ndiwo mawu a mʼpangano limene Yehova analamula Mose kuti achite ndi Aisraeli ku Mowabu, powonjezera pa pangano limene anapangana nawo ku Horebu.
 Mose anayitanitsa Aisraeli onse nati kwa iwo: Inu munaona zonse zimene Yehova anachita kwa Farao, nduna zake ndi dziko lake lonse ku Igupto.
 Ndi maso anu munaona mayesero onse aja, zizindikiro zozizwitsa ndi zodabwitsa zazikulu zija.
@@ -5708,6 +5707,7 @@ Ndipo yankho la mafunso amenewa lidzakhala lakuti, “Chifukwa chakuti anthu awa
 Iwo anachoka ndi kukatumikira milungu ina ndi kuyipembedza, milungu imene sanayidziwe, milungu imene sanawapatse.
 Choncho Yehova anakwiyira dziko lino, kotero anabweretsa matemberero onse amene analembedwa mʼbuku lino.
 Ndi mkwiyo komanso ukali wake woopsa Yehova anawazula mʼdziko lawo ndi kuwaponyera mʼdziko lina, monga mmene zilili lero lino.”
+Zinsinsi ndi za Yehova Mulungu wathu koma zinthu zimene zaululidwa ndi zathu ndi ana athu kwamuyaya, kuti titsatire mawu onse a mʼmalamulowa.
 Madalitso ndi matemberero awa onse amene ndawayika pamaso panu akadzafika pa inu, inu nʼkukumbukira kulikonse kumene Yehova Mulungu wanu wakubalalitsirani pakati pa mitundu ya anthu,
 ndipo inu pamodzi ndi ana anu nʼkudzatembenukira kwa Yehova Mulungu wanu ndi kumumvera ndi mtima wanu wonse ndi moyo wanu wonse molingana ndi chilichonse chimene ndakulamulani lero lino,
 pamenepo Yehova Mulungu wanu adzakukhalitsani monga kale ndi kukuchitirani chifundo, ndipo adzakusonkhanitsani kukuchotsani ku mitundu ina ya anthu kumene anakubalalitsirani.
@@ -7772,6 +7772,7 @@ Yonatani anayitananso mnyamatayo kuti, “Fulumira, pita msanga usayime.” Chon
 Pambuyo pake Yonatani anapereka zida zake za nkhondo kwa mnyamatayo ndipo anati, “Pita, nyamula ubwerere nazo ku mzinda.”
 Mnyamatayo anapita. Kenaka Davide anatuluka ku mbali ina ya mulu wa miyala uja, nadzigwetsa pansi ndi kugunditsa nkhope yake pansi katatu. Anapsompsona nayamba kulira onse awiri, koma Davide analira kwambiri.
 Yonatani anawuza Davide kuti, “Pita mu mtendere pakuti ife awiri tinalumbira mʼdzina la Yehova kuti, ‘Yehova ndiye akhale mboni pakati pa iwe ndi ine ndiponso pakati pa zidzukulu zako ndi zidzukulu zanga kwa nthawi yonse.’ ” Kenaka Davide anachoka, ndipo Yonatani anabwerera ku mzinda kuja.
+Yonatani anawuza Davide kuti, “Pita mu mtendere pakuti ife awiri tinalumbira mʼdzina la Yehova kuti, ‘Yehova ndiye akhale mboni pakati pa iwe ndi ine ndiponso pakati pa zidzukulu zako ndi zidzukulu zanga kwa nthawi yonse.’ ” Kenaka Davide anachoka, ndipo Yonatani anabwerera ku mzinda kuja.
 Davide anapita ku Nobi kwa wansembe Ahimeleki. Ahimelekiyo ankanjenjemera pamene ankamuchingamira, ndipo anafunsa kuti, “Muli nokha chifukwa chiyani? Chifukwa chiyani mulibe wokuperekezani?”
 Davide anayankha Ahimeleki kuti, “Mfumu yandituma zinthu zina ndipo yandiwuza kuti, ‘Munthu aliyense asadziwe za zimene ndakutumazo.’ Kunena za anthu anga, ndawawuza kuti tikakumane pamalo pena pake.
 Kodi muli ndi chakudya? Patseniko malofu a buledi asanu, kapena chilichonse muli nacho.”
@@ -7787,7 +7788,6 @@ Mawu amenewa anamulowa kwambiri Davide mu mtima ndipo anayamba kuopa kwambiri Ak
 Choncho anasintha makhalidwe ake pamaso pawo, nʼkudzisandutsa ngati wamisala. Iye ankangolembalemba pa zitseko za chipata ndi kumangotuluka dovi, nʼkumayenderera mʼndevu zake.
 Akisi anawuza nduna zake kuti, “Mukumuona munthu uyu kuti ndi wamisala! Nʼchifukwa chiyani mukubwera naye kwa ine?
 Kodi ine ndikusowa anthu amisala kuti muzibwera naye munthuyu kwa ine kuti azidzachita zamisala zake pamaso panga? Kodi munthu ameneyu nʼkulowa mʼnyumba mwanga?”
-
 Davide anachoka kumeneko nathawira ku phanga la Adulamu. Abale ake ndi banja lonse la abambo ake anamva izi, anapita kumene kunali Davide.
 Ndipo aliyense amene anali pa mavuto, kapena ndi ngongole kapenanso amene anali wosakondwa anasonkhana kwa iye, ndipo iye anakhala mtsogoleri wawo. Onse pamodzi analipo amuna 400.
 Kuchokera kumeneko Davide anapita ku Mizipa ku Mowabu ndipo anapempha mfumu ya Mowabu kuti, “Bwanji abambo ndi amayi anga akhale nanu mpaka ine nditadziwa chimene Mulungu adzachite nane?”
@@ -7839,6 +7839,7 @@ Sauli ndi anthu ake anapita kukamufufuza Davide. Koma Davide atamva izi anathawa
 Sauli amayenda mbali ina ya phirilo, ndipo Davide ndi anthu ake nawonso anali mbali ina ya phirilo. Koma Davide ndi anthu ake anafulumira kumuthawa Sauli pamene Sauliyo ndi anthu ake ali pafupi kuwagwira.
 Nthawi yomweyo munthu wina wamthenga anabwera kudzamuwuza Sauli kuti, “Bwerani msanga! Afilisti akuthira nkhondo dzikoli.”
 Choncho Sauli analeka kuthamangitsa Davide ndipo anapita kukamenyana ndi Afilisti. Nʼchifukwa chake malowa amatchedwa Mwala wa Malekano.
+Ndipo Davide anachoka kumeneko ndi kukakhala ku mapanga a ku Eni Gedi.
 Sauli atabwera kuchokera kumene amathamangitsa Afilisti anamva kuti, “Davide ali mʼchipululu cha Eni Gedi.”
 Tsono Sauli anatenga asilikali 3,000 odziwa kumenya bwino nkhondo kuchokera pakati pa Aisraeli onse ndipo anapita kukafunafuna Davide ndi anthu ake ku Matanthwe a Mbalale.
 Iye anafika ku makola a nkhosa amene anali mʼmbali mwa njira. Kumeneko kunali phanga, ndipo Sauli analowa mʼphangamo kuti akadzithandize. Davide ndi anthu ake ankabisala mʼkati mwenimweni mwa phangalo.
@@ -7861,7 +7862,6 @@ Kodi munthu atapeza mdani wake angamulole kuti apite wosamuvulaza? Motero Yehova
 Ona tsono, Ine ndikudziwa kuti udzakhala mfumu ndithu ndipo ufumu wa Israeli udzakhazikika mʼmanja mwako.
 Tsopano undilonjeze molumbira lero mʼdzina la Yehova kuti sudzapha zidzukulu zanga ine nditamwalira kapena kufuta dzina langa pa banja la makolo anga.”
 Choncho Davide analumbira pamaso pa Sauli. Pambuyo pake Sauli anabwerera kwawo, koma Davide ndi anthu ake anapitanso ku phanga kuja.
-
 Samueli anamwalira, ndipo Aisraeli onse anasonkhana kudzalira maliro ake ndipo anamuyika mʼmanda ku mudzi kwawo ku Rama. Ndipo Davide anapita ku chipululu cha Parani.
 Kunali munthu wina wolemera kwambiri ku Maoni amene malo ake a ntchito anali ku Karimeli. Iyeyu anali ndi mbuzi 1,000 ndi nkhosa 3,000.
 Dzina lake linali Nabala ndipo anali wa fuko la Kalebe. Dzina la mkazi wake linali Abigayeli. Anali mkazi wanzeru ndi wokongola, koma mwamuna wake, wa banja la Kalebe, anali wowuma mtima ndi wamwano pa zochita zake.
@@ -8511,6 +8511,7 @@ Mfumu inafunsa, “Kodi mnyamata uja Abisalomu watetezedwa?” Ahimaazi anayankh
 Mfumu inati, “Ima apo ndipo udikire.” Kotero iye anapita pa mbali nayima pamenepo.
 Kenaka Mkusi uja anafika ndipo anati, “Mbuye wanga mfumu imvani nkhani yabwino! Yehova wakupulumutsani inu lero kwa onse amene anakuwukirani.”
 Mfumu inafunsa Mkusiyo kuti, “Kodi mnyamata uja Abisalomu watetezedwa?” Mkusiyo anayankha kuti, “Adani anu mbuye wanga mfumu, pamodzi ndi anthu onse amene amakuwukirani, ziwaonekere zomwe zamuonekera mnyamatayo.”
+Mfumu inanthunthumira. Inapita ku chipinda cha mmwamba cha pa chipata kukalira. Pamene imapita, inkati: “Iwe mwana wanga Abisalomu! Mwana wanga! Mwana wanga Abisalomu! Zikanakhala bwino ndikanafa ndine mʼmalo mwako! Iwe Abisalomu, mwana wanga, mwana wanga!”
 Yowabu anawuzidwa kuti, “Mfumu ikulira maliro a Abisalomu.”
 Ndipo kwa asilikali onse chipambano cha tsiku limenelo chinasandulika maliro, chifukwa tsiku limenelo anthu anamva kuti mfumu ili pa chisoni chachikulu chifukwa cha mwana wake.
 Ankhondo analowa mu mzinda mwakachetechete tsiku limenelo ngati momwe amalowera anthu mwamanyazi chifukwa athawa ku nkhondo.
@@ -8554,7 +8555,6 @@ Pamene mfumu inawolokera ku Giligala, Kimuhamu anawoloka naye. Ankhondo onse a Y
 Kenaka Aisraeli onse amabwera kwa mfumu nʼkumati kwa iye, “Nʼchifukwa chiyani abale athu, anthu a ku Ayuda, anakubani mfumu, nawoloka nanu Yorodani inu ndi banja lanu, pamodzi ndi anthu ake onse?”
 Ayuda onse anayankha Aisraeli kuti, “Ife timachita zimenezi chifukwa mfumu ndi mʼbale wathu. Nʼchifukwa chiyani inu mwapsa mtima ndi zimenezi? Kodi ife tinadya chakudya chilichonse cha mfumu? Kodi chilipo chimene ife tatenga kukhala chathu?”
 Aisraeli anayankha Ayuda kuti, “Ife ndi magawo khumi mwa mfumu imeneyi, ndipo kuwonjezera apo, ife tili ndi zinthu zambiri mwa Davide kuposa inu. Tsono nʼchifukwa chiyani mukutichita chipongwe? Kodi ife si amene tinayamba kunena za kubweretsa mfumu yathu?” Koma anthu a Yuda anayankha mwaukali kwambiri kupambana anthu a ku Israeli.
-
 Ndipo munthu wina wokonda kuyambitsa chisokonezo, dzina lake Seba, mwana wa Bikiri wa fuko la Benjamini, anali komweko. Iye analiza lipenga ndipo anafuwula kuti, “Ife tilibe chathu mu mfumu wa Davide, tilibe gawo mwa mwana wa Yese! Inu Aisraeli aliyense apite ku nyumba kwake!”
 Kotero Aisraeli onse anamuthawa Davide ndipo anatsatira Seba mwana wa Bikiri. Koma anthu a ku Yuda anakhala ndi mfumu yawo njira yonse kuchokera ku Yorodani mpaka ku Yerusalemu.
 Davide atabwerera ku nyumba yake yaufumu ku Yerusalemu, iye anatenga azikazi khumi aja amene anawasiya kuti aziyangʼanira nyumba yaufumu, ndipo anawayika mʼnyumba imene anayikapo mlonda. Iye ankawadyetsa koma sanagone nawonso. Anasungidwa kwa okha mpaka tsiku la kufa kwawo ndipo anakhala ngati akazi amasiye.
@@ -8865,6 +8865,20 @@ Yehosafati mwana wa Paruwa, anali woyangʼanira Isakara;
 Simei mwana wa Ela, anali woyangʼanira Benjamini;
 Geberi mwana wa Uri, anali woyangʼanira Giliyadi (dziko la Sihoni mfumu ya Aamori ndi dziko la Ogi mfumu ya Basani). Iye ankayangʼanira chigawo chonsechi yekha.
 Anthu a ku Yuda ndi ku Israeli anali ochuluka ngati mchenga wa mʼmbali mwa nyanja. Ankadya ndi kumwa ndipo ankasangalala.
+Ndipo Solomoni analamulira mayiko onse kuyambira ku mtsinje wa Yufurate mpaka ku dziko la Afilisti, kukafika mpaka ku malire a dziko la Igupto. Mayikowa ankabweretsa mphatso ndipo anali pansi pa ulamuliro wa Solomoni moyo wake wonse.
+Chakudya cha tsiku ndi tsiku cha Solomoni chinali madengu 150 a ufa wosalala ndi madengu 300 a mgayiwa,
+ngʼombe khumi zonenepa zodyetsera mʼkhola, ngʼombe za ku busa makumi awiri, ndiponso nkhosa ndi mbuzi 100, pamodzinso ndi mbawala, agwape, mphoyo ndi mbalame zoweta zonona.
+Pakuti ankalamulira dziko lonse la kumadzulo kwa mtsinje wa Yufurate kuyambira ku Tifisa mpaka ku Gaza, mafumu onse a kumadzulo kwa Mtsinje, ndipo anali pa mtendere ndi mayiko onse ozungulira.
+Pa nthawi ya Solomoni, Yuda ndi Israeli anali pa mtendere, kuyambira ku Dani mpaka ku Beeriseba. Munthu aliyense ankangodzikhalira pansi pa mpesa wake ndi mtengo wake wa mkuyu.
+Solomoni anali ndi zipinda 4,000 zodyeramo akavalo okoka magaleta ake ndi anthu 12,000 oyendetsa magaleta.
+Abwanamkubwa a zigawo aja, aliyense pa mwezi wake, ankapereka chakudya cha Mfumu Solomoni ndi cha anthu onse amene ankadya naye. Iwo ankaonetsetsa kuti pasasowe kalikonse.
+Ankabweretsanso ku malo ake ofunikira muyeso wawo wa barele ndi udzu wa akavalo okoka magaleta ndiponso akavalo ena.
+Mulungu anamupatsa Solomoni nzeru ndi luntha losaneneka ndipo nzeru zake zinali zochuluka ngati mchenga wa mʼmbali mwa nyanja.
+Nzeru za Solomoni zinali zoposa nzeru za anthu onse a Kummawa ndiponso nzeru zonse za ku Igupto.
+Iye anali wanzeru kuposa munthu wina aliyense, kuposa ngakhale Etani wa banja la Ezara, Hemani, Kalikoli ndi Darida, ana a Maholi. Ndipo mbiri yake inamveka kwa mitundu yonse ya anthu ozungulira.
+Solomoni anapeka miyambi 3,000 ndi kulemba nyimbo 1,005.
+Iye ankaphunzitsa za mitengo, kuyambira mtengo wa mkungudza wa ku Lebanoni mpaka kachitsamba ka hisope khomera pa khoma. Iye ankaphunzitsanso za nyama ndi mbalame, zinthu zokwawa pansi ndiponso za nsomba.
+Anthu a mitundu yonse ankabwera kudzamva nzeru za Solomoni. Anthu amenewa ankatumizidwa ndi mafumu onse a dziko lapansi amene anamvapo za nzeru zakezo.
 Hiramu mfumu ya ku Turo atamva kuti Solomoni wadzozedwa kukhala mfumu mʼmalo mwa abambo ake Davide, anatumiza akazembe ake kwa Solomoni, chifukwa mfumu Hiramu inali pa ubale wabwino ndi Davide nthawi zonse.
 Solomoni anabweza mawu awa kwa Hiramu:
 “Inu mukudziwa kuti chifukwa cha nkhondo zimene zinkachokera ku mbali zonse kulimbana ndi abambo anga, iwo sanathe kumangira Nyumba Yehova Mulungu wawo, mpaka Yehova atawayika adani awo pansi pa ulamuliro wawo.
@@ -8883,20 +8897,6 @@ Solomoni anali ndi anthu amtengatenga 70,000, anthu 80,000 osema miyala ku mapir
 ndi akapitawo 33,000 amene ankayangʼanira ntchitoyi ndiponso anthu ogwira ntchito zina.
 Molamulidwa ndi mfumu, anakumba ndi kusema miyala ikuluikulu kwambiri yoti akamangire maziko a Nyumba ya Mulungu.
 Amisiri a Solomoni ndi a Hiramu ndiponso anthu a ku Gebala anasema miyala ndi kukonza matabwa ndi miyala yomangira Nyumba ya Mulungu.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Patapita zaka 480 Aisraeli atatuluka mʼdziko la Igupto, chaka chachinayi cha ulamuliro wa Solomoni mu Israeli, mwezi wa Zivi, umene ndi mwezi wachiwiri, Solomoni anayamba kumanga Nyumba ya Yehova.
 Nyumba imene Solomoni anamangira Yehova mulitali mwake inali mamita 27, mulifupi mwake inali mamita asanu ndi anayi, ndipo msinkhu wake unali mamita 13 ndi theka.
 Chipinda chakubwalo mʼmbali mwake chinali mamita asanu ndi anayi kulingana ndi mulifupi mwa Nyumbayo ndipo kutalika kwake kunali kwa mamita anayi ndi theka.
@@ -9524,6 +9524,7 @@ Ahabu anamwalira nayikidwa mʼmanda pamodzi ndi makolo ake. Ndipo Ahaziya mwana 
 Yehosafati, mwana wa Asa anakhala mfumu ya ku Yuda chaka chachinayi cha Ahabu mfumu ya ku Israeli.
 Yehosafati anali wa zaka 35 pamene analowa ufumu, ndipo analamulira ku Yerusalemu zaka 25. Amayi ake anali Azuba mwana wa Silihi.
 Pa zinthu zonse, Yehosafati anayenda mʼnjira za Asa abambo ake ndipo sanachite zotsutsana ndi machitidwe a abambo ake. Iye anachita zolungama pamaso pa Yehova. Komabe, malo azipembedzo sanawawononge, ndipo anthu anapitiriza kupereka nsembe ndi kufukiza lubani kumeneko.
+Pa zinthu zonse, Yehosafati anayenda mʼnjira za Asa abambo ake ndipo sanachite zotsutsana ndi machitidwe a abambo ake. Iye anachita zolungama pamaso pa Yehova. Komabe, malo azipembedzo sanawawononge, ndipo anthu anapitiriza kupereka nsembe ndi kufukiza lubani kumeneko.
 Yehosafati anakhala mwamtendere ndi mfumu ya ku Israeli.
 Ntchito zake zina za Yehosafati, zinthu zimene anachita ndi zamphamvu zimene anaonetsa, kodi sizinalembedwe mʼbuku la mbiri ya mafumu a ku Yuda?
 Iye anachotsa mʼdzikomo amuna onse ochita zachiwerewere mwa chipembedzo amene anatsalira pa nthawi ya ulamuliro wa Asa, abambo ake.
@@ -9534,7 +9535,6 @@ Ndipo Yehosafati anamwalira nayikidwa mʼmanda pamodzi ndi makolo ake mu mzinda 
 Ahaziya mwana wa Ahabu anakhala mfumu ya ku Israeli ku Samariya mʼchaka cha 17 cha Yehosafati mfumu ya ku Yuda, ndipo analamulira Israeli zaka ziwiri.
 Iye anachita zoyipa pamaso pa Yehova, chifukwa anayenda mʼnjira za abambo ndi amayi ake komanso mʼnjira za Yeroboamu mwana wa Nebati, amene anachimwitsa Israeli.
 Potumikira ndi kupembedza Baala, iye anakwiyitsa Yehova Mulungu wa Israeli, monga momwe anachitira abambo ake.
-
 Atamwalira Ahabu, Mowabu anawukira Israeli.
 Ndipo Ahaziya anagwa kuchokera pa khonde la chipinda chake chammwamba ku Samariya, ndipo anavulala kwambiri. Choncho iye anatuma amithenga nawawuza kuti, “Pitani mukafunse kwa Baala-zebubu, mulungu wa ku Ekroni, ngati ndichire matendawa.”
 Koma mngelo wa Yehova anawuza Eliya wa ku Tisibe kuti, “Nyamuka, pita ukakumane ndi amithenga a mfumu ya ku Samariya ndipo ukawafunse kuti, ‘Kodi popeza kulibe Mulungu ku Israeli, nʼchifukwa chake inu mukupita kukafunsa nzeru kwa Baala-zebubu, mulungu wa ku Ekroni?’
@@ -9851,6 +9851,7 @@ Tsono Yehoyada anachititsa pangano pakati pa Yehova ndi mfumu ndi anthu kuti adz
 Anthu onse a mʼdzikomo anapita ku nyumba ya Baala nakayigwetsa. Iwo anaphwanya kotheratu maguwa ansembe ndi mafano ake ndipo anapha Matani wansembe wa Baala patsogolo pa maguwa pomwepo. Pamenepo wansembe Yehoyada anasankha oyangʼanira Nyumba ya Yehova.
 Iye anatenga atsogoleri a asilikali 100 aja, alonda olonda nyumba yaufumu pamodzi ndi anthu onse a mʼdzikomo ndipo onse pamodzi anayitulutsa mfumu mʼNyumba ya Yehova ndi kukalowa ku nyumba yaufumu podzera pa chipata cha alonda. Ndipo mfumuyo inakhala pa mpando wake waufumu.
 Choncho anthu onse a mʼdzikomo anasangalala. Ndipo mu mzindamo munakhala bata chifukwa Ataliya nʼkuti ataphedwa ndi lupanga ku nyumba ya mfumu.
+Yowasi anali wa zaka zisanu ndi ziwiri pamene anayamba kulamulira.
 Mʼchaka chachisanu ndi chiwiri cha Yehu, Yowasi anakhala mfumu, ndipo analamulira mu Yerusalemu zaka makumi anayi. Amayi ake anali Zibiya wa ku Beeriseba.
 Yowasi anachita zolungama pamaso pa Yehova masiku onse amene wansembe Yehoyada ankamulangiza.
 Komabe sanachotse malo opembedzerapo mafano ndipo anthu anapitiriza kupereka nsembe ndi kufukiza lubani ku malo opembedzerako mafanowo.
@@ -9872,7 +9873,6 @@ Koma Yowasi mfumu ya Yuda anatenga zinthu zonse zopatulika zomwe anazipatula Yeh
 Ndipo ntchito zina za Yowasi ndi zonse zimene anachita, kodi sizinalembedwe mʼbuku la mbiri ya mafumu a Yuda?
 Akuluakulu ake anamuchitira chiwembu ndi kumupha ku Beti Milo, pa njira yotsikira ku Silo.
 Yozakara mwana wa Simeati ndi Yehozabadi mwana wa Someri atumiki ake anamukantha nafa. Ndipo anamuyika mʼmanda pamodzi ndi makolo ake mu Mzinda wa Davide. Ndipo Amaziya mwana wake analowa ufumu mʼmalo mwake.
-
 Mʼchaka cha 23 cha ufumu wa Yowasi mwana wa Ahaziya mfumu ya Yuda, Yehowahazi, mwana wa Yehu anakhala mfumu ya Israeli mu Samariya, ndipo analamulira zaka 17.
 Iye anachita zoyipa pamaso pa Yehova potsatira machimo a Yeroboamu mwana Nebati amene anachimwitsa nawo Israeli ndipo iye sanawaleke machimowo.
 Ndipo Yehova anakwiyira Aisraeli nawayika pansi pa ulamuliro wa Hazaeli mfumu ya Siriya ndi Beni-Hadadi mwana wa Hazaeli masiku awo onse.
@@ -10456,21 +10456,6 @@ Theka la fuko la Manase linkakhala ku dziko la kummawa kuyambira ku Basani mpaka
 Atsogoleri a mabanja awo anali awa: Eferi, Isi, Elieli, Azirieli, Yeremiya, Hodaviya ndi Yahidieli. Iwo anali asilikali olimba mtima, anthu otchuka, ndiponso atsogoleri a mabanja awo.
 Koma iwo anali osakhulupirika kwa Mulungu wa makolo awo ndipo anadzipereka okha kwa milungu ya anthu okhala mʼdzikomo amene Mulungu anawawononga pamene iwowo ankafika.
 Kotero Mulungu wa Israeli anayika mkwiyo mwa Puli mfumu ya Asuri (ameneyu ndi Tigilati-Pileseri mfumu ya Asuri) amene anatenga fuko la Rubeni, Gadi ndi theka la fuko la Manase kupita nawo ku ukapolo. Iye anapita nawo ku Hala, Habori, Hara ndi ku mtsinje wa Gozani, kumene ali mpaka lero lino.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Ana a Levi anali awa: Geresoni, Kohati ndi Merari.
 Ana a Kohati anali awa: Amramu, Izihari, Hebroni ndi Uzieli.
 Ana a Amramu anali awa: Aaroni, Mose ndi Miriamu. Ana a Aaroni anali awa: Nadabu, Abihu, Eliezara ndi Itamara
@@ -10537,6 +10522,21 @@ Zidzukulu za Merari banja ndi banja zinapatsidwa mizinda khumi ndi iwiri kuchoke
 Kotero Aisraeli anapatsa Alevi mizindayi ndi madera a msipu ozungulira malowa.
 Kuchokera ku mafuko a Yuda, Simeoni ndi Benjamini anawapatsa mizinda imene inawatchula kale mayina.
 Mabanja ena a Kohati anapatsidwanso malo kuchokera ku fuko la Efereimu.
+Kuchokera ku dziko lamapiri la Efereimu anapatsidwa Sekemu (mzinda wopulumukirako) ndi Gezeri,
+Yokineamu, Beti-Horoni,
+Ayaloni ndi Gati-Rimoni, pamodzi ndi madera odyetsera ziweto ozungulira.
+Ndipo kuchokera ku theka la fuko la Manase, Aisraeli anapereka Aneri ndi Bileamu pamodzi ndi madera odyetsera ziweto kwa mabanja ena onse a Kohati.
+Ageresomu analandira malo awa: Kuchokera ku theka la fuko la Manase, analandira Golani ku Basani ndiponso Asiteroti, ndi malo awo odyetsera ziweto;
+Kuchokera ku fuko la Isakara analandira Kedesi, Daberati,
+Ramoti ndi Anemu, pamodzi ndi malo ake odyetsera ziweto;
+kuchokera ku fuko la Aseri analandira Masala, Abidoni,
+Hukoki ndi Rehobu, pamodzi ndi malo ake odyetsera ziweto;
+ndipo kuchokera ku fuko la Nafutali analandira Kedesi ku Galileya, Hamoni ndi Kiriyataimu, pamodzi ndi malo ake odyetsera ziweto.
+Amerari (Alevi ena onse) analandira madera awa: kuchokera ku fuko la Zebuloni, iwo analandira Yokineamu, Karita, Rimono ndi Tabori, pamodzi ndi malo ake odyetsera ziweto;
+Kuchokera ku fuko la Rubeni kutsidya kwa Yorodani, kummawa kwa Yeriko, analandira Bezeri ku chipululu, Yaza,
+Kedemoti ndi Mefaati, pamodzi ndi malo ake odyetsera ziweto;
+ndipo kuchokera ku fuko la Gadi analandira Ramoti ku Giliyadi, Mahanaimu,
+Hesiboni ndi Yazeri, pamodzi ndi malo ake odyetsera ziweto.
 Ana a Isakara anali awa: Tola, Puwa, Yasubu ndi Simironi ndipo onse analipo anayi.
 Ana a Tola ndi awa: Uzi, Refaya, Yerieli, Yahimai, Ibisamu ndi Samueli. Awa anali atsogoleri a mabanja awo. Pa nthawi ya ulamuliro wa Davide zidzukulu za Tola zomwe zinali anthu odziwa kumenya nkhondo zinalipo 22,600.
 Mwana wa Uzi anali Izirahiya. Ana a Izirahiya anali: Mikayeli, Obadiya, Yoweli ndi Isiya. Onse asanu anali atsogoleri a mabanja.
@@ -10726,6 +10726,7 @@ Nawa anthu amene anabwera kwa Davide ali ku Zikilagi pamene iye anathamangitsidw
 Iwo anali ndi mauta ndipo amadziwa kuponya mivi komanso miyala, ndipo amatha kuponyera dzanja lamanja kapena lamanzere. Iwo anali abale ake a Sauli ochokera ku fuko la Benjamini.
 Mtsogoleri wawo anali Ahiyezeri ndi Yowasi ana a Semaya wa ku Gibeya; Yezieli ndi Peleti ana a Azimaveti; Beraka, Yehu wa ku Anatoti,
 ndi Isimaiya wa ku Gibiyoni, munthu wamphamvu mʼgulu la anthu makumi atatu aja, yemwenso anali mtsogoleri wawo; Yeremiya, Yahazieli, Yohanani, Yozabadi wa ku Gederi,
+ndi Isimaiya wa ku Gibiyoni, munthu wamphamvu mʼgulu la anthu makumi atatu aja, yemwenso anali mtsogoleri wawo; Yeremiya, Yahazieli, Yohanani, Yozabadi wa ku Gederi,
 Eluzai, Yerimoti, Bealiya, Semariya ndi Sefatiya Mharufi;
 Elikana, Isiya, Azareli, Yowezeri ndi Yasobeamu a ku banja la Kora;
 ndi Yowela ndi Zebadiya ana a Yerohamu wa ku Gedori.
@@ -10762,7 +10763,6 @@ Ndipo kuchokera kummawa kwa Yorodani, anthu a fuko la Rubeni, Gadi ndi theka la 
 Onsewa anali anthu odziwa kumenya nkhondo amene anadzipereka ku magulu awo. Iwo anabwera ku Hebroni ali otsimikiza kudzamuyika Davide kukhala mfumu ya Aisraeli. Aisraeli ena onse anali ndi mtima umodzinso womuyika Davide kukhala mfumu.
 Anthuwa anakhala ndi Davide masiku atatu akudya ndi kumwa pakuti mabanja awo anawapatsa zakudya.
 Komanso anthu oyandikana nawo ochokera ku Isakara, Zebuloni ndi Nafutali anabweretsa zakudya pa abulu, ngamira, nyulu ndi ngʼombe. Panali ufa wambiri, makeke ankhuyu, ntchintchi za mphesa, vinyo, mafuta, ngʼombe, nkhosa ndi mbuzi, popeza munali chimwemwe mu Israeli.
-
 Davide anakambirana ndi akuluakulu ake, atsogoleri a anthu 1,000 ndi atsogoleri a anthu 100.
 Ndipo anati kwa gulu lonse la Israeli, “Ngati kukukomerani komanso ngati chili chifuniro cha Yehova Mulungu wathu, tiyeni titumize uthenga kulikonse kumene kuli abale athu ena onse ku dziko lonse la Israeli ndiponso kwa ansembe ndi Alevi amene ali nawo mʼmidzi yawo ndi madera odyetsera ziweto, kuti abwere adzakhale nafe.
 Tiyeni tibweretsenso Bokosi la Mulungu wathu kuno kwathu, pakuti nthawi ya Sauli sitinafunse za bokosili.”
@@ -11214,7 +11214,6 @@ Solomoni anasonkhanitsa magaleta ndi akavalo; anali ndi magaleta 1,400 ndi akava
 Mfumu inasandutsa siliva ndi golide kukhala ngati miyala wamba mu Yerusalemu. Inasandutsanso mkungudza kukhala wochuluka ngati mitengo ya mkuyu ya ku zigwa.
 Solomoni amagula akavalo ku Igupto ndi Kuwe pakuti anthu amalonda a mfumu amakawagula ku Kuwe.
 Anthu ankagula galeta ku Igupto pa mtengo wa masekeli asiliva 600 ndipo kavalo pa mtengo wa ndalama zasiliva 150. Iwo ankazigulitsanso kwa mafumu onse a Ahiti ndi a Aramu.
-
 Solomoni anatsimikiza zoti amange Nyumba ya Dzina la Yehova ndi nyumba yake yaufumu.
 Iye analemba ntchito anthu 70,000 onyamula katundu ndi anthu 80,000 okumba miyala ku mapiri ndiponso akapitawo 3,600 oyangʼanira anthuwo.
 Solomoni anatumiza uthenga uwu kwa Hiramu mfumu ya ku Turo: “Munditumizire mitengo ya mkungudza monga munachitira ndi abambo anga pamene munawatumizira mitengo ya mkungudza yomangira nyumba yaufumu yokhalamo.
@@ -11232,6 +11231,7 @@ amene amayi ake anali wochokera ku Dani ndipo abambo ake anali a ku Turo. Iye an
 “Tsono mbuye wanga tumizirani antchito anu tirigu ndi barele, mafuta a olivi ndi vinyo zimene mwalonjeza,
 ndipo ife tidzadula mitengo yonse imene mukuyifuna kuchokera ku Lebanoni ndipo tidzayimanga pamodzi ndi kuyiyadamitsa pa madzi mpaka ku Yopa. Ndipo inu mudzatha kuyitenga mpaka ku Yerusalemu.”
 Solomoni anawerenga alendo onse amene anali mu Israeli, potsatira chiwerengero chimene abambo ake Davide anachita ndipo panapezeka kuti analipo anthu 153,600.
+Iye anayika anthu 70,000 kuti akhale onyamula katundu ndi anthu 80,000 kuti akhale ophwanya miyala mʼmapiri, anthu 3,600 anawayika kukhala akapitawo oyangʼanira anthu pa ntchitoyo.
 Pamenepo Solomoni anayamba kumanga Nyumba ya Yehova mu Yerusalemu pa Phiri la Moriya, pamene Yehova anaonekera Davide abambo ake. Panali pabwalo lopunthirapo tirigu la Arauna Myebusi, malo amene anapereka Davide.
 Iye anayamba kumanga pa tsiku lachiwiri la mwezi wachiwiri mʼchaka chachinayi cha ulamuliro wake.
 Maziko amene Solomoni anayika pomanga Nyumba ya Mulungu ndi awa: Mulitali munali mamita 27, mulifupi munali mamita asanu ndi anayi (potsata miyeso yakale).
@@ -11478,7 +11478,6 @@ Abiya anathamangitsa Yeroboamu ndipo anamulanda mizinda ya Beteli, Yesana, ndi E
 Yeroboamu sanapezenso mphamvu nthawi ya Abiya. Ndipo Yehova anamukantha nafa.
 Koma Abiya mphamvu zake zinakula. Iye anakwatira akazi 14 ndipo anali ndi ana aamuna 22 ndi ana aakazi 16.
 Zina ndi zina zokhudza Abiya, zimene anachita ndi zimene anayankhula, zinalembedwa mʼbuku la mbiri ya mneneri Ido.
-
 Tsono Abiya anamwalira ndipo anayikidwa mʼmanda mu mzinda wa Davide. Asa mwana wake anakhala mfumu mʼmalo mwake ndipo pa masiku ake, dziko linakhala pa mtendere kwa zaka khumi.
 Asa anachita zabwino ndi zolungama pamaso pa Yehova Mulungu wake.
 Iye anachotsa maguwa achilendo ndi malo opembedzerapo mafano, anaphwanya zipilala za miyala yachipembedzo ndi kugwetsa mafano a Asera.
@@ -11493,6 +11492,7 @@ Kenaka Asa anafuwulira Yehova Mulungu wake ndipo anati “Yehova palibe wina wof
 Yehova anakantha Akusi pamaso pa Asa ndi Ayuda. Akusi anathawa,
 ndipo Asa ndi ankhondo ake anawathamangitsa mpaka ku Gerari. Gulu lonse lalikulu lija la Akusi linaphedwa. Sanapezeke mmodzi wamoyo pakati pawo. Iwo anakanthidwa pamaso pa Yehova ndi asilikali ake. Anthu a ku Yuda anatenga katundu wambiri olanda ku nkhondo.
 Iwo anawononga midzi yonse yozungulira Gerari pakuti mantha aakulu wochokera kwa Yehova anagwera anthuwo. Analanda katundu wa midzi yonse, popeza kunali katundu wambiri kumeneko.
+Anakathiranso nkhondo misasa ya anthu oweta ziweto ndipo anatenga nkhosa zambiri, mbuzi ndi ngamira. Atatero anabwerera ku Yerusalemu.
 Mzimu wa Mulungu unabwera pa Azariya mwana wa Odedi.
 Iye anapita kukakumana ndi Asa ndipo anati kwa iye, “Tandimverani, inu Asa ndi Ayuda onse ndi Benjamini. Yehova ali ndi inu, inunso mukakhala naye. Ngati inu mumufunafuna Iye mudzamupeza, koma ngati mumusiya, Iye adzakusiyani.
 Kwa nthawi yayitali Israeli anali wopanda Mulungu weniweni, wopanda wansembe wophunzitsa ndi wopanda malamulo.
@@ -12362,12 +12362,6 @@ Motsatana nawo, Zadoki mwana wa Imeri anakonza chigawo china choyangʼanana ndi 
 Hananiya mwana wa Selemiya ndiponso Hanuni mwana wachisanu ndi chimodzi wa Zalafi anakonza chigawo china. Motsatana naye, Mesulamu mwana wa Berekiya anakonza chigawo choyangʼanana ndi chipinda chake.
 Motsatana naye, Malikiya mmodzi mwa amisiri a golide anakonza chigawo china mpaka ku nyumba ya atumiki a ku Nyumba ya Mulungu ndiponso ku nyumba ya anthu amalonda moyangʼanana ndi chipata cha Mifikade ndiponso mpaka pa chipinda chapamwamba chapangodya.
 Ndipo pakati pa chipinda chapamwamba chapangodya ndi Chipata cha Nkhosa anakonza ndi amisiri a golide ndi anthu amalonda.
-
-
-
-
-
-
 Sanibalati atamva kuti tikumanganso khoma anapsa mtima nayamba kuseka ndi kunyogodola Ayuda kwambiri.
 Ndipo anayankhula pamaso pa abale ake ndi asilikali a Samariya kuti, “Kodi Ayuda ofowokawa akuchita chiyani? Kodi iwo nʼkumanganso khoma? Kodi adzaperekanso nsembe? Kodi adzatsiriza ntchitoyi tsiku limodzi? Kodi adzachita kutenga miyala yakale ija ndi mmene inapseramo?”
 Tobiya wa ku Amoni, amene anali naye anati, “Chimene akumangacho ngati nkhandwe itakwerapo, itha kugwetsa khoma lawolo!”
@@ -12385,6 +12379,12 @@ Popeza anthu ankachita mantha, tsono ndinawawuza anthu olemekezeka, akuluakulu n
 Adani athu atamva kuti ife tadziwa za chiwembu chawo, anadziwanso kuti Yehova walepheretsa zimene ankafuna kutichita. Choncho tinabwerera aliyense ku ntchito yake yomanga khoma.
 Kuyambira tsiku limenelo mpaka mʼtsogolo mwake, theka la antchito anga linkagwira ntchito, pamene theka linalo limatenga mikondo, zishango, mauta ndi kuvala malaya azitsulo. Akuluakulu ankalimbikitsa Ayuda onse
 amene ankamanga khoma. Anthu onyamula zinyalala aja ankagwira ntchito ndi dzanja limodzi, dzanja linali atanyamula chida chankhondo.
+Mʼmisiri aliyense ankamangirira lupanga lake mʼchiwuno mwake akamagwira ntchito. Koma munthu woyimba lipenga anali pambali panga nthawi zonse.
+Ndipo ine ndinati kwa anthu olemekezeka ndi anthu ena onse, “Ntchitoyi ndi yayikulu ndipo ili padera lalikulu ndipo ifeyo takhala motayanatayana kwambiri pa khoma.
+Tsono kulikonse kumene muliko, mukamva kulira kwa lipenga bwerani mudzasonkhane kumene kuli ine kuno. Mulungu wathu adzatimenyera nkhondo.”
+Choncho enafe tinapitiriza kugwira ntchito, pamene theka lina linkanyamula mikondo kuyambira mʼbandakucha mpaka nyenyezi zitaoneka.
+Pa nthawi imeneyo ndinawuzanso anthuwo kuti, “Aliyense pamodzi ndi wantchito wake agone mu Yerusalemu kuti tikhale ndi otilondera usiku ndi kuti masana tizigwira ntchito.”
+Choncho ine, anzanga, antchito anga, ndi anthu otiteteza amene ankanditsata panalibe ndi mmodzi yemwe anavula zovala zake pogona. Aliyense anasunga chida chake chankhondo pambali pake.
 Tsono anthu ena ndi akazi awo anayamba kudandaula kwambiri chifukwa cha Ayuda anzawo.
 Ena ankanena kuti, “Ife ndi ana athu aamuna ndi aakazi, tilipo ochuluka kwambiri. Choncho tikufuna tirigu kuti tidye ndi kukhala ndi moyo.”
 Panali ena amene ankanena kuti, “Ife tikuchita kupereka minda yathu, mitengo yathu ya mphesa ndi nyumba zathu ngati chikole kuti tipeze tirigu chifukwa njala yakula.”
@@ -12490,11 +12490,11 @@ Iwowa anafufuzafufuza mayina awo mʼbuku la mibado ya mabanja awo ndipo sanapeze
 Choncho bwanamkubwa anawawuza anthuwo kuti asamadye nawo chakudya china chilichonse choperekedwa kwa Mulungu mpaka patapezeka wansembe wodziwa kugwiritsa bwino ntchito ya Urimu ndi Tumimu.
 Chiwerengero chonse cha anthuwa chinali 42,360.
 Kuwonjezera pamenepa panali antchito awo aamuna ndi aakazi 7,337 ndiponso anthu aamuna ndi aakazi oyimba nyimbo okwanira 245.
-Panali akavalo 736, abulu angʼonoangʼono 245.
-Ngamira zawo zinalipo 435 ndipo abulu analipo 6,720.
+Panali akavalo 736, abulu angʼonoangʼono 245. Ngamira zawo zinalipo 435 ndipo abulu analipo 6,720.
 Atsogoleri ena a mabanja anapereka mphatso zothandizira ntchito. Bwanamkubwa anapereka ku thumba losungira chuma, ndalama zagolide za makilogalamu asanu ndi atatu, mabeseni makumi asanu ndi zovala za ansembe 530.
 Atsogoleri ena amabanja anapereka ku thumba losungira chuma ndalama zagolide zokwana makilogalamu 168, ndiponso ndalama za siliva zokwana makilogalamu 1,250.
 Anthu ena onse otsala anapereka ndalama zagolide zokwana makilogalamu 168, ndalama za siliva zokwana makilogalamu 140, ndiponso zovala za ansembe 67.
+Choncho ansembe, Alevi, alonda a Nyumba ya Mulungu, anthu oyimba nyimbo, ena mwa anthu wamba, ogwira ntchito ku Nyumba ya Mulungu pamodzi ndi Aisraeli ena onse ankakhala mʼmizinda yawo. Pofika mwezi wachisanu ndi chiwiri Aisraeli onse anali atakhazikika mʼmizinda yawo.
 Anthu onse anasonkhana ngati munthu mmodzi pabwalo limene lili patsogolo pa Chipata cha Madzi. Iwo anawuza mlembi Ezara kuti abwere ndi buku la malamulo a Mose limene Yehova anapereka kwa Aisraeli.
 Choncho pa tsiku loyamba la mwezi wachisanu ndi chiwiri wansembe Ezara, anabwera ndi buku la malamulo ku msonkhano wa amuna, akazi ndi ana onse amene ankatha kumvetsa zinthu bwino.
 Choncho Ezara anawerenga bukulo atayangʼana bwalo la Chipata cha Madzi kuyambira mmawa mpaka masana pamaso pa amuna, akazi ndi onse amene ankamvetsa bwino zinthu. Ndipo anthu onse anatchera khutu kuti amve malamulowo.
@@ -12550,6 +12550,7 @@ Ndipotu mafumu athu, atsogoleri athu, ansembe athu ndi makolo athu sanatsatire m
 Ngakhale ankadzilamulira okha, nʼkumalandira zabwino zochuluka mʼdziko lalikulu ndi lachonde limene munawapatsa, koma iwo sanakutumikireni kapena kusiya ntchito zawo zoyipa.
 “Tsono, taonani! Ife lero ndife akapolo, ndife akapolo mʼdziko limene munapereka kwa makolo athu kuti azidya zipatso zake ndi zabwino zake zonse.
 Tsono chifukwa cha machimo athu, mafumu amene munawayika kuti azitilamulira angodzilemeretsa ndi chuma chambiri cha dzikoli. Iwo ali ndi mphamvu zolamulira matupi athu ndi ngʼombe zathu momwe afunira. Zedi, ife tili mʼmavuto aakulu.”
+“Chifukwa cha zonsezi, ife tikuchita mgwirizano wokhazikika, pochita kulemba, ndipo atsogoleri athu, Alevi athu ndi ansembe athu asindikiza chidindo chawo pa mgwirizanowo.”
 Amene anasindikiza chidindo anali awa: Nehemiya, bwanamkubwa uja, mwana wa Hakaliya. Zedekiya,
 Seraya, Azariya, Yeremiya
 Pasuri, Amariya, Malikiya,
@@ -12589,7 +12590,6 @@ Ndalamayi izithandiza kulipirira buledi wa pa tebulo, chopereka cha chakudya cha
 “Ndiponso ku zipinda za Nyumba ya Mulungu wathu, kwa ansembe tidzaperekanso mtanda wathu wa buledi wa ufa ndi mphatso zina monga zipatso za mtengo uliwonse, vinyo ndi mafuta. Tidzaperekanso kwa alevi chakhumi cha mbewu zathu pakuti alevi ndiwo amasonkhanitsa chakhumi mʼmidzi yathu yonse.
 Wansembe, mdzukulu wa Aaroni azikhala pamodzi ndi Alevi pamene akulandira chakhumi. Ndipo Alevi azibwera ndi chakhumicho ku nyumba ya Mulungu wathu, kuzipinda zosungiramo chuma.”
 Choncho Israeli, kuphatikiza zidzukulu za Alevi, azipititsa zopereka za tirigu, vinyo ndi mafuta ku zipinda zosungiramo katundu wopatulika, komanso kokhala ansembe amene akutumikira pamodzi ndi alonda a ku Nyumba ya Mulungu ndi anthu oyimba nyimbo. “Kwambiri ife sitidzaleka kusamala Nyumba ya Mulungu.”
-
 Nthawi imeneyo atsogoleri a anthu ankakhala ku Yerusalemu. Tsono anthu ena onse anachita maere kuti apeze munthu mmodzi pa anthu khumi aliwonse kuti azikhala ku Yerusalemu, mzinda wopatulika. Anthu asanu ndi anayi otsalawo ankakhala mʼmidzi yawo.
 Anthu anayamikira onse amene anadzipereka kuti azikhala mu Yerusalemu.
 Aisraeli wamba, ansembe, Alevi, ogwira ntchito ku Nyumba ya Mulungu ndiponso zidzukulu za antchito a Solomoni ankakhala mʼmidzi yawo, aliyense mu dera lake. Koma atsogoleri a chigawo cha Yuda anali atakhazikika mu Yerusalemu.
@@ -13890,14 +13890,6 @@ Imagona pa tsinde pa zitsamba za mipeta, imabisala mʼbango ndiponso pa thawale.
 Imaphimbika ndi mthunzi wazitsamba za mipeta; imazunguliridwa ndi misondozi ya mu mtsinje.
 Madzi a mu mtsinje akakokoma, sichita mantha, iyo sitekeseka, ngakhale madzi a mu Yorodani afike mʼkhosi mwake.
 Kodi alipo amene angathe kukola mvuwu ndi mbedza kapena kuyikola mu msampha?
-
-
-
-
-
-
-
-
 “Kodi ungathe kukoka ngʼona ndi mbedza ya nsomba kapena kukanikiza lilime lake pansi ndi chingwe?
 Kodi ungathe kumanga chingwe mʼmphuno mwake, kapena kubowola nsagwada zake ndi mbedza?
 Kodi ngʼonayo idzakupempha kuti uyichitire chifundo? Kodi idzakuyankhula ndi mawu ofatsa?
@@ -13924,6 +13916,14 @@ Minyewa ya thupi lake ndi yolumikizana ndipo ndi yokhwima kwambiri ndi yolimba.
 Pachifuwa pake ndi powuma ngati mwala, ndi pa gwaa, ngati mwala wamphero.
 Ngʼonayo ikangovuwuka, ndi anthu amphamvu omwe amaopa; amabwerera mʼmbuyo, kuthawa.
 Ngakhale ikanthidwe ndi lupanga, lupangalo silichita kanthu, ngakhale mkondo, muvi ndi nthungo, zonse zimalephera.
+Chitsulo imachiyesa ngati phesi chabe ndi mkuwa ngati chikuni chowola.
+Muvi sungathe kuyithawitsa, miyala imene ayilasa nayo imangoyinyenyanyenya.
+Zibonga zimakhala ngati ziputu; imangoseka pamene akuyibaya ndi nthungo.
+Mamba a ku mimba kwake ali ngati chopunthira chakunthwa ndipo imasiya mkukuluzi mʼmatope ngati galeta lopunthira tirigu.
+Imagadutsa madzi ozama ngati madzi a mʼnkhali, imachititsa nyanja kuti iwire ngati mbiya yoyengera mafuta.
+Kumbuyo kwake imasiya nthubwitubwi zambee, kotero kuti munthu angaganize kuti nyanja yachita imvi.
+Pa dziko lapansi palibe china chofanana nacho, nʼcholengedwa chopanda mantha.
+Chimanyoza nyama zina zonse; icho chija ndi mfumu ya nyama zonse.”
 Pamenepo Yobu anayankha Yehova kuti,
 “Ndikudziwa kuti Inu mungathe kuchita zinthu zonse; chimene mufuna kuchita wina sangaletse konse.
 Munandifunsa kuti, ‘Kodi ndiwe yani amene ukufuna kusokoneza uphungu wanga ndi mawu opanda nzeru? Zoonadi ndinayankhula zimene sindinazimvetse, zinthu zodabwitsa kwambiri kwa ine zimene sindinazidziwe.
@@ -13959,6 +13959,7 @@ Iweyo udzawalamulira ndi ndodo yaufumu yachitsulo; udzawaphwanya zidutswazidutsw
 Kotero, inu mafumu, chenjerani; chenjezedwani, inu olamulira a dziko lapansi.
 Tumikirani Yehova mwa mantha ndi kukondwerera ulamuliro wake monjenjemera.
 Mpsopsoneni mwanayo kuti angakwiye; kuti mungawonongedwe mʼnjira zanu, pakuti ukali wake utha kuuka mʼkanthawi kochepa. Odala ndi onse amene amathawira kwa Iye.
+
 Inu Yehova, achulukadi adani anga! Achulukadi amene andiwukira!
 Ambiri akunena za ine kuti, “Mulungu sadzamupulumutsa.” Sela
 Koma Inu Yehova, ndinu chishango chonditeteza, Inu mwandiveka ulemerero ndipo mwanditukula.
@@ -14049,7 +14050,6 @@ Oyipa amabwerera ku manda, mitundu yonse imene imayiwala Mulungu.
 Koma osowa sadzayiwalika nthawi zonse, kapena chiyembekezo cha ozunzika kutayika nthawi zonse.
 Dzukani Inu Yehova, musalole munthu kuti apambane; mitundu yonse iweruzidwe pamaso panu.
 Akantheni ndi mantha aakulu, Inu Yehova; mitundu idziwe kuti iwo ndi anthu wamba. Sela
-
 Nʼchifukwa chiyani Yehova mwayima patali? Chifukwa chiyani mukudzibisa nokha pa nthawi ya mavuto?
 Mwa kunyada kwake munthu woyipa asaka wofowoka, amene akodwa mʼnjira zimene iye wakonza.
 Iye amatamandira zokhumba za mu mtima wake; amadalitsa aumbombo ndi kuchitira chipongwe Yehova.
@@ -14075,6 +14075,7 @@ Yehova ali mʼNyumba yake yoyera; Yehova ali pa mpando wake waufumu kumwamba. Iy
 Yehova amayesa olungama, koma moyo wake umadana ndi oyipa, amene amakonda zachiwawa.
 Iye adzakhuthulira pa oyipa makala amoto ndi sulufule woyaka; mphepo yotentha idzakhala yowayenera.
 Pakuti Yehova ndi wolungama, Iye amakonda chilungamo; ndipo anthu olungama adzaona nkhope yake.
+
 Thandizeni Yehova pakuti palibe munthu wokhulupirika; okhulupirika akusowa pakati pa anthu.
 Aliyense amanamiza mʼbale wake; ndi pakamwa pawo pabodza amayankhula zachinyengo.
 Inu Yehova tsekani milomo yonse yachinyengo ndi pakamwa paliponse podzikuza.
@@ -14088,8 +14089,7 @@ Mpaka liti Yehova? Kodi mudzandiyiwala mpaka kalekale? Mpaka liti mudzandibisira
 Ndidzalimbana ndi maganizo anga ndi kukhala ndi chisoni mu mtima mwanga tsiku lililonse mpaka liti? Mpaka liti adani anga adzandipambana?
 Ndiyangʼaneni ndi kundiyankha, Inu Yehova Mulungu wanga. Walitsani maso anga kuti ndingafe;
 mdani wanga adzati, “Ndamugonjetsa,” ndipo adani anga adzakondwera pamene ine ndagwa.
-Koma ndikudalira chikondi chanu chosasinthika; mtima wanga umakondwera ndi chipulumutso chanu.
-Ine ndidzayimbira Yehova pakuti wandichitira zokoma.
+<range>
 Chitsiru chimati mu mtima mwake, “Kulibe Mulungu.” Oterewa ndi oyipa ndipo ntchito zawo ndi zonyansa; palibe amene amachita zabwino.
 Yehova kumwamba wayangʼana pansi, kuyangʼana anthu onse kuti aone ngati alipo wina wanzeru, amene amafunafuna Mulungu.
 Onse atembenukira kumbali, onse pamodzi asanduka oyipa; palibe amene amachita zabwino, palibiretu ndi mmodzi yemwe.
@@ -14128,6 +14128,7 @@ Iwo ali ngati mkango wofuna nyama; ngati mkango waukulu wokhala mobisala.
 Dzukani Yehova, mulimbane nawo ndipo muwagwetse pansi; landitseni kuchoka kwa oyipa ndi lupanga lanu.
 Inu Yehova, pulumutseni ndi dzanja lanu kwa anthu otere, kwa anthu a dziko lino amene mphotho yawo ili mʼmoyo uno. Inu mumaletsa njala kwa amene asangalatsidwa nanu; ana awo aamuna ali ndi zinthu zambiri, ndipo iwo amasunga chuma cha ana awo.
 Ndipo ine mʼchilungamo ndidzaona nkhope yanu; pamene ndidzadzuka, ndidzakondwera kwambiri poonana nanu.
+
 Davide anati: Ine ndimakukondani Inu Yehova, mphamvu zanga.
 Yehova ndiye thanthwe langa, chitetezo changa ndi mpulumutsi wanga; Mulungu wanga ndi thanthwe langa mʼmene ndimathawiramo. Chishango changa ndi ndodo yachipulumutso changa, ndi linga langa.
 Ndimayitana Yehova amene ndi woyenera matamando, ndipo ndapulumutsidwa kwa adani anga.
@@ -14249,7 +14250,6 @@ pakuti ulamuliro ndi wake wa Yehova ndipo Iye amalamulira anthu a mitundu yonse.
 Anthu olemera onse a dziko lapansi adzachita phwando ndi kulambira; onse amene amapita ku fumbi adzagwada pamaso pake; iwo amene sangathe kudzisunga okha ndi moyo.
 Zidzukulu zamʼtsogolo zidzamutumikira Iye; mibado ya mʼtsogolo idzawuzidwa za Ambuye.
 Iwo adzalengeza za chilungamo chake kwa anthu amene pano sanabadwe pakuti Iye wachita zimenezi.
-
 Yehova ndiye mʼbusa wanga, sindidzasowa kanthu.
 Amandigoneka pa msipu wobiriwira, amanditsogolera ku madzi akumwa abwino,
 amatsitsimutsa moyo wanga. Amanditsogolera mʼnjira zachilungamo chifukwa cha dzina lake.
@@ -14334,6 +14334,7 @@ Liwu la Yehova limagwedeza chipululu; Yehova amagwedeza chipululu cha Kadesi.
 Liwu la Yehova limapindapinda mibawa ndi kuyeretsa nkhalango. Ndipo mʼNyumba mwake onse amafuwula kuti, “Ulemerero!”
 Yehova amakhala pamwamba pa madzi osefukira, Yehova ndiye mfumu kwamuyaya.
 Yehova amapereka mphamvu kwa anthu ake; Yehova amadalitsa anthu ake ndi mtendere.
+
 Ndidzakukwezani Yehova, chifukwa mwanditulutsa kwakuya, ndipo simunalole kuti adani anga akondwere pa ine.
 Inu Yehova Mulungu wanga ndinapempha kwa Inu thandizo ndipo Inu munandichiritsa.
 Inu Yehova, munanditulutsa ku manda, munandisunga kuti ndisatsalire mʼdzenje.
@@ -14371,7 +14372,6 @@ Matamando akhale kwa Yehova, pakuti anaonetsa chikondi chake chodabwitsa kwa ine
 Ndili mʼnkhawa zanga ndinati, “Ine ndachotsedwa pamaso panu!” Komabe Inu munamva kupempha chifundo kwanga pamene ndinapempha thandizo kwa Inu.
 Kondani Yehova oyera mtima ake onse! Yehova amasunga wokhulupirika koma amalanga kwathunthu anthu odzikuza.
 Khalani ndi nyonga ndipo limbani mtima, inu nonse amene mumayembekezera Yehova.
-
 Ngodala munthu amene zolakwa zake zakhululukidwa; amene machimo ake aphimbidwa.
 Ngodala munthu amene machimo ake Yehova sawawerengeranso pa iye ndipo mu mzimu mwake mulibe chinyengo.
 Pamene ndinali chete, mafupa anga anakalamba chifukwa cha kubuwula kwanga tsiku lonse.
@@ -14405,6 +14405,7 @@ kuwawombola iwo ku imfa ndi kuwasunga ndi moyo nthawi ya njala.
 Ife timadikira kwa Yehova mwachiyembekezo; Iye ndiye thandizo lathu ndi chishango chathu.
 Mwa Iye mitima yathu imakondwera, pakuti ife timadalira dzina lake loyera.
 Chikondi chanu chosatha chikhale pa ife Inu Yehova, pamene tikuyembekeza kwa Inu.
+
 Ndidzayamika Yehova nthawi zonse; matamando ake adzakhala pa milomo yanga nthawi zonse.
 Moyo wanga udzanyadira Yehova; anthu osautsidwa amve ndi kukondwera.
 Lemekezani Yehova pamodzi ndi ine; tiyeni pamodzi tikuze dzina lake.
@@ -14427,7 +14428,6 @@ Munthu wolungama atha kukhala ndi mavuto ambiri, Koma Yehova amamulanditsa ku ma
 Iye amateteza mafupa ake onse, palibe limodzi la mafupawo limene lidzathyoledwa.
 Choyipa chidzapha anthu oyipa; adani a olungama adzapezeka olakwa.
 Yehova amawombola atumiki ake; aliyense amene amathawira kwa Iye sadzapezeka wolakwa.
-
 Inu Yehova, mulimbane nawo amene akulimbana nane; mumenyane nawo amene akumenyana nane.
 Tengani chishango ndi lihawo; dzukani ndipo bwerani mundithandize.
 Tengani mkondo ndi nthungo, kulimbana ndi iwo amene akundithamangitsa. Uzani moyo wanga kuti, “Ine ndine chipulumutso chako.”
@@ -14456,6 +14456,7 @@ Musalole kuti aganize kuti, “Amati atani, zachitika monga momwe timafunira!”
 Onse amene amakondwera ndi masautso anga achite manyazi ndi kusokonezeka. Onse amene amadzikweza kufuna kundipambana, avekedwe manyazi ndi mnyozo ngati zovala.
 Koma amene amakondwera chifukwa chakuti ndine wosalakwa, afuwule mwachimwemwe ndi chisangalalo. Nthawi zonse azinena kuti, “Yehova akwezeke, Iye amene amakondwera ndi kupeza bwino kwa mtumiki wake.”
 Pakamwa panga padzayankhula za chilungamo chanu ndi za matamando anu tsiku lonse.
+
 Uthenga uli mu mtima mwanga wonena za kuchimwa kwa munthu woyipa: Mu mtima mwake mulibe kuopa Mulungu.
 Pakuti iye mʼkuona kwake amadzinyenga yekha kwambiri, sazindikira kapena kudana ndi tchimo lake.
 Mawu a pakamwa pake ndi oyipa ndi achinyengo; iyeyo waleka kukhala wanzeru ndi kuchita zabwino.
@@ -14468,7 +14469,6 @@ Pakuti kwa Inu kuli kasupe wamoyo; mʼkuwala kwanu ifenso timaona kuwala.
 Pitirizani chikondi chanu pa iwo amene amakudziwani, chilungamo chanu kwa olungama mtima.
 Musalole kuti phazi la wodzikuza libwere kulimbana nane, kapena dzanja la oyipa kundithamangitsa.
 Onani momwe ochita zoyipa agonera atagwa, aponyeni pansi, kuti asathe kudzukanso!
-
 Usamavutike chifukwa cha anthu oyipa kapena kuchitira nsanje amene akuchita cholakwa;
 pakuti monga udzu iwo adzafota msanga, ngati mbewu zobiriwira adzanyala msanga.
 Khulupirira Yehova ndipo uzichita zabwino; khazikika mʼdziko ndi kutsata zokhulupirika.
@@ -14509,6 +14509,7 @@ Ganizira za munthu wosalakwa, yangʼanitsitsa munthu wolungama; udzaona kuti ali
 Koma anthu ochimwa adzawonongeka; iwowo pamodzi ndi zidzukulu zawo zomwe.
 Chipulumutso cha olungama chimachokera kwa Yehova; Iye ndiye linga lawo pa nthawi ya masautso.
 Yehova amawathandiza ndi kuwalanditsa; Iye amawalanditsa kwa oyipa ndi kuwapulumutsa, pakuti amathawira kwa Iye.
+
 Yehova musandidzudzule mutapsa mtima kapena kundilanga muli ndi ukali.
 Pakuti mivi yanu yandilasa, ndipo dzanja lanu latsika ndipo landifikira.
 Chifukwa cha ukali wanu mulibe thanzi mʼthupi langa; mafupa anga alibe mphamvu chifukwa cha tchimo langa.
@@ -14589,12 +14590,12 @@ Koma usana Yehova amalamulira chikondi chake, nthawi ya usiku nyimbo yake ili na
 Ine ndikuti kwa Mulungu Thanthwe langa, “Nʼchifukwa chiyani mwandiyiwala? Nʼchifukwa chiyani ndiyenera kuyenda ndikulira, woponderezedwa ndi mdani?”
 Mafupa anga ali ndi ululu wakufa nawo pamene adani anga akundinyoza, tsiku lonse akunena kuti, “Mulungu wako ali kuti?”
 Bwanji ukumva chisoni, iwe mtima wanga? Chifukwa chiyani ukuvutika chonchi mʼkati mwanga? Khulupirira Mulungu, pakuti ndidzamutamandanso, Iye amene ali thandizo langa ndi Mulungu wanga.
-
 Onetsani kusalakwa kwanga Inu Mulungu; ndipo mundinenere mlandu wanga kutsutsana ndi mtundu wosapembedza; mundilanditse mʼmanja mwa achinyengo ndi anthu oyipa.
 Pajatu Inu Mulungu ndinu mphamvu zanga. Nʼchifukwa chiyani mwandikana ine? Nʼchifukwa chiyani ndiyenera kuyenda ndikulira, woponderezedwa ndi mdani?
 Tumizani kuwunika kwanu ndi choonadi chanu kuti zinditsogolere; mulole kuti zindifikitse ku phiri lanu loyera, kumalo kumene inu mumakhala.
 Ndipo ndidzapita ku guwa lansembe la Mulungu, kwa Mulungu, chimwemwe changa ndi chikondwerero changa. Ndidzakutamandani ndi zeze, Inu Mulungu wanga.
 Nʼchifukwa chiyani uli ndi chisoni iwe moyo wanga? Nʼchifukwa chiyani wakhumudwa iwe mʼkati mwanga? Khulupirira Mulungu, pakuti ndidzamutamandabe Iye, Mpulumutsi wanga ndi Mulungu wanga.
+
 Ife tamva ndi makutu athu, Inu Mulungu; makolo athu atiwuza zimene munachita mʼmasiku awo, masiku akalekalewo.
 Ndi dzanja lanu munathamangitsa mitundu ya anthu ena ndi kudzala makolo athu; Inu munakantha mitundu ya anthu, koma makolo athuwo Inu munawapatsa ufulu.
 Sanalande dziko ndi lupanga lawo, si mkono wawo umene unawabweretsera chigonjetso, koma ndi dzanja lanu lamanja, mkono wanu ndi kuwala kwa nkhope yanu, pakuti munawakonda.
@@ -14697,7 +14698,6 @@ Pakuti sadzatenga kanthu pamodzi naye pamene wamwalira, ulemerero wake sudzapita
 Ngakhale pamene munthuyo ali moyo amadziyesa wodala, ndipo ngakhale atamandidwe pamene zinthu zikumuyendera bwino,
 iyeyo adzakakhala pamodzi ndi mʼbado wa makolo ake, amene sadzaonanso kuwala.
 Munthu amene ali ndi chuma koma wopanda nzeru adzafa ngati nyama yakuthengo.
-
 Wamphamvuyo, Yehova Mulungu, akuyankhula ndi kuyitanitsa dziko lapansi kuyambira kotulukira dzuwa mpaka kumene limalowera.
 Kuchokera ku Ziyoni, mokongola kwambiri Mulungu akuwala.
 Mulungu wathu akubwera ndipo sadzakhala chete; moto ukunyeketsa patsogolo pake, ndipo pomuzungulira pali mphepo yamkuntho
@@ -14721,6 +14721,8 @@ Nthawi zonse umayankhula motsutsana ndi mʼbale wako ndipo umasinjirira mwana wa
 Wachita zimenezi ndipo Ine ndinali chete; umaganiza kuti ndine wofanana nawe koma ndidzakudzudzula ndipo ndidzakutsutsa pamaso pako.
 “Ganizira izi, iwe amene umayiwala Mulungu kuti ndingakukadzule popanda wokupulumutsa:
 Iye amene amapereka nsembe yamayamiko amandilemekeza, ndipo amakonza njira zake kuti ndimuonetse chipulumutso cha Mulungu.”
+
+
 Mundichitire chifundo, Inu Mulungu, molingana ndi chikondi chanu chosasinthika; molingana ndi chifundo chanu chachikulu mufafanize mphulupulu zanga.
 Munditsuke zolakwa zanga zonse ndipo mundiyeretse kuchotsa tchimo langa.
 Pakuti ndikudziwa mphulupulu zanga, ndipo tchimo langa lili pamaso panga nthawi zonse.
@@ -14752,13 +14754,13 @@ Olungama adzaona zimenezi ndi kuchita mantha; adzamuseka nʼkumanena kuti,
 Koma ine ndili ngati mtengo wa olivi wobiriwira bwino mʼnyumba ya Mulungu; ndimadalira chikondi chosatha cha Mulungu kwa nthawi za nthawi.
 Ine ndidzakutamandani kwamuyaya chifukwa cha zimene mwachita; chifukwa cha zimene mwachita; mʼdzina lanu ndidzayembekezera pakuti dzina lanulo ndi labwino. Ndidzakutamandani pamaso pa oyera mtima anu.
 
-
 Chitsiru chimati mu mtima mwake, “Kulibe Mulungu.” Iwo ndi oyipa ndipo njira zawo ndi zonyansa; palibe ndi mmodzi yemwe amene amachita chabwino.
 Mulungu kumwamba amayangʼana pansi pano pa ana a anthu kuti aone ngati alipo wina wanzeru, wofunafuna Mulungu.
 Aliyense wabwerera, iwo onse pamodzi akhala oyipa; palibe ndi mmodzi yemwe amene amachita chabwino, ngakhale mmodzi.
 Kodi anthu ochita zoyipawa adzaphunziradi; anthu amene amadya anthu anga monga mmene anthu amadyera buledi, ndipo sapemphera kwa Mulungu?
 Iwo anali pamenepo atathedwa nzeru ndi mantha aakulu pamene panalibe kanthu kochititsa mantha. Mulungu anamwazamwaza mafupa a anthu amene anakuthirani nkhondo; inuyo munawachititsa manyazi, pakuti Mulungu anawanyoza.
 Ndithu, chipulumutso cha Israeli nʼchochokera ku Ziyoni! Pamene Mulungu adzabwezeretsanso ulemerero wa anthu ake, lolani Yakobo akondwere ndi Israeli asangalale!
+
 
 Pulumutseni Inu Mulungu, mwa dzina lanu; onetsani kuti ndine wosalakwa mwamphamvu yanu.
 Imvani pemphero langa, Inu Mulungu mvetserani mawu a pakamwa panga.
@@ -14767,7 +14769,6 @@ Zoonadi Mulungu ndi thandizo langa; Ambuye ndiye amene amandichirikiza ine.
 Lolani kuti choyipa chifike pa iwo amene amandichita chipongwe; mwa kukhulupirika kwanu awonongeni.
 Ine ndidzapereka nsembe yaufulu kwa Inu; ndidzatamanda dzina lanu, Inu Yehova, pakuti ndi labwino.
 Pakuti Iyeyo wandipulumutsa ku masautso anga onse, ndipo maso anga apenya kupambana kwa pa adani anga.
-
 
 Mvetserani pemphero langa, Inu Mulungu, musakufulatire kupempha kwanga,
 mverani ndipo mundiyankhe. Maganizo anga akundisautsa ndipo ndathedwa nzeru
@@ -14849,6 +14850,7 @@ Iwo amayendayenda kufuna chakudya ndipo amawuwa ngati sanakhute.
 Koma ine ndidzayimba za mphamvu yanu, mmawa ndidzayimba zachikondi chanu; pakuti ndinu linga langa, pothawirapo panga mʼnthawi ya mavuto.
 Inu mphamvu yanga, ndiyimba matamando kwa inu; Inu Mulungu, ndinu linga langa, Mulungu wanga wachikondi.
 
+
 Inu Mulungu mwatikanatu ife, ndipo mwatiwonongera otiteteza. Inu mwatikwiyira, tsopano tibwezeretseni mwakale!
 Inu mwagwedeza dziko ndipo mwalingʼamba, konzani mingʼalu yake pakuti ikugwedezeka kwambiri.
 Inu mwaonetsa anthu anu nthawi za mavuto; inu mwatipatsa vinyo amene watichititsa kudzandira.
@@ -14861,7 +14863,6 @@ Adzandifikitse ndani ku mzinda wotetezedwa? Ndani adzanditsogolera ku Edomu?
 Kodi si Inu Mulungu, Inu amene mwatikana ife ndipo simutuluka pamodzi ndi magulu athu ankhondo.
 Tipatseni chithandizo kuti tilimbane ndi mdani wathu, pakuti thandizo lochokera kwa munthu ndi lopanda phindu.
 Chifukwa cha Mulungu, ife tidzapeza chipambano ndipo tidzapondaponda adani athu.
-
 
 Imvani kulira kwanga, Inu Mulungu; mvetserani pemphero langa.
 Kuchokera ku malekezero a dziko lapansi ine ndimayitana Inu ndimayitana pomwe mtima wanga ukufowoka; tsogolereni ku thanthwe lalitali kuposa ineyo.
@@ -14921,7 +14922,6 @@ Mwadzaza nthaka yake ndi madzi ndi kusalaza migula yake, mwayifewetsa ndi mvula 
 Inu mumaveka chaka ndi zinthu zochuluka, ndipo ngolo zanu zimasefukira ndi zinthu zochuluka.
 Malo a udzu a mʼchipululu amasefukira; mapiri avekedwa ndi chisangalalo.
 Madambo akutidwa ndi zoweta ndi zigwa zavekedwa ndi tirigu; izo pamodzi zikufuwula ndi kuyimba mwachimwemwe.
-
 Fuwulani kwa Mulungu ndi chimwemwe, dziko lonse lapansi!
 Imbani ulemerero wa dzina lake; kumutamanda kwake kukhale kwaulemerero.
 Nenani kwa Mulungu, “Ntchito zanu ndi zoopsa ndithu! Mphamvu yanu ndi yayikulu kwambiri kotero kuti adani anu amawerama pamaso panu.
@@ -14942,6 +14942,7 @@ Ndinafuwula kwa Iye ndi pakamwa panga, matamando ake anali pa lilime panga.
 Ndikanasekerera tchimo mu mtima mwanga Ambuye sakanamvera;
 koma ndithu Mulungu wamvetsera ndipo watchera khutu ku mawu a kupempha kwanga.
 Matamando akhale kwa Mulungu amene sanakane pemphero langa kapena kuletsa chikondi chake pa ine!
+
 Yehova atikomere mtima ndi kutidalitsa, achititse kuti nkhope yake itiwalire.
 Kuti njira zanu zidziwike pa dziko lapansi, chipulumutso chanu pakati pa mitundu yonse.
 Mitundu ya anthu ikutamandeni Inu Mulungu; mitundu yonse ya anthu ikutamandeni.
@@ -15028,7 +15029,6 @@ Iwo amene akufunafuna moyo wanga achititsidwe manyazi ndi kusokonezedwa; onse am
 Onse amene akunena kwa ine kuti, “Aha, aha,” abwerere chifukwa cha manyazi awo.
 Koma onse amene akufunafuna Inu akondwere ndi kusangalala mwa Inu; iwo amene amakonda chipulumutso chanu nthawi zonse anene kuti, “Mulungu akuzike!”
 Koma ine ndine wosauka ndi wosowa; bwerani msanga kwa ine Inu Mulungu. Inu ndinu thandizo langa ndi momboli wanga; Inu Yehova musachedwe.
-
 Mwa Inu Yehova ine ndathawiramo; musalole kuti ndichititsidwe manyazi.
 Mundilanditse ndi kundipulumutsa mwa chilungamo chanu, mutchere khutu lanu ndi kundipulumutsa.
 Mukhale thanthwe langa lothawirapo, kumene ine nditha kupita nthawi zonse; lamulani kuti ndipulumuke, pakuti Inu ndinu thanthwe langa ndi linga langa.
@@ -15124,6 +15124,7 @@ Mukumbukire pangano lanu, pakuti malo obisika a mʼdziko asanduka mochitira zach
 Musalole kuti osautsidwa abwerere mwamanyazi; osauka ndi osowa atamande dzina lanu.
 Dzukani Inu Mulungu ndipo dzitetezeni pa mlandu; kumbukirani momwe opusa akukunyozerani tsiku lonse.
 Musalekerere phokoso la otsutsana nanu, chiwawa cha adani anu, chimene chikumveka kosalekeza.
+
 Tikuthokoza Inu Mulungu, tikuthokoza, pakuti dzina lanu lili pafupi nafe, anthutu amafotokoza za ntchito zanu zodabwitsa.
 Mumati, “Ine ndimayika nthawi yoyenera, ndine amene ndimaweruza mwachilungamo.
 Pamene dziko lapansi ndi anthu ake onse anjenjemera, ndine amene ndimagwiriziza mizati yake molimba. Sela
@@ -15168,7 +15169,6 @@ Mitambo inakhuthula madzi ake pansi, mu mlengalenga munamveka mabingu; mivi yanu
 Bingu lanu linamveka mʼmphepo ya kamvuluvulu, mphenzi yanu inawalitsa dziko lonse; dziko lapansi linanjenjemera ndi kugwedezeka.
 Njira yanu inadutsa pa nyanja, njira yanu inadutsa pa madzi amphamvu, ngakhale zidindo za mapazi anu sizinaoneke.
 Inu munatsogolera anthu anu ngati gulu la nkhosa mwa dzanja la Mose ndi Aaroni.
-
 Inu anthu anga imvani chiphunzitso changa; mvetserani mawu a pakamwa panga.
 Ndidzatsekula pakamwa panga mʼmafanizo, ndidzayankhula zinthu zobisika, zinthu zakalekale
 zimene tinazimva ndi kuzidziwa, zimene makolo athu anatiwuza.
@@ -15254,6 +15254,7 @@ Chifukwa chiyani anthu a mitundu ina akuti, “Ali kuti Mulungu wawo?” Ife tik
 Kubuwula kwa anthu a mʼndende kufike pamaso panu; ndi mphamvu ya dzanja lanu muwasunge amene aweruzidwa kuti aphedwe.
 Mubwezere kwa anansi athu kasanu nʼkawiri kunyoza kumene ananyoza Inu Ambuye.
 Pamenepo ife anthu anu, nkhosa za pabusa panu, tidzakutamandani kwamuyaya, kuchokera mʼbado ndi mʼbado tidzafotokoza za matamando anu.
+
 Tcherani khutu Inu mʼbusa wa Israeli, Inu amene mumatsogolera Yosefe monga nkhosa; Inu amene mumakhala pa mpando waufumu pakati pa akerubi, walani
 kwa Efereimu, Benjamini ndi Manase. Utsani mphamvu yanu; bwerani ndi kutipulumutsa.
 Tibwezereni mwakale Inu Mulungu; nkhope yanu itiwalire kuti tipulumutsidwe.
@@ -15290,7 +15291,6 @@ Kotero ndinawasiya ndi mitima yawo yosamverayo kuti atsate zimene ankafuna.
 nʼkanafulumira motani kuti ndigonjetse adani awo ndi kutembenuza mkono wanga kulimbana ndi amaliwongo!
 Iwo amene amadana ndi Yehova akanakhwinyata pamaso pake, ndipo chilango chawo chinakakhala mpaka kalekale.
 Koma inu mukanadyetsedwa tirigu wabwino kwambiri; ndikanakukhutitsani ndi uchi wochokera pa thanthwe.”
-
 Mulungu akutsogolera msonkhano waukulu; Iye akuweruza pakati pa “milungu.”
 “Mudzateteza osalungama mpaka liti, ndi kukondera anthu oyipa?
 Tetezani anthu ofowoka ndi amasiye; mukhazikitse ufulu wa anthu osauka ndi ozunzika.
@@ -15299,6 +15299,7 @@ Landitsani anthu ofowoka ndi osowa; apulumutseni mʼdzanja la anthu oyipa.
 “Ndinati, ‘Inu ndinu Mulungu, nonsenu ndinu ana a Wammwambamwamba.’
 Koma mudzafa ngati anthu wamba; mudzagwa ngati wolamula wina aliyense.”
 Dzukani Inu Mulungu, weruzani dziko lapansi, pakuti mayiko onse ndi cholowa chanu.
+
 Inu Mulungu musakhale chete; musangoti phee, Mulungu musangoti duu.
 Onani adani anu akuchita chiwawa, amene amadana nanu autsa mitu yawo.
 Mochenjera iwo akukambirana za chiwembu kutsutsana ndi anthu anu; Iwo akukonzekera kutsutsana ndi omwe mumawakonda.
@@ -15344,7 +15345,6 @@ Chikondi ndi kukhulupirika zimakumana pamodzi; chilungamo ndi mtendere zimapsomp
 Kukhulupirika kumatumphuka kuchokera ku dziko lapansi, ndipo chilungamo chimayangʼana pansi kuchokera kumwamba.
 Ndithu Yehova adzapereka chimene chili chabwino, ndipo dziko lathu lidzapereka zokolola zake.
 Wolungama amapita patsogolo pake ndi kukonza njira za mapazi ake.
-
 Ndimvereni Yehova ndipo mundiyankhe, pakuti ndine wosauka ndi wosowa.
 Yangʼanirani moyo wanga, pakuti ndine wodzipereka kwa Inu. Inu ndinu Mulungu wanga; pulumutsani mtumiki wanu amene amadalira Inu. Inu ndinu Mulungu wanga.
 Mundichitire chifundo, Inu Ambuye, pakuti ndikuyitana Inu tsiku lonse.
@@ -15369,6 +15369,7 @@ Za ulemerero wako zimakambidwa, Iwe mzinda wa Mulungu: Sela
 Ndithudi, za Ziyoni adzanena kuti, “Uyu ndi uyo anabadwira mwa iye, ndipo Wammwambamwamba adzakhazikitsa iyeyo.”
 Yehova adzalemba mʼbuku la kawundula wa anthu a mitundu ina: “Uyu anabadwira mʼZiyoni.” Sela
 Oyimba ndi ovina omwe adzati, “Akasupe anga onse ali mwa iwe.”
+
 Inu Yehova, Mulungu amene mumandipulumutsa, usana ndi usiku ndimalira pamaso panu.
 Pemphero langa lifike pamaso panu; tcherani khutu lanu kuti mumve kulira kwanga.
 Pakuti ndili ndi mavuto ambiri ndipo moyo wanga ukuyandikira ku manda.
@@ -15440,7 +15441,6 @@ Inu Ambuye kodi chili kuti chikondi chanu chachikulu choyamba chija, chimene mwa
 Kumbukirani, Ambuye momwe mtumiki wanu wanyozedwera, momwe ndakhalira ndi kusunga mu mtima mwanga mawu a pangano a anthu a mitundu yonse,
 mawu achipongwe amene adani anu akhala akunyoza, Inu Yehova, ndi mawu amene akhala akunyoza mayendedwe onse a wodzozedwa wanu.
 “Matamando akhale kwa Yehova mpaka muyaya!” Ameni ndi Ameni.
-
 Ambuye, mwakhala muli malo athu okhalamo pa mibado yonse.
 Mapiri asanabadwe, musanalenge nʼkomwe dziko lapansi ndi dziko lonse, kuyambira muyaya mpaka muyaya Inu ndinu Mulungu.
 Inu mumabwezera anthu ku fumbi, mumati, “Bwerera ku fumbi iwe mwana wa munthu.”
@@ -15474,6 +15474,7 @@ Udzapondaponda mkango ndi njoka, udzapondereza mkango wamphamvu ndiponso chinjok
 “Chifukwa iye amandikonda,” akutero Yehova, “Ndidzamulanditsa; ndidzamuteteza pakuti wavomereza dzina langa.
 Adzandiyitana, ndipo ndidzamuyankha; ndidzakhala naye pa mavuto, ndidzamupulumutsa ndi kumulemekeza.
 Ndidzamupatsa moyo wautali ndi kumupulumutsa.”
+
 Nʼkwabwino kutamanda Yehova ndi kuyimbira nyimbo dzina lanu, Inu Wammwambamwamba,
 Kulengeza chikondi chanu mmawa, ndi kukhulupirika kwanu nthawi ya usiku,
 kuyimbira nyimbo choyimbira cha zingwe khumi ndi mayimbidwe abwino a zeze.
@@ -15489,7 +15490,6 @@ Anthu olungama adzaphuka ngati mtengo wa mgwalangwa, adzakula ngati mkungudza wa
 odzalidwa mʼnyumba ya Yehova, adzakula bwino mʼmabwalo a Mulungu wathu.
 Iwo adzaberekabe zipatso mu ukalamba wawo, adzakhala anthete ndi obiriwira,
 kulengeza kuti, “Yehova ndi wolungama; Iye ndiye Thanthwe langa, ndipo mwa Iye mulibe choyipa.”
-
 Yehova akulamulira, wavala ulemerero; Yehova wavala ulemerero ndipo wadzimangirira mphamvu, dziko lonse lakhazikika kolimba; silingasunthidwe.
 Mpando wanu waufumu unakhazikika kalekale; Inu ndinu wamuyaya.
 Nyanja zakweza Inu Yehova, nyanja zakweza mawu ake; nyanja zakweza mafunde ake ochita mkokomo.
@@ -15585,6 +15585,7 @@ Aliyense wosinjirira mnansi wake mseri ameneyo ndidzamuletsa; aliyense amene ali
 Maso anga adzakhala pa okhulupirika mʼdziko, kuti akhale pamodzi ndi ine; iye amene mayendedwe ake ndi wosalakwa adzanditumikira.
 Aliyense wochita chinyengo sadzakhala mʼnyumba mwanga. Aliyense woyankhula mwachinyengo sadzayima pamaso panga.
 Mmawa uliwonse ndidzatontholetsa anthu onse oyipa mʼdziko; ndidzachotsa aliyense wochita zoyipa mu mzinda wa Yehova.
+
 Yehova imvani pemphero langa; kulira kwanga kopempha thandizo kufike kwa Inu.
 Musandibisire nkhope yanu pamene ndili pa msautso. Munditcherere khutu; pamene ndiyitana ndiyankheni msanga.
 Pakuti masiku anga akupita ngati utsi; mafupa anga akunyeka ngati nkhuni zoyaka.
@@ -15613,7 +15614,6 @@ Pachiyambi Inu munakhazikitsa maziko a dziko lapansi ndipo mayiko akumwamba ndi 
 Izi zidzatha, koma Inu mudzakhalapo; zidzatha ngati chovala. Mudzazisintha ngati chovala ndipo zidzatayidwa.
 Koma Inu simusintha, ndipo zaka zanu sizidzatha.
 Ana a atumiki anu adzakhala pamaso panu; zidzukulu zawo zidzakhazikika pamaso panu.”
-
 Tamanda Yehova, iwe moyo wanga; ndi zonse zamʼkati mwanga zitamande dzina lake loyera.
 Tamanda Yehova, iwe moyo wanga, ndipo usayiwale zabwino zake zonse.
 Amene amakhululuka machimo ako onse ndi kuchiritsa nthenda zako zonse,
@@ -15807,6 +15807,7 @@ Iye amene amakhuthulira mʼnyozo pa olemekezeka anawachititsa kuyendayenda mʼma
 Koma Iyeyo anakweza anthu osowa kuchoka ku masautso awo ngati magulu a nkhosa.
 Anthu olungama mtima amaona ndi kusangalala, koma anthu onse oyipa amatseka pakamwa pawo.
 Aliyense wanzeru asamalitse zinthu zimenezi ndi kuganizira za chikondi chachikulu cha Yehova.
+
 Mtima wanga ndi wokhazikika, Inu Mulungu; ndidzayimba nyimbo, inde ndidzayimba nyimbo zotamanda ndi moyo wanga wonse.
 Dzukani, zeze ndi pangwe! Ine ndidzadzutsa mʼbandakucha.
 Ndidzakutamandani Yehova, pakati pa anthu a mitundu ina; ndidzayimba za Inu pakati pa anthu a mitundu ina.
@@ -15820,7 +15821,6 @@ Ndani adzandifikitsa ku mzinda wotetezedwa? Ndani adzanditsogolera ku Edomu?
 Kodi sindinu Mulungu, Inu amene mwatikana ndipo simuperekezanso magulu athu ankhondo?
 Tithandizeni ife kulimbana ndi mdani, pakuti thandizo la munthu ndi lopanda pake.
 Chifukwa cha Mulungu wathu, ife tidzapeza chipambano, ndipo adzapondereza pansi adani athu.
-
 Mulungu amene ndimakutamandani, musakhale chete,
 pakuti anthu oyipa ndi achinyengo atsekula pakamwa pawo kutsutsana nane; iwo ayankhula motsutsana nane ndi malilime abodza.
 Andizungulira ndi mawu audani, amandinena popanda chifukwa.
@@ -16329,6 +16329,7 @@ Kodi ine sindidana nawo amene amakudani, Inu Yehova? Kodi sindinyansidwa nawo am
 Ndimadana nawo kwathunthu; ndi adani anga.
 Santhuleni, Inu Mulungu ndipo mudziwe mtima wanga; Yeseni ndipo mudziwe zolingalira zanga.
 Onani ngati muli mayendedwe aliwonse oyipa mwa ine, ndipo munditsogolere mʼnjira yanu yamuyaya.
+
 Landitseni Yehova kwa anthu oyipa; tetezeni kwa anthu ankhanza,
 amene mu mtima mwawo amakonza zinthu zoyipa ndi kuyambitsa nkhondo tsiku lililonse.
 Iwo amanola malilime awo kukhala akuthwa ngati a njoka; pa milomo yawo pali ululu wa mamba. Sela
@@ -16342,7 +16343,6 @@ Makala amoto agwere pa iwo; aponyedwe pa moto, mʼmaenje amatope, asatulukemonso
 Musalole kuti anthu achipongwe akhazikike mʼdziko; choyipa chilondole anthu ankhanza.
 Ndikudziwa kuti Yehova amapereka chiweruzo cholungama kwa anthu osauka, ndipo amateteza zolinga za anthu osowa.
 Zoonadi anthu olungama adzatamanda dzina lanu, ndipo anthu owongoka mtima adzakhala pamaso panu.
-
 Inu Yehova ndikukuyitanani; bwerani msanga kwa ine. Imvani mawu anga pamene ndiyitana Inu.
 Pemphero langa lifike kwa Inu ngati lubani; kukweza manja kwanga kukhale ngati nsembe yamadzulo.
 Yehova ikani mlonda pakamwa panga; londerani khomo la pa milomo yanga.
@@ -16353,6 +16353,7 @@ Iwo adzati, “Monga momwe nkhuni zimamwazikira akaziwaza, ndi momwenso mafupa a
 Koma maso anga akupenyetsetsa Inu Ambuye Wamphamvuzonse; ndimathawira kwa Inu, musandipereke ku imfa.
 Mundipulumutse ku misampha imene anditchera, ku makhwekhwe amene anthu oyipa andikonzera.
 Anthu oyipa akodwe mʼmaukonde awo, mpaka ine nditadutsa mwamtendere.
+
 Ndikulirira Yehova mofuwula; ndikukweza mawu anga kwa Yehova kupempha chifundo.
 Ndikukhuthula madandawulo anga pamaso pake; ndikufotokoza za masautso anga pamaso pake.
 Pamene mzimu wanga walefuka mʼkati mwanga, ndinu amene mudziwa njira yanga. Mʼnjira imene ndimayendamo anthu anditchera msampha mobisa.
@@ -16360,7 +16361,6 @@ Yangʼanani kumanja kwanga ndipo onani; palibe amene akukhudzika nane. Ndilibe p
 Ndilirira Inu Yehova; ndikuti, “Ndinu pothawirapo panga, gawo langa mʼdziko la anthu amoyo.”
 Mverani kulira kwanga pakuti ndathedwa nzeru; pulumutseni kwa amene akundithamangitsa pakuti ndi amphamvu kuposa ine.
 Tulutseni mʼndende yanga kuti nditamande dzina lanu. Ndipo anthu olungama adzandizungulira chifukwa cha zabwino zanu pa ine.
-
 Yehova imvani pemphero langa, mvetserani kulira kwanga kopempha chifundo; mwa kukhulupirika kwanu ndi chilungamo chanu bwerani kudzandithandiza.
 Musazenge mlandu mtumiki wanu, pakuti palibe munthu wamoyo amene ndi wolungama pamaso panu.
 Mdani akundithamangitsa, iye wandipondereza pansi; wachititsa kuti ndikhale mu mdima ngati munthu amene anafa kale.
@@ -17465,7 +17465,6 @@ Wachinyamata wosauka koma wanzeru aposa mfumu yokalamba koma yopusa imene simvan
 Wachinyamatayo angathe kuchokera ku ndende ndi kudzakhala mfumu, kapena angathe kubadwa wosauka mʼdziko la mfumuyo.
 Ndipo ndinaona kuti iwo onse amene anakhala ndi moyo ndi kuyenda pansi pano anatsatira wachinyamatayo, amene anatenga malo a mfumu.
 Mfumu ikhoza kulamulira anthu osawerengeka, komabe itamwalira, palibe amene adzayamikire zomwe mfumuyo inachita. Izinso ndi zopandapake, nʼkungozivuta chabe.
-
 Uzisamala mayendedwe ako pamene ukupita ku nyumba ya Mulungu. Upite pafupi kuti ukamvetsere mʼmalo mopereka nsembe ya zitsiru zimene sizizindikira kuti zikuchita zolakwa.
 Usamafulumire kuyankhula, usafulumire mu mtima mwako kunena chilichonse pamaso pa Mulungu. Mulungu ali kumwamba ndipo iwe uli pa dziko lapansi, choncho mawu ako akhale ochepa.
 Kuchuluka kwa mavuto mu mtima kumabweretsa maloto oyipa, ndipo kuchuluka kwa mawu kumadzetsa uchitsiru.
@@ -17485,6 +17484,7 @@ Izinso ndi zoyipa kwambiri: munthu adzapita monga momwe anabwerera, ndipo iye am
 Masiku ake onse ndi odzaza ndi mdima, kukhumudwa kwakukulu, masautso ndi nkhawa.
 Tsono ndinazindikira kuti nʼchabwino ndi choyenera kuti munthu azidya ndi kumwa, ndi kukhutitsidwa ndi ntchito yake yolemetsa imene amayigwira pansi pano pa nthawi yake yochepa imene Mulungu amamupatsa, poti ichi ndiye chake.
 Komatu pamene Mulungu apereka chuma kwa munthu aliyense ndi zinthu zina, ndi kulola kuti akondwere ndi chumacho, munthuyo alandire chumacho ndi kusangalala ndi ntchito yake, imene ndi mphatso yochokera kwa Mulungu.
+Munthu wotereyu saganizirapo za masiku a moyo wake, chifukwa Mulungu amamutanganidwitsa ndi chisangalalo cha mu mtima mwake.
 Ine ndinaona choyipa china pansi pano, ndipo chimasautsa anthu kwambiri:
 Mulungu amapereka chuma, zinthu ndi ulemu kwa munthu, kotero kuti munthuyo sasowa kanthu kalikonse kamene akukalakalaka, koma Mulungu samulola kuti adyerere zinthuzo, ndipo mʼmalo mwake amadyerera ndi mlendo. Izi ndi zopandapake, ndi zoyipa kwambiri.
 Ngakhale munthu atabereka ana 100 ndi kukhala ndi moyo zaka zambiri; komatu ngakhale atakhala zaka zambiri chotani, ngati iye sangadyerere chuma chake ndi kuyikidwa mʼmanda mwaulemu, ine ndikuti mtayo umamuposa iyeyo.
@@ -17694,6 +17694,7 @@ koma nkhunda yanga, wangwiro wanga ndi wosiyana ndi wina aliyense; mwana wamkazi
 Ndani uyu akuoneka ngati mʼbandakucha, wokongola ngati mwezi, wowala ngati dzuwa, wochititsa mantha ngati gulu la ankhondo mbendera zili mʼmanja?
 Ndinatsikira ku munda wa mitengo ya alimondi kukayangʼana zomera zatsopano ku chigwa, kukaona ngati mpesa waphukira kapena ngati makangadza ali ndi maluwa.
 Ndisanazindikire kanthu, ndinakhala ngati ndikulota kuti ndili mʼgaleta pambali pa mfumu yanga.
+Bwerera, bwerera iwe namwali wa ku Sulami; bwerera, bwerera kuti ife tidzakupenyetsetse iwe! Chifukwa chiyani mukufuna kudzapenyetsetsa ine mwana wamkazi wa ku Sulami, pamene ndikuvina pakati pa magulu awiri?
 Iwe namwali waufumu, mapazi ako ngokongola mu nsapato wavalazo! Ntchafu zako nʼzowumbika bwino ngati miyala yamtengowapatali, ntchito ya manja ya mmisiri waluso.
 Mchombo wako uli ngati chikho chowumbika bwino chimene nthawi zonse ndi chodzaza ndi vinyo. Chiwuno chako ndi choningʼa ngati mtolo wa tirigu utazunguliridwa ndi maluwa okongola.
 Mawere ako akuoneka ngati ana awiri a mbawala, ngati mphoyo zamapasa.
@@ -17707,7 +17708,6 @@ Wokondedwayo ine ndine wake, ndipo chilakolako chake chili pa ine.
 Bwera wachikondi wanga, tiye tipite ku madera a ku midzi, tikagone ku midzi.
 Tiye tilawirire mmamawa kupita ku minda ya mpesa, tikaone ngati mitengo ya mpesa yayamba kuphukira, ngati maluwa ake ayamba kuoneka, komanso ngati makangadza ayamba kuonetsa maluwa. Kumeneko ndidzakuonetsa chikondi changa.
 Mitengo ya mankhwala a chisulo ikupereka fungo lake labwino, ndipo pa khomo pathu pali zipatso zonse zokoma, zatsopano ndi zakale zomwe, zimene ndakusungira wokondedwa wanga.
-
 Ukanakhala kuti ndiwe mlongo wanga, amene anayamwa mawere a amayi anga! Ndikanakumana nawe pa njira, ndikanakupsompsona, ndipo palibe wina aliyense akanandinyoza.
 Ndikanakutenga ndi kukulowetsa mʼnyumba ya amayi anga, amayi amene anandiphunzitsa, ndikanakupatsa vinyo wotsekemera kuti umwe, zotsekemera za makangadza.
 Mutu wanga watsamira dzanja lake lamanzere ndipo dzanja lake lamanja landikumbatira.
@@ -17897,7 +17897,6 @@ Anthu akakuwuza kuti kafunsire kwa oyankhula ndi mizimu, amene amayankhula monon
 kuti akalandireko mawu enieni ndi malangizo? Ngati anthuwo sayankhula monga mwa mawu awa, mwa iwo mulibe kuwala.
 Anthu adzayendayenda mʼdziko movutika kwambiri ali ndi njala; pamene afowokeratu ndi njala, iwo adzakwiya kwambiri ndipo adzayangʼana kumwamba ndi kutemberera mfumu yawo ndi Mulungu wawo.
 Ndipo akadzayangʼana pa dziko lapansi adzangoona mavuto okhaokha ndi mdima woopsa ndi wodetsa nkhawa, ndipo adzaponyedwa mu mdima wandiweyani.
-
 Anthu amene anali ndi nkhawa, sadzakhalanso otaya mtima. Masiku amakedzana Mulungu ananyozetsa dziko la Zebuloni ndi dziko la Nafutali, koma kutsogolo kuno dera lonse la Galileya, limene lili dziko la anthu a mitundu ina, kuyambira ku nyanja yayikulu, mʼmbali mwa Yorodani, adzalisandutsa laulemu.
 Anthu oyenda mu mdima awona kuwala kwakukulu; kwa iwo okhala mʼdziko la mdima wandiweyani kuwunika kwawafikira.
 Inu mwauchulukitsa mtundu wanu ndipo mwawonjezera chimwemwe chawo. Iwo akukondwa pamaso panu, ngati mmene anthu amakondwera nthawi yokolola, ngatinso mmene anthu amakondwera pamene akugawana zolanda ku nkhondo.
@@ -17918,6 +17917,7 @@ Nʼchifukwa chake Ambuye adzakondwera nawo achinyamata, ngakhale kuwachitira chi
 Ndithu kuyipa kwa anthuwo kumayaka ngati moto; moto wake umanyeketsa mkandankhuku ndi minga, umayatsa nkhalango yowirira, ndipo utsi wake umachita kuti toloo ngati mtambo.
 Dziko lidzatenthedwa ndi ukali wa Yehova Wamphamvuzonse, dziko lidzatenthedwa ndipo anthu adzakhala ngati nkhuni zosonkhera moto; palibe munthu amene adzachitire chifundo mʼbale wake.
 Kudzanja lamanja adzapeza chakudya nʼkudya, koma adzakhalabe ndi njala; kudzanja lamanzere adzapeza chakudya nʼkudya, koma sadzakhuta. Aliyense azidzadya ana ake omwe.
+Manase adzadya Efereimu ndipo Efereimu adzadya Manase; onsewa pamodzi adzadya Yuda. Komabe pa zonsezi, mkwiyo wake sunawachokere, mkono wake uli chitambasulire.
 Tsoka kwa anthu amene amapanga malamulo opanda chilungamo, kwa iwo amene amalemba zongovutitsa anzawo,
 kuwalanda anthu osauka ufulu wawo ndi kumana chilungamo osautsidwa pakati pa anthu anga, amalanda zinthu za akazi amasiye ndi kubera ana amasiye.
 Kodi mudzatani pa tsiku la chilango, pofika chiwonongeko chochokera kutali? Kodi mudzathawira kwa yani kuti akuthandizeni? Nanga chuma chanu mudzachisiya kuti?
@@ -18953,8 +18953,7 @@ Koma Inu ndinu Atate athu, ngakhale Abrahamu satidziwa kapena Israeli kutivomere
 Chifukwa chiyani, Inu Yehova, mukutisocheretsa pa njira zanu? Bwanji mukutilola kuti tikhale owuma mitima kotero kuti sitikukuopaninso? Bwererani chifukwa cha atumiki anu; mafuko a anthu amene ali cholowa chanu.
 Anthu anu atangokhala pa malo anu opatulika pa kanthawi kochepa, adani athu anasakaza malo anu opatulika.
 Ife tili ngati anthu amene simunawalamulirepo ngati iwo amene sanakhalepo anthu anu.
-Inu Yehova, bwanji mukanangongʼamba mlengalenga ndi kutsika pansi, kuti mapiri agwedezeke pamaso panu!
-Monga momwe moto umatenthera tchire ndiponso kuwiritsa madzi, tsikani kuti adani anu adziwe dzina lanu, ndiponso kuti mitundu ya anthu injenjemere pamaso panu.
+Inu Yehova, bwanji mukanangongʼamba mlengalenga ndi kutsika pansi, kuti mapiri agwedezeke pamaso panu! Monga momwe moto umatenthera tchire ndiponso kuwiritsa madzi, tsikani kuti adani anu adziwe dzina lanu, ndiponso kuti mitundu ya anthu injenjemere pamaso panu.
 Pakuti nthawi ina pamene munatsika munachita zinthu zoopsa zimene sitinaziyembekezere, ndipo mapiri anagwedezeka pamaso panu.
 Chikhalire palibe ndi mmodzi yemwe anamvapo kapena kuona Mulungu wina wonga Inu, amene amachitira zinthu zotere amene amadikira pa Iye.
 Inu mumabwera kudzathandiza onse amene amakondwera pochita zolungama, amene amakumbukira njira zanu. Koma Inu munakwiya, ife tinapitiriza kuchimwa. Kodi nanga tingapulumutsidwe bwanji?
@@ -18964,6 +18963,7 @@ Komabe, Inu Yehova ndinu Atate athu. Ife ndife chowumba, Inu ndinu wowumba; ife 
 Inu Yehova, musatikwiyire kopitirira muyeso musakumbukire machimo athu mpaka muyaya. Chonde, mutiganizire, ife tikupempha, pakuti tonsefe ndi anthu anu.
 Mizinda yanu yopatulika yasanduka chipululu; ngakhaletu Ziyoni wasanduka chipululu, Yerusalemu ndi wamasiye.
 Nyumba yanu yopatulika ndi yaulemu, kumene makolo athu ankakutamandani, yatenthedwa ndi moto ndipo malo onse amene tinkawakonda asanduka bwinja.
+Inu Yehova, zonse zachitikazi, kodi mungokhala osatithandiza? Kodi mudzapitirizabe kukhala chete ndi kutilangabe mopitirira muyeso?
 “Ndinali wokonzeka kumva mapemphero a amene sankandipempha kanthu; ndipo ndinalola kuti anthu amene ankandifunafuna kuti andipeze. Kwa mtundu wa anthu umene sunkapempha chithandizo kwa Ine, ndinati, ‘Ine ndili pano, Ine ndili pano.’
 Tsiku lonse ndatambasulira manja anga anthu owukira aja, amene amachita zoyipa, natsatira zokhumba zawo.
 Ndatambasulira manja anga anthu aja amene nthawi zonse amandikwiyitsa mopanda manyazi. Iwo amapereka nsembe mʼminda ndi kufukiza lubani pa maguwa ansembe a njerwa.
@@ -19242,7 +19242,6 @@ Imvani kulira kwa anthu anga kuchokera ku dziko lakutali: akuti, “Kodi Yehova 
 “Nthawi yokolola yapita, chilimwe chapita, koma sitinapulumuke.”
 Chifukwa cha mavuto a anthu anga, ine ndikumva kuwawa; ndikungolira ndipo mantha aakulu andigwira.
 Kodi ku Giliyadi kulibe mankhwala ochiritsa? Kodi kumeneko kulibe singʼanga? Nanga chifukwa chiyani mabala a anthu anga sanapole?
-
 Aa, ndikanakonda kuti mutu wanga ukanakhala chitsime cha madzi, ndi maso anga ngati kasupe wa misozi! Ndikanalira usana ndi usiku kulirira anthu anga amene aphedwa.
 Ndani adzandipatsa malo ogona mʼchipululu kuti ndiwasiye anthu anga ndi kuwachokera kupita kutali; pakuti onse ndi achigololo, ndiponso gulu la anthu onyenga.
 “Amapinda lilime lawo ngati uta. Mʼdzikomo mwadzaza ndi mabodza okhaokha osati zoonadi. Amapitirirabe kuchita zoyipa; ndipo sandidziwa Ine.” Akutero Yehova.
@@ -19268,6 +19267,7 @@ Yehova anandiwuza kuti ndinene izi kuti, “ ‘Mitembo ya anthu idzakhala ili
 Yehova akuti, “Munthu wanzeru asanyadire nzeru zake, kapena munthu wamphamvu kunyadira nyonga zake, kapena munthu wolemera kunyadira chuma chake,
 koma ngati munthu akufuna kunyadira, anyadire chinthu ichi: kuti iye amamvetsa za Ine ndipo amandidziwa, kuti ndine Yehova, amene ndimakonda chifundo, chilungamo ndiponso ungwiro pa dziko lapansi. Zimenezi ndizo ndimakondwera nazo,” akutero Yehova.
 “Nthawi ikubwera,” akutero Yehova, “pamene ndidzalanga onse amene anachita mdulidwe koma mu mtima sasamala nʼkomwe.
+Ndidzalanga anthu a ku Igupto, Yuda, Edomu, Amoni, Mowabu, ndiponso onse amene amakhala kutali ku chipululu. Mitundu ina yonseyi ndi yosachita mdulidwe, ngakhalenso Aisraeli nawonso sanachite mdulidwe wa mu mtima.”
 Inu Aisraeli, imvani zimene Yehova akunena.
 Yehova akuti, “Musatsatire makhalidwe a anthu a mitundu ina kapena kuchita mantha ndi zizindikiro zamlengalenga, ngakhale anthu a mitundu ina amachita nazo mantha.
 Pakuti miyambo ya mitundu inayo ndiyachabechabe. Iwo amakadula mtengo ku nkhalango ndipo mmisiri amawusema ndi sompho.
@@ -21007,6 +21007,11 @@ Tsono mudzadziwa kuti ndine Yehova ndikadzabwera nanu ku dziko la Israeli, dziko
 Kumeneko mudzakumbukira makhalidwe anu ndi machitidwe anu onse amene munadziyipitsa nawo, ndipo mudzanyansidwa nokha chifukwa cha zoyipa zimene munachita.
 Inu mudzadziwa kuti Ine ndine Yehova, ndikadzakuchitirani zabwino chifukwa cha dzina langa koma osati molingana ndi njira zanu zoyipa ndi machitidwe anu okhota, inu Aisraeli, akutero Ambuye Yehova.’ ”
 Yehova anandiyankhula nati:
+“Iwe mwana wa munthu, tembenuka uyangʼane kummwera; ndipo lalika mawu odzudzula anthu akummwera ndipo unenere zodzudzula dziko la nkhalango ya kummwera.
+Iwuze nkhalango yakummwera kuti, ‘Imvani mawu a Yehova! Ambuye Yehova akuti: Ndikuyatsa moto ndipo motowo udzapsereza mitengo yako yonse yayiwisi ndi yowuma yomwe. Malawi ake sadzazimitsika ndipo aliyense kuchokera kummwera mpaka kumpoto adzapsa nawo.
+Aliyense adzadziwa kuti Ine Yehova ndi amene ndayatsa motowo, ndipo sudzazimitsidwa.’ ”
+Ndipo ine ndinati, “Aa, Ambuye Yehova! Anthu akungondinena kuti, ‘Kodi suja amangonena nthano chabe ameneyu!’ ”
+Yehova anandiyankhula nati:
 “Iwe mwana wa munthu, tembenuka uyangʼane ku Yerusalemu ndipo ulalike mawu odzudzula malo ake opatulika. Unenere zodzudzula anthu a ku Yerusalemu.
 Uwawuze kuti, Ambuye Yehova akuti, ‘Taona, Ine ndidzalimbana nawe. Ndidzasolola lupanga langa mʼchimake ndi kuwononga anthu olungama ndi ochimwa omwe.
 Motero ndidzapha aliyense kuchokera kummawa mpaka kumpoto.
@@ -21038,11 +21043,6 @@ Zimene akuti akuona mʼmasomphenya zokhudza inu ndi zabodza. Mawula awo okhudza 
 “ ‘Bwezerani lupanga mʼchimake. Ku malo kumene inu munabadwira, mʼdziko la makolo anu, ndidzakuweruzani.
 Ndidzakhuthula ukali wanga pa inu, ndipo mkwiyo wanga udzakuyakirani. Ndidzakuperekani mʼmanja mwa anthu ankhanza; anthu odziwa bwino kuwononga zinthu.
 Mudzakhala ngati nkhuni pa moto. Ena adzakhetsa magazi anu mʼdziko lanu lomwe. Simudzakumbukiridwanso pakuti Ine Yehova ndayankhula.’ ”
-
-
-
-
-
 Yehova anandiyankhula nati:
 “Iwe mwana wa munthu, kodi udzaweruza mzinda uwo wa anthu akupha anzawo? Tsono uwudzudzule chifukwa cha machitidwe ake onse onyansa
 ndipo unene kuti, ‘Ambuye akuti: Iwe mzinda umene wadzigwetsa wekha mʼtsoka pa kukhetsa magazi pakati pako ndi kudziyipitsa popanga mafano,
@@ -21904,9 +21904,6 @@ ndipo akalonga, akazembe, abwanamkubwa ndi nduna zamfumu anasonkhana mowazunguli
 Kenaka Nebukadinezara anati, “Atamandike Mulungu wa Sadirake, Mesaki ndi Abedenego, amene anatumiza mngelo wake ndi kupulumutsa atumiki ake! Iwo anakhulupirira Iye ndi kunyozera lamulo la mfumu ndipo anali okonzeka kutaya moyo wawo koposa kutumikira kapena kupembedza mulungu wina aliyense wosakhala Mulungu wawo.
 Tsono ndikulamula kuti anthu a mitundu ina kaya chiyankhulo china chili chonse amene anganyoze Mulungu wa Sadirake, Mesaki ndi Abedenego adulidwe nthulinthuli ndipo nyumba zawo ndidzagwetsa ndi kusandutsa bwinja, popeza palibe Mulungu amene akhoza kupulumutsa mʼnjira yotere.”
 Ndipo mfumu Nebukadinezara anakweza pa ntchito Sadirake, Mesaki ndi Abedenego mʼchigawo cha Babuloni.
-
-
-
 Mfumu Nebukadinezara anatumiza mawu awa kwa anthu a mitundu yonse, ndi chiyankhulo chilichonse, amene amakhala pa dziko lonse lapansi: Mtendere uchuluke pakati panu!
 Chandikomera kukuwuzani zizindikiro zozizwitsa ndi zodabwitsa zimene Mulungu Wammwambamwamba wandichitira.
 Zizindikiro zake ndi zazikulu, zozizwitsa zake ndi zamphamvu! Ufumu wake ndi wamuyaya; ulamuliro wake ndi wa mibadomibado.
@@ -21941,6 +21938,9 @@ Akuyankhulabe izi mawu anamveka kuchokera kumwamba kuti, “Imvani izi, mfumu Ne
 Udzachotsedwa pakati pa anthu ndipo udzakhala ndi zirombo zakuthengo; udzadya udzu monga ngʼombe. Zaka zisanu ndi ziwiri zidzadutsa mpaka iwe utavomereza kuti Wammwambamwamba ndiye mwini ulamuliro pa maufumu a anthu ndipo amawupereka kwa aliyense amene iye afuna.”
 Nthawi yomweyo zonse zimene zinanenedwa zokhudza Nebukadinezara zinakwaniritsidwa. Iye anachotsedwa pakati pa anthu ndipo ankadya udzu ngati ngʼombe. Thupi lake linanyowa ndi mame akumwamba mpaka tsitsi lake linakula ngati nthenga za chiwombankhanga ndi zikhadabo ngati zikhadabo za mbalame.
 Pomaliza pa zaka zimenezo ine, Nebukadinezara ndinakweza maso anga kumwamba, ndipo nzeru zanga zinabwereramo. Kenaka ndinatamanda Wammwambamwamba; ndinamupatsa ulemu ndi kumulemekeza Iye amene akhala nthawi zonse. Ulamuliro wake ndi ulamuliro wa nthawi zonse; ufumu wake udzakhala ku mibadomibado.
+Anthu onse a dziko lapansi ali chabe pamaso pake. Pakati pa angelo akumwamba ndi anthu a dziko lapansi palibe amene akhoza kumuletsa Mulungu kuchita zimene afuna. Kapena kunena kwa Iye kuti, “Kodi mwachita chiyani?”
+Pa nthawi yomweyo nzeru zanga zinabwereramo. Ndinalandiranso ulemu wanga ndi ufumu wanga. Nduna ndi akalonga anga anandilandiranso. Ndipo anandibwezera ufumu wanga ndi kukhalanso wamphamvu kuposa kale.
+Tsopano ine Nebukadinezara, ndikutamanda, kukweza ndi kulemekeza Mfumu yakumwamba chifukwa zonse zimene amachita ndi zoyenera ndipo njira zake zonse ndi zachilungamo. Ndipo onse amene amayenda modzikuza adzawatsitsa.
 Tsiku lina mfumu Belisazara anakonza phwando lalikulu la akalonga ake 1,000 ndipo anamwa vinyo pamodzi ndi iwo.
 Pamene Belisazara ankamwa vinyo, analamula kuti ziwiya zagolide ndi zasiliva zimene Nebukadinezara abambo ake anakatenga mʼNyumba ya Mulungu ku Yerusalemu zikatengedwe kuti mfumu ndi akalonga ake, akazi ake ndi azikazi amweremo.
 Choncho anabweretsa ziwiya zagolide zimene anazitenga mʼNyumba ya Mulungu; ndipo mfumu ndi akalonga ake, akazi ake ndi azikazi ake anamweramo.
@@ -21971,6 +21971,7 @@ Tekeli: Inu mwayesedwa pa sikelo ndipo mwapezeka kuti mukuperewera.
 Parasini: Ufumu wanu wagawidwa ndi kupatsidwa kwa Amedi ndi Aperezi.”
 Mwa lamulo la Belisazara, Danieli anavekedwa chovala cha pepo, mkanda wagolide unayikidwa mʼkhosi mwake, ndipo analengeza kuti anali wachitatu mu ulamuliro mu ufumuwo.
 Usiku womwewo Belisazara, mfumu ya anthu a ku Babuloni, inaphedwa,
+ndipo Dariyo Mmedi analanda ufumuwo ali ndi zaka 62.
 Kunamukomera Dariyo kusankha akalonga 120 kuti alamulire mu ufumu wonse,
 ndikusankha nduna zazikulu zitatu kuti ziwayangʼanire ndipo imodzi mwa ndunazo anali Danieli. Akalongawo amayangʼaniridwa ndi nduna zazikuluzo kuti zinthu za mfumu zisawonongeke.
 Tsono Danieli anadzionetsa kuti akhoza kugwira ntchito bwino kopambana nduna zinzake chifukwa anali wanzeru kwambiri. Ndiye mfumu inaganiza zomuyika kuti akhale woyangʼanira ufumu wonse.
@@ -21999,7 +22000,6 @@ Kenaka mfumu Dariyo inalembera anthu a mitundu yonse, ndi anthu a ziyankhulo zos
 “Ndikukhazikitsa lamulo kuti paliponse mʼdziko langa anthu ayenera kuopa ndi kuchitira ulemu Mulungu wa Danieli. “Popeza Iye ndi Mulungu wamoyo ndi wamuyaya; ufumu wake sudzawonongeka, ulamuliro wake sudzatha.
 Iye amalanditsa ndipo amapulumutsa, amachita zizindikiro ndi zozizwitsa kumwamba ndi pa dziko lapansi. Iye walanditsa Danieli ku mphamvu ya mikango.”
 Choncho Danieli anapeza ufulu pa nthawi ya ulamuliro wa Dariyo ndi ulamuliro wa Koresi wa ku Perisiya.
-
 Chaka choyamba cha ufumu wa Belisazara wa ku Babuloni, Danieli akugona pa bedi lake analota maloto ndipo anaona masomphenya. Iye analemba malotowo mwachidule.
 Danieli anati, “Mʼmasomphenya anga usiku, ndinaona nyanga yayikulu ikuvunduka ndi mphepo zochokera mbali zonse zinayi za mlengalenga.
 Ndipo mʼnyangayo munatuluka zirombo zazikulu zinayi, chilichonse chosiyana ndi chinzake.
@@ -22170,6 +22170,8 @@ Gomeri anakhala woyembekezeranso ndipo anabereka mwana wamkazi. Ndipo Yehova ana
 Komatu ndidzaonetsa chikondi pa nyumba ya Yuda; ndipo ndidzawapulumutsa, osati ndi uta, lupanga kapena nkhondo, kapena akavalo ndi okwerapo ake, koma ine Yehova Mulungu wawo ndidzawapulumutsa.”
 Sakondedwa ataleka kuyamwa, Gomeri anabereka mwana wina wamwamuna.
 Pamenepo Yehova anati, “Umutche dzina loti Sianthuanga,” pakuti inu si ndinu anthu anga ndipo Ine si ndine Mulungu wanu.
+“Komabe Aisraeli adzachuluka ngati mchenga wa mʼmbali mwa nyanja umene sangathe kuwuyeza kapena kuwuwerenga. Pamalo omwe ananena kuti, ‘Sindinu anthu anga,’ pomweponso adzawatchula kuti ‘Ana a Mulungu wamoyo.’
+Anthu a ku Yuda ndi anthu a ku Israeli adzasonkhananso pamodzi ndipo adzasankha mtsogoleri mmodzi ndi kutuluka mʼdzikomo, pakuti tsiku la Yezireeli lidzakhala lalikulu kwambiri.”
 “Nena kwa abale ako kuti, ‘Ndinu anthu anga,’ kwa alongo ako kuti ‘Ndinu okondedwa anga.’ ”
 “Dzudzulani amayi anu, adzudzuleni iwo, pakuti si mkazi wanga, ndipo ine sindine mwamuna wake. Iyeyo achotse maonekedwe adama pa nkhope yake, ndi kusakhulupirika pa mawere ake.
 Akapanda kutero ndidzamuvula, ndipo adzakhala wamaliseche monga tsiku limene anabadwa; ndidzamuwumitsa ngati chipululu, adzakhala ngati dziko lopanda madzi, ndi kumupha ndi ludzu.
@@ -22193,8 +22195,6 @@ Ndidzakutomera mokhulupirika ndipo udzadziwa Yehova.
 “Tsiku limenelo Ine ndidzayankha,” akutero Yehova. “Ndidzayankha mlengalenga pempho lake lofuna mitambo ndipo mvula idzagwa pa dziko lapansi;
 ndipo nthaka idzamvera kupempha kwa tirigu, vinyo ndi mafuta, ndipo zidzamvera Yezireeli.
 Ndidzadzala Israeli mʼdziko kuti akhale wanga: ndidzaonetsa chikondi changa kwa anthu amene ndinkawatchula dzina loti, ‘Sakondedwa.’ Ndidzawawuza amene ndinkawatchula dzina loti, ‘Si anthu anga,’ kuti, ‘Ndinu anthu wanga;’ ndipo adzanena kuti, ‘ndinu Mulungu wathu,’ ”
-
-
 Yehova anati kwa ine, “Pita kamukondenso mkazi wako, ngakhale ali pa chibwenzi ndi wina ndi kuti ndi wachigololo. Mukonde iyeyo monga momwe Yehova amakondera Aisraeli, ngakhale iwo amapita kukapembedza milungu ina ndi kukonda nsembe za keke zamphesa zowuma.”
 Motero ndinamukwatira popereka ndalama khumi ndi zisanu zasiliva, ndiponso mitanga isanu ndi iwiri ya barele.
 Kenaka ndinamuwuza mkaziyo kuti, “Ukhale nane masiku ambiri; usachitenso zachiwerewere kapena chigololo ndi munthu wina, ndipo ine ndidzakhala nawe.”
@@ -22318,6 +22318,7 @@ Anthu anga atsimikiza zondifulatira Ine. Ngakhale atayitana Wammwambamwamba, siz
 Sindidzalola kuti ndikulange ndi mkwiyo wanga woopsa, kapena kutembenuka ndi kuwononga Efereimu. Pakuti Ine ndine Mulungu osati munthu, Woyerayo pakati panu. Sindidzabwera mwaukali.
 Iwo adzatsatira Yehova; Iye adzabangula ngati mkango. Akadzabangula, ana ake adzabwera akunjenjemera kuchokera kumadzulo.
 Adzabwera akunjenjemera ngati mbalame kuchokera ku Igupto, ngati nkhunda kuchokera ku Asiriya. Ine ndidzawakhazikanso mʼnyumba zawo,” akutero Yehova.
+Efereimu wandizungulira ndi mabodza, nyumba ya Israeli yandizungulira ndi chinyengo. Ndipo Yuda wawukira Mulungu, wawukira ngakhale Woyerayo amene ndi wokhulupirika.
 Efereimu amadya mpweya; tsiku lonse amasaka mphepo ya kummawa ndipo amachulukitsa mabodza ndi chiwawa. Amachita mgwirizano ndi Asiriya ndipo amatumiza mphatso za mafuta a olivi ku Igupto.
 Yehova akuyimba mlandu Yuda; Iye adzalanga Yakobo molingana ndi makhalidwe ake, adzamulanga molingana ndi ntchito zake.
 Akali mʼmimba mwa amayi ake, Yakobo anagwira chidendene cha mʼbale wake; iye atakula analimbana ndi Mulungu.
@@ -22332,7 +22333,6 @@ Kodi Giliyadi ndi woyipa? Anthu ake ndi achabechabe! Kodi amapereka nsembe za ng
 Yakobo anathawira ku dziko la Aramu, Israeli anagwira ntchito kuti apeze mkazi, ndipo anaweta nkhosa kuti akwatire mkaziyo.
 Yehova anagwiritsa ntchito mneneri kuti atulutse Israeli mu Igupto; kudzera mwa mneneriyo Iye anawasamalira.
 Koma Efereimu wamukwiyitsa kwambiri. Nʼchifukwa chake Yehova adzawalanga ndi imfa. Adzawalanga chifukwa anamuchititsa manyazi kwambiri.
-
 Kale Efereimu ankati akayankhula, anthu ankanjenjemera; anali wolemekezeka mu Israeli. Koma analakwa popembedza Baala, motero anafa.
 Tsopano akunka nachimwirachimwirabe; akudzipangira mafano pogwiritsa ntchito siliva wawo, zifanizo zopangidwa mwaluso, zonsezo zopangidwa ndi amisiri. Amanena za anthu awa kuti, “Amatenga munthu ndi kumupereka nsembe ndipo amapsompsona fano la mwana wangʼombe.”
 Choncho adzakhala ngati nkhungu yammawa, ngati mame amene amakamuka msanga, ngati mungu wowuluka kuchokera pa malo opunthira tirigu, ngati utsi umene ukutulukira pa zenera.
@@ -22348,6 +22348,7 @@ Kulakwa kwa Efereimu kwasungidwa, machimo ake alembedwa mʼbuku.
 Zowawa zonga za mayi pa nthawi yobala mwana zamugwera, koma iye ndi mwana wopanda nzeru, pamene nthawi yake yobadwa yafika iyeyo safuna kutuluka mʼmimba mwa amayi ake.
 “Ndidzawapulumutsa ku mphamvu ya manda; ndidzawawombola ku imfa. Kodi iwe imfa, miliri yako ili kuti? Kodi iwe manda, kuwononga kwako kuli kuti? “Sindidzachitanso chifundo,
 ngakhale Efereimu akondwe pakati pa abale ake, mphepo ya kummawa yochokera kwa Yehova idzabwera, ikuwomba kuchokera ku chipululu. Kasupe wake adzaphwa ndipo chitsime chake chidzawuma. Chuma chake chonse chamtengowapatali chidzafunkhidwa ndipo chidzatengedwa.
+Anthu a ku Samariya adzalangidwa chifukwa cha zolakwa zawo, chifukwa anawukira Mulungu wawo. Adzaphedwa ndi lupanga; ana awo adzaphedwa mowamenyetsa pansi, akazi awo oyembekezera adzatumbulidwa pa mimba.”
 Iwe Israeli bwerera kwa Yehova Mulungu wako. Machimo anu ndi amene akugwetsani!
 Bweretsani zopempha zanu ndipo bwererani kwa Yehova. Munene kwa Iye kuti, “Tikhululukireni machimo athu onse ndi kutilandira mokoma mtima, kuti tithe kukuyamikani ndi mawu a pakamwa pathu.
 Asiriya sangatipulumutse; ife sitidzakwera pa akavalo ankhondo, sitidzanenanso kuti, ‘Milungu yathu’ kwa zimene manja athu omwe anazipanga, pakuti ndinu amene mumachitira chifundo ana amasiye.”
@@ -22357,7 +22358,6 @@ mphukira zake zidzakula. Kukongola kwake kudzakhala ngati mtengo wa olivi, kunun
 Anthu adzakhalanso mu mthunzi wake. Iye adzakula bwino ngati tirigu. Adzachita maluwa ngati mphesa ndipo kutchuka kwake kudzakhala ngati vinyo wochokera ku Lebanoni.
 Efereimu adzati, “Ndidzachita nawonso chiyani mafano? Ine ndidzamuyankha ndi kumusamalira. Ine ndili ngati mtengo wa payini wobiriwira; zipatso zako zimachokera kwa Ine.”
 Ndani ali ndi nzeru? Adzazindikire zinthu izi. Ndani amene amamvetsa zinthu? Adzamvetse izi. Njira za Yehova ndi zolungama; anthu olungama amayenda mʼmenemo, koma anthu owukira amapunthwamo.
-
 Yehova anayankhula ndi Yoweli mwana wa Petueli.
 Inu akuluakulu, imvani izi; mvetserani, nonse amene mumakhala mʼdziko. Kodi zinthu zokhala ngati izi zinayamba zaonekapo mʼnthawi yanu, kapena mʼnthawi ya makolo anu?
 Muwafotokozere ana anu, ndipo ana anuwo afotokozere ana awo, ndipo ana awo adzafotokozere mʼbado winawo.
@@ -22405,32 +22405,32 @@ Pa malo opunthira padzaza tirigu; mʼmitsuko mudzasefukira vinyo watsopano ndi m
 “Ine ndidzakubwezerani zonse zimene zinawonongedwa ndi dzombe, dzombe lalikulu ndi dzombe lalingʼono, dzombe lopanda mapiko ndi dzombe lowuluka; gulu langa lalikulu la nkhondo limene ndinalitumiza pakati panu.
 Mudzakhala ndi chakudya chambiri, mpaka mudzakhuta, ndipo mudzatamanda dzina la Yehova Mulungu wanu, amene wakuchitirani zodabwitsa; ndipo anthu anga sadzachitanso manyazi.
 Pamenepo inu mudzadziwa kuti Ine ndili mu Israeli, kuti Ine ndine Yehova Mulungu wanu, ndi kuti palibenso wina; ndipo anthu anga sadzachitanso manyazi.
+“Ndipo patapita nthawi, ndidzakhuthulira Mzimu wanga pa anthu onse. Ana anu aamuna ndi ana anu aakazi adzanenera, nkhalamba zanu zidzalota maloto, anyamata anu adzaona masomphenya.
+Ngakhalenso pa antchito anga aamuna ndi aakazi ndidzakhuthulira Mzimu wanga masiku amenewo.
+Ndidzaonetsa zodabwitsa mlengalenga ndi pa dziko lapansi, ndizo magazi, moto ndi utsi watolotolo.
+Dzuwa lidzadetsedwa ndipo mwezi udzaoneka ngati magazi lisanafike tsiku lalikulu ndi loopsa la Ambuye.
+Ndipo aliyense amene adzayitana pa dzina la Ambuye adzapulumuka; pakuti chipulumutso chidzakhala pa Phiri la Ziyoni ndi mu Yerusalemu, monga Yehova wanenera, pakati pa otsala amene Yehova wawayitana.
 “Masiku amenewo ndiponso nthawi imeneyo, nditadzabwezeretsanso Yerusalemu ndi Yuda mʼchimake,
 ndidzasonkhanitsa anthu a mitundu yonse ndipo ndidzawabweretsa ku Chigwa cha Yehosafati. Kumeneko ndidzawaweruza chifukwa cha cholowa changa, anthu anga Aisraeli, pakuti anabalalitsa anthu anga pakati pa mitundu ya anthu ndikugawa dziko langa.
 Anagawana anthu anga pochita maere ndipo anyamata anawasinthanitsa ndi akazi achiwerewere; anagulitsa atsikana chifukwa cha vinyo kuti iwo amwe.
 “Kodi tsopano inu a ku Turo ndi Sidoni ndi madera onse a Filisitiya, muli ndi chiyani chotsutsana nane? Kodi mukundibwezera pa zinthu zimene ndakuchitirani? Ngati inu mukundibwezera, Ine ndidzabwezera zochita zanu mofulumira ndi mwachangu pa mitu yanu.
 Pakuti munatenga siliva ndi golide wanga ndi kupita nacho chuma changa chamtengowapatali ku nyumba zanu zopembedzera mafano.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Inu munagulitsa anthu a ku Yuda ndi Yerusalemu kwa Agriki, kuti apite kutali ndi malire a dziko lawo.
+“Taonani, Ine ndidzawachotsa kumalo kumene munawagulitsako, ndipo ndidzabwezera zimene mwachita pa mitu yanu.
+Ndidzagulitsa ana anu aamuna ndi ana anu aakazi kwa anthu a ku Yuda, ndipo iwo adzawagulitsa kwa Aseba, mtundu wa anthu okhala kutali.” Yehova wayankhula.
+Lengezani izi pakati pa anthu a mitundu ina: Konzekerani nkhondo! Dzutsani ankhondo amphamvu! Asilikali onse afike pafupi ndipo ayambe nkhondo.
+Sulani makasu anu kuti akhale malupanga ndipo zikwanje zanu zikhale mikondo. Munthu wofowoka anene kuti, “Ndine wamphamvu!”
+Bwerani msanga, inu anthu a mitundu yonse kuchokera ku mbali zonse, ndipo musonkhane kumeneko. Tumizani ankhondo anu Yehova!
+“Mitundu ya anthu idzuke; ipite ku Chigwa cha Yehosafati, pakuti kumeneko Ine ndidzakhala ndikuweruza anthu a mitundu yonse yozungulira.
+Tengani chikwakwa chodulira tirigu, pakuti mbewu zakhwima. Bwerani dzapondeni mphesa, pakuti mopsinyira mphesa mwadzaza ndipo mitsuko ikusefukira; kuyipa kwa anthuwa nʼkwakukulu kwambiri!”
+Chigulu cha anthu, chigulu cha anthu, mʼchigwa cha chiweruzo! Pakuti tsiku la Yehova layandikira mʼchigwa cha chiweruzo.
+Dzuwa ndi mwezi zidzadetsedwa, ndipo nyenyezi sizidzawalanso.
+Yehova adzabangula kuchokera mu Ziyoni ndipo mawu ake adzamveka ngati bingu kuchokera mu Yerusalemu; dziko lapansi ndi thambo zidzagwedezeka. Koma Yehova adzakhala pothawira pa anthu ake, linga la anthu a ku Israeli.
+“Pamenepo inu mudzadziwa kuti Ine Yehova Mulungu wanu, ndimakhala mu Ziyoni, phiri langa lopatulika. Yerusalemu adzakhala wopatulika; alendo sadzamuthiranso nkhondo.
+“Tsiku limenelo mapiri adzachucha vinyo watsopano, ndipo zitunda zidzayenderera mkaka; mitsinje yonse ya ku Yuda idzadzaza ndi madzi. Kasupe adzatumphuka mʼnyumba ya Yehova ndipo adzathirira Chigwa cha Sitimu.
+Koma Igupto adzasanduka bwinja, Edomu adzasanduka chipululu, chifukwa cha nkhondo imene anathira anthu a ku Yuda mʼdziko limene anakhetsa magazi a anthu osalakwa.
+Koma Yuda adzakhala ndi anthu mpaka muyaya ndi Yerusalemu ku mibadomibado.
+Kukhetsa magazi kwawo kumene Ine sindinakhululuke ndidzakhululuka.” Yehova amakhala mu Ziyoni!
 Mawu a Amosi, mmodzi mwa anthu oweta nkhosa ku Tekowa. Zimene iye anaona mʼmasomphenya zokhudza Israeli patatsala zaka ziwiri kuti chivomerezi chichitike, nthawi imene Uziya anali mfumu ya Yuda ndipo Yeroboamu mwana wa Yowasi anali mfumu ya Israeli.
 Amosi anati: “Yehova akubangula mu Ziyoni ndipo akumveka ngati bingu mu Yerusalemu; msipu wa abusa ukulira, ndipo pamwamba pa Karimeli pakuwuma.”
 Yehova akuti, “Chifukwa anthu a ku Damasiko akunka nachimwirachimwira, Ine sindileka kuwalanga. Popeza anapuntha Giliyadi ndi zopunthira za mano achitsulo,
@@ -22614,6 +22614,7 @@ Komabe oyendetsa sitimayo anayesetsa kupalasa kwambiri kuti abwerere ku mtunda k
 Pamenepo iwo anafuwulira kwa Yehova nati, “Inu Yehova, musalole kuti ife tife chifukwa cha moyo wa munthu uyu. Musatizenge mlandu wa kupha munthu wosalakwa, pakuti ife tachita monga mwakufuna kwanu, Inu Yehova.”
 Ndipo anatenga Yona namuponya mʼnyanja, ndipo nyanja yowindukayo inakhala bata.
 Anthuwo ataona zimenezi anachita mantha akulu ndi Yehova, ndipo anapereka nsembe kwa Yehova nalumbira kuti adzatumikira Yehovayo.
+Koma Yehova anatuma nsomba yayikulu kuti imeze Yona. Motero Yona anakhala mʼmimba mwa nsombayo masiku atatu, usana ndi usiku.
 Yona ali mʼmimba mwa chinsomba chija anapemphera kwa Yehova Mulungu wake.
 Iye anati: “Pamene ndinali mʼmavuto anga ndinayitana Yehova, ndipo Iye anandiyankha. Ndili ku dziko la anthu akufa ndinapempha thandizo, ndipo Inu munamva kulira kwanga.
 Munandiponya mʼnyanja yozama, mʼkati mwenimweni mwa nyanja, ndipo madzi oyenda anandizungulira; mafunde anu onse ndi mkokomo wake zinandimiza.
@@ -22624,7 +22625,6 @@ Ndinatsikira kunsi ndithu, mʼtsinde mwa mapiri; mipiringidzo ya dziko inanditse
 “Iwo amene amagwiritsitsa mafano achabechabe amataya chisomo chawo.
 Koma ine ndidzapereka kwa Inu nsembe ndikuyimba nyimbo yamayamiko. Chimene ndinalonjeza ndidzachikwaniritsa. Chipulumutso chimachokera kwa Yehova.”
 Ndipo Yehova analamula chinsomba chija, ndipo chinakamusanza Yonayo mʼmbali mwa nyanja.
-
 Ndipo Yehova anayankhula ndi Yona kachiwiri kuti,
 “Nyamuka, pita ku mzinda waukulu wa Ninive ndipo ukalalikire uthenga umene ndikupatsa.”
 Yona anamvera mawu a Yehova ndipo anapita ku Ninive. Tsono Ninive unali mzinda waukulu kwambiri; wofunika masiku atatu kuwudutsa.
@@ -22700,7 +22700,6 @@ Gubuduka ndi ululu, iwe mwana wamkazi wa Ziyoni, ngati mayi pa nthawi yake yober
 Koma tsopano mitundu yambiri ya anthu yasonkhana kulimbana nawe. Iwo akuti, “Tiyeni timudetse, maso athu aone chiwonongeko cha Ziyoni!”
 Koma iwo sakudziwa maganizo a Yehova; iwo sakuzindikira cholinga chake, Iye amene amawatuta ngati mitolo ya tirigu ku malo opunthira tirigu.
 “Imirira, puntha, iwe mwana wamkazi wa Ziyoni, pakuti ndidzakupatsa nyanga zachitsulo; ndidzakupatsa ziboda zamkuwa ndipo udzaphwanya mitundu yambiri ya anthu.” Phindu lawo lolipeza molakwikalo udzalipereka kwa Yehova, chuma chawo kwa Yehova wa dziko lonse lapansi.
-
 Iwe mzinda wa anthu ankhondo, sonkhanitsa anthu ako ankhondo, pakuti anthu atizungulira kuti alimbane nafe. Adzakantha ndi ndodo pa chibwano cha wolamulira wa Israeli.
 “Koma iwe Betelehemu Efurata, ngakhale uli wonyozeka pakati pa mafuko a Yuda, mwa iwe mudzatuluka munthu amene adzalamulira Israeli, amene chiyambi chake nʼchakalekale, nʼchamasiku amakedzana.”
 Nʼchifukwa chake Israeli adzasiyidwa mpaka pa nthawi imene mayi amene ali woyembekezera adzachire. Ndipo abale ake onse otsalira adzabwerera kudzakhala pamodzi ndi Aisraeli.
@@ -22715,6 +22714,7 @@ Ndidzawononga mizinda ya mʼdziko mwanu ndi kugwetsa malinga anu onse.
 Ndidzawononga ufiti wanu ndipo sikudzakhalanso anthu owombeza mawula.
 Ndidzawononga mafano anu osema pamodzi ndi miyala yanu yopatulika imene ili pakati panu; simudzagwadiranso zinthu zopanga ndi manja anu.
 Ndidzazula mitengo ya mafano a Asera imene ili pakati panu, ndipo ndidzawononga mizinda yanu.
+Ndidzayilanga mwaukali ndi mokwiya mitundu imene sinandimvere Ine.”
 Tamverani zimene Yehova akunena: “Nyamukani, fotokozani mlandu wanu pamaso pa mapiri; zitunda zimve zimene inu muti muyankhule.
 Imvani mlandu wa Yehova, inu mapiri; tamverani, maziko amuyaya a dziko lapansi. Pakuti Yehova ali ndi mlandu ndi anthu ake; Iye akutsutsa Aisraeli.
 “Anthu anga, kodi ndakuchitirani chiyani? Kodi ndakutopetsani bwanji? Ndiyankheni.
@@ -22765,6 +22765,7 @@ Kwa iwe, Ninive, kunachokera munthu wa cholinga choyipa, wofuna kuchitira Yehova
 Yehova akuti, “Ngakhale Asiriyawo ali ndi abwenzi, kaya iwowo ndi ambiri, koma adzawonongedwa ndi kutheratu. Ngakhale ndinakuzunza iwe Yuda, sindidzakuzunzanso.
 Tsopano ndidzathyola goli lake pa khosi lako ndipo ndidzadula maunyolo ako.”
 Yehova walamulira za iwe, Ninive kuti, “Sudzakhala ndi zidzukulu zimene zidzadziwike ndi dzina lako. Ndidzawononga zifanizo zosema ndi mafano owumba amene ali mʼnyumba ya milungu yako. Ine ndidzakukumbira manda chifukwa ndiwe woyipitsitsa.”
+Taonani, pa phiripo, mapazi a munthu amene akubweretsa nkhani yabwino, amene akulengeza za mtendere! Inu anthu a ku Yuda, chitani madyerero anu ndipo kwaniritsani malumbiro anu. Anthu oyipa sadzakuthiraninso nkhondo; iwo adzawonongedwa kotheratu.
 Wodzathira nkhondo akubwera kudzalimbana nawe, Ninive. Tetezani malinga anu, dziyangʼanani ku msewu, konzekerani nkhondo, valani dzilimbe.
 Yehova adzabwezeretsa ulemerero wa Yakobo ngati ulemerero wa Israeli, ngakhale anthu owononga anawawononga kotheratu ndipo anawononganso mpesa wawo.
 Zishango za ankhondo ake ndi zofiira; asilikali ake avala zovala zofiirira. Zitsulo za pa magaleta zikunyezimira tsiku la kukonzekera kwake. Akuonetsa mikondo ya mkungudza yonoledwa.
@@ -22778,7 +22779,6 @@ Iye wawonongedwa, wafunkhidwa ndipo wavulidwa! Mitima yasweka, mawondo akuwomban
 Kodi tsopano dzenje la mikango lili kuti, malo amene mikango inkadyetserako ana ake, kumene mkango waumuna ndi waukazi unkapitako, ndipo ana a mkango sankaopa kanthu kalikonse?
 Mkango waumuna unkapha nyama yokwanira ana ake ndiponso kuphera nyama mkango waukazi, kudzaza phanga lake ndi zimene wapha ndiponso dzenje lake ndi nyama imene waphayo.
 Yehova Wamphamvuzonse akuti, “Ine ndikutsutsana nawe. Ndidzatentha magaleta ako mpaka utsi tolotolo, ndipo lupanga lidzapha mikango yako yayingʼono; sindidzakusiyira chilichonse choti udye pa dziko lapansi. Mawu a amithenga anu sadzamvekanso.”
-
 Tsoka kwa mzinda wopha anthu, mzinda wodzaza ndi mabodza, mzinda wodzaza ndi anthu olanda zinthu anzawo, mu mzinda mʼmene simusowa anthu osautsidwa nthawi zonse!
 Kulira kwa zikwapu, mkokomo wa mikombero, kufuwula kwa akavalo ndiponso phokoso la magaleta!
 Kuthamanga kwa anthu okwera pa akavalo, kungʼanima kwa malupanga ndi kunyezimira kwa mikondo! Anthu ambiri ophedwa, milumilu ya anthu akufa, mitembo yosawerengeka, anthu akupunthwa pa mitemboyo.
@@ -22962,6 +22962,10 @@ Pamenepo mngelo amene ankayankhula nane anati, “Lengeza mawu awa: Yehova Wamph
 koma ndakwiya kwambiri ndi anthu a mitundu ina amene akuganiza kuti ali pa mtendere. Ndinakwiyira anthu anga pangʼono pokha, koma iwo anawonjeza kuzunza anthu angawo.’
 “Choncho, Yehova akuti, ‘Ndidzabwerera ku Yerusalemu ndi mtima wachifundo, nyumba yanga adzayimanganso kumeneko. Ndipo adzatenganso chingwe choyezera kuti amange Yerusalemu,’ akutero Yehova Wamphamvuzonse.
 “Lengezanso kuti, Yehova Wamphamvuzonse akuti, ‘Mizinda yanga idzakhalanso ndi zokoma zosefukira ndipo Yehova adzatonthoza Ziyoni ndi kusankhanso Yerusalemu.’ ”
+Kenaka ndinayangʼananso, ndipo patsogolo panga panali nyanga zinayi.
+Ndinamufunsa mngelo amene amayankhula nane kuti, “Kodi zimenezi ndi chiyani?” Iye anandiyankha kuti, “Izi ndi nyanga zimene zinabalalitsa Yuda, Israeli ndi Yerusalemu.”
+Kenaka Yehova anandionetsa amisiri azitsulo anayi.
+Ndinafunsa kuti, “Amisiri a zitsulowa akudzachita chiyani?” Iye anayankha kuti, “Izi ndi nyanga zimene zinabalalitsa Yuda kotero kuti panalibe wina amene akanalimbana nazo, koma amisiri a zitsulowa abwera kudzaziopseza ndi kugwetsa nyanga zimenezi za mitundu ya anthu amene analimbana ndi dziko la Yuda ndi kubalalitsa anthu ake.”
 Kenaka ndinayangʼananso, ndipo ndinaona munthu atanyamula chingwe choyezera mʼmanja mwake.
 Ndipo ndinafunsa kuti, “Kodi ukupita kuti?” Anandiyankha kuti, “Akukayeza Yerusalemu kuti ndidziwe mulifupi mwake ndi mulitali mwake.”
 Taonani, mngelo amene amayankhula nane uja akuchoka, mngelo wina anabwera kudzakumana naye
@@ -22975,10 +22979,6 @@ Ndithu Ine ndidzawamenya anthuwo ndi dzanja langa ndipo amene anali akapolo awo 
 “Nthawi imeneyo anthu a mitundu yambiri adzabwera kwa Yehova ndipo adzasanduka anthu anga. Ndidzakhala pakati pako ndipo iwe udzadziwa kuti Yehova Wamphamvuzonse wandituma kwa iwe.
 Yehova adzachititsa kuti Yuda akhale chuma chake mʼdziko lopatulika ndipo adzasankhanso Yerusalemu.
 Khalani chete pamaso pa Yehova anthu nonse, chifukwa Iye wavumbuluka kuchoka ku malo ake opatulika.”
-
-
-
-
 Pamenepo anandionetsa Yoswa, mkulu wa ansembe, atayima pamaso pa mngelo wa Yehova, ndipo Satana anayima ku dzanja lake lamanja kuti atsutsane naye.
 Yehova anawuza Satana kuti, “Yehova akukudzudzula iwe Satana! Yehova amene wasankha Yerusalemu akukudzudzula! Kodi munthu uyu sali ngati chikuni choyaka chofumula pa moto?”
 Tsono Yoswa anali atavala zovala zalitsiro pa nthawi imene anayima pamaso pa mngelo.
@@ -23205,12 +23205,12 @@ Koma tsono ife timati anthu odzikuza ndiye odalitsika. Kunena zoona anthu oyipa 
 Ndipo woopa Yehova anayamba kukambirana, ndipo Yehova anamvetsera. Buku la chikumbutso linalembedwa pamaso pake, lonena za amene amaopa Yehova ndi kulemekeza dzina lake.
 Yehova Wamphamvuzonse akuti, “Anthu amenewo adzakhala anga, tsiku limene Ine ndidzachita izi, adzakhala angaanga. Ndidzawaleka osawalanga monga mmene munthu amachitira chifundo mwana wake amene amamutumikira.
 Pamenepo mudzaonanso kusiyana pakati pa anthu olungama ndi oyipa, pakati pa amene amatumikira Mulungu ndi amene satumikira Mulungu.”
-
-
-
-
-
-
+Yehova Wamphamvuzonse akuti, “Ndithu tsiku likubwera; lidzayaka ngati ngʼanjo. Anthu onse odzikuza, ndi aliyense ochita zoyipa adzapsa ngati chiputu, ndipo pa tsiku limene likubweralo adzapserera ndi moto. Sipadzatsalira muzu kapena nthambi.
+Koma inu amene mumaopa dzina langa, dzuwa lachilungamo lidzakutulukirani lili ndi kuwala kokuchiritsani. Ndipo inu mudzatuluka ndi kulumphalumpha ngati ana angʼombe amene atulutsidwa mʼkhola.
+Tsiku limenelo inu mudzapondereza anthu oyipa; adzakhala phulusa ku mapazi anu pa tsiku limene Ine ndidzachite zinthu zimenezi,” akutero Yehova Wamphamvuzonse.
+Kumbukirani zophunzitsa za mtumiki wanga Mose, malamulo ndi malangizo amene ndinamupatsa pa Horebu kuti awuze Aisraeli onse.
+“Taonani, ndidzakutumizirani mneneri Eliya lisanafike tsiku lalikulu ndi loopsa la Yehova.
+Iye adzabweza mitima ya makolo kwa ana awo, ndi mitima ya ana kwa makolo awo. Kupanda kutero ndidzabwera kudzakantha dziko lanu ndi temberero.”
 Buku lofotokoza za mʼbado wa Yesu Khristu mwana wa Davide, mwana wa Abrahamu:
 Abrahamu anabereka Isake, Isake anabereka Yakobo, Yakobo anabereka Yuda ndi abale ake.
 Yuda anabereka Perezi ndi Zara, amene amayi awo anali Tamara. Perezi anabereka Hezironi, Hezironi anabereka Aramu.
@@ -27691,7 +27691,7 @@ Chifukwa chake popeza zinthu izi palibe amene angazikane, inu mukuyenera kukhala
 Inu mwabweretsa anthu awa pano, ngakhale kuti iwo sanabe mʼnyumba zathu zamapemphero kapena kunenera chipongwe mulungu wathu wamkazi.
 Ngati tsono Demetriyo ndi amisiri anzake ali ndi nkhani ndi munthu wina aliyense, mabwalo a milandu alipo, oweruza aliponso. Akhoza kukapereka nkhaniyo kwa oweruza milanduwo.
 Ngati mukufuna kubweretsa kanthu kali konse, ziyenera kukatsimikizidwa ndi bwalo lovomerezeka.
-Monga mmene zililimu, ife titha kuzengedwa mlandu woyambitsa chipolowe chifukwa cha zimene zachitika lerozi. Motero ife sitingathe kufotokoza za chipolowechi popeza palibe nkhani yake.”
+Monga mmene zililimu, ife titha kuzengedwa mlandu woyambitsa chipolowe chifukwa cha zimene zachitika lerozi. Motero ife sitingathe kufotokoza za chipolowechi popeza palibe nkhani yake.” Iye atatha kunena zimenezi anawuza gulu la anthulo kuti libalalike.
 Litatha phokoso, Paulo anayitanitsa ophunzira ndipo atawalimbikitsa anawatsanzika ndipo ananyamuka kupita ku Makedoniya.
 Iye anayendera madera a kumeneko, nalimbitsa mtima anthu, ndipo pomaliza pake anapita ku Grisi.
 Kumeneko anakhala miyezi itatu. Popeza kuti Ayuda anakonza zomuchita chiwembu pamene amati azinyamuka kupita ku Siriya pa sitima ya pamadzi, iye anaganiza zobwereranso kudzera ku Makedoniya.

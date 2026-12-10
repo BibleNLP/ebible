@@ -926,6 +926,7 @@ And Laban said, See these stones and this pillar which I have put between you an
 They will be witness that I will not go over these stones to you, and you will not go over these stones or this pillar to me, for any evil purpose.
 May the God of Abraham and the God of Nahor, the God of their father, be our judge. Then Jacob took an oath by the Fear of his father Isaac.
 And Jacob made an offering on the mountain, and gave orders to his people to take food: so they had a meal and took their rest that night on the mountain.
+And early in the morning Laban, after kissing and blessing his daughters, went on his way back to his country.
 And on his way Jacob came face to face with the angels of God.
 And when he saw them he said, This is the army of God: so he gave that place the name of Mahanaim.
 Now Jacob sent servants before him to Esau, his brother, in the land of Seir, the country of Edom;
@@ -958,7 +959,6 @@ Then Jacob said, What is your name? And he said, What is my name to you? Then he
 And Jacob gave that place the name of Peniel, saying, I have seen God face to face, and still I am living.
 And while he was going past Peniel, the sun came up. And he went with unequal steps because of his damaged leg.
 For this reason the children of Israel, even today, never take that muscle in the hollow of the leg as food, because the hollow of Jacob's leg was touched.
-
 Then Jacob, lifting up his eyes, saw Esau coming with his four hundred men. So he made a division of the children between Leah and Rachel and the two women-servants.
 He put the servants and their children in front, Leah and her children after them, and Rachel and Joseph at the back.
 And he himself, going before them, went down on his face to the earth seven times till he came near his brother.
@@ -1709,10 +1709,6 @@ And the wonder-workers of Egypt did the same with their secret arts: but Pharaoh
 Then Pharaoh went into his house, and did not take even this to heart.
 And all the Egyptians made holes round about the Nile to get drinking-water, for they were not able to make use of the Nile water.
 And seven days went past, after the Lord had put his hand on the Nile.
-
-
-
-
 And this is what the Lord said to Moses: Go to Pharaoh and say to him, The Lord says, Let my people go so that they may give me worship.
 And if you will not let them go, see, I will send frogs into every part of your land:
 The Nile will be full of frogs, and they will come up into your house and into your bedrooms and on your bed, and into the houses of your servants and your people, and into your ovens and into your bread-basins.
@@ -1741,6 +1737,10 @@ And Pharaoh sent for Moses and Aaron and said, Go and make your offering to your
 And Moses said, It is not right to do so; for we make our offerings of that to which the Egyptians give worship; and if we do so before their eyes, certainly we will be stoned.
 But we will go three days' journey into the waste land and make an offering to the Lord our God as he may give us orders.
 Then Pharaoh said, I will let you go to make an offering to the Lord your God in the waste land; but do not go very far away, and make prayer for me.
+And Moses said, When I go out from you I will make prayer to the Lord that the cloud of flies may go away from Pharaoh and from his people and from his servants tomorrow: only let Pharaoh no longer by deceit keep back the people from making their offering to the Lord.
+Then Moses went out from Pharaoh and made prayer to the Lord.
+And the Lord did as Moses said, and took away the cloud of flies from Pharaoh and from his servants and from his people; not one was to be seen.
+But again Pharaoh made his heart hard and did not let the people go.
 Then the Lord said to Moses, Go in to Pharaoh and say to him, This is what the Lord, the God of the Hebrews, says: Let my people go so that they may give me worship.
 For if you will not let them go, but still keep them in your power,
 Then the hand of the Lord will put on your cattle in the field, on the horses and the asses and the camels, on the herds and the flocks, a very evil disease.
@@ -2112,7 +2112,6 @@ If a man makes a hole in the earth without covering it up, and an ox or an ass d
 The owner of the hole is responsible; he will have to make payment to their owner, but the dead beast will be his.
 And if one man's ox does damage to another man's ox, causing its death, then the living ox is to be exchanged for money, and division made of the price of it, and of the price of the dead one.
 But if it is common knowledge that the ox has frequently done such damage in the past, and its owner has not kept it under control, he will have to give ox for ox; and the dead beast will be his.
-
 If a man takes without right another man's ox or his sheep, and puts it to death or gets a price for it, he is to give five oxen for an ox, or four sheep for a sheep, in payment: the thief will have to make payment for what he has taken; if he has no money, he himself will have to be exchanged for money, so that payment may be made.
 If a thief is taken in the act of forcing his way into a house, and his death is caused by a blow, the owner of the house is not responsible for his blood.
 But if it is after dawn, he will be responsible.
@@ -2143,6 +2142,7 @@ For it is the only thing he has for covering his skin; what is he to go to sleep
 You may not say evil of the judges, or put a curse on the ruler of your people.
 Do not keep back your offerings from the wealth of your grain and your vines. The first of your sons you are to give to me.
 In the same way with your oxen and your sheep: for seven days let the young one be with its mother; on the eighth day give it to me.
+You are to be holy men to me: the flesh of no animal whose death has been caused by the beasts of the field may be used for your food; it is to be given to the dogs.
 Do not let a false statement go further; do not make an agreement with evil-doers to be a false witness.
 Do not be moved to do wrong by the general opinion, or give the support of your words to a wrong decision:
 But, on the other hand, do not be turned from what is right in order to give support to a poor man's cause.
@@ -2848,13 +2848,6 @@ And he is to make payment to the priest for what he has done wrong in relation t
 And if anyone does wrong, and does any of the things which the Lord has given orders are not to be done, though he has no knowledge of it, still he is in the wrong and he is responsible.
 Let him come to the priest with a sheep, a male without any mark out of the flock, of the value fixed by you, as an offering for his error; and the priest will take away the sin which he did in error, and he will have forgiveness.
 It is an offering for his error: he is certainly responsible before the Lord.
-
-
-
-
-
-
-
 And the Lord said to Moses,
 If anyone does wrong, and is untrue to the Lord, acting falsely to his neighbour in connection with something put in his care, or something given for a debt, or has taken away anything by force, or has been cruel to his neighbour,
 Or has taken a false oath about the loss of something which he has come across by chance; if a man has done any of these evil things,
@@ -2878,6 +2871,13 @@ This is the offering which Aaron and his sons are to make to the Lord on the day
 Let it be made with oil on a flat plate; when it is well mixed and cooked, let it be broken and taken in as a meal offering, for a sweet smell to the Lord.
 And the same offering is to be given by that one of his sons who takes his place as priest; by an order for ever, all of it is to be burned before the Lord.
 Every meal offering offered for the priest is to be completely burned: nothing of it is to be taken for food.
+And the Lord said to Moses,
+Say to Aaron and his sons, This is the law for the sin-offering: the sin-offering is to be put to death before the Lord in the same place as the burned offering; it is most holy.
+The priest by whom it is offered for sin, is to take it for his food in a holy place, in the open space of the Tent of meeting.
+Anyone touching the flesh of it will be holy: and if any of the blood is dropped on any clothing, the thing on which the blood has been dropped is to be washed in a holy place.
+But the vessel of earth in which the flesh was cooked is to be broken; or if a brass vessel was used, it is to be rubbed clean and washed out with water.
+Every male among the priests may take it for his food: it is most holy.
+No sin-offering, the blood of which is taken into the Tent of meeting, to take away sin in the holy place, may be used for food: it is to be burned with fire.
 And this is the law of the offering for wrongdoing: it is most holy.
 They are to put to death the offering for wrongdoing in the same place as the burned offering; and the priest is to put the blood on and round the altar.
 And all the fat of it, the fat tail and the fat covering the inside parts, is to be given as an offering.
@@ -4229,6 +4229,21 @@ So they and all theirs went down living into the underworld, and the earth was s
 And all Israel round about them went in flight at their cry, For fear, said they, that we go down into the heart of the earth.
 Then fire came out from the Lord, burning up the two hundred and fifty men who were offering the perfume.
 And the Lord said to Moses,
+Say to Eleazar, the son of Aaron the priest, that he is to take out of the flames the vessels with the perfumes in them, turning the fire out of them, for they are holy;
+And let the vessels of those men, who with their lives have made payment for their sin, be hammered out into plates as a cover for the altar; for they have been offered before the Lord and are holy; so that they may be a sign to the children of Israel.
+So Eleazar the priest took the brass vessels which had been offered by those who were burned up, and they were hammered out to make a cover for the altar:
+To be a sign, kept in memory for ever by the children of Israel, that no man who is not of the seed of Aaron has the right of burning spices before the Lord, so that he may not be like Korah and his band: as the Lord said to him by the mouth of Moses.
+But on the day after, all the children of Israel made an outcry against Moses and against Aaron, saying, You have put to death the Lord's people.
+Now when the people had come together against Moses and Aaron, looking in the direction of the Tent of meeting, they saw the cloud covering it, and the glory of the Lord came before their eyes.
+Then Moses and Aaron came to the front of the Tent of meeting.
+And the Lord said to Moses,
+Come out from among this people, so that I may send sudden destruction on them. And they went down on their faces.
+And Moses said to Aaron, Take your vessel and put in it fire from the altar, and sweet spices, and take it quickly into the meeting of the people, and make them free from sin: for wrath has gone out from the Lord, and the disease is starting.
+And at the words of Moses, Aaron took his vessel, and went running among the people; and even then the disease had made a start among them; and he put spices in his vessel to take away the sin of the people.
+And he took his place between the dead and the living: and the disease was stopped.
+Now fourteen thousand, seven hundred deaths were caused by that disease, in addition to those who came to their end because of what Korah had done.
+Then Aaron went back to Moses to the door of the Tent of meeting: and the disease came to a stop.
+And the Lord said to Moses,
 Say to the children of Israel that they are to give you rods, one for every family, for every chief, the head of his father's house, making twelve rods; let every man's name be placed on his rod.
 And let Aaron's name be placed on the rod of Levi: for there is to be one rod for the head of every family.
 And let them be stored up in the Tent of meeting, in front of the ark of witness where I come to you.
@@ -4241,21 +4256,6 @@ And the Lord said to Moses, Put Aaron's rod back in front of the ark of witness,
 This Moses did: as the Lord gave orders, so he did.
 And the children of Israel said to Moses, Truly, destruction has come on us; an evil fate has overtaken us all.
 Death will overtake everyone who comes near, who comes near the House of the Lord: are we all to come to destruction?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 And the Lord said to Aaron, You and your sons and your father's family are to be responsible for all wrongdoing in relation to the holy place: and you and your sons are to be responsible for the errors which come about in your work as priests.
 Let your brothers, the family of Levi, come near with you, so that they may be joined with you and be your servants: but you and your sons with you are to go in before the ark of witness.
 They are to do your orders and be responsible for the work of the Tent; but they may not come near the vessels of the holy place or the altar, so that death may not overtake them or you.
@@ -4647,6 +4647,7 @@ And give a burned offering, an offering made by fire of a sweet smell to the Lor
 With the meal offering and the drink offerings for the ox, the male sheep, and the lambs, in relation to their number, as it is ordered:
 And one he-goat for a sin-offering; in addition to the regular burned offering, and its meal offering, and its drink offering.
 These are the offerings which you are to give to the Lord at your regular feasts, in addition to the offerings for an oath, and the free offerings you give, for your burned offerings and your drink offerings and your peace-offerings.
+So Moses gave the children of Israel all these directions as the Lord had given him orders.
 And Moses said to the heads of the tribes of the children of Israel, This is the order of the Lord.
 When a man takes an oath to the Lord, or gives an undertaking having the force of an oath, let him not go back from his word, but let him do whatever he has said he will do.
 If a woman, being young and under the authority of her father, takes an oath to the Lord or gives an undertaking;
@@ -4663,7 +4664,6 @@ Every oath, and every undertaking which she gives, to keep herself from pleasure
 But if the days go on, and her husband says nothing whatever to her, then he is giving the support of his authority to her oaths and undertakings, because at the time of hearing them he said nothing to her.
 But if at some time after hearing of them, he makes them without force, then he is responsible for her wrongdoing.
 These are the laws which the Lord gave Moses in relation to a man and his wife, or a father and a young daughter who is under his authority.
-
 Then the Lord said to Moses,
 Give the Midianites punishment for the wrong they did to the children of Israel: and after that you will go to rest with your people.
 So Moses said to the people, Let men from among you be armed for war to put into effect against Midian the Lord's punishment on them.
@@ -5271,6 +5271,7 @@ Take note of all these orders I am giving you and give attention to them, so tha
 When the people of the land where you are going have been cut off before you by the Lord your God, and you have taken their land and are living in it;
 After their destruction take care that you do not go in their ways, and that you do not give thought to their gods, saying, How did these nations give worship to their gods? I will do as they did.
 Do not so to the Lord your God: for everything which is disgusting to the Lord and hated by him they have done in honour of their gods: even burning their sons and daughters in the fire to their gods.
+You are to keep with care all the words I give you, making no addition to them and taking nothing from them.
 If ever you have among you a prophet or a dreamer of dreams and he gives you a sign or a wonder,
 And the sign or the wonder takes place, and he says to you, Let us go after other gods, which are strange to you, and give them worship;
 Then give no attention to the words of that prophet or that dreamer of dreams: for the Lord your God is testing you, to see if all the love of your heart and soul is given to him.
@@ -5289,7 +5290,6 @@ Then take up arms against the people of that town and give it up to the curse, w
 And take all the goods into the middle of its open space, burning the town and all its property with fire as an offering to the Lord your God; it is to be a waste for ever; there is to be no more building there.
 Keep not a thing of what is cursed for yourselves: so the Lord may be turned away from the heat of his wrath, and have mercy on you, and give you increase as he said in his oath to your fathers:
 So long as you give ear to the voice of the Lord your God, and keep all his orders which I give you today, and do what is right in the eyes of the Lord your God.
-
 You are the children of the Lord your God: you are not to make cuts on your bodies or take off the hair on your brows in honour of the dead;
 For you are a holy people to the Lord your God, and the Lord has taken you to be his special people out of all the nations on the face of the earth.
 No disgusting thing may be your food.
@@ -5499,6 +5499,7 @@ Nothing is to be done to the virgin, because there is no cause of death in her: 
 For he came across her in the open country, and there was no one to come to the help of the virgin in answer to her cry.
 If a man sees a young virgin, who has not given her word to be married to anyone, and he takes her by force and has connection with her, and discovery is made of it;
 Then the man will have to give the virgin's father fifty shekels of silver and make her his wife, because he has put shame on her; he may never put her away all his life.
+A man may not take his father's wife or have sex relations with a woman who is his father's.
 No man whose private parts have been wounded or cut off may come into the meeting of the Lord's people.
 One whose father and mother are not married may not come into the meeting of the Lord's people, or any of his family to the tenth generation.
 No Ammonite or Moabite or any of their people to the tenth generation may come into the meeting of the Lord's people:
@@ -5524,7 +5525,6 @@ But if you take no oath, there will be no sin.
 Whatever your lips have said, see that you do it; for you gave your word freely to the Lord your God.
 When you go into your neighbour's vine-garden, you may take of his grapes at your pleasure, but you may not take them away in your vessel.
 When you go into your neighbour's field, you may take the heads of grain with your hand; but you may not put your blade to his grain.
-
 If a man takes a wife, and after they are married she is unpleasing to him because of some bad quality in her, let him give her a statement in writing and send her away from his house.
 And when she has gone away from him, she may become another man's wife.
 And if the second husband has no love for her and, giving her a statement in writing, sends her away; or if death comes to the second husband to whom she was married;
@@ -5679,7 +5679,6 @@ And even among these nations there will be no peace for you, and no rest for you
 Your very life will be hanging in doubt before you, and day and night will be dark with fears, and nothing in life will be certain:
 In the morning you will say, If only it was evening! And at evening you will say, If only morning would come! Because of the fear in your hearts and the things which your eyes will see.
 And the Lord will take you back to Egypt again in ships, by the way of which I said to you, You will never see it again: there you will be offering yourselves as men-servants and women-servants to your haters for a price, and no man will take you.
-
 These are the words of the agreement which Moses was ordered by the Lord to make with the children of Israel in the land of Moab, in addition to the agreement which he made with them in Horeb.
 And Moses said in the hearing of all Israel, You have seen all the Lord did before your eyes in the land of Egypt to Pharaoh and to all his servants and all his land;
 The great tests which your eyes saw, and the signs and wonders:
@@ -5708,6 +5707,7 @@ Then men will say, Because they gave up the agreement of the Lord, the God of th
 And they went after other gods and gave them worship, gods who were strange to them, and whom he had not given them:
 And so the wrath of the Lord was moved against this land, to send on it all the curse recorded in this book:
 Rooting them out of their land, in the heat of his wrath and passion, and driving them out into another land, as at this day.
+The secret things are the Lord our God's: but the things which have been made clear are ours and our children's for ever, so that we may do all the words of this law.
 Now when all these things have come on you, the blessing and the curse which I have put before you, if the thought of them comes back to your minds, when you are living among the nations where the Lord your God has sent you,
 And your hearts are turned again to the Lord your God, and you give ear to his word which I give you today, you and your children, with all your heart and with all your soul:
 Then the Lord will have pity on you, changing your fate, and taking you back again from among all the nations where you have been forced to go.
@@ -7772,6 +7772,7 @@ But the boy had no idea what was going on; only Jonathan and David had knowledge
 And Jonathan gave his bow and arrows to the boy, and said to him, Take these and go back to the town.
 And when the boy had gone, David came from his secret place by the hill, and falling to the earth went down on his face three times: and they gave one another a kiss, weeping together, till David's grief was the greater.
 And Jonathan said to David, Go in peace, for we two have taken an oath, in the name of the Lord, saying, The Lord will be between me and you, and between my seed and your seed for ever. Then David went away, and Jonathan went into the town.
+And Jonathan said to David, Go in peace, for we two have taken an oath, in the name of the Lord, saying, The Lord will be between me and you, and between my seed and your seed for ever. Then David went away, and Jonathan went into the town.
 Then David came to Nob, to Ahimelech the priest: and Ahimelech was full of fear at meeting David, and said to him, Why are you by yourself, having no man with you?
 And David said to Ahimelech the priest, The king has given me orders and has said to me, Say nothing to anyone about the business on which I am sending you and the orders I have given you: and a certain place has been fixed to which the young men are to go.
 So now, if you have here five cakes of bread, give them into my hand, or whatever you have.
@@ -7787,7 +7788,6 @@ And David took these words to heart, fearing Achish, the king of Gath.
 So changing his behaviour before them, he made it seem as if he was off his head, hammering on the doors of the town, and letting the water from his mouth go down his chin.
 Then Achish said to his servants, Look! the man is clearly off his head; why have you let him come before me?
 Are there not enough unbalanced men about me, that you have let this person come and do such tricks before me? is such a man to come into my house?
-
 So David went away from there and took cover in a strong place at Adullam; and his brothers and all his father's people, hearing of it, went down to him there.
 And everyone who was in trouble, and everyone who was in debt, and everyone who was bitter in soul, came together to him, and he became captain over them: about four hundred men were joined to him.
 And from there David went to Mizpeh in the land of Moab: and he said to the king of Moab, Let my father and mother come and make their living-place with you till it is clear to me what God will do for me.
@@ -7839,6 +7839,7 @@ And Saul and his men went in search of him. And David had word of it, so he came
 And Saul and his men went on one side of the mountain, and David and his men went on the other: and David's purpose was to get away as quickly as possible, for fear of Saul; for Saul and his men were making a circle round David and his men in order to take them.
 But a man came to Saul saying, Be quick and come; for the Philistines have made an attack on the land.
 So turning back from going after David, Saul went against the Philistines: so that place was named Sela-hammah-lekoth.
+And from there, David went up and took cover in the safe place of En-gedi.
 Now when Saul came back from fighting the Philistines, news was given him that David was in the waste land of En-gedi.
 Then Saul took three thousand of the best men out of all Israel, and went in search of David and his men on the rocks of the mountain goats.
 And on the way he came to a place where sheep were kept, where there was a hollow in the rock; and Saul went in for a private purpose. Now David and his men were in the deepest part of the hollow.
@@ -7861,7 +7862,6 @@ If a man comes across his hater, will he let him get away safe? so may you be re
 And now I am certain that you will be king, and that the kingdom of Israel will be made strong under your authority.
 So give me your oath by the Lord, that you will not put an end to my seed after me or let my name be cut off from my father's family.
 And David gave Saul his oath. And Saul went back to his house; but David and his men went up to their safe place.
-
 And death came to Samuel; and all Israel came together, weeping for him, and put his body in its resting-place in his house at Ramah. Then David went down to the waste land of Maon.
 Now there was a man in Maon whose business was in Carmel; he was a great man and had three thousand sheep and a thousand goats: and he was cutting the wool of his sheep in Carmel.
 Now this man was named Nabal, and his wife's name was Abigail: she was a woman of good sense and pleasing looks: but the man was cruel and evil in his ways; he was of the family of Caleb.
@@ -8511,6 +8511,7 @@ And the king said, Is it well with the young man Absalom? And Ahimaaz said in an
 And the king said, Get back and take your place here. So turning to one side, he took his place there.
 And then the Cushite came and said, I have news for my lord the king: today the Lord has done right in your cause against all those who took up arms against you.
 And the king said to the Cushite, Is the young man Absalom safe? And the Cushite said in answer, May all the king's haters and those who do evil against the king, be as that young man is!
+Then the king was much moved, and went up into the room over the door, weeping, and saying, O my son Absalom, my son, my son Absalom! if only my life might have been given for yours, O Absalom, my son, my son!
 And word was given to Joab that the king was weeping and sorrowing for Absalom.
 And the salvation of that day was changed to sorrow for all the people: for it was said to the people, The king is in bitter grief for his son.
 And the people made their way back to the town quietly and secretly, as those who are shamed go secretly when they go in flight from the war.
@@ -8554,7 +8555,6 @@ So the king went over to Gilgal, and Chimham went with him: and all the people o
 Then the men of Israel came to the king and said, Why have our countrymen of Judah taken you away in secret and come over Jordan with the king and all his family, because all his people are David's men?
 And all the men of Judah gave this answer to the men of Israel, Because the king is our near relation: why then are you angry about this? have we taken any of the king's food, or has he given us any offering?
 And in answer to the men of Judah, the men of Israel said, We have ten parts in the king, and we are the first in order of birth: why did you make nothing of us? and were we not the first to make suggestions for getting the king back? And the words of the men of Judah were more violent than the words of the men of Israel.
-
 Now by chance there was present a good-for-nothing person named Sheba, the son of Bichri, a Benjamite: and he, sounding the horn, said, We have no part in David, or any interest in the son of Jesse: let every man go to his tent, O Israel.
 So all the men of Israel, turning away from David, went after Sheba, the son of Bichri: but the men of Judah were true to their king, going with him from Jordan as far as Jerusalem.
 And David came to his house at Jerusalem: and the king took the ten women to whom he had given the care of the house, and had them shut up, and gave them the necessaries of life, but did not go near them. So they were shut up till the day of their death, living as widows.
@@ -8865,6 +8865,20 @@ Jehoshaphat, the son of Paruah, in Issachar;
 Shimei, the son of Ela, in Benjamin;
 Geber, the son of Uri, in the land of Gilead, the country of Sihon, king of the Amorites, and Og, king of Bashan; and one overseer had authority over all the overseers who were in the land.
 Judah and Israel were as great in number as the sand by the seaside, and they took their food and drink with joy in their hearts.
+And Solomon was ruler over all the kingdoms from the River to the land of the Philistines, and as far as the edge of Egypt; men gave him offerings and were his servants all the days of his life.
+And the amount of Solomon's food for one day was thirty measures of crushed grain and sixty measures of meal;
+Ten fat oxen and twenty oxen from the fields, and a hundred sheep, in addition to harts and gazelles and roes and fat fowls.
+For he had authority over all the country on this side of the River, from Tiphsah to Gaza, over all the kings on this side of the River; and he had peace round him on every side.
+So Judah and Israel were living safely, every man under his vine and his fig-tree, from Dan as far as Beer-sheba, all the days of Solomon.
+And Solomon had four thousand boxed-off spaces for horses for his carriages, and twelve thousand horsemen.
+And those overseers, every man in his month, saw that food was produced for Solomon and all his guests, they took care that nothing was overlooked.
+And they took grain and dry grass for the horses and the carriage-horses, to the right place, every man as he was ordered.
+And God gave Solomon a great store of wisdom and good sense, and a mind of wide range, as wide as the sand by the seaside.
+And Solomon's wisdom was greater than the wisdom of all the people of the East and all the wisdom of Egypt.
+For he was wiser than all men, even than Ethan the Ezrahite, and Heman and Calcol and Darda, the sons of Mahol; and he had a great name among all the nations round about.
+He was the maker of three thousand wise sayings, and of songs to the number of a thousand and five.
+He made sayings about all plants, from the cedar in Lebanon to the hyssop hanging on the wall; and about all beasts and birds and fishes and the small things of the earth.
+People came from every nation to give ear to the wisdom of Solomon, from all the kings of the earth who had word of his wisdom.
 Now Hiram, king of Tyre, hearing that Solomon had been made king in place of his father, sent his servants to him; for Hiram had ever been a friend to David.
 And Solomon sent back word to Hiram, saying,
 You have knowledge that David my father was not able to make a house for the name of the Lord his God, because of the wars which were round him on every side, till the Lord put all those who were against him under his feet.
@@ -8883,20 +8897,6 @@ Then he had seventy thousand for the work of transport, and eighty thousand ston
 In addition to the chiefs of the responsible men put by Solomon to oversee the work, three thousand and three hundred in authority over the workmen.
 By the king's orders great stones, stones of high price, were cut out, so that the base of the house might be made of squared stone.
 Solomon's builders and Hiram's builders did the work of cutting them, and put edges on them, and got the wood and the stone ready for the building of the house.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 In the four hundred and eightieth year after the children of Israel came out of the land of Egypt, in the fourth year that Solomon was king of Israel, in the month Ziv, which is the second month, the building of the Lord's house was started.
 The house which Solomon made for the Lord was sixty cubits long, twenty cubits wide and thirty cubits high.
 The covered way before the Temple of the house was twenty cubits long, as wide as the house, and ten cubits wide in front of the house.
@@ -9524,6 +9524,7 @@ So Ahab was put to rest with his fathers; and Ahaziah his son became king in his
 And Jehoshaphat, the son of Asa, became king over Judah in the fourth year of Ahab's rule over Israel.
 Jehoshaphat was thirty-five years old when he became king, and he was king for twenty-five years in Jerusalem. His mother's name was Azubah, the daughter of Shilhi.
 He did as Asa his father had done, not turning away from it, but doing what was right in the eyes of the Lord; but the high places were not taken away: the people went on making offerings and burning them in the high places.
+He did as Asa his father had done, not turning away from it, but doing what was right in the eyes of the Lord; but the high places were not taken away: the people went on making offerings and burning them in the high places.
 And Jehoshaphat made peace with the king of Israel.
 Now the rest of the acts of Jehoshaphat, and his great power, and how he went to war, are they not recorded in the book of the history of the kings of Judah?
 He put an end to the rest of those who were used for sex purposes in the worship of the gods, all those who were still in the land in the time of his father Asa.
@@ -9534,7 +9535,6 @@ Then Jehoshaphat went to rest with his fathers, and his body was put into the ea
 Ahaziah, the son of Ahab, became king over Israel in Samaria in the seventeenth year of the rule of Jehoshaphat, the king of Judah, and he was king over Israel for two years.
 He did evil in the eyes of the Lord, going in the ways of his father and his mother, and in the ways of Jeroboam, the son of Nebat, who made Israel do evil.
 He was a servant and worshipper of Baal, moving the Lord, the God of Israel, to wrath, as his father had done.
-
 After the death of Ahab, Moab made itself free from the authority of Israel.
 Now Ahaziah had a fall from the window of his room in Samaria, and was ill. And he sent men, and said to them, Put a question to Baal-zebub, the god of Ekron, about the outcome of my disease, to see if I will get well or not.
 But the angel of the Lord said to Elijah the Tishbite, Go now, and, meeting the men sent by the king of Samaria, say to them, Is it because there is no God in Israel, that you are going to get directions from Baal-zebub, the god of Ekron?
@@ -9851,6 +9851,7 @@ And Jehoiada made an agreement between the Lord and the king and the people, tha
 Then all the people of the land went to the house of Baal and had it pulled down: its altars and images were all broken to bits, and Mattan, the priest of Baal, they put to death before the altars. And the priest put overseers over the Lord's house.
 Then he took the captains of hundreds, and the Carians, and the armed men, and all the people of the land; and they came down with the king from the house of the Lord, through the doorway of the armed men, to the king's house. And he took his place on the seat of the kings.
 So all the people of the land were glad, and the town was quiet; and they had put Athaliah to death with the sword at the king's house.
+And Jehoash was seven years old when he became king.
 In the seventh year of Jehu's rule, Jehoash became king; and he was ruling for forty years in Jerusalem; his mother's name was Zibiah of Beer-sheba.
 Jehoash did what was right in the eyes of the Lord all his days, because he was guided by the teaching of Jehoiada the priest.
 But the high places were not taken away; the people went on making offerings and burning them in the high places.
@@ -9872,7 +9873,6 @@ Then Jehoash, king of Judah, took all the holy things which Jehoshaphat and Jeho
 Now the rest of the acts of Joash, and all he did, are they not recorded in the book of the history of the kings of Israel?
 And his servants made a secret design and put Joash to death at the house of Millo on the way down to Silla.
 And Jozacar, the son of Shimeath, and Jehozabad, the son of Shomer, his servants, came to him and put him to death; and they put him into the earth with his fathers in the town of David; and Amaziah his son became king in his place.
-
 In the twenty-third year of Joash, the son of Ahaziah, king of Judah, Jehoahaz, the son of Jehu, became king over Israel in Samaria, ruling for seventeen years.
 He did evil in the eyes of the Lord, copying the sins of Jeroboam, the son of Nebat, which he did and made Israel do; he did not keep himself from them.
 So the wrath of the Lord was burning against Israel, and he gave them up into the power of Hazael, king of Aram, and into the power of Ben-hadad, the son of Hazael, again and again.
@@ -10456,21 +10456,6 @@ And the men of the half-tribe of Manasseh were living in the land: and their num
 And these were the heads of their families: Epher and Ishi and Eliel and Azriel and Jeremiah and Hodaviah and Jahdiel, men of war, of great name, heads of families.
 And they did evil against the God of their fathers, worshipping the gods of the people of the land, whom God had put to destruction before them.
 And the God of Israel put an impulse into the heart of Pul, king of Assyria, and of Tiglath-pileser, king of Assyria, who took them away as prisoners, all the Reubenites and the Gadites and the half-tribe of Manasseh, to Halah and Habor and Hara and to the river of Gozan, to this day.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 The sons of Levi: Gershon, Kohath, and Merari.
 And the sons of Kohath: Amram, Izhar, Hebron, and Uzziel.
 And the sons of Amram: Aaron and Moses and Miriam. And the sons of Aaron: Nadab and Abihu, Eleazar and Ithamar.
@@ -10537,6 +10522,21 @@ And to the sons of Merari, by their families, twelve towns were given by the Lor
 And the children of Israel gave to the Levites the towns with their outskirts.
 And they gave by the Lord's decision out of the tribe of the children of Judah, and out of the tribe of the children of Simeon, and out of the tribe of the children of Benjamin, these towns whose names are given.
 And to the families of the sons of Kohath were given towns by the Lord's decision out of the tribe of Ephraim.
+And they gave them the town to which men might go in flight and be safe, Shechem in the hill-country of Ephraim with its outskirts, and Gezer with its outskirts,
+And Jokmeam with its outskirts, and Beth-horon with its outskirts,
+And Aijalon with its outskirts, and Gath-rimmon with its outskirts;
+And out of the half-tribe of Manasseh, Aner with its outskirts, and Bileam with its outskirts, for the rest of the family of the sons of Kohath.
+To the sons of Gershom were given, out of the family of the half-tribe of Manasseh, Golan in Bashan with its outskirts, and Ashtaroth with its outskirts;
+And out of the tribe of Issachar, Kedesh with its outskirts, and Daberath with its outskirts,
+And Ramoth with its outskirts, and Anem with its outskirts;
+And out of the tribe of Asher, Mashal with its outskirts, and Abdon with its outskirts,
+And Hukok with its outskirts, and Rehob with its outskirts;
+And out of the tribe of Naphtali, Kedesh in Galilee with its outskirts, and Hammon with its outskirts, and Kiriathaim with its outskirts.
+To the rest of the Levites, the sons of Merari, were given, out of the tribe of Zebulun, Rimmono with its outskirts, Tabor with its outskirts;
+And on the other side of Jordan, at Jericho, on the east side of Jordan, were given them, out of the tribe of Reuben, Bezer in the waste land with its outskirts, and Jahzah with its outskirts,
+And Kedemoth with its outskirts, and Mephaath with its outskirts;
+And out of the tribe of Gad, Ramoth in Gilead with its outskirts, and Mahanaim with its outskirts,
+And Heshbon with its outskirts, and Jazer with its outskirts.
 And of the sons of Issachar: Tola and Puah, Jashub and Shimron, four.
 And the sons of Tola: Uzzi and Rephaiah and Jeriel and Jahmai and Ibsam and Shemuel, heads of their families; they were men of war; in the record of their generations their number in the time of David was twenty-two thousand, six hundred.
 And the sons of Uzzi; Izrahiah; and the sons of Izrahiah: Michael and Obadiah and Joel and Isshiah, five; all of them chiefs.
@@ -10726,6 +10726,7 @@ Now these are the men who came to David at Ziklag, while he was still shut up, b
 They were armed with bows, and were able to send stones, and arrows from the bow, with right hand or left: they were Saul's brothers, of Benjamin.
 Ahiezer was their chief, then Joash, the sons of Shemaah the Gibeathite; and Jeziel and Pelet, the sons of Azmaveth; and Beracah and Jehu the Anathothite;
 And Ishmaiah the Gibeonite, a great man among the thirty, and their chief; and Jeremiah and Jehaziel and Johanan and Jozabad the Gederathite;
+And Ishmaiah the Gibeonite, a great man among the thirty, and their chief; and Jeremiah and Jehaziel and Johanan and Jozabad the Gederathite;
 Eluzai and Jerimoth and Bealiah and Shemariah and Shephatiah the Haruphite;
 Elkanah and Isshiah and Azarel and Joezer and Jashobeam, the Korahites;
 And Joelah and Zebadiah, the sons of Jeroham of Gedor.
@@ -10762,7 +10763,6 @@ From the other side of Jordan, there were a hundred and twenty thousand of the R
 All these men of war, expert in ordering the fight, came to Hebron with the full purpose of making David king over all Israel; and all the rest of Israel were united in their desire to make David king.
 For three days they were there with David, feasting at his table, for their brothers had made ready food for them.
 And those who were near, as far as Issachar and Zebulun and Naphtali, came with food on asses and camels and mules and oxen, with meal for food and cakes of figs and masses of grapes, and wine and oil and oxen and sheep in great numbers, for there was joy in Israel.
-
 Then David had discussions with the captains of thousands and the captains of hundreds and with every chief.
 And David said to all the men of Israel who had come together there, If it seems good to you and if it is the purpose of the Lord our God, let us send to all the rest of our brothers, everywhere in the land of Israel, and to the priests and the Levites in their towns and the country round them, and get them to come together here to us;
 And let us get back for ourselves the ark of our God: for in the days of Saul we did not go to it for directions.
@@ -11214,7 +11214,6 @@ And Solomon got together war-carriages and horsemen; he had one thousand, four h
 And the king made silver and gold as common as stones in Jerusalem, and cedar like the sycamore-trees of the lowland in number.
 And Solomon's horses came out of Egypt; the king's traders got them from Kue at a price.
 A war-carriage might be got from Egypt for six hundred shekels of silver, and a horse for a hundred and fifty: they got them at the same rate for all the kings of the Hittites and the kings of Aram.
-
 Now it was Solomon's purpose to put up a house for the name of the Lord and a house for himself as king.
 And Solomon had seventy thousand men numbered for transport, and eighty thousand for cutting stone in the mountains, and three thousand, six hundred as overseers.
 And Solomon sent to Huram, king of Tyre, saying, As you did for my father David, sending him cedar-trees for the building of his house,
@@ -11232,6 +11231,7 @@ The son of a woman of the daughters of Dan, whose father was a man of Tyre, an e
 So now let my lord send to his servants the grain and the oil and the wine as my lord has said;
 And we will have wood cut from Lebanon, as much as you have need of, and will send it to you on flat boats by sea to Joppa, and from there you may take it up to Jerusalem.
 Then Solomon took the number of all the men from strange lands who were living in Israel, as his father David had done; there were a hundred and fifty-three thousand, six hundred.
+Seventy thousand he put to the work of transport, eighty thousand to cutting stone in the mountains, and three thousand, six hundred as overseers to put the people to work.
 Then Solomon made a start at building the house of the Lord on Mount Moriah in Jerusalem, where the Lord had been seen by his father David, in the place which David had made ready in the grain-floor of Ornan the Jebusite.
 The building was started in the second month in the fourth year of his rule.
 And Solomon put the base of the house of God in position; by the older measure it was sixty cubits long and twenty cubits wide.
@@ -11478,7 +11478,6 @@ And Abijah went after Jeroboam and took some of his towns, Beth-el with its smal
 And Jeroboam did not get back his power again in the life-time of Abijah; and the Lord sent death on him.
 But Abijah became great, and had fourteen wives, and became the father of twenty-two sons and sixteen daughters.
 And the rest of the acts of Abijah, and his ways and his sayings, are recorded in the account of the prophet Iddo.
-
 So Abijah went to rest with his fathers, and they put him into the earth in the town of David, and Asa his son became king in his place; in his time the land was quiet for ten years.
 And Asa did what was good and right in the eyes of the Lord his God;
 For he took away the altars of strange gods and the high places, and had the upright stones broken and the wood pillars cut down;
@@ -11493,6 +11492,7 @@ And Asa made prayer to the Lord his God and said, Lord, you only are able to giv
 So the Lord sent fear on the Ethiopians before Asa and Judah; and the Ethiopians went in flight.
 And Asa and the people who were with him went after them as far as Gerar; and so great was the destruction among the Ethiopians that they were not able to get their army together again, for they were broken before the Lord and before his army; and they took away a great amount of their goods.
 And they overcame all the towns round Gerar, because the Lord sent fear on them; and they took away their goods from the towns, for there were stores of wealth in them.
+And they made an attack on the tents of the owners of the cattle, and took away great numbers of sheep and camels and went back to Jerusalem.
 And the spirit of God came on Azariah, the son of Oded;
 And he came face to face with Asa and said to him, Give ear to me, Asa and all Judah and Benjamin: the Lord is with you while you are with him; if your heart's desire is for him, he will be near you, but if you give him up, he will give you up.
 Now for a long time Israel has been without the true God, and without a teaching priest and without the law;
@@ -12362,12 +12362,6 @@ After them Zadok, the son of Immer, was working opposite his house. And after hi
 After him Hananiah, the son of Shelemiah, and Hanun, the sixth son of Zalaph, were making good another part. After him Meshullam, the son of Berechiah, made good the wall opposite his room.
 After him Malchijah, one of the gold-workers to the Nethinim and the traders, made good the wall opposite the doorway of Hammiphkad and as far as the way up to the angle.
 And between the way up to the angle and the sheep door, the gold-workers and the traders made good the wall.
-
-
-
-
-
-
 Now, Sanballat, hearing that we were building the wall, was very angry, and in his wrath made sport of the Jews.
 And in the hearing of his countrymen and the army of Samaria he said, What are these feeble Jews doing? will they make themselves strong? will they make offerings? will they get the work done in a day? will they make the stones which have been burned come again out of the dust?
 Now Tobiah the Ammonite was by him, and he said, Such is their building that if a fox goes up it, their stone wall will be broken down.
@@ -12385,6 +12379,12 @@ And after looking, I got up and said to the great ones and to the chiefs and to 
 And when it came to the ears of those who were against us, that we had knowledge of their designs and that God had made their purpose come to nothing, we all went back to the wall, everyone to his work
 And from that time, half of my servants were doing their part of the work, and half kept the spears and body-covers and the bows and the metal war-dresses; and the chiefs were at the back of the men of Judah.
 Those who were building the wall and those who were moving material did their part, everyone working with one hand, with his spear in the other;
+Every builder was working with his sword at his side. And by my side was a man for sounding the horn.
+And I said to the great ones and the chiefs and the rest of the people, The work is great and widely spaced and we are far away from one another on the wall:
+Wherever you may be when the horn is sounded, come here to us; our God will be fighting for us.
+So we went on with the work: and half of them had spears in their hands from the dawn of the morning till the stars were seen.
+And at the same time I said to the people, Let everyone with his servant come inside Jerusalem for the night, so that at night they may keep watch for us, and go on working by day.
+So not one of us, I or my brothers or my servants or the watchmen who were with me, took off his clothing, everyone went armed to the water.
 Then there was a great outcry from the people and their wives against their countrymen the Jews.
 For there were some who said, We, our sons and our daughters, are a great number: let us get grain, so that we may have food for our needs.
 And there were some who said, We are giving our fields and our vine-gardens and our houses for debt: let us get grain because we are in need.
@@ -12490,11 +12490,11 @@ They made search for their record among the lists of families, but their names w
 And the Tirshatha said that they were not to have the most holy things for their food, till a priest came to give decision by the Urim and Thummim.
 The number of all the people together was forty-two thousand, three hundred and sixty;
 As well as their men-servants and their women-servants, of whom there were seven thousand, three hundred and thirty-seven; and they had two hundred and forty-five men and women to make music.
-They had seven hundred and thirty-six horses, two hundred and forty-five transport beasts;
-Four hundred and thirty-five camels, six thousand, seven hundred and twenty asses.
+They had seven hundred and thirty-six horses, two hundred and forty-five transport beasts; Four hundred and thirty-five camels, six thousand, seven hundred and twenty asses.
 And some of the heads of families gave money for the work. The Tirshatha gave into the store a thousand darics of gold, fifty basins, five hundred and thirty priests' robes.
 And some of the heads of families gave into the store for the work twenty thousand darics of gold, and two thousand, two hundred pounds of silver.
 And that which the rest of the people gave was twenty thousand darics of gold, and two thousand pounds of silver, and sixty-seven priests' robes.
+So the priests and the Levites and the door-keepers and the music-makers and some of the people and the Nethinim, and all Israel, were living in their towns.
 And when the seventh month came, the children of Israel were in their towns. And all the people came together like one man into the wide place in front of the water-doorway; and they made a request to Ezra the scribe that he would put before them the book of the law of Moses which the Lord had given to Israel.
 And Ezra the priest put the law before the meeting of the people, before the men and women and all those who were able to take it in, on the first day of the seventh month.
 He was reading it in the wide place in front of the water-doorway, from early morning till the middle of the day, in the hearing of all those men and women whose minds were able to take it in; and the ears of all the people were open to the book of the law.
@@ -12550,6 +12550,7 @@ And our kings, our rulers, our priests, and our fathers have not kept your law o
 For they have not been your servants in their kingdom, and in all the good things you gave them, and in the great and fat land you gave them, and they have not been turned away from their evil-doing.
 Now, today, we are servants, and as for the land which you gave to our fathers, so that the produce of it and the good might be theirs, see, we are servants in it:
 And it gives much increase to the kings whom you have put over us because of our sins: and they have power over our bodies and over our cattle at their pleasure, and we are in great trouble.
+And because of all this we are making an agreement in good faith, and putting it in writing; and our rulers, our Levites, and our priests are putting their names to it.
 Now those who put down their names were Nehemiah the Tirshatha, the son of Hacaliah, and Zedekiah,
 Seraiah, Azariah, Jeremiah,
 Pashhur, Amariah, Malchijah,
@@ -12589,7 +12590,6 @@ As well as the first of our sons and of our cattle, as it is recorded in the law
 And that we would take the first of our rough meal, and our lifted offerings, and the fruit of every sort of tree, and wine and oil, to the priests, to the rooms of the house of our God; and the tenth of the produce of our land to the Levites; for they, the Levites, take a tenth in all the towns of our ploughed land.
 And the priest, the son of Aaron, is to be with the Levites, when the Levites take the tenths: and the Levites are to take a tenth of the tenths into the house of our God, to the rooms, into the store-house;
 For the children of Israel and the children of Levi are to take the lifted offering of the grain and wine and oil into the rooms where the vessels of the holy place are, together with the priests and the door-keepers and the makers of music: and we will not give up caring for the house of our God.
-
 And the rulers of the people were living in Jerusalem: the rest of the people made selection, by the decision of chance, of one out of every ten to be living in Jerusalem, the holy town; the other nine to go to the other towns.
 And the people gave a blessing to all the men who were freely offering to take up their places in Jerusalem.
 Now these are the chiefs of the divisions of the country who were living in Jerusalem: but in the towns of Judah everyone was living on his heritage in the towns, that is, Israel, the priests, the Levites, the Nethinim, and the children of Solomon's servants.
@@ -13890,14 +13890,6 @@ He takes his rest under the trees of the river, and in the pool, under the shade
 He is covered by the branches of the trees; the grasses of the stream are round him.
 Truly, if the river is overflowing, it gives him no cause for fear; he has no sense of danger, even if Jordan is rushing against his mouth.
 Will anyone take him when he is on the watch, or put metal teeth through his nose?
-
-
-
-
-
-
-
-
 Is it possible for Leviathan to be pulled out with a fish-hook, or for a hook to be put through the bone of his mouth?
 Will you put a cord into his nose, or take him away with a cord round his tongue?
 Will he make prayers to you, or say soft words to you?
@@ -13924,6 +13916,14 @@ The plates of his flesh are joined together, fixed, and not to be moved.
 His heart is as strong as a stone, hard as the lower crushing-stone.
 When he gets ready for the fight, the strong are overcome with fear.
 The sword may come near him but is not able to go through him; the spear, or the arrow, or the sharp-pointed iron.
+Iron is to him as dry grass, and brass as soft wood.
+The arrow is not able to put him to flight: stones are no more to him than dry stems.
+A thick stick is no better than a leaf of grass, and he makes sport of the onrush of the spear.
+Under him are sharp edges of broken pots: as if he was pulling a grain-crushing instrument over the wet earth.
+The deep is boiling like a pot of spices, and the sea like a perfume-vessel.
+After him his way is shining, so that the deep seems white.
+On earth there is not another like him, who is made without fear.
+Everything which is high goes in fear of him; he is king over all the sons of pride.
 And Job said in answer to the Lord,
 I see that you are able to do every thing, and to give effect to all your designs.
 Who is this who makes dark the purpose of God by words without knowledge? For I have been talking without knowledge about wonders not to be searched out.
@@ -13959,6 +13959,7 @@ They will be ruled by you with a rod of iron; they will be broken like a potter'
 So now be wise, you kings: take his teaching, you judges of the earth.
 Give worship to the Lord with fear, kissing his feet and giving him honour,
 For fear that he may be angry, causing destruction to come on you, because he is quickly moved to wrath. Happy are all those who put their faith in him.
+
 Lord, how greatly are they increased who make attacks on me! in great numbers they come against me.
 Unnumbered are those who say of my soul, There is no help for him in God. (Selah.)
 But your strength, O Lord, is round me, you are my glory and the lifter up of my head.
@@ -14049,7 +14050,6 @@ The sinners and all the nations who have no memory of God will be turned into th
 For the poor will not be without help; the hopes of those in need will not be crushed for ever.
 Up! O Lord; let not man overcome you: let the nations be judged before you.
 Put them in fear, O Lord, so that the nations may see that they are only men. (Selah.)
-
 Why do you keep far away, O Lord? why are you not to be seen in times of trouble?
 The evil-doer in his pride is cruel to the poor; let him be taken by the tricks of his invention.
 For the evil-doer is lifted up because of the purpose of his heart, and he whose mind is fixed on wealth is turned away from the Lord, saying evil against him.
@@ -14075,6 +14075,7 @@ The Lord is in his holy Temple, the Lord's seat is in heaven; his eyes are watch
 The Lord puts the upright and the sinner to the test, but he has hate in his soul for the lover of violent acts.
 On the evil-doer he will send down fire and flames, and a burning wind; with these will their cup be full.
 For the Lord is upright; he is a lover of righteousness: the upright will see his face.
+
 Send help, Lord, for mercy has come to an end; there is no more faith among the children of men.
 Everyone says false words to his neighbour: their tongues are smooth in their talk, and their hearts are full of deceit.
 The smooth lips and the tongue of pride will be cut off by the Lord.
@@ -14088,8 +14089,7 @@ Will you for ever put me out of your memory, O Lord? will your face for ever be 
 How long is my soul to be in doubt, with sorrow in my heart all the day? how long will he who is against me be given power over me?
 Let my voice come before you, and give me an answer, O Lord my God; let your light be shining on me, so that the sleep of death may not overtake me;
 And he who is against me may not say, I have overcome him; and those who are troubling me may not be glad when I am moved.
-But I have had faith in your mercy; my heart will be glad in your salvation.
-I will make a song to the Lord, because he has given me my reward.
+<range>
 The foolish man has said in his heart, God will not do anything. They are unclean, they have done evil works; there is not one who does good.
 The Lord was looking down from heaven on the children of men, to see if there were any who had wisdom, searching after God.
 They have all gone out of the way together; they are unclean, there is not one who does good, no, not one.
@@ -14128,6 +14128,7 @@ Like a lion desiring its food, and like a young lion waiting in secret places.
 Up! Lord, come out against him, make him low, with your sword be my saviour from the evil-doer.
 With your hand, O Lord, from men, even men of the world, whose heritage is in this life, and whom you make full with your secret wealth: they are full of children; after their death their offspring take the rest of their goods.
 As for me, I will see your face in righteousness: when I am awake it will be joy enough for me to see your form.
+
 I will give you my love, O Lord, my strength.
 The Lord is my Rock, my walled town, and my saviour; my God, my Rock, in him will I put my faith; my breastplate, and the horn of my salvation, and my high tower.
 I will send up my cry to the Lord, who is to be praised; so will I be made safe from those who are against me.
@@ -14249,7 +14250,6 @@ For the kingdom is the Lord's; he is the ruler among the nations.
 All the fat ones of the earth will give him worship; all those who go down to the dust will make themselves low before him, even he who has not enough for the life of his soul.
 A seed will be his servant; the doings of the Lord will be made clear to the generation which comes after.
 They will come and make his righteousness clear to a people of the future because he has done this.
-
 The Lord takes care of me as his sheep; I will not be without any good thing.
 He makes a resting-place for me in the green fields: he is my guide by the quiet waters.
 He gives new life to my soul: he is my guide in the ways of righteousness because of his name.
@@ -14334,6 +14334,7 @@ At the voice of the Lord there is a shaking in the waste land, even a shaking in
 At the voice of the Lord the roes give birth, the leaves are taken from the trees: in his Temple everything says, Glory.
 The Lord had his seat as king when the waters came on the earth; the Lord is seated as king for ever.
 The Lord will give strength to his people; the Lord will give his people the blessing of peace.
+
 I will give you praise and honour, O Lord, because through you I have been lifted up; you have not given my haters cause to be glad over me.
 O Lord my God, I sent up my cry to you, and you have made me well.
 O Lord, you have made my soul come again from the underworld: you have given me life and kept me from going down among the dead.
@@ -14371,7 +14372,6 @@ May the Lord be praised, because he has made clear to me the wonder of his grace
 And as for me, I said in my fear, I am cut off from before your eyes; but you gave ear to the voice of my prayer, when my cry went up to you.
 O have love for the Lord, all you his saints; for the Lord keeps safe from danger all those who are true to him, and gives the workers of pride their right reward.
 Put away fear and let your heart be strong, all you whose hope is in the Lord.
-
 Happy is he who has forgiveness for his wrongdoing, and whose sin is covered.
 Happy is the man in whom the Lord sees no evil, and in whose spirit there is no deceit.
 When I kept my mouth shut, my bones were wasted, because of my crying all through the day.
@@ -14405,6 +14405,7 @@ To keep their souls from death; and to keep them living in time of need.
 Our souls are waiting for the Lord; he is our help and our salvation.
 For in him our hearts have joy; in his holy name is our hope.
 Let your mercy be on us, O Lord, as we are waiting for you.
+
 I will be blessing the Lord at all times; his praise will be ever in my mouth.
 My soul will say great things of the Lord: the poor in spirit will have knowledge of it and be glad.
 O give praise to the Lord with me; let us be witnesses together of his great name.
@@ -14427,7 +14428,6 @@ Great are the troubles of the upright: but the Lord takes him safely out of them
 He keeps all his bones: not one of them is broken.
 Evil will put an end to the sinner, and those who are haters of righteousness will come to destruction.
 The Lord will be the saviour of the souls of his servants, and no one who has faith in him will be put to shame.
-
 O Lord, be on my side against those who are judging me; be at war with those who make war against me.
 Be a breastplate to me, and give me your help.
 Take up your spear and keep back my attackers; say to my soul, I am your salvation.
@@ -14456,6 +14456,7 @@ Let them not say in their hearts, So we will have it: let them not say, We have 
 Let all those who take pleasure in my troubles be shamed and come to nothing: let those who are lifted up against me be covered with shame and have no honour.
 Let those who are on my side give cries of joy; let them ever say, The Lord be praised, for he has pleasure in the peace of his servant.
 And my tongue will be talking of your righteousness and of your praise all the day.
+
 The sin of the evil-doer says in his heart, There is no fear of the Lord before his eyes.
 For he takes comfort in the thought that his sin will not be uncovered and hated.
 In the words of his mouth are evil and deceit; he has given up being wise and doing good.
@@ -14468,7 +14469,6 @@ For with you is the fountain of life: in your light we will see light.
 O let there be no end to your loving mercy to those who have knowledge of you, or of your righteousness to the upright in heart.
 Let not the foot of pride come against me, or the hand of the evil-doers put me out of my place.
 There the workers of evil have come down: they have been made low, and will not be lifted up.
-
 Do not be angry because of the wrongdoers, or have envy of the workers of evil.
 For they will quickly be cut down like grass, and become dry like the green plants.
 Have faith in the Lord, and do good; be at rest in the land, and go after righteousness.
@@ -14509,6 +14509,7 @@ Give attention to the good man, and take note of the upright; because the end of
 But as for the sinners, they will be cut off together; the end of the wrongdoers is destruction.
 But the Lord is the saviour of the upright: he is their strength in the time of trouble.
 And the Lord will be their help, and keep them safe: he will take them out of the hands of the evil-doers, and be their saviour, because they had faith in him.
+
 O Lord, be not bitter with me in your wrath; let not your hand be on me in the heat of your passion.
 For your arrows have gone into my flesh, and I am crushed under the weight of your hand.
 My flesh is wasted because of your wrath; and there is no peace in my bones because of my sin.
@@ -14589,12 +14590,12 @@ But the Lord will send his mercy in the daytime, and in the night his song will 
 I will say to God my Rock, Why have you let me go from your memory? why do I go in sorrow because of the attacks of my haters?
 The cruel words of my haters are like a crushing of my bones; when they say to me every day, Where is your God?
 Why are you crushed down, O my soul? and why are you troubled in me? put your hope in God; for I will again give him praise who is my help and my God.
-
 Be my judge, O God, supporting my cause against a nation without religion; O keep me from the false and evil man.
 You are the God of my strength; why have you put me from you? why do I go in sorrow because of the attacks of my haters?
 O send out your light and your true word; let them be my guide: let them take me to your holy hill, and to your tents.
 Then I will go up to the altar of God, to the God of my joy; I will be glad and give praise to you on an instrument of music, O God, my God.
 Why are you crushed down, O my soul? and why are you troubled in me? put your hope in God, for I will again give him praise who is my help and my God.
+
 It has come to our ears, O God, our fathers have given us the story, of the works which you did in their days, in the old times,
 Uprooting the nations with your hand, and planting our fathers in their place; cutting down the nations, but increasing the growth of your people.
 For they did not make the land theirs by their swords, and it was not their arms which kept them safe; but your right hand, and your arm, and the light of your face, because you had pleasure in them.
@@ -14697,7 +14698,6 @@ For at his death, he will take nothing away; his glory will not go down after hi
 Though he might have pride in his soul in his life-time, and men will give you praise if you do well for yourself,
 He will go to the generation of his fathers; he will not see the light again.
 Man, like the animals, does not go on for ever; he comes to an end like the beasts.
-
 The God of gods, even the Lord, has sent out his voice, and the earth is full of fear; from the coming up of the sun to its going down.
 From Zion, most beautiful of places, God has sent out his light.
 Our God will come, and will not keep quiet; with fire burning before him, and storm-winds round him.
@@ -14721,6 +14721,8 @@ You say evil of your brother; you make false statements against your mother's so
 These things have you done, and I said nothing; it seemed to you that I was such a one as yourself; but I will make a protest against you, and put them in order before your eyes.
 Now keep this in mind, you who have no memory of God, for fear that you may be crushed under my hand, with no one to give you help:
 Whoever makes an offering of praise gives glory to me; and to him who is upright in his ways I will make clear the salvation of God.
+
+
 Have pity on me, O God, in your mercy; out of a full heart, take away my sin.
 Let all my wrongdoing be washed away, and make me clean from evil.
 For I am conscious of my error; my sin is ever before me.
@@ -14752,13 +14754,13 @@ See, this is the man who did not make God his strength, but had faith in his goo
 But I am like a branching olive-tree in the house of God; I have put my faith in his mercy for ever and ever.
 I will give you praise without end for what you have done; I will give honour to your name before your saints, for it is good.
 
-
 The foolish man has said in his heart, God will not do anything. They are unclean, they have done evil works; there is not one who does good.
 God was looking down from heaven on the children of men, to see if there were any who had wisdom, searching after God.
 Every one of them has gone back; they are unclean: there is not one who does good, no, not one.
 Have the workers of evil no knowledge? they take my people for food, as they would take bread; they make no prayer to God.
 They were in great fear, where there was no cause for fear: for the bones of those who make war on you have been broken by God; you have put them to shame, because God has no desire for them.
 May the salvation of Israel come out of Zion! When the fate of his people is changed by God, Jacob will have joy, and Israel will be glad.
+
 
 Let your name be my salvation, O God; let my cause be judged by your strength.
 Let my prayer come before you, O God; give ear to the words of my mouth.
@@ -14767,7 +14769,6 @@ See, God is my helper: the Lord is the great supporter of my soul.
 Let the evil works of my haters come back on them again; let them be cut off by your good faith.
 Freely will I make my offerings to you; I will give praise to your name, O Lord, for it is good.
 Because it has been my saviour from all my trouble; and my eyes have seen the punishment of my haters.
-
 
 Give hearing to my prayer, O God; and let not your ear be shut against my request.
 Give thought to me, and let my prayer be answered: I have been made low in sorrow;
@@ -14849,6 +14850,7 @@ Let them go wandering up and down in search of food, and be there all night if t
 But I will make songs of your power; yes, I will give cries of joy for your mercy in the morning; because you have been my strength and my high tower in the day of my trouble.
 To you, O my strength, will I make my song: because God is my high tower, even the God of my mercy.
 
+
 God, you have put us away from you, you have sent us in all directions, you have been angry; O be turned to us again.
 By the power of your hand the earth is shaking and broken; make it strong again, for it is moved.
 You have made the people see hard times; you have given us the wine of shaking for our drink.
@@ -14861,7 +14863,6 @@ Who will take me into the strong town? who will be my guide into Edom?
 Have not you put us away, O God? and you have not gone out with our armies.
 Give us help in our trouble; for there is no help in man.
 Through God we will do great things, for through him our haters will be crushed under our feet.
-
 
 Let my cry come to you, O God; let your ears be open to my prayer.
 From the end of the earth will I send up my cry to you, when my heart is overcome: take me to the rock which is over-high for me.
@@ -14921,7 +14922,6 @@ You make the ploughed lands full of water; you make smooth the slopes: you make 
 The year is crowned with the good you give; life-giving rain is dropping from your footsteps,
 Falling on the grass of the waste land: and the little hills are glad on every side.
 The grass-land is thick with flocks; the valleys are full of grain; they give glad cries and songs of joy.
-
 Send up a glad cry to God, all the earth:
 Make a song in honour of his name: give praise and glory to him.
 Say to God, How greatly to be feared are your works! because of your great power your haters are forced to put themselves under your feet.
@@ -14942,6 +14942,7 @@ My voice went up to him, and I was lifted up from the underworld.
 I said in my heart, The Lord will not give ear to me:
 But truly God's ear has been open; he has give attention to the voice of my prayer.
 Praise be to God who has not taken away his good faith and his mercy from me.
+
 May God give us mercy and blessing, and let the light of his face be shining on us; (Selah.)
 So that men may see your way on the earth, and your salvation among all nations.
 Let the peoples give you praise, O God; let all the peoples give you praise.
@@ -15028,7 +15029,6 @@ Let those who go after my soul have shame and trouble; let those who have evil d
 Let those who say Aha, aha! be turned back as a reward of their shame.
 Let all those who are looking for you be glad and have joy in you; let the lovers of your salvation ever say, May God be great.
 But I am poor and in need; come to me quickly, O God; you are my help and my saviour; let there be no waiting, O Lord.
-
 In you, O Lord, have I put my hope; let me never be shamed.
 Keep me safe in your righteousness, and come to my help; give ear to my voice, and be my saviour.
 Be my strong Rock, the strong place of my salvation; for you are my Rock, and my safe place.
@@ -15124,6 +15124,7 @@ Keep in mind your undertaking; for the dark places of the earth are full of prid
 O let not the crushed be turned back in shame; let the low man and the poor give praise to your name.
 Up! O God, be the judge of your cause; keep in mind the bitter things which the man of evil behaviour says against you every day.
 Keep in mind the voice of your haters; the outcry of those who come against you goes up every day.
+
 To you, O God, we give praise, to you we give praise: and those who give honour to your name make clear your works of power.
 When the right time has come, I will be the judge in righteousness.
 When the earth and all its people become feeble, I am the support of its pillars. (Selah.)
@@ -15168,7 +15169,6 @@ The clouds sent out water; the skies gave out a sound; truly, your arrows went f
 The voice of your thunder went rolling on; the world was flaming with the light of the storm; the earth was shaking.
 Your way was in the sea, and your road in the great waters; there was no knowledge of your footsteps.
 You were guiding your people like a flock, by the hand of Moses and Aaron.
-
 Give ear, O my people, to my law; let your ears be bent down to the words of my mouth.
 Opening my mouth I will give out a story, even the dark sayings of old times;
 Which have come to our hearing and our knowledge, as they were given to us by our fathers.
@@ -15254,6 +15254,7 @@ Why may the nations say, Where is their God? Let payment for the blood of your s
 Let the cry of the prisoner come before you; with your strong arm make free the children of death;
 And give punishment seven times over into the breast of our neighbours for the bitter words which they have said against you, O Lord.
 So we your people, and the sheep of your flock, will give you glory for ever: we will go on praising you through all generations.
+
 Give ear, O Keeper of Israel, guiding Joseph like a flock; you who have your seat on the winged ones, let your glory be seen.
 Before Ephraim and Benjamin and Manasseh, let your strength be awake from sleep, and come as our salvation.
 Take us back again, O God; let us see the shining of your face, and let us be safe.
@@ -15290,7 +15291,6 @@ If only my people would give ear to me, walking in my ways!
 I would quickly overcome their haters: my hand would be turned against those who make war on them.
 The haters of the Lord would be broken, and their destruction would be eternal.
 I would give them the best grain for food; you would be full of honey from the rock.
-
 God is in the meeting-place of God; he is judging among the gods.
 How long will you go on judging falsely, having respect for the persons of evil-doers? (Selah.)
 Give ear to the cause of the poor and the children without fathers; let those who are troubled and in need have their rights.
@@ -15299,6 +15299,7 @@ They have no knowledge or sense; they go about in the dark: all the bases of the
 I said, You are gods; all of you are the sons of the Most High:
 But you will come to death like men, falling like one of the rulers of the earth.
 Up! O God, come as judge of the earth; for all the nations are your heritage.
+
 O God, do not keep quiet: let your lips be open and take no rest, O God.
 For see! those who make war on you are out of control; your haters are lifting up their heads.
 They have made wise designs against your people, talking together against those whom you keep in a secret place.
@@ -15344,7 +15345,6 @@ Mercy and faith have come together; righteousness and peace have given one anoth
 Faith comes up from the earth like a plant; righteousness is looking down from heaven.
 The Lord will give what is good; and our land will give its increase.
 Righteousness will go before him, making a way for his footsteps.
-
 Let your ears be open to my voice, O Lord, and give me an answer; for I am poor and in need.
 Keep my soul, for I am true to you; O my God, give salvation to your servant, whose hope is in you.
 Have mercy on me, O Lord; for my cry goes up to you all the day.
@@ -15369,6 +15369,7 @@ Rahab and Babylon will be named among those who have knowledge of me; see, Phili
 And of Zion it will be said, This or that man had his birth there; and the Most High will make her strong.
 The Lord will keep in mind, when he is writing the records of the people, that this man had his birth there. (Selah.)
 The players on instruments will be there, and the dancers will say, All my springs are in you.
+
 O Lord, God of my salvation, I have been crying to you for help by day and by night:
 Let my prayer come before you; give ear to my cry:
 For my soul is full of evils, and my life has come near to the underworld.
@@ -15440,7 +15441,6 @@ Lord, where are your earlier mercies? where is the oath which you made to David 
 Keep in mind, O Lord, the shame of your servants, and how the bitter words of all the people have come into my heart;
 The bitter words of your haters, O Lord, shaming the footsteps of your king.
 Let the Lord be praised for ever. So be it, So be it.
-
 Lord, you have been our resting-place in all generations.
 Before the mountains were made, before you had given birth to the earth and the world, before time was, and for ever, you are God.
 You send man back to his dust; and say, Go back, you children of men.
@@ -15474,6 +15474,7 @@ You will put your foot on the lion and the snake; the young lion and the great s
 Because he has given me his love, I will take him out of danger: I will put him in a place of honour, because he has kept my name in his heart.
 When his cry comes up to me, I will give him an answer: I will be with him in trouble; I will make him free from danger and give him honour.
 With long life will he be rewarded; and I will let him see my salvation.
+
 It is a good thing to give praise to the Lord, and to make melody to your name, O Most High;
 To make clear your mercy in the morning, and your unchanging faith every night;
 On a ten-corded instrument, and on an instrument of music with a quiet sound.
@@ -15489,7 +15490,6 @@ The good man will be like a tall tree in his strength; his growth will be as the
 Those who are planted in the house of the Lord will come up tall and strong in his gardens.
 They will give fruit even when they are old; they will be fertile and full of growth;
 For a sign that the Lord is upright; he is my Rock, there is no deceit in him.
-
 The Lord is King; he is clothed with glory; the Lord is clothed with strength; power is the cord of his robe; the world is fixed, so that it may not be moved.
 The seat of your power has been from the past; you are eternal.
 The rivers send up, O Lord, the rivers send up their voices; they send them up with a loud cry.
@@ -15585,6 +15585,7 @@ I will put to death anyone who says evil of his neighbour secretly; the man with
 My eyes will be on those of good faith in the land, so that they may be living in my house; he who is walking in the right way will be my servant.
 The worker of deceit will not come into my house; the false man will have no place before my eyes.
 Morning by morning will I put to death all the sinners in the land, so that all evil-doers may be cut off from Jerusalem.
+
 Give ear to my prayer, O Lord, and let my cry come to you.
 Let not your face be veiled from me in the day of my trouble; give ear to me, and let my cry be answered quickly.
 My days are wasted like smoke, and my bones are burned up as in a fire.
@@ -15613,7 +15614,6 @@ In the past you put the earth on its base, and the heavens are the work of your 
 They will come to an end, but you will still go on; they all will become old like a coat, and like a robe they will be changed:
 But you are the unchanging One, and your years will have no end.
 The children of your servants will have a safe resting-place, and their seed will be ever before you.
-
 Give praise to the Lord, O my soul; let everything in me give praise to his holy name.
 Give praise to the Lord, O my soul; let not all his blessings go from your memory.
 He has forgiveness for all your sins; he takes away all your diseases;
@@ -15807,6 +15807,7 @@ He puts an end to the pride of kings, and sends them wandering in the waste land
 But he puts the poor man on high from his troubles, and gives him families like a flock.
 The upright see it and are glad: the mouth of the sinner is stopped.
 Let the wise give thought to these things, and see the mercies of the Lord.
+
 O God, my heart is fixed; I will make songs and melody, even with my glory.
 Give out your sounds, O corded instruments: the dawn will be awaking with my song.
 I will give you praise, O Lord, among the peoples; I will make melody to you among the nations.
@@ -15820,7 +15821,6 @@ Who will take me into the strong town? who will be my guide into Edom?
 Have you not sent us away from you, O God? and you go not out with our armies.
 Give us help in our trouble; for there is no help in man.
 With God we will do great things; for by him will our haters be crushed underfoot.
-
 God of my praise, let my prayer be answered;
 For the mouth of the sinner is open against me in deceit: his tongue has said false things against me.
 Words of hate are round about me; they have made war against me without cause.
@@ -16329,6 +16329,7 @@ Are not your haters hated by me, O Lord? are not those who are lifted up against
 My hate for them is complete; my thoughts of them are as if they were making war on me.
 O God, let the secrets of my heart be uncovered, and let my wandering thoughts be tested:
 See if there is any way of sorrow in me, and be my guide in the eternal way.
+
 O Lord, take me out of the power of the evil man; keep me safe from the violent man:
 For their hearts are full of evil designs; and they are ever making ready causes of war.
 Their tongues are sharp like the tongue of a snake; the poison of snakes is under their lips. (Selah.)
@@ -16342,7 +16343,6 @@ Let burning flames come down on them: let them be put into the fire, and into de
 Let not a man of evil tongue be safe on earth: let destruction overtake the violent man with blow on blow.
 I am certain that the Lord will take care of the cause of the poor, and of the rights of those who are troubled.
 Truly, the upright will give praise to your name: the holy will have a place in your house.
-
 Lord, I have made my cry to you; come to me quickly; give ear to my voice, when it goes up to you.
 Let my prayer be ordered before you like a sweet smell; and let the lifting up of my hands be like the evening offering.
 O Lord, keep a watch over my mouth; keep the door of my lips.
@@ -16353,6 +16353,7 @@ Our bones are broken up at the mouth of the underworld, as the earth is broken b
 But my eyes are turned to you, O Lord God: my hope is in you; let not my soul be given up to death.
 Keep me from the net which they have put down for me, and from the designs of the workers of evil.
 Let the sinners be taken in the nets which they themselves have put down, while I go free.
+
 The sound of my cry went up to the Lord; with my voice I made my prayer for grace to the Lord.
 I put all my sorrows before him; and made clear to him all my trouble.
 When my spirit is overcome, your eyes are on my goings; nets have been secretly placed in the way in which I go.
@@ -16360,7 +16361,6 @@ Looking to my right side, I saw no man who was my friend: I had no safe place; n
 I have made my cry to you, O Lord; I have said, You are my safe place, and my heritage in the land of the living.
 Give ear to my cry, for I am made very low: take me out of the hands of my haters, for they are stronger than I.
 Take my soul out of prison, so that I may give praise to your name: the upright will give praise because of me; for you have given me a full reward.
-
 Let my prayer come to you, O Lord; give ear to my requests for your grace; keep faith with me, and give me an answer in your righteousness;
 Let not your servant come before you to be judged; for no man living is upright in your eyes.
 The evil man has gone after my soul; my life is crushed down to the earth: he has put me in the dark, like those who have long been dead.
@@ -17465,7 +17465,6 @@ A young man who is poor and wise is better than a king who is old and foolish an
 Because out of a prison the young man comes to be king, though by birth he was only a poor man in the kingdom.
 I saw all the living under the sun round the young man who was to be ruler in place of the king.
 There was no end of all the people, of all those whose head he was, but they who come later will have no delight in him. This again is to no purpose and desire for wind.
-
 Put your feet down with care when you go to the house of God, for it is better to give ear than to make the burned offerings of the foolish, whose knowledge is only of doing evil.
 Be not unwise with your mouth, and let not your heart be quick to say anything before God, because God is in heaven and you are on the earth — so let not the number of your words be great.
 As a dream comes from much business, so the voice of a foolish man comes with words in great number.
@@ -17485,6 +17484,7 @@ And this again is a great evil, that in all points as he came so will he go; and
 All his days are in the dark, and he has much sorrow, pain, disease, and trouble.
 This is what I have seen: it is good and fair for a man to take meat and drink and to have joy in all his work under the sun, all the days of his life which God has given him; that is his reward.
 Every man to whom God has given money and wealth and the power to have pleasure in it and to do his part and have joy in his work: this is given by God.
+He will not give much thought to the days of his life; because God lets him be taken up with the joy of his heart.
 There is an evil which I have seen under the sun, and it is hard on men;
 A man to whom God gives money, wealth, and honour so that he has all his desires but God does not give him the power to have joy of it, and a strange man takes it. This is to no purpose and an evil disease.
 If a man has a hundred children, and his life is long so that the days of his years are great in number, but his soul takes no pleasure in good, and he is not honoured at his death; I say that a birth before its time is better than he.
@@ -17694,6 +17694,7 @@ My dove, my very beautiful one, is but one; she is the only one of her mother, s
 Who is she, looking down as the morning light, fair as the moon, clear as the sun, who is to be feared like an army with flags?
 I went down into the garden of nuts to see the green plants of the valley, and to see if the vine was in bud, and the pomegranate-trees were in flower.
 Before I was conscious of it, ...
+Come back, come back, O Shulammite; come back, come back, so that our eyes may see you. What will you see in the Shulammite? A sword-dance.
 How beautiful are your feet in their shoes, O king's daughter! The curves of your legs are like jewels, the work of the hands of a good workman:
 Your stomach is a store of grain with lilies round it, and in the middle a round cup full of wine.
 Your two breasts are like two young roes of the same birth.
@@ -17707,7 +17708,6 @@ I am for my loved one, and his desire is for me.
 Come, my loved one, let us go out into the field; let us take rest among the cypress-trees.
 Let us go out early to the vine-gardens; let us see if the vine is in bud, if it has put out its young fruit, and the pomegranate is in flower. There I will give you my love.
 The mandrakes give out a sweet smell, and at our doors are all sorts of good fruits, new and old, which I have kept for my loved one.
-
 Oh that you were my brother, who took milk from my mother's breasts! When I came to you in the street, I would give you kisses; yes, I would not be looked down on.
 I would take you by the hand into my mother's house, and she would be my teacher. I would give you drink of spiced wine, drink of the pomegranate.
 His left hand would be under my head, and his right hand about me.
@@ -17897,7 +17897,6 @@ And when they say to you, Make request for us to those who have control of spiri
 Then say to them, Put your faith in the teaching and the witness. ... If they do not say such things. ... For him there is no dawn. ...
 And he will go through the land in bitter trouble and in need of food; and when he is unable to get food, he will become angry, cursing his king and his God, and his eyes will be turned to heaven on high;
 And he will be looking down on the earth, and there will be trouble and dark clouds, black night where there is no seeing.
-
 In earlier times he made the land of Zebulun and the land of Naphtali of small value, but after that he gave it glory, by the way of the sea, on the other side of Jordan, Galilee of the nations.
 The people who went in the dark have seen a great light, and for those who were living in the land of the deepest night, the light is shining.
 You have made them very glad, increasing their joy. They are glad before you as men are glad in the time of getting in the grain, or when they make division of the goods taken in war.
@@ -17918,6 +17917,7 @@ For this cause the Lord will have no pleasure in their young men, and no pity on
 For evil was burning like a fire; the blackberries and thorns were burned up; the thick woods took fire, rolling up in dark clouds of smoke.
 The land was dark with the wrath of the Lord of armies: the people were like those who take men's flesh for food.
 On the right a man was cutting off bits and was still in need; on the left a man took a meal but had not enough; no man had pity on his brother; every man was making a meal of the flesh of his neighbour.
+Manasseh was making a meal of Ephraim, and Ephraim of Manasseh; and together they were attacking Judah. For all this his wrath is not turned away, but his hand is stretched out still.
 Cursed are those who make evil decisions, and the writers who make the records of their cruel acts:
 Who do wrong to the poor in their cause, and take away the right of the crushed among my people, so that they may have the property of widows, and get under their power those who have no father.
 And what will you do in the day of punishment, and in the destruction which is coming from far? to whom will you go for help, and what will become of your glory?
@@ -18953,8 +18953,7 @@ For you are our father, though Abraham has no knowledge of us, and Israel gives 
 O Lord, why do you send us wandering from your ways, making our hearts hard, so that we have no fear of you? Come back, because of your servants, the tribes of your heritage.
 Why have evil men gone over your holy place, so that it has been crushed under the feet of our haters?
 We have become as those who were never ruled by you, on whom your name was not named.
-O let the heavens be broken open and come down, so that the mountains may be shaking before you,
-As when fire puts the brushwood in flames, or as when water is boiling from the heat of the fire: to make your name feared by your haters, so that the nations may be shaking before you;
+O let the heavens be broken open and come down, so that the mountains may be shaking before you, As when fire puts the brushwood in flames, or as when water is boiling from the heat of the fire: to make your name feared by your haters, so that the nations may be shaking before you;
 While you do acts of power for which we are not looking, and which have not come to the ears of men in the past.
 The ear has not had news of, or the eye seen, ... any God but you, working for the man who is waiting for him.
 Will you not have mercy on him who takes pleasure in doing righteousness, even on those who keep in mind your ways? Truly you were angry, and we went on doing evil, and sinning against you in the past.
@@ -18964,6 +18963,7 @@ But now, O Lord, you are our father; we are the earth, and you are our maker; an
 Be not very angry, O Lord, and do not keep our sins in mind for ever: give ear to our prayer, for we are all your people.
 Your holy towns have become a waste, Zion has become a waste, Jerusalem is a mass of broken walls.
 Our holy and beautiful house, where our fathers gave praise to you, is burned with fire; and all the things of our desire have come to destruction.
+In view of all this, will you still do nothing, O Lord? will you keep quiet, and go on increasing our punishment?
 I have been ready to give an answer to those who did not make prayer to me; I have been offering myself to those who were not searching for me; I said, Here am I, here am I, to a nation which gave no respect to my name.
 All day my hands have been stretched out to an uncontrolled people, who go in an evil way, after the purposes of their hearts;
 A people who make me angry every day, making offerings in gardens, and burning perfumes on bricks.
@@ -19242,7 +19242,6 @@ The voice of the cry of the daughter of my people comes from a far land: Is the 
 The grain-cutting is past, the summer is ended, and no salvation has come to us.
 For the destruction of the daughter of my people I am broken: I am dressed in the clothing of grief; fear has taken me in its grip.
 Is there no life-giving oil in Gilead? is there no expert in medical arts? why then have my people not been made well?
-
 If only my head was a stream of waters and my eyes fountains of weeping, so that I might go on weeping day and night for the dead of the daughter of my people!
 If only I had in the waste land a night's resting-place for travellers, so that I might go away, far from my people! for they are all untrue, a band of false men.
 Their tongues are bent like a bow to send out false words: they have become strong in the land, but not for good faith: they go on from evil to evil, and they have no knowledge of me, says the Lord.
@@ -19268,6 +19267,7 @@ The bodies of men will be falling like waste on the open fields, and like grain 
 This is the word of the Lord: Let not the wise man take pride in his wisdom, or the strong man in his strength, or the man of wealth in his wealth:
 But if any man has pride, let it be in this, that he has the wisdom to have knowledge of me, that I am the Lord, working mercy, giving true decisions, and doing righteousness in the earth: for in these things I have delight, says the Lord.
 See, the day is coming, says the Lord, when I will send punishment on all those who have circumcision in the flesh;
+On Egypt and on Judah and on Edom and on the children of Ammon and on Moab and on all who have the ends of their hair cut, who are living in the waste land: for all these nations and all the people of Israel are without circumcision in their hearts.
 Give ear to the word which the Lord says to you, O people of Israel:
 This is what the Lord has said: Do not go in the way of the nations; have no fear of the signs of heaven, for the nations go in fear of them.
 For that which is feared by the people is foolish: it is the work of the hands of the workman; for a tree is cut down by him out of the woods with his axe.
@@ -21006,6 +21006,11 @@ I will take pleasure in you as in a sweet smell, when I take you out from the pe
 And you will be certain that I am the Lord, when I take you into the land of Israel, into the country which I made an oath to give to your fathers.
 And there, at the memory of your ways and of all the things you did to make yourselves unclean, you will have bitter hate for yourselves because of all the evil things you have done.
 And you will be certain that I am the Lord, when I take you in hand for the honour of my name, and not for your evil ways or your unclean doings, O children of Israel, says the Lord.
+Then the word of the Lord came to me, saying,
+Son of man, let your face be turned to the south, let your words be dropped to the south, and be a prophet against the woodland of the South;
+And say to the woodland of the South, Give ear to the words of the Lord: this is what the Lord has said: See, I will have a fire lighted in you, for the destruction of every green tree in you and every dry tree: the flaming flame will not be put out, and all faces from the south to the north will be burned by it.
+And all flesh will see that I the Lord have had it lighted: it will not be put out.
+Then I said, Ah, Lord! they say of me, Is he not a maker of stories?
 And the word of the Lord came to me, saying,
 Son of man, let your face be turned to Jerusalem, let your words be dropped in the direction of her holy place, and be a prophet against the land of Israel;
 And say to the land of Israel, These are the words of the Lord: See, I am against you, and I will take my sword out of its cover, cutting off from you the upright and the evil.
@@ -21038,11 +21043,6 @@ Your vision is to no purpose, your use of secret arts gives a false answer, to p
 Go back into your cover. In the place where you were made, in the land from which you were taken, I will be your judge.
 And I will let loose my burning passion on you, breathing out on you the fire of my wrath: and I will give you up into the hands of men like beasts, trained to destruction.
 You will be food for the fire; your blood will be drained out in the land; there will be no more memory of you: for I the Lord have said it.
-
-
-
-
-
 And the word of the Lord came to me, saying,
 And you, son of man, will you be a judge, will you be a judge of the town of blood? then make clear to her all her disgusting ways.
 And you are to say, This is what the Lord has said: A town causing blood to be drained out in her streets so that her time may come, and making images in her to make her unclean!
@@ -21904,9 +21904,6 @@ And the captains, the chiefs, and the rulers, and the king's wise men who had co
 Nebuchadnezzar made answer and said, Praise be to the God of Shadrach, Meshach, and Abed-nego, who has sent his angel and kept his servants safe who had faith in him, and who put the king's word on one side and gave up their bodies to the fire, so that they might not be servants or worshippers of any other god but their God.
 And it is my decision that any people, nation, or language saying evil against the God of Shadrach, Meshach, and Abed-nego, will be cut to bits and their houses made waste: because there is no other god who is able to give salvation such as this.
 Then the king gave Shadrach, Meshach, and Abed-nego even greater authority in the land of Babylon.
-
-
-
 Nebuchadnezzar the king, to all the peoples, nations, and languages living in all the earth: May your peace be increased.
 It has seemed good to me to make clear the signs and wonders which the Most High God has done with me.
 How great are his signs! and how full of power are his wonders! his kingdom is an eternal kingdom and his rule goes on from generation to generation.
@@ -21941,6 +21938,9 @@ While the word was still in the king's mouth, a voice came down from heaven, say
 And they will send you out from among men, to be with the beasts of the field; they will give you grass for your food like the oxen, and seven times will go by you, till you are certain that the Most High is ruler in the kingdom of men, and gives it to any man at his pleasure.
 That very hour the order about Nebuchadnezzar was put into effect: and he was sent out from among men, and had grass for his food like the oxen, and his body was wet with the dew of heaven, till his hair became long as eagles' feathers and his nails like those of birds.
 And at the end of the days, I, Nebuchadnezzar, lifting up my eyes to heaven, got back my reason, and, blessing the Most High, I gave praise and honour to him who is living for ever, whose rule is an eternal rule and whose kingdom goes on from generation to generation.
+And all the people of the earth are as nothing: he does his pleasure in the army of heaven and among the people of the earth: and no one is able to keep back his hand, or say to him, What are you doing?
+At the same time my reason came back to me; and for the glory of my kingdom, my honour and my great name came back to me; and my wise men and my lords were turned to me again; and I was made safe in my kingdom and had more power than before.
+Now I, Nebuchadnezzar, give worship and praise and honour to the King of heaven; for all his works are true and his ways are right: and those who go in pride he is able to make low.
 Belshazzar the king made a great feast for a thousand of his lords, drinking wine before the thousand.
 Belshazzar, while he was overcome with wine, gave orders for them to put before him the gold and silver vessels which Nebuchadnezzar, his father, had taken from the Temple in Jerusalem; so that the king and his lords, his wives and his other women, might take their drink from them.
 Then they took in the gold and silver vessels which had been in the Temple of the house of God at Jerusalem; and the king and his lords, his wives and his other women, took wine from them.
@@ -21971,6 +21971,7 @@ Tekel; you have been put in the scales and seen to be under weight.
 Peres; your kingdom has been cut up and given to the Medes and Persians.
 Then, by the order of Belshazzar, they put a purple robe on Daniel, and a gold chain round his neck, and a public statement was made that he was to be a ruler of high authority in the kingdom.
 That very night Belshazzar, the king of the Chaldaeans, was put to death.
+And Darius the Mede took the kingdom, being then about sixty-two years old.
 Darius was pleased to put over the kingdom a hundred and twenty captains, who were to be all through the kingdom;
 And over them were three chief rulers, of whom Daniel was one; and the captains were to be responsible to the chief rulers, so that the king might undergo no loss.
 Then this Daniel did his work better than the chief rulers and the captains, because there was a special spirit in him; and it was the king's purpose to put him over all the kingdom.
@@ -21999,7 +22000,6 @@ Then King Darius sent a letter to all the peoples, nations, and languages, livin
 It is my order that in all the kingdom of which I am ruler, men are to be shaking with fear before the God of Daniel: for he is the living God, unchanging for ever, and his kingdom is one which will never come to destruction, his rule will go on to the end.
 He gives salvation and makes men free from danger, and does signs and wonders in heaven and earth, who has kept Daniel safe from the power of the lions.
 So this Daniel did well in the kingdom of Darius and in the kingdom of Cyrus the Persian.
-
 In the first year of Belshazzar, king of Babylon, Daniel saw a dream, and visions came into his head on his bed: then he put the dream in writing.
 I had a vision by night, and saw the four winds of heaven violently moving the great sea.
 And four great beasts came up from the sea, different one from another.
@@ -22170,6 +22170,8 @@ And after that she gave birth to a daughter. And the Lord said, Give her the nam
 But I will have mercy on Judah and will give them salvation by the Lord their God, but not by the bow or the sword or by fighting or by horses or horsemen.
 Now when Lo-ruhamah had been taken from the breast, the woman gave birth to a son.
 And the Lord said, Give him the name Lo-ammi; for you are not my people, and I will not be your God.
+But still the number of the children of Israel will be like the sand of the sea, which may not be measured or numbered; and in place of its being said to them, You are not my people, it will be said to them, You are the sons of the living God
+And the children of Israel and the children of Judah will come together and take for themselves one head, and will go up from the land, for great will be the day of Jezreel.
 Say to your brothers, Ammi; and to your sisters, Ruhamah.
 Take up the cause against your mother, take it up, for she is not my wife, and I am not her husband; let her put away her loose ways from her face, and her false ways from between her breasts;
 For fear that I may take away her robe from her, making her uncovered as in the day of her birth; making her like a waste place and a dry land, causing her death through need of water.
@@ -22193,8 +22195,6 @@ I will take you as my bride in good faith, and you will have knowledge of the Lo
 And it will be, in that day, says the Lord, that I will give an answer to the heavens, and the heavens to the earth;
 And the earth will give its answer to the grain and the wine and the oil, and they will give an answer to Jezreel;
 And I will put her as seed in the earth, and I will have mercy on her to whom no mercy was given; and I will say to those who were not my people, You are my people, and they will say, My God.
-
-
 And the Lord said to me, Give your love again to a woman who has a lover and is false to her husband, even as the Lord has love for the children of Israel, though they are turned to other gods and are lovers of grape-cakes.
 So I got her for myself for fifteen shekels of silver and a homer and a half of barley;
 And I said to her, You are to be mine for a long space of time; you are not to be false to me, and no other man is to have you for his wife; and so will I be to you.
@@ -22318,6 +22318,7 @@ How may I give you up, O Ephraim? how may I be your saviour, O Israel? how may I
 I will not put into effect the heat of my wrath; I will not again send destruction on Ephraim; for I am God and not man, the Holy One among you; I will not put an end to you.
 They will go after the Lord; his cry will be like that of a lion; his cry will be loud, and the children will come from the west, shaking with fear;
 Shaking with fear like a bird, they will come out of Egypt, like a dove out of the land of Assyria: and I will give them rest in their houses, says the Lord.
+The deceit of Ephraim and the false words of Israel are about me on every side. ...
 Ephraim's food is the wind, and he goes after the east wind: deceit and destruction are increasing day by day; they make an agreement with Assyria, and take oil into Egypt.
 The Lord has a cause against Judah, and will give punishment to Jacob for his ways; he will give him the reward of his acts.
 In the body of his mother he took his brother by the foot, and in his strength he was fighting with God;
@@ -22332,7 +22333,6 @@ In Gilead there is evil. They are quite without value; in Gilgal they make offer
 And Jacob went in flight into the field of Aram, and Israel became a servant for a wife, and for a wife he kept sheep.
 And by a prophet the Lord made Israel come up out of Egypt, and by a prophet he was kept safe.
 I have been bitterly moved to wrath by Ephraim; so that his blood will be on him, and the Lord will make his shame come back on him.
-
 When the words of my law came from Ephraim, he was lifted up in Israel; but when he did evil through the Baal, death overtook him.
 And now their sins are increased; they have made themselves a metal image, false gods from their silver, after their designs, all of them the work of the metal-workers; they say of them, Let them give offerings, let men give kisses to the oxen.
 So they will be like the morning cloud, like the dew which goes early away, like the dust of the grain which the wind is driving out of the crushing-floor, like smoke going up from the fireplace.
@@ -22348,6 +22348,7 @@ The wrongdoing of Ephraim is shut up; his sin is put away in secret.
 The pains of a woman in childbirth will come on him: he is an unwise son, for at this time it is not right for him to keep his place when children come to birth.
 I will give the price to make them free from the power of the underworld, I will be their saviour from death: O death! where are your pains? O underworld! where is your destruction? my eyes will have no pity.
 Though he gives fruit among his brothers, an east wind will come, the wind of the Lord coming up from the waste land, and his spring will become dry, his fountain will be without water: it will make waste the store of all the vessels of his desire.
+Samaria will be made waste, for she has gone against her God: they will be cut down by the sword, their little children will be broken on the rocks, their women who are with child will be cut open.
 O Israel, come back to the Lord your God; for your evil-doing has been the cause of your fall.
 Take with you words, and come back to the Lord; say to him, Let there be forgiveness for all wrongdoing, so that we may take what is good, and give in payment the fruit of our lips.
 Assyria will not be our salvation; we will not go on horses; we will not again say to the work of our hands, You are our gods; for in you there is mercy for the child who has no father.
@@ -22357,7 +22358,6 @@ His branches will be stretched out, he will be beautiful as the olive-tree and s
 They will come back and have rest in his shade; their life will be made new like the grain, and they will put out flowers like the vine; his name will be like the wine of Lebanon.
 As for Ephraim, what has he to do with false gods any longer? I have given an answer and I will keep watch over him; I am like a branching fir-tree, from me comes your fruit.
 He who is wise will see these things; he who has good sense will have knowledge of them. For the ways of the Lord are straight, and the upright will go in them, but sinners will be falling in them.
-
 The word of the Lord which came to Joel, the son of Pethuel.
 Give ear to this, you old men, and take note, you people of the land. Has this ever been in your days, or in the days of your fathers?
 Give the story of it to your children, and let them give it to their children, and their children to another generation.
@@ -22405,32 +22405,32 @@ And the floors will be full of grain, and the crushing-places overflowing with w
 I will give back to you the years which were food for the locust, the plant-worm, the field-fly, and the worm, my great army which I sent among you.
 You will have food in full measure, and give praise to the name of the Lord your God, who has done wonders for you:
 And you will be certain that I am in Israel, and that I am the Lord your God, and there is no other: and my people will never be shamed.
+And after that, it will come about, says the Lord, that I will send my spirit on all flesh; and your sons and your daughters will be prophets, your old men will have dreams, your young men will see visions:
+And on the servants and the servant-girls in those days I will send my spirit.
+And I will let wonders be seen in the heavens and on the earth, blood and fire and pillars of smoke.
+The sun will be made dark and the moon turned to blood, before the great day of the Lord comes, a day to be feared.
+And it will be that whoever makes his prayer to the name of the Lord will be kept safe: for in Mount Zion and in Jerusalem some will be kept safe, as the Lord has said, and will be among the small band marked out by the Lord.
 For in those days and in that time, when I let the fate of Judah and Jerusalem be changed,
 I will get together all the nations, and make them come down into the valley of Jehoshaphat; and there I will take up with them the cause of my people and of my heritage Israel, whom they have sent wandering among the nations, and of my land which has been parted by them.
 And they have put the fate of my people to the decision of chance: giving a boy for the price of a loose woman and a girl for a drink of wine.
 And further, what are you to me, O Tyre and Zidon and all the circle of Philistia? will you give me back any payment? and if you do, quickly and suddenly I will send it back on your head,
 For you have taken my silver and my gold, putting in the houses of your gods my beautiful and pleasing things.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+And the children of Judah and the children of Jerusalem you have given for a price to the sons of the Greeks, to send them far away from their land:
+See, I will have them moved from the place where you have sent them, and will let what you have done come back on your head;
+I will give your sons and your daughters into the hands of the children of Judah for a price, and they will give them for a price to the men of Sheba, a nation far off: for the Lord has said it.
+Give this out among the nations; make ready for war: get the strong men awake; let all the men of war come near, let them come up.
+Get your plough-blades hammered into swords, and your vine-knives into spears: let the feeble say, I am strong.
+Come quickly, all you nations round about, and get yourselves together there: make your strong ones come down, O Lord.
+Let the nations be awake, and come to the valley of Jehoshaphat: for there I will be seated as judge of all the nations round about.
+Put in the blade, for the grain is ready: come, get you down, for the wine-crusher is full, the vessels are overflowing; for great is their evil-doing.
+Masses on masses in the valley of decision! for the day of the Lord is near in the valley of decision.
+The sun and the moon have become dark, and the stars keep back their shining.
+And the Lord will be thundering from Zion, and his voice will be sounding from Jerusalem; and the heavens and the earth will be shaking: but the Lord will be a breastplate for his people and a strong place for the children of Israel.
+And you will be certain that I am the Lord your God, living in Zion, my holy mountain: and Jerusalem will be holy, and no strange person will ever again go through her.
+And it will come about in that day that the mountains will be dropping sweet wine, and the hills will be flowing with milk, and all the streams of Judah will be flowing with water; and a fountain will come out from the house of the Lord, watering the valley of acacia-trees.
+Egypt will be a waste and Edom a land of destruction, because of the evil done to the children of Judah, because they have let blood be drained out in their land without cause.
+But Judah will be peopled for ever, and Jerusalem from generation to generation.
+And I will send punishment for their blood, for which punishment has not been sent, for the Lord is living in Zion.
 The words of Amos, who was among the herdsmen of Tekoa; what he saw about Israel in the days of Uzziah, king of Judah, and in the days of Jeroboam, the son of Joash, king of Israel, two years before the earth-shock.
 And he said, The Lord will give a lion's cry from Zion, his voice will be sounding from Jerusalem; and the fields of the keepers of sheep will become dry, and the top of Carmel will be wasted away.
 These are the words of the Lord: For three crimes of Damascus, and for four, I will not let its fate be changed; because they have been crushing Gilead with iron grain-crushing instruments.
@@ -22614,6 +22614,7 @@ And the men were working hard to get back to the land, but they were not able to
 So, crying to the Lord, they said, Give ear to our prayer, O Lord, give ear, and do not let destruction overtake us because of this man's life; do not put on us the sin of taking life without cause: for you, O Lord, have done what seemed good to you.
 So they took Jonah up and put him into the sea: and the sea was no longer angry.
 Then great was the men's fear of the Lord; and they made an offering to the Lord and took oaths to him.
+And the Lord made ready a great fish to take Jonah into its mouth; and Jonah was inside the fish for three days and three nights.
 Then Jonah made prayer to the Lord his God from the inside of the fish, and said,
 In my trouble I was crying to the Lord, and he gave me an answer; out of the deepest underworld I sent up a cry, and you gave ear to my voice.
 For you have put me down into the deep, into the heart of the sea; and the river was round about me; all your waves and your rolling waters went over me.
@@ -22624,7 +22625,6 @@ When my soul in me was overcome, I kept the memory of the Lord: and my prayer ca
 The worshippers of false gods have given up their only hope.
 But I will make an offering to you with the voice of praise; I will give effect to my oaths. Salvation is the Lord's.
 And at the Lord's order, the fish sent Jonah out of its mouth on to the dry land.
-
 And the word of the Lord came to Jonah a second time, saying,
 Up! go to Nineveh, that great town, and give it the word which I have given you.
 So Jonah got up and went to Nineveh as the Lord had said. Now Nineveh was a very great town, three days' journey from end to end.
@@ -22700,7 +22700,6 @@ Be in pain, make sounds of grief, O daughter of Zion, like a woman in childbirth
 And now a number of nations have come together against you, and they say, Let her be made unclean and let our eyes see the fate of Zion.
 But they have no knowledge of the thoughts of the Lord, their minds are not able to see his purpose: for he has got them together like stems of grain to the crushing-floor.
 Up! and let the grain be crushed, O daughter of Zion, for I will make your horn iron and your feet brass, and a number of peoples will be broken by you, and you will give up their increase to the Lord and their wealth to the Lord of all the earth.
-
 Now you will give yourselves deep wounds for grief; they will put up a wall round us: they will give the judge of Israel a blow on the face with a rod.
 And you, Beth-lehem Ephrathah, the least among the families of Judah, out of you one will come to me who is to be ruler in Israel; whose going out has been purposed from time past, from the eternal days.
 For this cause he will give them up till the time when she who is with child has given birth: then the rest of his brothers will come back to the children of Israel.
@@ -22715,6 +22714,7 @@ I will have the towns of your land cut off and all your strong places pulled dow
 I will put an end to your use of secret arts, and you will have no more readers of signs:
 And I will have your images and your pillars cut off from you; and you will no longer give worship to the work of your hands.
 I will have your Asherahs pulled up from among you: and I will send destruction on your images.
+And my punishment will be effected on the nations with such burning wrath as they have not had word of.
 Give ear now to the words of the Lord: Up! put forward your cause before the mountains, let your voice be sounding among the hills.
 Give ear, O you mountains, to the Lord's cause, and take note, you bases of the earth: for the Lord has a cause against his people, and he will take it up with Israel.
 O my people, what have I done to you? how have I been a weariness to you? give answer against me.
@@ -22765,6 +22765,7 @@ One has gone out from you who is designing evil against the Lord, whose purposes
 This is what the Lord has said: The days of my cause against you are ended; they are cut off and past. Though I have sent trouble on you, you will no longer be troubled.
 And now I will let his yoke be broken off you, and your chains be parted.
 The Lord has given an order about you, that no more of your name are to be planted: from the house of your gods I will have the pictured and metal images cut off; I will make your last resting-place a place of shame; for you are completely evil.
+See on the mountains the feet of him who comes with good news, giving word of peace! Keep your feasts, O Judah, give effect to your oaths: for the good-for-nothing man will never again go through you; he is completely cut off.
 A crusher has come up before your face: keep a good look-out, let the way be watched, make yourself strong, let your power be greatly increased.
 For the Lord will make good the vine of Jacob, as well as the vine of Israel: for the wasters have made them waste and sent destruction on the branches of their vine.
 The body-covers of his fighting men have been made red, the men of war are clothed in bright red: the war-carriages are like flames of fire in the day when he gets ready, the horses are shaking.
@@ -22778,7 +22779,6 @@ Everything has been taken from her, all is gone, she has nothing more: the heart
 Where is the lions' hole, the place where the young lions got their food, where the lion and the she-lion were walking with their young, without cause for fear?
 Food enough for his young and for his she-lions was pulled down by the lion; his hole was full of flesh and his resting-place stored with meat.
 See, I am against you, says the Lord of armies, and I will have your war-carriages burned in the smoke, and your young lions will be food for the sword: you will no longer get your food by force on the earth, and the voice of your she-lions will be stopped for ever.
-
 A curse is on the town of blood; it is full of deceit and violent acts; and there is no end to the taking of life.
 The noise of the whip, and the noise of thundering wheels; horses rushing and war-carriages jumping,
 Horsemen driving forward, and the shining sword and the bright spear: and a great number of wounded, and masses of dead bodies; they are falling over the bodies of the dead:
@@ -22962,6 +22962,10 @@ And the angel who was talking to me said to me, Let your voice be loud and say, 
 And I am very angry with the nations who are living untroubled: for when I was only a little angry, they made the evil worse.
 So this is what the Lord has said: I have come back to Jerusalem with mercies; my house is to be put up in her, says the Lord of armies, and a line is to be stretched out over Jerusalem.
 And again let your voice be loud and say, This is what the Lord of armies has said: My towns will again be overflowing with good things, and again the Lord will give comfort to Zion and take Jerusalem for himself.
+And lifting up my eyes I saw four horns.
+And I said to the angel who was talking to me, What are these? And he said to me, These are the horns which have sent Judah, Israel, and Jerusalem in flight.
+And the Lord gave me a vision of four metal-workers.
+Then I said, What have these come to do? And he said, These are the horns which sent Judah in flight, and kept him from lifting up his head: but these men have come to send fear on them and to put down the nations who are lifting up their horns against the land of Judah to send it in flight.
 And lifting up my eyes, I saw a man with a measuring-line in his hand.
 And I said to him, Where are you going? And he said to me, To take the measure of Jerusalem, to see how wide and how long it is.
 And the angel who was talking to me went out, and another angel went out, and, meeting him,
@@ -22975,10 +22979,6 @@ Give songs of joy, O daughter of Zion: for I come, and I will make my resting-pl
 And a number of nations will be joined to the Lord in that day, and will become my people; and I will be living among you, and you will see that the Lord of armies has sent me to you.
 And Judah will be the Lord's heritage in the holy land, and Jerusalem will again be his.
 Let all flesh be quiet and make no sound before the Lord: for he is awake and has come from his holy resting-place.
-
-
-
-
 And he let me see Joshua, the high priest, in his place before the angel of the Lord, and the Satan at his right hand ready to take up a cause against him.
 And the Lord said to the Satan, May the Lord's word be sharp against you, O Satan, the word of the Lord who has taken Jerusalem for himself: is this not a burning branch pulled out of the fire?
 Now Joshua was clothed in unclean robes, and he was in his place before the angel.
@@ -23205,12 +23205,12 @@ And now to us the men of pride seem happy; yes, the evil-doers are doing well; t
 Then those in whom was the fear of the Lord had talk together: and the Lord gave ear, and it was recorded in a book to be kept in mind before him, for those who had the fear of the Lord and gave thought to his name.
 And they will be mine, says the Lord, in the day when I make them my special property; and I will have mercy on them as a man has mercy on his son who is his servant.
 Then you will again see how the upright man is different from the sinner, and the servant of God from him who is not.
-
-
-
-
-
-
+For see, the day is coming, it is burning like an oven; all the men of pride and all who do evil will be dry stems of grass: and in the day which is coming they will be burned up, says the Lord of armies, till they have not a root or a branch.
+But to you who give worship to my name, the sun of righteousness will come up with new life in its wings; and you will go out, playing like young oxen full of food.
+And the evil-doers will be crushed under you, they will be dust under your feet, in the day when I do my work, says the Lord of armies.
+Keep in mind the law of Moses, my servant, which I gave him in Horeb for all Israel, even the rules and the decisions.
+See, I am sending you Elijah the prophet before the day of the Lord comes, that great day, greatly to be feared.
+And by him the hearts of fathers will be turned to their children, and the hearts of children to their fathers; for fear that I may come and put the earth under a curse.
 The book of the generations of Jesus Christ, the son of David, the son of Abraham.
 The son of Abraham was Isaac; and the son of Isaac was Jacob; and the sons of Jacob were Judah and his brothers;
 And the sons of Judah were Perez and Zerah by Tamar; and the son of Perez was Hezron; and the son of Hezron was Ram;
@@ -27691,7 +27691,7 @@ So then, because these things may not be doubted, it would be better for you to 
 For you have taken these men, who are not doing damage to the holy place or talking against our goddess.
 If, then, Demetrius and the workmen who are with him have a protest to make against any man, the law is open to them, and there are judges; let them put up a cause at law against one another.
 But if any other business is in question, let it be taken up in the regular meeting.
-For, truly, we are in danger of being made responsible for this day's trouble, there being no cause for it: and we are not able to give any reason for this coming together.
+For, truly, we are in danger of being made responsible for this day's trouble, there being no cause for it: and we are not able to give any reason for this coming together. And when he had said this, he sent the meeting away.
 And after the noise had come to an end, Paul, having sent for the disciples and given them comfort, went away from them to Macedonia.
 And when he had gone through those parts and given them much teaching, he came into Greece.
 And when he had been there three months, because the Jews had made a secret design against him when he was about to take ship for Syria, he made a decision to go back through Macedonia.

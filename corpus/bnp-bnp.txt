@@ -926,6 +926,7 @@ Lakea e Leban i taki tabua e Iakop, “O masia a kupona kedo turana a kedo dagi 
 A kupona kedo turana a kedo dagi a toto pesia ne vona ni vakasiri a ngava dagi tu ratea. Iau i uka ma ga polotaro ga lakene, ga vaubi turamu. Pali ioe tara, i uka ma go polotaro go valai, go vaubi turagu.
 A Vure ne Abraham, a Vure ne Nahor, a Vure ne tamane rua bara i pelekado a narone tarua.” Lakea e Iakop i kaba vona a ngava dagi na rana Vure ne tamana, e Isak.
 Muri i habi meli na lolo a nihabi na Vure. I gale e huriki a kabu vona ri kani palupu. Ri kani lobo, ri mahita tabu vonga.
+Na hatelanga pokopoko, na parava muri, e Leban i nguru, i gamai e huriki e tubuna, e tuna. Muri i pe ria, i hamule lakea na tanga vona.
 E Iakop tara i vano mai a hini ge lakea vona, lakea e huriki a agelo na Vure ri bele vona.
 E Iakop i matai ria, i ta maea, “Ra hini nga a mada na Vure.” Lakea i vunua a tanga iea e Mahanaim.
 E Iakop i rudu muga e huriki a vinuru ri gi vakalongoa e tukana e Esau i made o Seir, na robo e Idom.
@@ -958,7 +959,6 @@ Lakea e Iakop i takia, “O taki iau vona a ramu!” A bakovi i koli, i ta maea,
 Lakea, e Iakop i galea ra mada iea e Peniel, muri i ta maea, “A masia pali a matana Vure, pali i uka ma a mate.”
 Na tahuna i pea e Penuel a haro i hera pali, i kodo a vuhuna i maparu a tagana.
 Na tahuna iea, i valai mona, e huriki a kabu ne Israel i uka ma ri kani kilala a pona sipsip a bulmakau. Ri ramaia a vilo iea, a vuhuna a Vure i ubia a labune Iakop, i maparu a tagana.
-
 E Iakop i mata muga, i masia e Esau i valai turana e huriki a bakovi ala 400, lakea i kalipida e Lea, e Resel, a vora ngatavine ala rua, e huriki a koma.
 I vakalaho muga a vora ngatavine turane huriki e tune rua, e Lea turana e huriki e tuna ri laho na kurukuruna, e Resel e Iosep ru laho muri.
 E Iakop kunana i laho muga, i lolu puru na malala balaka polorua na tahuna i laho lokovonga ge taguia e tukana.
@@ -1709,10 +1709,6 @@ E huriki a bakovi na malulu o Egipto ria ranga ri rata ra naro i ratea e Aron. L
 E Parao i hamule na ruma-hariki vona, i uka ma i mangenge vona a maki i bele.
 Muri e huriki a Egipto ri keli a maka lovo na gagane Nail ri kiru, a vuhuna ri keri ni ninu na naru dagi.
 A dara i kavitagu mavongea e Nail na parava i polorua muri ne BAKOVI DAGI i puloa a naru i manga a dara.
-
-
-
-
 Muri e BAKOVI DAGI i takia e Moses ge lakea ne Parao ge takia, “E BAKOVI DAGI i ta maea, ‘O longo vona e huriki a viri nau ri gi valai, ri gi vasileki nau.
 Ioe i uka ma go longo ne ria ri gi valai, bara rudu a maka bura ri gi ratapilea a malala vomu.
 A maka bura bara ri bele, ri vakavonua e Nail. Muri bara ri pe a naru, ri dili na ruma-hariki vomu, ri dili na tabeke ni mahita na kiri vomu, na ruma ne huriki a bolekori vomu, na ruma ne huriki a viri vomu. Bara ri dili na murina kanono, na murina hini ni rata bret.
@@ -1741,6 +1737,10 @@ Muri e Parao i gale e Moses e Aron i taki rua, “Mu vano mu habi a nihabi na Vu
 Pali e Moses i koli, i ta maea, “Bara mi rata mavonga, i uka ma ge kamumu. A maka nihabi mi gi habi ne BAKOVI DAGI a Vure ne mia, i uka ma ge mata kamumu na matane huriki a Egipto. Bara mi rata mavonga, bara ri tahate ne mia, ri padi mia na kedo.
 Mi gi laho na parava ge tolu na tabeke i ngeki, mi gi habi a nihabi ne BAKOVI DAGI a Vure ne mia, i manga a hini i taki mia vona.”
 Lakea e Parao i ta maea, “Ngane a longo ne mua mu gu vano, mu gu habi a nihabi ne BAKOVI DAGI a Vure ne mua na tabeke i ngeki. Pali naha ni laho basi hateka. Ngane mu vasileki ge tuhori iau.”
+Lakea e Moses i takia, “Muri ga pe ioe, ga vasileki ne BAKOVI DAGI ge lili vuroki a maka lango. Kuduvi a maka lango bara ri ha tala na ruma-hariki vomu, na ruma ne huriki a bolekori vomu, na ruma ne huriki a viri vomu. Pali naha ni tami mia tabu, go hatekakari mia, nahea mi gi vano mi gi habi a nihabi ne BAKOVI DAGI.”
+E Moses i pea e Parao i vano i vasileki ne BAKOVI DAGI.
+Lakea e BAKOVI DAGI i rata a maki e Moses i nana vona. I lili vuroki a maka lango ne Parao, ne huriki a bolekori, ne huriki a viri vona, i uka ma ni matai tabu ranga lango.
+Pali e Parao i tababana ni gigitora, i marikoi ne huriki a Israel ri gi vano.
 Muri e BAKOVI DAGI i takia e Moses ge lakea ne Parao ge takia, “E BAKOVI DAGI, a Vure ne huriki a Hibru, i ta maea, ‘O longo vona e huriki a viri nau ri gi vano ri gi kavurike iau.
 Ioe bara o hatekakari ria, i uka ma o ngaru ria ri gi vano, o nugu tata ria,
 bara rudua a gilanga dagi ge ratapile a maka bulmakau a sipsip lobo vomu, a maka hos, a donki, a kamel, turana a sipsip, a meme.
@@ -2112,7 +2112,6 @@ A bulmakau ge rabalakia tara vorakato, a tahona bulmakau ge habia na tahona vora
 a tahona lovo ge konea a tahona bulmakau, a donki ge bolea ge ne vona.
 “Na tahuna a bulmakau na bakovi tara i rabalakia a bulmakau na bakovi tara, ra bakovi nga ru gu habia a bulmakau i mahuri ni gi kona. Muri ru gu vaveru a moni, ru gu pokea a bulmakau i mate, ru gu vaveru tabu.
 Pali, bara bulmakau iea i vaubi i rabalaki bala a bulmakau ranga, a vuhuna a tahona i uka ma i ru dilia na nure, a tahona ge ngulia na tahona bulmakau i mate a bulmakau i mahuri, ge bolea a bulmakau i mate ge ne vona.
-
 “A bakovi i panaho a bulmakau o a sipsip, i rabalakia o i habia ni kona, ge koli mule na tahona, a bulmakau ge lima, a sipsip ge va.
 Ia ge uka a maki ni koli mule a maki i panaho, ra matapanaho iea ni gi habi ni gi kona, ge a mapana ra maki i panaho. Na tahuna a bulmakau o a sipsip ni gi matai i tababana ni mahuri, ge koli balaka rua a maki i panaho. “Na tahuna a matapanaho ni matavisi i puka a ruma, i panaho a maki na rodo, ni gi rabalaki. A bakovi i rabalakia, i uka ngava. Pali a bakovi i panaho na haro ni rabalaki, a viri i rabalakia i tahoka a ngava.
 <range>
@@ -2143,6 +2142,7 @@ a vuhuna a bakovi iea i tahoka kunana a varakia i taku ge kavitagua vona na rodo
 “Naha ni harogia a Vure, naha ni harogi a matakari ne mua.
 “Naha ni vakatoku ni habi nau a vit, a vain, a oliv ri moro muga. E huriki a koma tabua bakovi, ngi ranga mu habi nau.
 Mu habi nau tabu a tabua na bulmakau a sipsip. A tuna bulmakau a sipsip ni gi poda, ge laho turane kinana na parava ge polorua. Na polotoluna parava mu habia nau.
+“Iau a vulaki mua a Israel ge mua a viri nau. Naha ni kani a bobona sipsip a bulmakau i rabalaki a livoa hateka na robo. Mu voro lakea na ligo ge kani.
 “Na tahuna mu longoa tara ngava taminga, naha ni vakalongo lae. Naha ni tuhoria a bakovi, ge tami a mari ni pelekado a maregoa na tahuna i pelekadoa a ngava vona.
 Naha ni ramai e huriki ri rata a naro hale. Naha ni tuhori e huriki ri gi tami a mari ni pelekado a maregoa.
 I mavonga tabu, naha ni tuhoria a matasia ge tatami na tahuna i pesi na matana mari ni pelekado a maregoa.
@@ -2848,13 +2848,6 @@ Ra maki ni taba i uka ma i habi muga ne BAKOVI DAGI, ngane ge habi ge ru langa t
 “A bakovi tara bara i putu puru ruru a vinara ne BAKOVI DAGI, pali i uka ma i lohoka vona, ra bakovi iea i rata a naro hale, bara i tahoka a ngava.
 Lakea ge bole lakea na prister a tuna sipsip a toga ge gavutuvutu. A prister ge takia i riva a mapana, ge a nihabi na rarenga. Lakea a prister ge kavitagua a bakovi iea na hini i rata ruru a naro hale, lakea a naro hale vona bara ni puga vuroki.
 Iea a nihabi na rarenga, a vuhuna i rata a naro hale na matane BAKOVI DAGI.”
-
-
-
-
-
-
-
 E BAKOVI DAGI i takia e Moses,
 “Bara a bakovi i putu puru a vinara ne BAKOVI DAGI, i rata a naro hale na tahuna i panaho, i tami, i rata marogo a maki na turana i matakari, i biu a turana,
 i matavisia tara maki i uka ma i habi mulea, i kaba tavula i uka ma i muholi a nitana, ra bakovi iea i rata a naro hale.
@@ -2878,6 +2871,13 @@ E BAKOVI DAGI i takia e Moses i ta maea,
 A prister ge vuli kamumu a plaoa turana a namona oliv, ge gutu na ulo kabelabela. Muri ge keve kesikesi, ge habi ne BAKOVI DAGI manga a nihabi na vit, na tahuna i burongia a mangina kinani bara i vivi.
 E rei a hamone Aron a bakovi ni gamai ge bole a murina, ge habi a nihabi iea ne BAKOVI DAGI. I manga a hini e BAKOVI DAGI i vakuku ria ri gi ramai vakaroro. E huriki a prister bara ri gutu-vuro lobo liu a nihabi.
 E huriki a prister nahea ri gi kani a nihabi na vit ri bole valai e huriki. A kanono ge gutu ge vuro lobo liu, a havulana kunana ge tabuli.”
+E BAKOVI DAGI i takia e Moses i ta maea,
+“O vakuku e Aron turane huriki e tuna na vinara na naro hale. A nihabi iea ni gi rabalaki na murina ni rabalaki a kanirau na nihabi gutu-vuro na matane BAKOVI DAGI. A nihabi iea ni taba hateka.
+A prister ge habia a nihabi iea ne vona a naro hale, ia kunana ge kani a nihabi na tabeke ni taba, ra na matana Kape na Vaponga.
+A ra maki i padoia a bobona nihabi iea, bara ni taba. A darana nihabi iea ni gi voro tamali na varakia tara, mu vahiloloa na tabeke ni taba.
+A prister ge nonoa a nihabi iea na ulo ni rata na taka, muri ge ubipodea ra ulo iea. Pali ia ge nonoa na ulo ni rata na bras, ge tuhari kamumua, muri ge loi kamumua na naru.
+E rei a bakovi na tara na prister i kara ge kani a nihabi iea, a vuhuna ra nihabi iea ne vona e BAKOVI DAGI.
+Pali a nihabi na naro hale, a darana sipsip o a bulmakau vona ni bole dili na Kape na Vaponga, ne vona ni kavitagu a naro hale ne huriki na Tabeke Nitaba, nahea ri gi kani a bobona. Ni gi gutu na kanono.”
 E BAKOVI DAGI i takia e Moses ta maea, “A nihabi na rarenga i kiripiripi hateka. A vinara na nihabi iea i maea:
 A sipsip a toga na nihabi na rarenga ni gi rabalaki na tabeke ni rabalaki a kanirau na nihabi gutu-vuro. A darana ni gi voro tamali na gagana dede i va.
 A vina ri gi habi nau na dede turana a vina na kuna, a kinakena,
@@ -4228,6 +4228,21 @@ Lakea a malala i ngavapanganga, i todoa e Kora turana a tara vona, a kape ne ria
 Ri tabana ni mahuri ri boru puru na murine huriki ri mate pali turana a maka maki ne ria. A malala i makapirubu tabu, i uka ma ni matai ria tabu.
 Na tahuna ri boru puru ri gale dagi hateka. Lakea e huriki a bakovi a ngatavine o Israel ri pesi tabukoi ri ta maea, “Si gi ha malaviriri, ma ge mapoka a malala ge todo hita!”
 E BAKOVI DAGI i rudua a kanono, i valai i gutu parina e huriki a bakovi ala 250, ra ri rata a nihabi na havu mangisipa.
+Muri e BAKOVI DAGI i takia e Moses i ta maea,
+“O takia e Eleasar e tune Aron a prister, ge bole a maka pelete ne huriki ri nono na kanono, ge voro viliha basi a katona kanono i tabuli ne ria. Ge rata mavonga, a vuhuna a pelete nga a taba.
+Ra maka pelete ne huriki a bakovi ri mate a taba, a vuhuna ri valai na matagu ri rata a nihabi na havu mangisipa. O tutu a pelete nga ge kabela, o naviri a dede vona, ge manga a kilakila na matane huriki a Israel.”
+E Moses i takia e Eleasar, a prister i bole a pelete nga, i habi ne huriki a mari ri tutu kamumu a maki ge kabela, ne vona ni naviri a dede
+Ra maki ni tutu i kabela ni kavitagu a dede vona, ge habi a niluhoi dagi ne huriki a Israel. Ri gi lohoka vona e huriki a tara ne Aron kunana ri gi lakea tabukoi na dede, ne vona ni habi a havu mangisipa na matane BAKOVI DAGI. E rei a bakovi tara i ratea a nihabi iea, e BAKOVI DAGI bara i ratapilea, i manga a hini i ratapile e Kora turana a tara vona. Lakea e Eleasar i rata a maka maki e BAKOVI DAGI i taki e Moses vona.
+Na parava muri, e huriki lobo ri tapuhaki ne Moses e Aron, ri ta maea, “Muru rabalaki pali ranga e huriki a tara ne BAKOVI DAGI.”
+Na tahuna e huriki lobo ri vapopo ri tahate e Moses e Aron, ri mata lakea na Kape na Vaponga. Ri masia a bubu i kavitagua a kape, a bagetua dagi ne BAKOVI DAGI i bele kavakava.
+E Moses e Aron ru vano ru pesi na matana Kape na Vaponga.
+Lakea e BAKOVI DAGI i takia e Moses,
+“Muru pesi ha. Muru vano muru pesi basi popote ne huriki a bakovi a ngatavine, bara ratapile ria malaviriri kunana. Ru longoa a ngava iea, ru ngalabarara puru na malala.”
+Lakea e Moses i takia e Aron, “O bole a pelete na havu mangisipa, o bole na dede a katona kanono o rua na pelete vomu. O bole lakea malaviriri ne huriki a bakovi a ngatavine, o rata a nihabi ge kavitagu ria na rongova na Vure, a vuhuna e BAKOVI DAGI i madihi a hatena ne ria, i vakabele a gilanga dagi ne ria pali.”
+Lakea e Aron i muri mai a nitane Moses. I bole a pelete ne vona ni rata a nihabi na havu mangisipa, i nunu lakea ne huriki a bakovi a ngatavine ri vapopo. I masia a gilanga hale i bele pali ne ria. Lakea e Aron i ratea a nihabi na havu mangisipa, ne vona ni kavitagu ria.
+Lakea e Aron i pesi na kurukurune huriki ri mate pali, e huriki ri mahuri, i rata a nihabi. Muri a gilanga iea i lobo.
+Pali e huriki ri mate vona a gilanga iea i 14,700. E huriki ri mate turane Kora, i uka ma ni gi turane ria.
+Na tahuna a gilanga i lobo, e Aron i hamule mai e Moses na matana Kape na Vaponga.
 E BAKOVI DAGI i takia e Moses,
 “O taki e huriki a Israel ri gi habi vomu a kodo ge ravulu a polona i rua (12), ge bole a murina a maka kabu ne Israel. O here puru a rana gare na kodo ne ria takutaku.
 Ne huriki a hamone Levi, o herea a rane Aron na kodo.
@@ -4241,21 +4256,6 @@ E BAKOVI DAGI i takia e Moses i ta maea, “A kodo i tahoka a rane Aron o bole m
 Lakea e Moses i ramai a ngava e BAKOVI DAGI i vakukua vona.
 Muri e huriki a Israel ri takia e Moses, “Ngane bara mi bole a nimadihi.
 E rei a viri i lakea tabukoi na Mailo ne BAKOVI DAGI, bara i mate. Na naro iea kunana bara mi mate.”
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 E BAKOVI DAGI i takia e Aron, “Na tahuna ioe, turana e huriki a Levi, e huriki e tumu, i uka ma mu rata kamumu a leho na Mailo nau, bara mu tahoka a maregoa mu bole a vuranga vona. Pali ioe turane huriki e tumu mu rata a naro hale na leho na prister, bara mu bole a maregoa vona.
 O bole e huriki a bakovi na kabu vomu e Levi, ri gi leho turamu ri gi tuhori ioe, na tahuna ioe turane huriki e tumu mu leho na kape na Ngava Dagi.
 Ri gi rata a maka leho o habi ne ria, a maka leho ne ria na kape. Pali nahea ri gi padoi a maka maki ri tabuli na Tabeke Nitaba o ri tabuli na dede. Ria ri gi padoi a maki nga, ioe turane ria bara mu mate.
@@ -4647,6 +4647,7 @@ Mu rata a nihabi na kanono ne BAKOVI DAGI. I ngaru a mangina. Ra nihabi iea, mu 
 A maka nihabi na bulmakau a toga, a sipsip a toga, a tuna sipsip, a kinine ria ge a nihabi na vit, a nihabi na vain, ge ramai a ngava a taki mua vona.
 Mu habi tabu a meme a toga, ge a nihabi na naro hale. A nihabi ni gutuvuro tara, ra mu habi na parava vakaroro turana a nihabi na vit, a nihabi na vain, mu habi.
 “A nihabi nga, mu kisi turana a maki mu ta muholi mu gu habia ne BAKOVI DAGI, a maki mu ngaru ni habi ne BAKOVI DAGI. Mu kisi, mu habi na habu takutaku ne mua, ra a nihabi gutu-vuro, a nihabi na vit, a nihabi na vain, a nihabi na nivalemu.”
+E Moses i taki e huriki a bakovi a ngatavine o Israel na maka maki e BAKOVI DAGI i vakuku ia vona.
 E Moses i taki e huriki a nupesi na kabu takutaku ne Israel, i ta maea, “E BAKOVI DAGI i vakuku hita:
 Na tahuna a bakovi tara i rata a nita muholi ge habia ne BAKOVI DAGI tara maki, o i ta muholi vona tara maki i uka ma ge ratea, ge ramai a nita muholi i ratea.
 “Na tahuna a sirula i tabana na ruma e tamana, lakea i ta muholi ne BAKOVI DAGI ge ratea tara maki, o i ta muholi ge pilea tara maki,
@@ -4663,7 +4664,6 @@ E girihina ngatavine iea i kara ge longo maia a nita muholi na ngatavine o ge ta
 Pali na tahuna a bakovi i uka ma i rata malaviriria tara ngava ge lakea na ngatavine na tahuna i longoa a nita muholi vona, a ngatavine ge ratea a maki i ta muholi vona ge ratea. E girihina ngatavine i vakatorea, a vuhuna i uka ma i ta pupukari na parava i longo vona a nita muholi na ngatavine.
 Pali a bakovi ge ta pupukari vona muri na parava ranga, ia kunana i tahoka a ngava na naro hale na hini i putu puru a nita muholi.
 Ra vinara nga e BAKOVI DAGI i habi ne Moses, i taki virihi a bakovi rua e girihina, a bakovi rua e tuna ngatavine, ra i tababana ni made na ruma vona.
-
 E BAKOVI DAGI i takia e Moses,
 “O koli a naro e huriki a Midian ri rata virihi e huriki a Israel vona. Muri bara o mate.”
 Lakea e Moses i taki e huriki a Israel i ta maea, “Mu bole a maka maki na vabinga, mu vano mu vaubi turane huriki a Midian. E BAKOVI DAGI i ngaru mu gu koli a narone ria.
@@ -5271,6 +5271,7 @@ Mu ramai kamumu a maka vinara a taki mua vona pali, lakea a maka maki bara i bel
 “E BAKOVI DAGI a Vure ne mua, bara i ratapile e huriki a tahotanga na tahuna mu dili na malala ne ria, muri bara mu bolea a malala mu made vona.
 Na tahuna a Vure i ratapile ria pali, mu matadoko, naha ni ramai a maka naro ni kavurike a vure ne ria. Naha ni nana maea, ‘E huriki i uka ma ria a Iuda, ri vasileki navai? Mia ranga mi gi vasileki manga ria.’
 Na tahuna mu kavurikea e BAKOVI DAGI a Vure ne mua, naha ni kavurikea manga e huriki i uka ma ria a Iuda ri rata. Na tahuna ri kavurike a maka vure ne ria, ri rata a maka naro i muma hateka, e BAKOVI DAGI i marikoi vona. A naro tara ri ratea ri rabalaki e huriki e tune ria bakovi, e tune ria ngatavine, ri gutu na kanono, ge a nihabi na maka vure ne ria.
+“Mu rata lobo a maka maki, ge manga a hini a taki mua vona. Naha ni hudo tala a vinara, naha ni lohopile na vinara.”
 E Moses i ta tabu i ta maea, “Na tahuna a propet o a bakovi tara i lohoka ni tuveve polo a vurena viri, ge valai ge rata a nivakasiri,
 ge ngaru ni rata ioe go ramai a vure ranga i uka ma o kavurike muga, pali a nivakasiri ge bele
 naha ni longo maia. E BAKOVI DAGI a Vure ne mua i toni ioe kunana, ge matai ioe o ngaru hatekea na hatemu lobo, na niluhoi vomu lobo, o i uka.
@@ -5289,7 +5290,6 @@ mu rabalaki re huriki nga turana a maka bulmakau ne ria.
 Mu bole a maka mahala ne ria, mu ru kadolu na kurukuruna tanga. Muri mu rungania a tanga iea turana a maki lobo ri tabuli vona, ge manga a nihabi gutu-vuro na Vure ne mua. Ra tanga iea ni ratapile, ge tabuli mavonga liu, nahea ni gi hae tabu.
 Naha ni bolea tara maki vona a tanga iea, ra ta ni gi rungani na kanono, i maea e BAKOVI DAGI bara i lobo a rongova vona, i dodo mule mua tabu, i rata mua mu bele kupo hateka, i manga a ngava i ta muholi vona ne huriki a gare ne mua hosi.
 E BAKOVI DAGI a Vure ne mua bara i ratea a maki iea na tahuna mu ramai lobo a vinara vona a habi ne mua ngane, mu rata a maka maki ge malamala na matana.”
-
 E Moses i ta tabu i ta maea, “Mua o huriki a Israel, mua e tune BAKOVI DAGI a Vure ne mua. Na tahuna mu taringi a viri i mate, naha ni pala viliha a kuline mua, naha ni ali a vune mua, mu gu gigi marina.
 Ra mua a kabu ni taba lakea ne BAKOVI DAGI a Vure ne mua, a vuhuna i vulaki tala mua ne huriki a kabu lobo na malala, i ru mua ge mua a viri vona kikeri.
 “Naha ni kani a maka kania ri muto na matane BAKOVI DAGI.
@@ -5499,6 +5499,7 @@ Ra naro iea i manga kunana a bakovi i ubi e turana i rabalakia. Naha ni ratea na
 Ra bakovi iea i tangotatea polovavo na tanga a ngatavine iea. A ngatavine i gale e huriki ri gi koria, pali i uka viri i longoa a nitangi vona ge koria.
 “Na tahuna mu masia tara bakovi i lakavu a ngatavine i uka ma ni habikari ma,
 a bakovi iea ge habi ne tamana ngatavine a moni silva ge ravulu lima (50), muri ge parangi vona a ngatavine. A vuhuna ra bakovi iea i turari tuharea a ngatavine, i mahita turana. A bakovi iea ge parangi liu vona a ngatavine iea, nahea ge pilea.
+“A bakovi nahea ge mahita turana e girihine tamana, ma ge vakamaruhua e tamana.”
 E Moses i ta tabu i ta maea, “A bakovi ni pala a dolena o ni pala vuroki a kapuna, i uka ma ge dili na vaponga ne BAKOVI DAGI.
 “Na tahuna a bakovi i tulia a ngatavine i uka ma e girihina, muri i singou a ngatavine, i poda a koma, a koma iea i uka ma ge dili na vaponga ne BAKOVI DAGI. E huriki a hamona ranga i uka ma ri gi dili na vaponga ne BAKOVI DAGI, ge harena na hamona i ravulu.
 “E huriki a Amon, a Moab turana e huriki a hamone ria, ria ranga i uka ma ri gi dili turane huriki a tara ne BAKOVI DAGI, ge harena na hamone ria i ravulu.
@@ -5524,7 +5525,6 @@ Mua i uka ma mu rata a ngava muholi turane BAKOVI DAGI, bara mu uka a ngava.
 Pali mua mu rata a ngava muholi na ningaru ne mua kunana, mu ramai muholia a nita muholi mu ratea.
 “Na tahuna mu polokudu a hania na vain ne turane mua, mu kani a kanena vain na ningaru ne mua. Pali naha ni tahoni na kulopi mu gu vano turana.
 Na tahuna mu polokudu a hania na vit ne turane mua, a vutuna vit mu vila na limane mua mu kani. Pali naha ni vali ranga vit na vito.”
-
 E Moses i ta tabu i ta maea, “Na tahuna a bakovi i parangi a ngatavine, muri i matavisia vona tara maregoa, lakea i uka ma i ngaru tabua, ge herea tara raukea ge habia na ngatavine, muri ge tonoa ge vano.
 Lakea a ngatavine ge vano ge matavisia tara bakovi ge parangi vona.
 Muri a bakovi iea tara i uka ma i ngaru tabua, ia tara ge here tabua a raukea ge vakaloboa a parangia, ge habia na ngatavine, ge tonoa ge vano. Pali na tahuna e girihina i parangi muri vona i mate,
@@ -5679,7 +5679,6 @@ Na tahuna mu made turana a maka kabu nga, i uka ma mu gu matavisi a nimade kamum
 Na parava vakaroro bara mu luhoi ni bole a vuranga. Na haro, na rodo bara mu mangenge hateka na matenga.
 A maka maki mu matai bara ri rata mua mu mangenge hateka. Lakea mu ngarua a parava ge lobo malaviriri. Na maka hatelanga lobo bara mu ta maea, ‘Ge malunga malaviriri a hini, bara i kamumu.’ Na maka malunga lobo bara mu ta maea, ‘Ge hatelanga malaviriri a hini, bara i kamumu.’
 E BAKOVI DAGI i taki i uka ma mu gu hamule lakea tabu o Egipto. Pali i uka maki, bara i vakarike mua na aga mu puru o Egipto, mu ngaru e huriki a pile ri gi kona mua ge mua a vorakato ne ria, pali bara i uka viri ge kona mua.”
-
 A ngava nga e BAKOVI DAGI i taki e Moses vona ge vakalongo e huriki a Israel na robo e Moab. I hudoa a ngava dagi i ratea ne ria na lolo e Sinai.
 E Moses i gale palupu e huriki a Israel i taki maea ria, “Mu matai pali a maka maki e BAKOVI DAGI i rata virihi ne Parao, a hariki o Egipto, turana e huriki a bolekori vona, a robo vona.
 Mu matai a maka nitoni dagi, a nivakasiri, a niturutu dagi i rata.
@@ -5708,6 +5707,7 @@ E huriki na tabeke lobo na malala bara ri nana viliha ri ta maea, ‘I navai e B
 Ri kavurike a maka vure ranga. Ra maka vure i uka ma ri kavurike hosi, e BAKOVI DAGI i hatekakari ria nahea ri gi kavurike a maka maki maea.
 I mavonga, lakea e BAKOVI DAGI i madihi a hatena, i rata a maka maki hale i tabuli na puhu, i bele na robo ne ria.
 E BAKOVI DAGI i tahoka a rongova dagi ne ria, lakea i lili tala ria na malala ne ria, i rudu ria lakea na tanga tebi. Mona ranga ri made maea kunana.
+“A maki kapiloho ne vona kunana e BAKOVI DAGI a Vure ne hita, pali a maki i puka talea ne hita ra vinara, lakea hita lobo turane huriki a hamone hita si gi ramai a nitana vinara vakaroro.”
 E Moses i ta tabu i ta maea, “Ngane mu lohoka vona a dala i rua mu gu ramai. A dala ni bolena a maki kamumu, a dala ni bolena a maki hale. Mu vulakia a dala mu gu ramaia. Na tahuna a maka maki hale ri bele ne mua, mu made na kurukurune huriki a kabu ranga, na tanga e BAKOVI DAGI a Vure ne mua i rudu lakea mua vona, mu luhoi ra dala nga a vakasiri mua.
 Na tahuna mua, turane huriki a hamone mua, mu pulo a vilone mua mu ramaia e BAKOVI DAGI na hatene mua, mu luhoi tora a maka vinara a habi ne mua ngane,
 e BAKOVI DAGI a Vure ne mua bara i dodo mua. Bara i bole mule mua vona a robo i rudu lakea mua vona, i tuli valai mua koea na robo ne mua. A maka maki ne mua bara i rata ri bele kamumu tabu.
@@ -22614,6 +22614,7 @@ Pali e huriki a tahodari ri koi. Ri toni a bulune ria ni vore hamule na lavu. Ri
 Muri ri vasileki lakea ne BAKOVI DAGI ri ta maea, O BAKOVI DAGI. Nahea mi gi vurua vona a matenga na bakovi iea. Nahea go kau virihi mia vona a matenga na bakovi i uka rarenga. O BAKOVI DAGI, o rata na ningaru vomu a maki lobo.
 Muri e huriki a bakovi ri nugua e Iona, ri voro purua na dari, i pasipuru a taiava, i puru a malilo, i ngapa.
 Na tahuna e huriki ri masia a dari i malilo, ri mangenge hateka ne BAKOVI DAGI, ri habi a nihabi vona, ri ta muholi lakea vona.
+Pali e BAKOVI DAGI i rudua tara manu dagi, i todoa e Iona. E Iona i made pololilo na kavutuna manu na haro i tolu, na rodo i tolu.
 Na tahuna e Iona i made pololilo na kavutuna manu, i vasileki ne BAKOVI DAGI, a Vure vona,
 i ta maea, Na naro hale nau, a popote ga mate, lakea a gale ioe, e BAKOVI DAGI, o koli mulea a ninana nau. O longoa a nitangi nau pololilo liu na lovo ne huriki ri mate.
 O voro puru iau na utu, pololilo na dari. A dari i kavitagu iau, a bokona dari i rere tagu iau.
@@ -22624,7 +22625,6 @@ Na tahuna i vurea a matagu, a longo visi tabu ioe, e BAKOVI DAGI. A nivasileki n
 E huriki ri togo a maka vure tavula ne ria, ri ngalahere na naro kamumu vomu o ngaru ni vakasiri ria vona.
 Pali iau ga habi a nihabi vomu, bara kavurike ioe na linge. Ra maki a ta muholi vomu vona, bara rata kamumua. A nikorimule nau i valai ne BAKOVI DAGI!
 Muri e BAKOVI DAGI i vakukua a manu, i lua talea na bike e Iona.
-
 Muri a nitane BAKOVI DAGI i bele tabu ne Iona, i ta maea,
 O pesi rike, o sike lakea na tanga dagi hateka e Ninive, o vakalongo ria vona a ngava a habi vomu.
 E Iona i longo mai a nitane BAKOVI DAGI, i vano, i lakea o Ninive. E Ninive a tanga dagi hateka, na parava i tolu bara o polo haluia.
@@ -27691,7 +27691,7 @@ A ngava iea i muholi. I uka tara viri ge gegea. I mavonga mu vulai, naha ni rata
 Re huriki a bakovi mu turari valai koea, i uka ma ru takia tara ngava ge hale na vure ngatavine. I uka ma ru panahoa tara maki na roho ni vasileki vona.
 Pali e Demitrius, e huriki e turana, bara ri tahoka a ngava, ri gi lakea na murina ni vapelekado, e huriki a mari ni pelekado a ngava ri gi longo a ngava ne ria.
 Pali mua, bara mu tahoka tara ngava mu gu pelekadoa, mu taki tala na vaponga ne huriki na tanga dagi ri gi pelekadoa.
-A ta mavonga, a vuhuna e huriki a matakari o Rom bara ri masia a rongova i bele mona, bara ri luhoi hita ta si vaubi. Ra rongova mona i uka vuhuna. Bara si keri ni tuveve a pelegona.”
+A ta mavonga, a vuhuna e huriki a matakari o Rom bara ri masia a rongova i bele mona, bara ri luhoi hita ta si vaubi. Ra rongova mona i uka vuhuna. Bara si keri ni tuveve a pelegona.” I taki lobo a ngava nga, muri i tono tala ria, ri vano.
 Na tahuna a rongova i lobo, e Paulus i rudu a ngava lakea ne huriki a murimuri ri gi valai vona. I vakatora ria na ngava, muri i tarulu puru ria, i vano i lakea na tabeke ne Masedonia.
 I laho polo vona a robo iea, i vakatora e huriki na ngava. Muri i bele na tabeke ne Gris,
 i made vonga na keva i tolu. Muri, na tahuna ta ge rike na aga, ge lakea o Siria, i longo e huriki a Iuda ranga ri gi rabalakia na dala, lakea i puru na aga, i laho polo tabu na robo e Masedonia, i vano i bele o Siria.

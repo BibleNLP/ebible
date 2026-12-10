@@ -926,6 +926,7 @@ Laban [White] said to Jacob [Supplanter], “See this heap, and see the pillar, 
 May this heap and the pillar be witness, that I will not pass over this heap to you, and that you will not pass over this heap and this pillar to me, for harm.
 The God of Abraham [Father of a multitude], and the God of Nahor, the God of their father, judge between us.” Then Jacob [Supplanter] swore by the fear of his father, Isaac [Laughter].
 Jacob [Supplanter] offered a sacrifice in the mountain, and called his relatives to eat bread. They ate bread, and stayed all night in the mountain. (Maftir ·Conclusion·)
+Early in the morning, Laban [White] rose up, and kissed his sons and his daughters, and blessed them. Laban [White] departed and returned to his place.
 Jacob [Supplanter] went on his way, and the angels of God met him.
 When he saw them, Jacob [Supplanter] said, “This is God’s army.” He called the name of that place Mahanaim [Two camps].
 Jacob [Supplanter] sent messengers in front of him to Esau [Hairy], his brother, to the land of Seir, the field of Edom [Red].
@@ -958,7 +959,6 @@ Jacob [Supplanter] asked him, “Please tell me your name.” He said, “Why is
 Jacob [Supplanter] called the name of the place Peniel [Face of God]: for, he said, “I have seen God face to face, and my life is preserved.”
 The sun rose on him as he passed over Peniel [Face of God], and he limped because of his thigh.
 Therefore the children of Israel [God prevails] don’t eat the sinew of the hip, which is on the hollow of the thigh, to this day, because he touched the hollow of Jacob [Supplanter]’s thigh in the sinew of the hip.
-
 Jacob [Supplanter] lifted up his eyes, and looked, and, behold, Esau [Hairy] was coming, and with him four hundred men. He divided the children between Leah [Weary], Rachel [Ewe sheep], and the two servants.
 He put the servants and their children in front, Leah [Weary] and her children after, and Rachel [Ewe sheep] and Joseph [May he add] at the rear.
 He himself passed over in front of them, and bowed himself to the ground seven times, until he came near to his brother.
@@ -1709,10 +1709,6 @@ The magicians of Egypt [Abode of slavery] did the same thing with their enchantm
 Pharaoh turned and went into his house, and he didn’t even take this to heart.
 All the Egyptians [people from Abode of slavery] dug around the river for water to drink; for they couldn’t drink the river water.
 Seven days were fulfilled, after Adonai had struck the river.
-
-
-
-
 Adonai spoke to Moses [Drawn out], Go in to Pharaoh, and tell him, “This is what Adonai says, ‘Let my people go, that they may abad ·serve· me.
 If you refuse to let them go, behold, I will plague all your borders with frogs:
 and the river shall swarm with frogs, which shall go up and come into your house, and into your bedroom, and on your bed, and into the house of your servants, and on your people, and into your ovens, and into your kneading troughs:
@@ -1741,6 +1737,10 @@ Pharaoh called for Moses [Drawn out] and for Aaron [Light-bringer], and said, �
 Moses [Drawn out] said, “It is not appropriate to do so; for we shall sacrifice the abomination of the Egyptians [people from Abode of slavery] to Yahweh Eloheikhem [Yahweh our God]. Behold, shall we sacrifice the abomination of the Egyptians [people from Abode of slavery] before their eyes, and won’t they stone us?
 We will go three days’ journey into the wilderness, and sacrifice to Yahweh Eloheikhem [Yahweh our God], as he has ordered us to do.”
 Pharaoh said, “I will let you go, that you may sacrifice to Adonai your God in the wilderness, only you shall not go very far away. Pray for me.”
+Moses [Drawn out] said, “Behold, I go out from you, and I will pray to Adonai that the swarms of flies may depart from Pharaoh, from his servants, and from his people, tomorrow; only don’t let Pharaoh deal deceitfully any more in not letting the people go to sacrifice to Adonai.”
+Moses [Drawn out] went out from Pharaoh, and prayed to Adonai.
+Adonai did according to the word of Moses [Drawn out], and he removed the swarms of flies from Pharaoh, from his servants, and from his people. There remained not one.
+Pharaoh hardened his heart this time also, and he didn’t let the people go.
 Then Adonai said to Moses [Drawn out], “Go in to Pharaoh, and tell him, ‘This is what Adonai, the God of the Hebrews [Immigrants], says: “Let my people go, that they may abad ·serve· me.
 For if you refuse to let them go, and hold them still,
 behold, Adonai’s hand is on your livestock which are in the field, on the horses, on the donkeys, on the camels, on the herds, and on the flocks with a very grievous pestilence.
@@ -2112,7 +2112,6 @@ If the bull gores a male servant or a female servant, thirty shekels [12 oz; 3/4
 the owner of the pit shall make it good. He shall give money to its owner, and the dead animal shall be his.
 “If one man’s bull injures another’s, so that it dies, then they shall sell the live bull, and divide its price; and they shall also divide the dead animal.
 Or if it is known that the bull was in the habit of goring in the past, and its owner has not kept it in, he shall surely pay bull for bull, and the dead animal shall be his own.
-
 “If a man steals an ox or a sheep, and kills it, or sells it; he shall pay five oxen for an ox, and four sheep for a sheep.
 If the thief is found breaking in, and is struck so that he dies, there shall be no guilt of bloodshed for him.
 If the sun has risen on him, guilt of bloodshed shall be for him; he shall make restitution. If he has nothing, then he shall be sold for his theft.
@@ -2143,6 +2142,7 @@ for that is his only covering, it is his garment for his skin. What would he sle
 “You shall not blaspheme God, nor curse a ruler of your people.
 “You shall not delay to offer from your harvest and from the outflow of your presses. “You shall give the firstborn of your sons to me.
 You shall do likewise with your cattle and with your sheep. Seven days it shall be with its mother, then on the eighth day you shall give it to me.
+“You shall be holy men to me, therefore you shall not eat any meat that is torn by animals in the field. You shall cast it to the dogs.
 “You shall not spread a false report. Don’t join your hand with the wicked to be a malicious witness.
 “You shall not follow a crowd to do evil. You shall not testify in court to side with a multitude to pervert justice.
 You shall not favor a poor man in his cause.
@@ -2848,13 +2848,6 @@ He shall make restitution for that sin ·err (from the standard goal)· which he
 “If anyone sins ·errs (the standard goal)· against any the mitzvot ·instructions· of Adonai concerning things which should not be done, though he didn’t know it, yet he is condemned guilty, and shall bear his depravity (moral evil).
 He shall bring a ram without defect from of the flock, according to your estimation, for a fault incurring guilt offering, to the priest; and the priest shall make atonement for him concerning the unintentional mistake sin ·error· in which he deviated in mental error, unintentional sin ·error·, and he will be forgiven.
 It is a fault incurring guilt offering. He is certainly condemned guilty condemned guilty before Adonai.”
-
-
-
-
-
-
-
 Adonai spoke to Moses [Drawn out], saying,
 “If anyone sins ·errs (the standard goal)·, and commits an unfaithful deed against Adonai, and deals falsely with his neighbor in a matter of deposit, or of bargain, or of robbery, or has oppressed his neighbor,
 or has found that which was lost, and dealt falsely therein, and swearing to a lie; in any of these things that a man does, sinning ·deviating (from the standard goal)· therein;
@@ -2878,6 +2871,13 @@ Adonai spoke to Moses [Drawn out], saying,
 It shall be made with oil in a griddle. When it is soaked, you shall bring it in. You shall offer the meal offering in baked pieces for a pleasant aroma to Adonai.
 The anointed priest that will be in his place from among his sons shall offer it. By a statute forever, it shall be wholly burned to Adonai.
 Every meal offering of a priest shall be wholly burned. It shall not be eaten.”
+Adonai spoke to Moses [Drawn out], saying,
+“Speak to Aaron [Light-bringer] and to his sons, saying, ‘This is the Torah ·Teaching· of the habitual sin ·miss the mark· offering: in the place where the burnt offering is killed, the habitual sin ·miss the mark· offering shall be killed before Adonai. It is most holy.
+The priest who offers it for sin ·err (the standard goal)· shall eat it. It shall be eaten in a holy place, in the court of the Tent of Meeting.
+Whatever shall touch its flesh shall be holy. When there is any of its blood sprinkled on a garment, you shall wash that on which it was sprinkled in a holy place.
+But the earthen vessel in which it is boiled shall be broken; and if it is boiled in a bronze vessel, it shall be scoured, and rinsed in water.
+Every male among the priests shall eat of it: it is most holy.
+No habitual sin ·miss the mark· offering, of which any of the blood is brought into the Tent of Meeting to make atonement in the Holy Place, shall be eaten: it shall be burned with fire.
 “‘This is the Torah ·Teaching· of the fault incurring guilt offering. It is most holy.
 In the place where they kill the burnt offering, he shall kill the fault incurring guilt offering; and its blood he shall sprinkle around on the altar.
 He shall offer all of its fat: the fat tail, and the fat that covers the innards,
@@ -4229,6 +4229,21 @@ So they, and all that belonged to them went down alive into Sheol ·Place of the
 All Israel [God prevails] that were around them fled at their cry; for they said, “Lest the earth swallow us up!”
 Fire came out from Adonai, and devoured the two hundred fifty men who offered the incense.
 Adonai spoke to Moses [Drawn out], saying,
+“Speak to Eleazar [Help of God] the son of Aaron [Light-bringer] the priest, that he take up the censers out of the burning, and scatter the fire away from the camp; for they are holy,
+even the censers of these people who sin ·intentionally miss the mark goal· against their own lives. Let them be made beaten plates for a covering of the altar, for they offered them before Adonai. Therefore they are holy. They shall be a sign to the children of Israel [God prevails].”
+Eleazar [Help of God] the priest took the bronze censers, which those who were burned had offered; and they beat them out for a covering of the altar,
+to be a memorial to the children of Israel [God prevails], to the end that no stranger, who is not of the offspring of Aaron [Light-bringer], would come near to burn incense before Adonai, that he be not as Korach [Bald one, Frost], and as his company; as Adonai spoke to him by Moses [Drawn out].
+But on the next day all the congregation of the children of Israel [God prevails] murmured against Moses [Drawn out] and against Aaron [Light-bringer], saying, “You have killed Adonai’s people!”
+When the congregation was assembled against Moses [Drawn out] and against Aaron [Light-bringer], They looked toward the Tent of Meeting. Behold, the cloud covered it, and the kavod Yahweh ·weighty glory of He sustains breathing· appeared.
+Moses [Drawn out] and Aaron [Light-bringer] came to the front of the Tent of Meeting. (4)
+Adonai spoke to Moses [Drawn out], saying,
+“Get away from among this congregation, that I may consume them in a moment!” They fell on their faces.
+Moses [Drawn out] said to Aaron [Light-bringer], “Take your censer, and put fire from off the altar in it, and lay incense on it, and carry it quickly to the congregation, and make atonement for them; for wrath has gone out from Adonai! The plague has begun.”
+Aaron [Light-bringer] did as Moses [Drawn out] said, and ran into the middle of the assembly. Behold, the plague has begun among the people. He put on the incense, and made atonement for the people.
+He stood between the dead and the living; and the plague was stayed.
+Now those who died by the plague were fourteen thousand and seven hundred, besides those who died about the matter of Korach [Bald one, Frost].
+Aaron [Light-bringer] teshuvah ·completely returned· to Moses [Drawn out] to the door of the Tent of Meeting, and the plague was stopped.
+Adonai spoke to Moses [Drawn out], saying,
 “Speak to the children of Israel [God prevails], and take rods from them, one for each fathers’ house, of all their princes according to their fathers’ houses, twelve rods. Write each man’s name on his rod.
 You shall write Aaron [Light-bringer]’s name on the rod of Levi [United with]; for there shall be one rod for each head of their fathers’ houses.
 You shall lay them up in the Tent of Meeting before the testimony, where I meet with you.
@@ -4241,21 +4256,6 @@ Adonai said to Moses [Drawn out], “Put back the rod of Aaron [Light-bringer] b
 Moses [Drawn out] did so. As Adonai enjoined him, so he did.
 The children of Israel [God prevails] spoke to Moses [Drawn out], saying, “Behold, we perish! We are undone! We are all undone!
 Everyone who keeps approaching Adonai’s tabernacle, dies! Will we all perish?”
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Adonai said to Aaron [Light-bringer], “You and your sons and your fathers’ house with you shall bear the depravity (moral evil) of the sanctuary; and you and your sons with you shall bear the depravity (moral evil) of your priesthood.
 Bring your brothers also, the tribe of Levi [United with], the tribe of your father, near with you, that they may be joined to you, and minister to you; but you and your sons with you shall be before the Tent of the Testimony.
 They shall keep your orders, and the duty of the whole Tent; only they shall not come near to the utensils of the sanctuary and to the altar, that they not die, neither they, nor you.
@@ -4647,6 +4647,7 @@ but you shall offer a burnt offering, an offering made by fire, of a pleasant ar
 their meal offering and their drink offerings for the bull, for the ram, and for the lambs, shall be according to their number, after the judgement:
 and one male goat for a habitual sin ·miss the mark· offering, besides the continual burnt offering, with its meal offering, and its drink offering.
 “‘You shall offer these to Adonai in your set feasts, besides your vows, and your free will offerings, for your burnt offerings, and for your meal offerings, and for your drink offerings, and for your peace offerings.’”
+Moses [Drawn out] told the children of Israel [God prevails] according to all that Adonai enjoined Moses [Drawn out].
 Moses [Drawn out] spoke to the heads of the tribes of the children of Israel [God prevails], saying, “This is the thing which Adonai has enjoined.
 When a man vows a vow to Adonai , or swears an oath to bind his soul with a bond, he shall not break his word. He shall do according to all that proceeds out of his mouth.
 “Also when a woman vows a vow to Adonai, and binds herself by a bond, being in her father’s house, in her youth,
@@ -4663,7 +4664,6 @@ Every vow, and every binding oath to afflict the soul, her husband may establish
 But if her husband altogether hold his peace at her from day to day, then he establishes all her vows, or all her bonds, which are on her. He has established them, because he held his peace at her in the day that he sh'ma ·heard obeyed· them.
 But if he shall make them null and void after that he has heard them, then he shall bear her depravity (moral evil).”
 These are the statutes which Adonai enjoined Moses [Drawn out], between a man and his wife, between a father and his daughter, being in her youth, in her father’s house.
-
 Adonai spoke to Moses [Drawn out], saying,
 “Avenge the children of Israel [God prevails] for the Midianites [Descendants of Strife]. Afterward you shall be gathered to your people.”
 Moses [Drawn out] spoke to the people, saying, “Arm men from among you for the war, that they may go against Midian [Strife], to execute Adonai’s vengeance on Midian [Strife].
@@ -5271,6 +5271,7 @@ Observe and sh'ma ·hear obey· all these words which I enjoin you, that it may 
 When Adonai your God cuts off the nations from before you, where you go in to dispossess them, and you dispossess them, and dwell in their land;
 be careful that you are not ensnared to follow them, after that they are destroyed from before you; and that you not inquire after their deities, saying, “How do these nations abad ·serve· their deities? I will do likewise.”
 You shall not do so to Adonai your God; for every abomination to Adonai, which he hates, have they done to their deities; for they even burn their sons and their daughters in the fire to their deities.
+Whatever thing I enjoin you, that you shall observe to do. You shall not add to it, nor take away from it.
 If a prophet or a dreamer of dreams arises among you, and he gives you a sign or a wonder,
 and the sign or the wonder comes to pass, of which he spoke to you, saying, “Let us go after other deities” (which you have not known) “and let us abad ·serve· them;”
 you shall not sh'ma ·hear obey· the words of that prophet, or to that dreamer of dreams; for Adonai your God is testing you, to know whether you 'ahav ·affectionately love· Adonai your God with all your heart and with all your soul.
@@ -5289,7 +5290,6 @@ you shall surely strike the inhabitants of that city with the edge of the sword,
 You shall gather all its plunder into the middle of its street, and shall burn with fire the city, and all every bit of its plunder, to Adonai your God. It shall be a heap forever. It shall not be built again.
 Nothing of the devoted thing shall dabak ·cling to, worship· your hand, that Adonai may turn from the fierceness of his anger, and show you rachamim ·merciful loves·, and have racham ·compassionate love· on you, and multiply you, as he has sworn to your fathers;
 when you sh'ma ·hear obey· Adonai your God’s voice, to keep all his mitzvot ·instructions· which I am enjoining to you today, to do that which is right in Adonai your God’s eyes.
-
 You are the children of Adonai your God. You shall not cut yourselves, nor make any baldness between your eyes for the dead.
 For you are a holy people to Adonai your God, and Adonai has chosen you to be le'am segulah ·people of special treasure· for his own possession, above all peoples who are on the face of the earth.
 You shall not eat any abominable thing.
@@ -5499,6 +5499,7 @@ but to the lady you shall do nothing. There is in the lady no crime deserving pe
 for he found her in the field, the pledged to be married lady cried, and there was no one to save her.
 If a man finds a lady who is a virgin, who is not pledged to be married, grabs her, and lies with her, and they are found;
 then the man who lay with her shall give to the lady’s father fifty shekels [1.25 lb; 0.57 kg] of silver. She shall be his wife, because he has humbled her. He may not divorce her all his days.
+A man shall not take his father’s wife, and shall not uncover his father’s skirt.
 He who is emasculated by crushed or damaged private parts shall not enter into Adonai’s assembly.
 A person born of a forbidden union shall not enter into Adonai’s assembly; even to the tenth generation shall no one of his enter into Adonai’s assembly.
 An Ammonite [Tribal people] or a Moabite [From father] shall not enter into Adonai’s assembly; even to the tenth generation shall no one belonging to them enter into Adonai’s assembly forever;
@@ -5524,7 +5525,6 @@ But if you refrain from making a vow, it shall be no crime deserving peanlty, si
 You shall observe and do that which has gone out of your lips. Whatever you have vowed to Adonai your God as a free will offering, which you have promised with your mouth, you must do. (5)
 When you come and enter into your neighbor’s vineyard, then you may eat of grapes your fill at your own pleasure; but you shall not put any in your container.
 When you come into your neighbor’s standing grain, then you may pluck the ears with your hand; but you shall not move a sickle to your neighbor’s standing grain.
-
 When a man takes a wife and marries her, then it shall be, if she finds no chen ·grace· in his eyes, because he has found some unseemly thing in her, that he shall write her a get ·bill of divorce·, and put it in her hand, and send her out of his house.
 When she has departed out of his house, she may go and be another man’s wife.
 If the latter husband hates her, and write her a bill of divorce, and puts it in her hand, and sends her out of his house; or if the latter husband die, who took her to be his wife;
@@ -5679,7 +5679,6 @@ Among these nations you will find no ease, and there will be no rest for the sol
 Your life will hang in doubt before you. You will be afraid night and day, and will have no assurance of your life.
 In the morning you will say, “I wish it were evening!” and at evening you will say, “I wish it were morning!” for the fear of your heart which you will fear, and for the sights which your eyes will see.
 Adonai will bring you into Egypt [Abode of slavery] again with ships, by the way of which I told to you that you would never see it again. There you will sell yourselves to your enemies for male and female slaves, and nobody will buy you.
-
 These are the words of the covenant ·binding contract between two or more parties· which Adonai enjoined Moses [Drawn out] to make with the children of Israel [God prevails] in the land of Moab [From father], in addition to the covenant which he made with them in Horeb [Desert]. (7)
 Moses [Drawn out] called to all Israel [God prevails], and said to them: Your eyes have seen all that Adonai did in the land of Egypt [Abode of slavery] to Pharaoh, and to all his servants, and to all his land;
 the great trials which your eyes saw, the signs, and those great wonders.
@@ -5708,6 +5707,7 @@ Then men will say, “Because they abandoned the covenant of Adonai, the God of 
 and went and abad ·served· other deities, and hawa ·bowed low, prostrated· in worship them, deities that they didn’t know, and that he had not given to them.
 Therefore Adonai’s anger burned against this land, to bring on it all the curses that are written in this book.
 Adonai rooted them out of their land in anger, in wrath, and in great indignation, and thrust them into another land, as it is today.”
+The secret things belong to Yahweh Eloheikhem [Yahweh our God]; but the things that are revealed belong to us and to our children forever, that we may do all the words of this Torah ·Teaching·.
 It shall happen, when all these things have come on you, the blessing and the curse, which I have set before you, and you shall call them to mind among all the nations, where Adonai your God has driven you,
 and teshuvah ·completely return· to Adonai your God, and sh'ma ·hear obey· his voice according to all that I enjoin you today, you and your children, with all your heart, and with all your soul;
 that then Adonai your God will release you from captivity, have racham ·compassionate love· on you, and will make teshuvah ·complete return· and gather you from all the peoples where Adonai your God has scattered you.
@@ -13959,6 +13959,7 @@ You shall break them with a rod of iron. You shall dash them in pieces like pott
 Now therefore be wise, you kings. Be instructed, you judges of the earth.
 Abad ·Serve· Adonai with fear, and rejoice with trembling.
 Kiss the Son, lest he be angry, and you perish on the way, for his wrath will soon be kindled. Blessed are all those who take refuge in him.
+
 Adonai, how my adversaries have increased! Many are those who rise up against me.
 Many there are who say of my soul, “There is no yishu'ah ·salvation· for him in God.” Selah ·contemplation with musical interlude·
 But you, Adonai, are a shield around me, my kavod ·weighty glory·, and the one who lifts up my head.
@@ -14049,7 +14050,6 @@ Adonai has made himself known. He has executed judgment. The wicked is snared by
 כּ For the needy shall not always be forgotten, nor the hope of the poor perish forever.
 Arise, Adonai! Don’t let man prevail. Let the nations be judged in your sight.
 Put them in fear, Adonai. Let the nations know that they are only men. Selah ·contemplation with musical interlude·.
-
 ל Why do you stand far off, Adonai? Why do you hide yourself in times of trouble?
 In arrogance, the wicked hunt down the weak. They are caught in the schemes that they devise.
 For the wicked boasts of his heart’s cravings. He blesses the greedy, and condemns Adonai.
@@ -14075,6 +14075,7 @@ Adonai is in his holy temple. Adonai is on his throne in heaven. His eyes observ
 Adonai examines the upright, but the wicked and him who 'ahav ·affectionately loves· violence his soul hates.
 On the wicked he will rain blazing coals; fire, sulfur, and scorching wind shall be the portion of their cup.
 For Adonai is righteous. He 'ahav ·affectionately loves· righteousness. The upright shall see his face.
+
 Help, Adonai; for the godly man ceases. For the faithful fail from among the children of men.
 Everyone lies to his neighbor. They speak with flattering lips, and with a double heart.
 May Adonai cut off all flattering lips, and the tongue that boasts,
@@ -14088,8 +14089,7 @@ How long, Adonai? Will you forget me forever? How long will you hide your face f
 How long shall I take counsel in my soul, having sorrow in my heart every day? How long shall my enemy triumph over me?
 Behold, and answer me, Adonai, my God. Give light to my eyes, lest I sleep in death;
 Lest my enemy say, “I have prevailed against him;” Lest my adversaries rejoice when I fall.
-But I trust in your chesed ·loving-kindness·. My heart rejoices in your yishu'ah ·salvation·.
-I will sing to Adonai, because he has been good to me.
+<range>
 The fool has said in his heart, “There is no Elohim ·Deity, Judge·.” They are corrupt. They have done abominable deeds. There is no one who does good.
 Adonai looked down from heaven on the children of men, to see if there were any who understood, who sought after God.
 All have gone aside. They have together become corrupt. There is no one who does good, no, not one.
@@ -14128,6 +14128,7 @@ He is like a lion that is greedy of his prey, as it were a young lion lurking in
 Arise, Adonai, confront him. Cast him down. Deliver my soul from the wicked by your sword;
 from men by your hand, Adonai, from men of the world, whose portion is in this life. You fill the belly of your cherished ones. Your sons have plenty, and they store up wealth for their children.
 As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.
+
 I will racham ·compassionately love, mercifully love· you, Adonai, my strength.
 Adonai is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my yesha' ·salvation·, my high tower.
 I call on Adonai, who is worthy to be praised; and I am saved from my enemies.
@@ -14249,7 +14250,6 @@ For the kingdom is Adonai ’s. He is the ruler over the nations.
 All the rich ones of the earth shall eat and worship. All those who go down to the dust shall bow before him, even he who can’t keep his soul alive.
 Posterity shall serve him. Future generations shall be told about 'Adonay [Lord].
 They shall come and shall declare his righteousness to a people that shall be born, for he has done it.
-
 Adonai is my Ro'i [Shepherd Provider]: I shall lack nothing.
 He makes me lie down in green pastures. He leads me beside still waters.
 He restores my soul. He guides me in the paths of righteousness for his name’s sake.
@@ -14334,6 +14334,7 @@ Adonai’s voice shakes the wilderness. Adonai shakes the wilderness of Kadesh.
 Adonai’s voice makes the deer calve, and strips the forests bare. In his temple everything says, “Kavod ·Weighty glory·!”
 Adonai sat enthroned at the Flood. Yes, Adonai sits as King forever.
 Adonai will give strength to his people. Adonai will bless his people with peace.
+
 I will extol you, Adonai, for you have raised me up, and have not made my foes to rejoice over me.
 Adonai my God, I cried to you, and you have healed me.
 Adonai , you have brought up my soul from Sheol ·Place of the dead·. You have kept me alive, that I should not go down to the pit (of Abbadon, the unrighteous side of Sheol).
@@ -14371,7 +14372,6 @@ Praise be to Adonai, for he has shown me his marvelous chesed ·loving-kindness�
 As for me, I said in my haste, “I am cut off from before your eyes.” Nevertheless you sh'ma ·heard obeyed· the voice of my petitions when I cried to you.
 Oh 'ahav ·affectionately love· Adonai, all you his saints! Adonai preserves the faithful, and fully recompenses him who behaves arrogantly.
 Be strong, and let your heart take courage, all you who hope in Adonai.
-
 Blessed is he whose rebellious breach of relationship is forgiven, whose cause for sacrifice for sin ·missing the goal· is covered.
 Blessed is the man to whom Adonai does not impute depravity (moral evil), in whose spirit there is no deceit.
 When I kept silence, my bones wasted away through my groaning all day long.
@@ -14405,6 +14405,7 @@ to deliver their soul from death, to keep them alive in famine.
 Our soul has waited for Adonai. He is our help and our shield.
 For our heart rejoices in him, because we have trusted in his holy name.
 Let your loving kindness be on us, Adonai, since we have hoped in you.
+
 א I will bless Adonai at all times. His tehilah ·praise song· will always be in my mouth.
 בּ My soul shall boast in Adonai. The humble shall sh'ma ·hear obey· it, and be glad.
 גּ Oh magnify Adonai with me. Let us exalt his name together.
@@ -14427,7 +14428,6 @@ Let your loving kindness be on us, Adonai, since we have hoped in you.
 שׁ He protects all of his bones. Not one of them is broken.
 תּ Evil shall kill the wicked. Those who hate the upright shall be condemned guilty.
 Adonai redeems the soul of his servants. None of those who take refuge in him shall be condemned guilty.
-
 Contend, Adonai, with those who contend with me. Fight against those who fight against me.
 Take hold of shield and buckler, and stand up for my help.
 Brandish the spear and block those who pursue me. Tell my soul, “I am your salvation.”
@@ -14456,6 +14456,7 @@ Don’t let them say in their heart, “Aha! That’s the way we want it!” Don
 Let them be disappointed and confounded together who rejoice at my calamity. Let them be clothed with shame and dishonor who magnify themselves against me.
 Let them shout for joy and be glad, who favor my upright cause. Yes, let them say continually, “Adonai be magnified, who has pleasure in the prosperity of his servant!”
 My tongue shall talk about your righteousness and about your tehilah ·praise song· all day long.
+
 An inner sanctuary is within my heart about the rebellious breach of relationship of the wicked: “There is no fear of Elohim ·Deity, Judge· before his eyes.”
 For he flatters himself in his own eyes, too much to detect and hate his depravity (moral evil).
 The words of his mouth are vain striving of iniquity and deceit. He has ceased to be wise and to do good.
@@ -14468,7 +14469,6 @@ For with you is the spring of life. In your light shall we see light.
 Oh continue your chesed ·loving-kindness· to those who know you, your righteousness to the upright in heart.
 Don’t let the foot of pride come against me. Don’t let the hand of the wicked drive me away.
 There the workers of vain striving of iniquity are fallen. They are thrust down, and shall not be able to rise.
-
 א Don’t fret because of evildoers, neither be envious against those who work unrighteousness.
 For they shall soon be cut down like the grass, and wither like the green herb.
 בּ Trust in Adonai, and do good. Dwell in the land, and enjoy safe pasture.
@@ -14509,6 +14509,7 @@ But he passed away, and behold, he was not. Yes, I sought him, but he could not 
 As for the rebellious who break away from authority thus breaking relationship, they shall be destroyed together. The future of the wicked shall be cut off.
 תּ But the salvation of the upright is from Adonai. He is their stronghold in the time of trouble.
 Adonai helps them, and rescues them. He rescues them from the wicked, and saves them, Because they have taken refuge in him.
+
 Adonai, don’t rebuke me in your wrath, neither chasten me in your hot displeasure.
 For your arrows have pierced me, your hand presses hard on me.
 There is no soundness in my flesh because of your indignation, neither is there any health in my bones because of my habitual sin ·missing the mark·.
@@ -14589,12 +14590,12 @@ Adonai will enjoin his chesed ·loving-kindness· in the daytime. In the night h
 I will ask God, my rock, “Why have you forgotten me? Why do I go mourning because of the oppression of the enemy?”
 As with a sword in my bones, my adversaries reproach me, while they continually ask me, “Where is your God?”
 Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still yadah ·extend hands in thankful praise· to him, the yishu'ah ·salvation· of my countenance, and my God.
-
 Vindicate me, God, and plead my cause against an ungodly nation. Oh, deliver me from deceitful and wicked men.
 For you are the God of my strength. Why have you rejected me? Why do I go mourning because of the oppression of the enemy?
 Oh, send out your light and your truth. Let them lead me. Let them bring me to your holy hill, To your tents.
 Then I will go to the altar of God, to God, my exceeding joy. I will yadah ·extend hands in thankful praise· to you on the harp, God, my God.
 Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still yadah ·extend hands in thankful praise· to him: my yishu'ah ·Savior·, my helper, and my God.
+
 We have sh'ma ·heard obeyed· with our ears, God; our fathers have told us, what work you did in their days, in the days of old.
 You drove out the nations with your hand, but you planted them. You afflicted the peoples, but you spread them abroad.
 For they didn’t get the land in possession by their own sword, neither did their own arm save them; but your right hand, and your arm, and the light of your face, because you were favorable to them.
@@ -14697,7 +14698,6 @@ For when he dies he shall carry nothing away. His glory shall not descend after 
 Though while he lived he blessed his soul— and men yadah ·extend hands in thankful praise· to you when you do well for yourself—
 he shall go to the generation of his fathers. They shall never see the light.
 A man who has riches without understanding, is like the animals that perish.
-
 The Mighty One, God, Adonai, speaks, and calls the earth from sunrise to sunset.
 Out of Zion [Mountain ridge, Marking], the perfection of beauty, God shines out.
 Our God comes, and does not keep silent. A fire devours before him. It is very stormy around him.
@@ -14721,6 +14721,8 @@ You sit and speak against your brother. You slander your own mother’s son.
 You have done these things, and I kept silent. You thought that I was just like you. I will rebuke you, and accuse you in front of your eyes.
 “Now consider this, you who forget God, lest I tear you into pieces, and there be no one to deliver.
 Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s yesha' ·salvation· to him.”
+
+
 Have gracious pity on me, God, according to your chesed ·loving-kindness·. According to the multitude of your tender rachamim ·merciful loves·, blot out my rebellious breaches of relationships.
 Wash me thoroughly from my depravity (moral evil). Cleanse me from my habitual sin ·missing the mark·.
 For I know my rebellious breaches of relationships. My habitual sin ·missing the mark· is constantly before me.
@@ -14752,13 +14754,13 @@ The upright also will see it, and fear, and laugh at him, saying,
 But as for me, I am like a green olive tree in God’s house. I trust in God’s chesed ·loving-kindness· forever and ever.
 I will yadah ·extend hands in thankful praise· to you forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.
 
-
 The fool has said in his heart, “There is no Elohim ·Deity, Judge·.” They are corrupt, and have done abominable iniquity. There is no one who does good.
 God looks down from heaven on the children of men, to see if there are any who understood, who seek after God.
 Every one of them has gone back. They have become filthy together. There is no one who does good, no, not one.
 Have the workers of vain striving of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on God?
 There they were in great fear, where no fear was, for God has scattered the bones of him who encamps against you. You have put them to shame, because God has rejected them.
 Oh that the yishu'ah ·salvation· of Israel [God prevails] would come out of Zion [Mountain ridge, Marking]! When God brings back his people from captivity, then Jacob [Supplanter] shall rejoice, and Israel [God prevails] shall be glad.
+
 
 Save me, God, by your name. Vindicate me in your might.
 Sh'ma ·Hear obey· my prayer, God. Listen to the words of my mouth.
@@ -14767,7 +14769,6 @@ Behold, God is my helper. 'Adonay [Lord] is the one who sustains my soul.
 He will repay the evil to my enemies. Destroy them in your truth.
 With a free will offering, I will sacrifice to you. I will yadah ·extend hands in thankful praise· to your name, Adonai, for it is good.
 For he has delivered me out of all trouble. My eye has seen triumph over my enemies.
-
 
 Listen to my prayer, God. Don’t hide yourself from my supplication.
 Attend to me, and answer me. I am restless in my complaint, and moan,
@@ -14849,6 +14850,7 @@ They shall wander up and down for food, and wait all night if they are not satis
 But I will sing of your strength. Yes, I will sing aloud of your chesed ·loving-kindness· in the morning. For you have been my high tower, a refuge in the day of my distress.
 To you, my strength, I will sing zahmar ·musical praise·. For God is my high tower, the God of my chesed ·loving-kindness·.
 
+
 God, you have rejected us. You have broken us down. You have been angry. Restore us, again.
 You have made the land tremble. You have torn it. Mend its fractures, for it quakes.
 You have shown your people hard things. You have made us drink the wine that makes us stagger.
@@ -14861,7 +14863,6 @@ Who will bring me into the strong city? Who has led me to Edom [Red]?
 Haven’t you, God, rejected us? You don’t go out with our armies, God.
 Give us help against the adversary, for the help of man is vain.
 Through God we shall do valiantly, for it is he who will tread down our adversaries.
-
 
 Sh'ma ·Hear obey· my cry, God. Listen to my prayer.
 From the end of the earth, I will call to you, when my heart is overwhelmed. Lead me to the rock that is higher than I.
@@ -14921,7 +14922,6 @@ You drench its furrows. You level its ridges. You soften it with showers. You bl
 You crown the year with your bounty. Your carts overflow with abundance.
 The wilderness grasslands overflow. The hills are clothed with gladness.
 The pastures are covered with flocks. The valleys also are clothed with grain. They shout for joy! They also sing.
-
 Make a joyful shout to God, all the earth!
 Make zahmar ·musical praise· to the kavod ·weighty glory· of his name! Offer kavod ·weighty glory· and tehilah ·praise song·!
 Tell God, “How awesome are your deeds! Through the greatness of your power, your enemies submit themselves to you.
@@ -14942,6 +14942,7 @@ I cried to him with my mouth. He was extolled with my tongue.
 If I cherished vain striving of iniquity in my heart, 'Adonay [Lord] would not have sh'ma ·heard obeyed·.
 But most certainly, God has sh'ma ·heard obeyed·. He has heard the voice of my prayer.
 Blessed be God, who has not turned away my prayer, nor his loving kindness from me.
+
 May God be merciful to us, bless us, and cause his face to shine on us. Selah ·contemplation with musical interlude·.
 That your way may be known on earth, and your yishu'ah ·salvation· among all nations,
 let the peoples yadah ·extend hands in thankful praise· to you, God. Let all the peoples yadah ·extend hands in thankful praise· to you.
@@ -15028,7 +15029,6 @@ Let them be disappointed and confounded who seek my soul. Let those who desire m
 Let them be turned because of their shame Who say, “Aha! Aha!”
 Let all those who seek you rejoice and be glad in you. Let those who 'ahav ·affectionately love· your yishu'ah ·salvation· continually say, “Let God be exalted!”
 But I am poor and needy. Come to me quickly, God. You are my help and my deliverer. Adonai, don’t delay.
-
 In you, Adonai, I take refuge. Never let me be disappointed.
 Deliver me in your righteousness, and rescue me. Turn your ear to me, and save me.
 Be to me a rock of refuge to which I may always go. Give the enjoin to save me, for you are my rock and my fortress.
@@ -15124,6 +15124,7 @@ Honor your covenant, for haunts of violence fill the dark places of the earth.
 Don’t let the oppressed teshuvah ·completely return· ashamed. Let the poor and needy praise your name.
 Arise, God! Plead your own cause. Remember how the foolish man mocks you all day.
 Don’t forget the voice of your adversaries. The tumult of those who rise up against you ascends continually.
+
 We yadah ·extend hands in thankful praise· to you, God. We yadah ·extend hands in thankful praise·, for your Name is near. Men tell about your wondrous works.
 When I choose the appointed time, I will judge blamelessly.
 The earth and all its inhabitants quake. I firmly hold its pillars. Selah ·contemplation with musical interlude·.
@@ -15168,7 +15169,6 @@ The clouds poured out water. The skies resounded with thunder. Your arrows also 
 The voice of your thunder was in the whirlwind. The lightnings lit up the world. The earth trembled and shook.
 Your way was through the sea; your paths through the great waters. Your footsteps were not known.
 You led your people like a flock, by the hand of Moses [Drawn out] and Aaron [Light-bringer].
-
 Hear my teaching, my people. Turn your ears to the words of my mouth.
 I will open my mouth in a parable. I will explain mysteries from days of old,
 Which we have sh'ma ·heard obeyed· and known, and our fathers have told us.
@@ -15254,6 +15254,7 @@ Why should the nations say, “Where is their God?” Let it be known among the 
 Let the sighing of the prisoner come before you. According to the greatness of your power, preserve those who are sentenced to death.
 Pay back to our neighbors seven times into their bosom their reproach with which they have reproached you, Lord.
 So we, your people and sheep of your pasture, will yadah ·extend hands in thankful praise· to you forever. We will tehilah ·praise song· you forever, to all generations.
+
 Hear us, Ro'i [Shepherd Provider] of Israel [God prevails], you who lead Joseph [May he add] like a flock, you who sit above the cherubim, shine out.
 Before Ephraim [Fruit] and Benjamin [Son of right hand, Son of south] and Manasseh [Causing to forget], stir up your might! Come to bring yishu'ah ·salvation· for us!
 Turn us again, God. Cause your face to shine, and we will be saved.
@@ -15290,7 +15291,6 @@ Oh that my people would sh'ma ·hear obey· me, that Israel [God prevails] would
 I would soon subdue their enemies, and turn my hand against their adversaries.
 The haters of Adonai would cringe before him, and their punishment would last forever.
 But he would have also fed them with the finest of the wheat. I will satisfy you with honey out of the rock.”
-
 God presides in the great assembly. He judges among the deities.
 “How long will you judge unjustly, and show partiality to the wicked?” Selah ·contemplation with musical interlude·.
 “Defend the weak, the poor, and the fatherless. Maintain the rights of the poor and oppressed.
@@ -15299,6 +15299,7 @@ They don’t know, neither do they understand. They walk back and forth in darkn
 I said, “You are elohim ·judges, gods·, all of you are sons of haElyon [the Most High].
 Nevertheless you shall die like men, and fall like one of the rulers.”
 Arise, God, judge the earth, for you inherit all of the nations.
+
 God, don’t keep silent. Don’t keep silent, and don’t be still, God.
 For, behold, your enemies are stirred up. Those who hate you have lifted up their heads.
 They conspire with cunning against your people. They plot against your cherished ones.
@@ -15344,7 +15345,6 @@ Mercy and truth meet together. Righteousness and peace have kissed each other.
 Truth springs out of the earth. Righteousness has looked down from heaven.
 Yes, Adonai will give that which is good. Our land will yield its increase.
 Righteousness goes before him, And prepares the way for his steps.
-
 Hear, Adonai, and answer me, for I am poor and needy.
 Preserve my soul, for I am godly. You, my God, save your servant who trusts in you.
 Show pity on me, Lord, for I call to you all day long.
@@ -15369,6 +15369,7 @@ I will record Rahab and Babylon [Confusion] among those who acknowledge me. Beho
 Yes, of Zion [Mountain ridge, Marking] it will be said, “This one and that one was born in her;” haElyon [the Most High] himself will establish her.
 Adonai will count, when he writes up the peoples, “This one was born there.” Selah ·contemplation with musical interlude·.
 Those who sing as well as those who dance say, “All my springs are in you.”
+
 Adonai, the God of my yishu'ah ·salvation·, I have cried day and night before you.
 Let my prayer enter into your presence. Turn your ear to my cry.
 For my soul is full of troubles. My life draws near to Sheol ·Place of the dead·.
@@ -15440,7 +15441,6 @@ Lord, where are your former chesed ·loving-kindnesses·, which you swore to Dav
 Remember, Lord, the reproach of your servants, how I bear in my heart the taunts of all the mighty peoples,
 With which your enemies have mocked, Adonai , with which they have mocked the footsteps of your anointed one.
 Blessed be Adonai forever more. Amen v'Amen ·So be it and So be it·.
-
 Lord, you have been our dwelling place for all generations.
 Before the mountains were born, before you had formed the earth and the world, even from everlasting to everlasting, you are God.
 You turn man to destruction, saying, “Teshuvah ·Completely return·, you children of men.”
@@ -15474,6 +15474,7 @@ You will tread on the lion and cobra. You will trample the young lion and the se
 “Because he has set his chasak ·to set one’s affection, to make bands· on me, therefore I will deliver him. I will set him on high, because he has known my name.
 He will call on me, and I will answer him. I will be with him in trouble. I will deliver him, and honor him.
 I will satisfy him with long life, and show him my yishu'ah ·salvation·.”
+
 It is a good thing to yadah ·extend hands in thankful praise· to Adonai, to sing zahmar ·musical praise· to your name, Most High;
 to proclaim your chesed ·loving-kindness· in the morning, and your faithfulness every night,
 with the ten-stringed lute, with the harp, and with the lyre's solemn higgayon ·meditation·.
@@ -15489,7 +15490,6 @@ The upright shall flourish like the palm tree. He will grow like a cedar in Leba
 They are planted in Adonai’s house. They will flourish in our God’s courts.
 They will still produce fruit in old age. They will be full of sap and green,
 to show that Adonai is upright. He is my rock, and there is no unrighteousness in him.
-
 Adonai reigns! He is clothed with majesty! Adonai is armed with strength. The world also is established. It can’t be moved.
 Your throne is established from long ago. You are from everlasting.
 The floods have lifted up, Adonai, the floods have lifted up their voice. The floods lift up their waves.
@@ -15585,6 +15585,7 @@ I will silence whoever secretly slanders his neighbor. I won’t tolerate one wh
 My eyes will be on the faithful of the land, that they may dwell with me. He who walks in a perfect way, he will serve me.
 He who practices deceit won’t dwell within my house. He who speaks falsehood won’t be established before my eyes.
 Morning by morning, I will destroy all the wicked of the land; to cut off all the workers of vain striving of iniquity from Adonai’s city.
+
 Sh'ma ·Hear obey· my prayer, Adonai ! Let my cry come to you.
 Don’t hide your face from me in the day of my distress. Turn your ear to me. Answer me quickly in the day when I call.
 For my days consume away like smoke. My bones are burned as a torch.
@@ -15613,7 +15614,6 @@ Of old, you laid the foundation of the earth. The heavens are the work of your h
 They will perish, but you will endure. Yes, all of them will wear out like a garment. You will change them like a cloak, and they will pass away.
 But you remain the same, your years will have no end.
 The children of your servants will continue. Their offspring will be established before you.”
-
 Praise Adonai, my soul! All that is within me, praise his holy name!
 Praise Adonai , my soul, and don’t forget all his benefits;
 who forgives all your depravities (moral evils); who heals all your diseases;
@@ -15807,6 +15807,7 @@ He pours contempt on princes, and causes them to wander in a trackless waste.
 Yet he lifts the needy out of their affliction, and increases their families like a flock.
 The upright will see it, and be glad. All the wicked will shut their mouths.
 Whoever is wise will pay attention to these things. They will consider the chesed ·loving-kindnesses· of Adonai.
+
 My heart is steadfast, God. I will sing zahmar ·musical praise· and I will give kavod ·weighty glory·.
 Wake up, harp and lyre! I will wake up the dawn.
 I will yadah ·extend hands in thankful praise· to you, Adonai, among the nations. I will sing zahmar ·musical praise· to you among the peoples.
@@ -15820,7 +15821,6 @@ Who will bring me into the fortified city? Who has led me to Edom [Red]?
 Haven’t you rejected us, God? You don’t go out, God, with our armies.
 Give us help against the enemy, for the help of man is vain.
 Through God, we will do valiantly. For it is he who will tread down our enemies.
-
 God of my tehilah ·praise song·, don’t remain silent,
 for they have opened the mouth of the wicked and the mouth of deceit against me. They have spoken to me with a lying tongue.
 They have also surrounded me with words of hatred, and fought against me without a cause.
@@ -16329,6 +16329,7 @@ Adonai, don’t I hate those who hate you? Am I not grieved with those who rise 
 I hate them with perfect hatred. They have become my enemies.
 Search me, God, and know my heart. Try me, and know my thoughts.
 See if there is any wicked way in me, and lead me in the everlasting way.
+
 Deliver me, Adonai, from the evil man. Preserve me from the violent man;
 those who devise mischief in their hearts. They continually gather themselves together for war.
 They have sharpened their tongues like a serpent. Viper’s poison is under their lips. Selah ·contemplation with musical interlude·.
@@ -16342,7 +16343,6 @@ Let burning coals fall on them. Let them be thrown into the fire, into miry pits
 An evil speaker won’t be established in the earth. Evil will hunt the violent man to overthrow him.
 I know that Adonai will maintain the cause of the afflicted, and mishpat ·justice· for the needy.
 Surely the upright will yadah ·extend hands in thankful praise· to your name. The upright will dwell in your presence.
-
 Adonai, I have called on you. Come to me quickly! Listen to my voice when I call to you.
 Let my prayer be set before you like incense; the lifting up of my hands like the evening sacrifice.
 Set a watch, Adonai, before my mouth. Keep the door of my lips.
@@ -16353,6 +16353,7 @@ Their judges are thrown down by the sides of the rock. They will sh'ma ·hear ob
 For my eyes are on you, Adonai, the 'Adonay [Yahweh the Lord]. In you, I take refuge. Don’t leave my soul destitute.
 Keep me from the snare which they have laid for me, from the traps of the workers of vain striving of iniquity.
 Let the wicked fall together into their own nets, while I pass by.
+
 I cry with my voice to Adonai. With my voice, I ask Adonai for mercy.
 I pour out my complaint before him. I tell him my troubles.
 When my spirit was overwhelmed within me, you knew my route. On the path in which I walk, they have hidden a snare for me.
@@ -16360,7 +16361,6 @@ Look on my right, and see; for there is no one who is concerned for me. Refuge h
 I cried to you, Adonai. I said, “You are my refuge, my portion in the land of the living.”
 Listen to my cry, for I am in desperate need. Deliver me from my persecutors, For they are stronger than me.
 Bring my soul out of prison, that I may yadah ·extend hands in thankful praise· to your name. The upright will surround me, for you will be good to me.
-
 Sh'ma ·Hear obey· my prayer, Adonai. Listen to my petitions. In your faithfulness and righteousness, relieve me.
 Don’t enter into judgment with your servant, for in your sight no man living is upright.
 For the enemy pursues my soul. He has struck my life down to the ground. He has made me live in dark places, as those who have been long dead.
@@ -17897,7 +17897,6 @@ When they tell you, “Consult with those who have familiar spirits and with the
 Turn to the Torah ·Teaching· and to the testimony! If they don’t speak according to this word, surely there is no morning for them.
 They will pass through it, very distressed and hungry; and it will happen that when they are hungry, they will worry, and curse by their king and by their God. They will turn their faces upward,
 and look to the earth, and see distress, darkness, and the gloom of anguish. They will be driven into thick darkness.
-
 But there shall be no more gloom for her who was in anguish. In the former time, he brought into contempt the land of Zebulun [Living together] and the land of Naphtali [My wrestling]; but in the latter time he has made it glorious, by the way of the sea, beyond the Jordan [Descender], Galilee [District, Circuit] of the nations.
 The people living in darkness have seen a great light. Those who lived in the land of the shadow of death, on them the light has shined.
 You have multiplied the nation. You have increased their joy. They rejoice before you according to the joy in harvest, as men rejoice when they divide the plunder.
@@ -17918,6 +17917,7 @@ Therefore 'Adonay [Lord] will not rejoice over their young men, neither will he 
 For wickedness burns like a fire. It devours the briers and thorns; yes, it kindles in the thickets of the forest, and they roll upward in a column of smoke.
 Through Adonai Tzva'ot [Yahweh Commander of heaven’s armies]’ wrath, the land is burned up; and the people are the fuel for the fire. No one spares his brother.
 One will devour on the right hand, and be hungry; and he will eat on the left hand, and they will not be satisfied. Everyone will eat the flesh of his own arm:
+Manasseh [Causing to forget], Ephraim [Fruit]; and Ephraim [Fruit], Manasseh [Causing to forget]; and they together shall be against Judah [Praised]. For all this his anger is not turned away, but his hand is stretched out still.
 Woe to those who decree vain striving of iniquity decrees, and to the writers who write oppressive decrees;
 to deprive the needy of their rights, and to rob the poor among my people of mishpat ·justice·, that widows may be their plunder, and that they may make the orphans their prey!
 What will you do in the day of visitation, and in the desolation which will come from afar? To whom will you flee for help? Where will you leave your kavod ·weighty glory·?
@@ -18953,8 +18953,7 @@ For you are our Father, though Abraham [Father of a multitude] does not know us,
 O Adonai, why do you make us wander from your ways, and harden our heart from your fear? Teshuvah ·Complete return· for your servants’ sake, the tribes of your inheritance.
 Your holy people possessed it but a little while. Our adversaries have trodden down your sanctuary.
 We have become like those over whom you never ruled, like those who were not called by your name.
-Oh that you would tear the heavens, that you would come down, that the mountains might quake at your presence.
-As when fire kindles the brushwood, and the fire causes the water to boil; Make your name known to your adversaries, that the nations may tremble at your presence!
+Oh that you would tear the heavens, that you would come down, that the mountains might quake at your presence. As when fire kindles the brushwood, and the fire causes the water to boil; Make your name known to your adversaries, that the nations may tremble at your presence!
 When you did awesome things which we didn’t look for, you came down, and the mountains quaked at your presence.
 For from of old men have not sh'ma ·heard·, nor perceived by the ear, nor has the eye seen a God besides you, who works for him who waits for him.
 You meet him who rejoices and does righteousness, those who remember you in your ways. Behold, you were angry, and we sinned ·deviated (from the standard goal)·. We have been in violation for a long time. Shall we be saved?
@@ -18964,6 +18963,7 @@ But now, Adonai, you are our Father. We are the clay, and you our potter. We all
 Don’t be furious, Adonai, and don’t remember depravity (moral evil) forever. Look and see, we beg you, we are all your people.
 Your holy cities have become a wilderness. Zion [Mountain ridge, Marking] has become a wilderness, Jerusalem [City of peace] a desolation.
 Our holy and our beautiful house, where our fathers praised you, is burned with fire; and all our pleasant places are laid waste.
+Will you hold yourself back for these things, Adonai? Will you keep silent, and punish us very severely?
 “I am inquired of by those who didn’t ask. I am found by those who didn’t seek me. I said, ‘See me, behold me,’ to a nation that was not called by my name.
 I have spread out my hands all day to a rebellious people, who walk in a way that is not good, after their own thoughts; don’t come near to me,
 a people who provoke me to my face continually, sacrificing in gardens, and burning incense on bricks;
